@@ -210,6 +210,41 @@
       linear-gradient(var(--card-solid), var(--card-solid)) padding-box,
       linear-gradient(120deg, var(--a1), var(--a2), var(--a3)) border-box; }
   .group-title { margin: 6px 0 -6px; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+  /* Onglet Questions */
+  .qv { display: flex; flex-direction: column; gap: 14px; max-width: 820px; width: 100%; margin: 0 auto; scroll-margin-top: 64px; }
+  .qv-head { display: flex; align-items: center; gap: 12px; }
+  .qv-head h2 { margin: 0; font-size: 1.25rem; }
+  .qv-list { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+  .qv-row { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 18px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  .qv-row + .qv-row { border-top: 1px solid var(--line); }
+  .qv-row:hover { background: var(--accent-soft); }
+  .qv-row b, .qv-row small { display: block; }
+  .qv-row small { color: var(--muted); margin-top: 2px; }
+  .qv-row svg { width: 18px; height: 18px; flex: none; color: var(--faint); }
+  .qv-tools { position: sticky; top: 52px; z-index: 4; display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0; background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .qv-select { flex: 1 1 220px; min-width: 0; max-width: 100%; }
+  .qv-select, .qv-toggle { font: inherit; font-size: .86rem; font-weight: 600; color: var(--text); background: var(--card-solid); border: 1px solid var(--line-strong); border-radius: 10px; padding: 8px 12px; cursor: pointer; }
+  .qv-toggle:not(.on) { color: var(--muted); }
+  .qv-toggle.on { color: var(--accent-ink); border-color: var(--a2); background: var(--accent-soft); }
+  .qv-course { display: flex; flex-direction: column; gap: 12px; }
+  .qv-course > h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 14px 0 0; font-size: 1.05rem; }
+  .qv-course > h2 small { width: 100%; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .qv-q { content-visibility: auto; contain-intrinsic-size: auto 340px; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .qv-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .78rem; color: var(--muted); }
+  .qv-meta b { color: var(--accent-ink); }
+  .qv-type { padding: 1px 8px; border-radius: 99px; background: var(--accent-soft); font-weight: 650; }
+  .qv-q h3 { margin: 8px 0 12px; font-size: 1.02rem; font-weight: 650; line-height: 1.45; white-space: pre-line; }
+  .qv-q ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .qv-q li { display: flex; gap: 10px; padding: 9px 12px; border-radius: 10px; line-height: 1.45; font-size: .94rem; overflow-wrap: anywhere; }
+  .qv-q li.ok { background: var(--up-bg); font-weight: 600; }
+  .qv-q li.no { color: var(--muted); }
+  .qv-mark { flex: none; font-weight: 800; }
+  .ok .qv-mark { color: var(--up); } .no .qv-mark { color: var(--down); }
+  .qv-q li small { display: block; margin-top: 3px; font-size: .85rem; font-weight: 400; color: var(--muted); }
+  .qv-exp { margin-top: 12px; padding: 12px; border-radius: 10px; background: var(--accent-soft); font-size: .9rem; line-height: 1.5; }
+  .qv-exp p { margin: 4px 0 0; }
+  .qv-ref { margin: 10px 0 0; font-size: .78rem; color: var(--muted); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
   .toolbar .sub { font-size: .84rem; }
   .seg.mini { padding: 3px; border-radius: 10px; }
@@ -276,7 +311,8 @@
     .wrap { padding-left: 14px; padding-right: 14px; gap: 14px; }
     .controls { width: 100%; }
     .tabs { margin-left: -14px; margin-right: -14px; padding-left: 14px; padding-right: 14px; }
-    .tabs button { flex: 1; padding: 7px 6px; font-size: .82rem; }
+    .tabs { gap: 0; }
+    .tabs button { flex: 1 0 auto; padding: 7px 3px; font-size: clamp(.72rem, 3.6vw, .82rem); }
     .seg { flex: 1; }
     .seg button { flex: 1; padding: 7px 4px; }
     .card { padding: 15px; border-radius: 16px; }
@@ -448,7 +484,7 @@
   let period = PERIODS[prefs.period] ? prefs.period : 'week';
   let metric = METRICS[prefs.metric] ? prefs.metric : 'visits';
   // Rubriques de la page : une seule affichée à la fois (moins de graphiques à dessiner).
-  const TABS = { apercu: 'Aperçu', activite: 'Activité', contenus: 'Contenus', resultats: 'Résultats' };
+  const TABS = { apercu: 'Aperçu', activite: 'Activité', contenus: 'Contenus', resultats: 'Résultats', questions: 'Questions' };
   let tab = TABS[prefs.tab] ? prefs.tab : 'apercu';
   const savePrefs = () => store.set(PREF, JSON.stringify({ period, metric, tab }));
 
@@ -905,6 +941,71 @@
       } }, all ? 'Voir moins' : `Voir les ${rows.length}`) : null);
   }
 
+  /* ---------- Onglet Questions : relire un quiz, bonnes réponses affichées ---------- */
+  // Même menu que l'app : semestre → UE → toutes les questions à la suite, rangées par cours.
+  const QV = { sem: null, ue: null, file: null, wrong: true, why: false };
+  function questionsTab() {
+    const box = h('div', { class: 'qv' }, h('p', { class: 'empty' }, 'Chargement des questions…'));
+    const cmp = (a, b) => a.localeCompare(b, 'fr', { numeric: true, sensitivity: 'base' });
+    const go = (change, all) => { Object.assign(QV, change); draw(all); box.scrollIntoView({ block: 'start' }); };
+    const count = (zs) => zs.reduce((n, z) => n + z.questions.length, 0);
+    const row = (label, sub, onclick) => h('button', { class: 'qv-row', onclick }, h('span', {}, h('b', {}, label), h('small', {}, sub)), icon(['M9 6l6 6-6 6']));
+    const back = (label, title, onclick) => h('div', { class: 'qv-head' }, h('button', { class: 'icon-btn', 'aria-label': `Retour : ${label}`, title: label, onclick }, icon(['M15 6l-6 6 6 6'])), h('h2', {}, title));
+    const semName = (x) => (/^S\d+$/.test(x) ? `Semestre ${x.slice(1)}` : x);
+
+    function card(q, n) {
+      return h('article', { class: 'card qv-q' },
+        h('div', { class: 'qv-meta' }, h('b', {}, `Question ${n}`), h('span', { class: 'qv-type' }, q.multi ? 'QCM' : 'QCU'), q.theme ? h('span', {}, q.theme) : null),
+        h('h3', {}, q.stem),
+        h('ul', {}, q.opts.filter((o) => o.ok || QV.wrong).map((o) => h('li', { class: o.ok ? 'ok' : 'no' },
+          h('span', { class: 'qv-mark', 'aria-hidden': 'true' }, o.ok ? '✓' : '✗'),
+          h('span', {}, h('span', { class: 'sr-only' }, o.ok ? 'Juste : ' : 'Faux : '), o.text, QV.why && o.note ? h('small', {}, o.note) : null)))),
+        QV.why && q.exp.length ? h('div', { class: 'qv-exp' }, h('b', {}, 'Correction'), q.exp.map((x) => h('p', {}, x))) : null,
+        q.ref ? h('p', { class: 'qv-ref' }, `Source : ${q.ref}`) : null);
+    }
+    function draw(all) {
+      const zs0 = all.filter((z) => z.sem === QV.sem), zu = zs0.filter((z) => z.ue === QV.ue)
+        .sort((a, b) => cmp(a.group || '', b.group || '') || cmp(a.title, b.title));
+      if (!zs0.length) {
+        box.replaceChildren(h('div', { class: 'qv-list' }, [...new Set(all.map((z) => z.sem))].sort(cmp).map((x) => {
+          const z = all.filter((y) => y.sem === x);
+          return row(semName(x), `${new Set(z.map((y) => y.ue)).size} UE · ${z.length} quiz · ${plural(count(z), 'question')}`, () => go({ sem: x, ue: null, file: null }, all));
+        })));
+        return;
+      }
+      if (!zu.length) {
+        box.replaceChildren(back('Semestres', semName(QV.sem), () => go({ sem: null }, all)),
+          h('div', { class: 'qv-list' }, [...new Set(zs0.map((z) => z.ue))].sort(cmp).map((x) => {
+            const z = zs0.filter((y) => y.ue === x);
+            return row(`UE ${x}`, `${z.length} quiz · ${plural(count(z), 'question')}`, () => go({ ue: x, file: null }, all));
+          })));
+        return;
+      }
+      const shown = QV.file ? zu.filter((z) => z.file === QV.file) : zu;
+      const select = h('select', { class: 'qv-select', 'aria-label': 'Cours', onchange: (e) => go({ file: e.target.value || null }, all) },
+        h('option', { value: '' }, `Tous les cours (${count(zu)})`),
+        zu.map((z) => h('option', { value: z.file, selected: z.file === QV.file ? '' : null }, `${z.title} (${z.questions.length})`)));
+      const toggle = (k, label) => h('button', { class: 'qv-toggle' + (QV[k] ? ' on' : ''), 'aria-pressed': String(QV[k]), onclick: () => {
+        // Garder sous les yeux la question en cours quand la hauteur des cartes change.
+        const cards = () => [...box.querySelectorAll('.qv-q')];
+        const i = cards().findIndex((c) => c.getBoundingClientRect().bottom > 130), y = i >= 0 ? cards()[i].getBoundingClientRect().top : 0;
+        QV[k] = !QV[k]; draw(all);
+        if (i > 0) scrollBy(0, cards()[i].getBoundingClientRect().top - y);
+      } }, label);
+      box.replaceChildren(back(semName(QV.sem), `UE ${QV.ue}`, () => go({ ue: null, file: null }, all)),
+        h('div', { class: 'qv-tools' }, select, toggle('wrong', 'Réponses fausses'), toggle('why', 'Explications')),
+        ...shown.map((z) => h('section', { class: 'qv-course' },
+          h('h2', {}, z.group ? h('small', {}, z.group) : null, z.title, h('span', { class: 'pill' }, plural(z.questions.length, 'question'))),
+          z.questions.map((q, i) => card(q, i + 1)))));
+    }
+    import('./js/quiz.js').then((m) => Promise.all([m.loadQuizzes(), m.loadList()])).then(([all, list]) => {
+      if (!all.length) throw new Error('vide');
+      draw(all);
+      if (all.length < list.length) box.prepend(h('div', { class: 'err' }, `${plural(list.length - all.length, 'quiz')} non chargé(s) : recharger la page.`));
+    }).catch(() => box.replaceChildren(h('div', { class: 'err' }, 'Questions indisponibles. Vérifier la connexion puis recharger la page.')));
+    return box;
+  }
+
   function tabsNav() {
     return h('nav', { class: 'tabs', role: 'tablist', 'aria-label': 'Rubriques' },
       Object.entries(TABS).map(([k, label]) => h('button', { class: k === tab ? 'on' : '', role: 'tab', 'aria-selected': String(k === tab),
@@ -1097,6 +1198,7 @@
         heatmap(heat, M.unit, heatUniques)],
       rank('Appareils uniques', deviceRows(data), 'Pas encore de données.'),
     ];
+    else if (tab === 'questions') body = [questionsTab()];
     else if (tab === 'contenus') body = [
       h('div', { class: 'grid2' },
         rank('Cours les plus révisés', cur.revisions, 'Aucune révision sur cette période.'),
@@ -1112,7 +1214,7 @@
     }
 
     put(
-      header(h('div', { class: 'controls' }, periodControl(), refreshBtn)),
+      header(h('div', { class: 'controls' }, tab === 'questions' ? null : periodControl(), refreshBtn)),
       DEMO ? h('div', { class: 'banner' }, 'Exemple avec des chiffres fictifs.', h('a', { href: location.pathname }, 'Voir mes vraies statistiques')) : null,
       error ? h('div', { class: 'err' }, error) : null,
       tabsNav(),
