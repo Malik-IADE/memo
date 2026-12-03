@@ -690,11 +690,11 @@ function hero(todo) {
     </section>`;
 }
 
-function folderRow(href, name, meta, todo, icon = ico.folder) {
+function folderRow(href, name, meta, todo, icon = ico.folder, iconClass = '') {
   return `
     <li>
       <a class="folder-row" href="${esc(href)}">
-        <span class="folder-icon">${icon}</span>
+        <span class="folder-icon ${iconClass}">${icon}</span>
         <span class="folder-text">
           <span class="folder-name">${esc(name)}</span>
           <span class="folder-meta">${esc(meta)}</span>
@@ -1278,7 +1278,7 @@ function renderQuizMenu(sem, ue, group = null) {
     : topbarFolder(`#/quiz/${enc(sem)}`, ueLabel(ue), `Quizz · ${semLabel(sem)}`)}
     <main class="page">
       ${group ? '' : `<ul class="folder-list">
-        ${folderRow(randomHref(randomId(sem, ue)), randomTitle(randomId(sem, ue)), randomMeta(randomId(sem, ue), zs), 0, ico.shuffle)}
+        ${folderRow(randomHref(randomId(sem, ue)), randomTitle(randomId(sem, ue)), randomMeta(randomId(sem, ue), zs), 0, ico.shuffle, 'ic-grad')}
       </ul>`}
       <ul class="folder-list">
         ${groups.map((g) => {
