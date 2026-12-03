@@ -139,6 +139,32 @@ export function remember(key, grade) {
   try { localStorage.setItem(MEM_KEY, JSON.stringify(mem)); } catch {}
 }
 export const memoryOf = (key) => readMem()[key];
+
+/* ---------- Avancement dans un quiz : 22/54, puis retour à 0/54 quand tout est fait ---------- */
+// Un « tour » commence à une date : une question est faite si elle a été notée depuis (dans le quiz
+// du cours ou dans un quizz aléatoire). Les auto-évaluations, elles, ne sont jamais effacées.
+const TOUR_KEY = 'memo-quiz-tour-v1';
+let toursCache = null;
+const readTours = () => {
+  if (!toursCache) { try { toursCache = JSON.parse(localStorage.getItem(TOUR_KEY)) || {}; } catch { toursCache = {}; } }
+  return toursCache;
+};
+addEventListener('storage', (e) => { if (e.key === TOUR_KEY || e.key === null) toursCache = null; });
+/** Repart à 0 : les questions déjà faites pourront être reproposées. */
+export function newTour(z) {
+  const tours = readTours();
+  tours[keyFile(z.file)] = Date.now();
+  try { localStorage.setItem(TOUR_KEY, JSON.stringify(tours)); } catch {}
+}
+/** Questions faites, total et questions restantes du tour. Tout est fait : nouveau tour (`fini`). */
+export function progress(z) {
+  const mem = readMem(), start = readTours()[keyFile(z.file)] || 0;
+  const left = z.questions.filter((q) => !(mem[q.key] && (mem[q.key].t || 1) > start));
+  const total = z.questions.length;
+  if (left.length) return { done: total - left.length, total, left, fini: false };
+  newTour(z);
+  return { done: 0, total, left: z.questions, fini: true };
+}
 /** Dernière auto-évaluation de chaque question déjà notée : nombre par niveau (0 à 3). */
 export function bilan() {
   const n = [0, 0, 0, 0];
@@ -177,8 +203,9 @@ export function runInfo(id) {
   return r && Date.now() - r.t < RUN_MAX_AGE && r.i > 0 ? { i: r.i, n: r.keys.length } : null;
 }
 
-/** Reconstruit une série enregistrée avec les questions actuelles (une question retirée du fichier est sautée). */
-export function restoreRun(id, questions) {
+/** Reconstruit une série enregistrée avec les questions actuelles (une question retirée du fichier est sautée).
+    `max` : les anciennes séries plus longues (tout le quiz d'un coup) sont raccourcies. */
+export function restoreRun(id, questions, max = Infinity) {
   const r = readRuns()[id];
   if (!r || Date.now() - r.t >= RUN_MAX_AGE) return null;
   const byKey = new Map(questions.map((q) => [q.key, q]));
@@ -192,6 +219,7 @@ export function restoreRun(id, questions) {
     items.push({ q, order, ...(Array.isArray(ans) ? { answer: ans.filter((k) => Number.isInteger(k) && k >= 0 && k < q.opts.length) } : {}) });
     if (pos < r.i) i++;
   });
+  items.length = Math.min(items.length, max);
   if (!items.length || i >= items.length) { clearRun(id); return null; }
   const same = r.keys[r.i] === items[i].q.key; // la question en cours existe toujours
   return {

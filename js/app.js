@@ -1181,7 +1181,7 @@ function grade(g) {
 // Quiz aléatoire : « aleatoire » tire dans toutes les UE (adresse #/quiz-aleatoire/tout),
 // « aleatoire/S1/3.3 » dans les quiz d'une UE (adresse #/quiz-aleatoire/S1/3.3).
 const QUIZ_RANDOM = 'aleatoire';
-const QUIZ_RANDOM_SIZE = 20;
+const QUIZ_SIZE = 20; // questions par série, quiz de cours ou aléatoire
 const isRandom = (id) => id === QUIZ_RANDOM || id.startsWith(`${QUIZ_RANDOM}/`);
 const randomId = (sem, ue) => (sem === 'tout' || !ue ? QUIZ_RANDOM : `${QUIZ_RANDOM}/${sem}/${ue}`);
 const randomHref = (id) => (id === QUIZ_RANDOM ? '#/quiz-aleatoire/tout' : `#/quiz-aleatoire/${id.split('/').slice(1).map(enc).join('/')}`);
@@ -1195,7 +1195,7 @@ const randomTitle = (id) => (id === QUIZ_RANDOM ? 'Quiz aléatoire' : `Quizz al�
 const randomMeta = (id, zs) => {
   const run = quiz.runInfo(id);
   if (run) return `En cours : question ${run.i + 1}/${run.n}`;
-  const n = Math.min(QUIZ_RANDOM_SIZE, qCount(zs));
+  const n = Math.min(QUIZ_SIZE, qCount(zs));
   return id === QUIZ_RANDOM ? `${n} questions tirées dans tous les cours` : `${n} questions tirées dans ${zs.length} quiz`;
 };
 const GRADE_NAMES = ['À revoir', 'Difficile', 'Bien', 'Facile'];
@@ -1222,12 +1222,10 @@ function quizLoading(back, title) {
 }
 
 const qCount = (zs) => zs.reduce((n, z) => n + z.questions.length, 0);
-const doneCount = (zs) => zs.reduce((n, z) => n + z.questions.filter((q) => quiz.memoryOf(q.key)).length, 0);
+const doneCount = (zs) => zs.reduce((n, z) => n + quiz.progress(z).done, 0);
 const quizMeta = (zs) => {
-  const n = qCount(zs), done = doneCount(zs);
-  const run = zs.length === 1 ? quiz.runInfo(`${zs[0].sem}/${zs[0].ue}/${zs[0].slug}`) : null;
-  return [run ? `En cours : question ${run.i + 1}/${run.n}` : plural(n, 'question'),
-    done ? `${done} déjà faite${done > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · ');
+  const run = zs.length === 1 && quiz.runInfo(`${zs[0].sem}/${zs[0].ue}/${zs[0].slug}`);
+  return `${doneCount(zs)}/${qCount(zs)} questions${run && run.i < QUIZ_SIZE ? ' · série en cours' : ''}`;
 };
 
 /** Quizz → semestres → UE → quiz d'un cours. « Quiz aléatoire » en tête. */
@@ -1279,6 +1277,9 @@ function renderQuizMenu(sem, ue, group = null) {
   $app.innerHTML = `${group ? topbarFolder(ueHref, group, `Quizz · ${ueLabel(ue)}`)
     : topbarFolder(`#/quiz/${enc(sem)}`, ueLabel(ue), `Quizz · ${semLabel(sem)}`)}
     <main class="page">
+      ${group ? '' : `<ul class="folder-list">
+        ${folderRow(randomHref(randomId(sem, ue)), randomTitle(randomId(sem, ue)), randomMeta(randomId(sem, ue), zs), 0, ico.shuffle)}
+      </ul>`}
       <ul class="folder-list">
         ${groups.map((g) => {
           const zg = zs.filter((z) => z.group === g);
@@ -1316,17 +1317,17 @@ function renderRandomMenu() {
     </main>`;
 }
 
-/** Une série : toutes les questions d'un cours, ou un tirage dans tous les cours ou dans une UE. */
+/** Une série de 20 questions au plus : celles d'un cours pas encore faites, ou un tirage dans tous les cours ou dans une UE. */
 function buildQuizSession(id, fresh = false) {
   const all = quiz.loadedQuizzes();
   if (!fresh) {
     const pool = isRandom(id) ? randomPool(id, all) : quizBySlug(id)?.questions || [];
-    const back = quiz.restoreRun(id, pool);
+    const back = quiz.restoreRun(id, pool, QUIZ_SIZE);
     if (back) { if (back.i > 0) toast(`Reprise à la question ${back.i + 1} sur ${back.items.length}`); return back; }
   }
   const qs = isRandom(id)
-    ? quiz.randomPick(randomPool(id, all), QUIZ_RANDOM_SIZE)
-    : quiz.shuffle(quizBySlug(id)?.questions || []);
+    ? quiz.randomPick(randomPool(id, all), QUIZ_SIZE)
+    : quiz.shuffle(quiz.progress(quizBySlug(id)).left).slice(0, QUIZ_SIZE);
   return {
     id, items: qs.map((q) => ({ q, order: quiz.optionOrder(q) })), i: 0,
     chosen: new Set(), validated: false,
@@ -1355,7 +1356,7 @@ function renderQuizSession(id) {
       <main class="page done">
         ${quizNoteHtml(s, random)}
         <div class="stack">
-          <button class="btn primary wide" data-action="quiz-again">${random ? 'Nouveau quiz aléatoire' : 'Recommencer ce quiz'}</button>
+          <button class="btn primary wide" data-action="quiz-again">${random ? 'Nouveau quiz aléatoire' : s.fini ? 'Recommencer ce quiz' : 'Continuer ce quiz'}</button>
           <a class="btn ghost wide" href="${esc(back)}">Retour aux quizz</a>
         </div>
       </main>`;
@@ -1385,7 +1386,7 @@ function renderQuizSession(id) {
       <main class="quiz-main">
         ${s.i > 0 ? (s.confirmRestart
           ? `<div class="quiz-confirm" role="alert">
-              <p><strong>Repartir de zéro ?</strong> Ta progression dans ce quiz (question ${s.i + 1}/${s.items.length}) sera effacée. Tes auto-évaluations déjà données sont gardées.</p>
+              <p><strong>Repartir de zéro ?</strong> ${random ? `Ta progression dans ce quiz (question ${s.i + 1}/${s.items.length}) sera effacée.` : `Ce quiz repart à 0/${quizBySlug(id).questions.length}.`} Tes auto-évaluations déjà données sont gardées.</p>
               <div class="quiz-confirm-actions">
                 <button type="button" class="btn danger small" data-action="quiz-restart-yes">Oui, repartir de zéro</button>
                 <button type="button" class="btn ghost small" data-action="quiz-restart-no">Annuler</button>
@@ -1438,6 +1439,11 @@ function seriesNote(s) {
 }
 /** UE d'une série pour les statistiques : « S1/3.3 » (quiz de cours ou aléatoire de l'UE), « mix » (aléatoire toutes les UE). */
 const seriesUe = (id) => (id === QUIZ_RANDOM ? 'mix' : (isRandom(id) ? id.split('/').slice(1, 3) : id.split('/').slice(0, 2)).join('/'));
+/** Avancement affiché en fin de série d'un cours. */
+function avance(s) {
+  const { done, total } = quiz.progress(quizBySlug(s.id));
+  return s.fini ? `Toutes les questions sont faites : tu repars à 0/${total}` : `${done}/${total} questions faites`;
+}
 /** Fin de série : note sur 20 (sans erreur 1 point, une erreur 0,5, deux ou plus 0) et détail par question. */
 function quizNoteHtml(s, random) {
   const fmt = (x) => String(x).replace('.', ',');
@@ -1469,7 +1475,8 @@ function quizNoteHtml(s, random) {
     <div class="qn-hero">
       <div class="qn-note">${note == null ? '—' : fmt(note)}<small> / 20</small></div>
       <div class="muted">${plural(s.items.length, 'question')}</div>
-      <h2>Quiz terminé</h2>
+      <h2>${random || s.fini ? 'Quiz terminé' : 'Série terminée'}</h2>
+      ${random ? '' : `<p class="qn-avance">${avance(s)}</p>`}
       <p class="qn-bareme">Barème : sans erreur 1 point · une erreur 0,5 · deux erreurs ou plus 0</p>
     </div>
     <div class="qn-split">
@@ -1533,6 +1540,7 @@ function quizGrade(g) {
   // Statistiques anonymes, seulement pour un quiz terminé : le quiz, puis le nombre
   // d'auto-évaluations de chaque niveau (sans les réponses).
   if (s.i >= s.items.length) {
+    s.fini = !isRandom(s.id) && quiz.progress(quizBySlug(s.id)).fini;
     const titre = isRandom(s.id) ? randomTitle(s.id) : quizTitle(s.id);
     statEvents([{ path: `quiz-fini/${titre}`, title: titre },
       ...s.grades.flatMap((n, k) => Array.from({ length: n }, () => ({ path: `quiz-fini-note-${k}`, title: GRADE_NAMES[k] })))]);
@@ -1796,6 +1804,7 @@ $app.addEventListener('click', (e) => {
     case 'quiz-restart-yes': {
       if (!qsession) return;
       quiz.clearRun(qsession.id);
+      if (!isRandom(qsession.id)) quiz.newTour(quizBySlug(qsession.id)); // le compteur du cours repart à 0
       qsession = buildQuizSession(qsession.id, true);
       window.scrollTo(0, 0);
       toast('Quiz repris depuis le début');
