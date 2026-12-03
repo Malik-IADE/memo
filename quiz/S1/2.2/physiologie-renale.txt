@@ -1,4 +1,4 @@
-// Quiz – Physiologie rénale (UE 2.2), écrit le 20 novembre 2026 d'après le support « Physiologie rénale avec notes » (diapositives et explications de l'oral).
+// Quiz – Physiologie rénale (UE 2.2), relu et complété le 3 décembre 2026 d'après le support « Physiologie rénale avec notes » (diapositives et explications de l'oral).
 // Questions type examen sur les notions générales : compartiments, osmolarité, ADH et SRAA, troubles de l'hydratation, solutés, filtration glomérulaire, clairance, insuffisance rénale aiguë et chronique, potassium, calcium. Pas de chiffres épidémiologiques ni d'études.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
@@ -6,18 +6,18 @@
 
 QCM · Compartiments liquidiens
 Concernant la répartition de l'eau chez un adulte de 70 kg, quelles propositions sont exactes ?
-+ L'eau totale représente environ 60 % du poids, soit 42 L. :: 70 × 0,6 = 42 L.
-+ Le secteur intracellulaire contient environ les deux tiers de l'eau totale. :: Soit environ 28 L.
-+ Le secteur extracellulaire contient environ 14 L. :: Un tiers de l'eau totale.
++ L'eau totale représente environ 60 % du poids. :: Soit 42 L.
+- Le secteur extracellulaire contient environ les deux tiers de l'eau totale. :: C'est le secteur intracellulaire (28 L) ; l'extracellulaire en contient un tiers (14 L).
 + L'interstitium représente environ les trois quarts du secteur extracellulaire. :: Soit environ 11 L.
-+ Le plasma, exploré par la prise de sang, représente environ 3 L. :: Un quart du secteur extracellulaire.
-> Eau totale : 60 % du poids (42 L à 70 kg). Deux tiers intracellulaires (28 L), un tiers extracellulaire (14 L), lui-même réparti en interstitium (3/4, 11 L) et plasma (1/4, 3 L). La prise de sang n'explore qu'une petite partie de l'eau totale.
+- Le plasma représente environ la moitié du secteur extracellulaire. :: Un quart, soit environ 3 L.
++ Une prise de sang renseigne sur une petite partie de l'eau totale. :: Elle explore le plasma : environ 3 L sur 42.
+> Eau totale : 60 % du poids (42 L à 70 kg). Deux tiers intracellulaires (28 L), un tiers extracellulaire (14 L), réparti en interstitium (3/4, 11 L) et plasma (1/4, 3 L).
 @ p. 9
 
 QCM · Bilan de l'eau
 Concernant le bilan quotidien de l'eau chez l'adulte, quelles propositions sont exactes ?
 + L'oxydation des glucides produit une petite quantité d'eau. :: Environ 200 mL/24 h, en plus des aliments et des boissons.
-+ Les pertes insensibles passent par la peau et les poumons. :: Environ 700 mL/24 h au total.
+- Les sueurs forment l'essentiel des pertes insensibles au repos. :: Les pertes insensibles viennent de la peau et des poumons (350 mL chacun) ; les sueurs comptent à part, pour 100 mL.
 + Les urines sont la principale variable d'ajustement du bilan. :: Le rein adapte la diurèse aux entrées et aux autres pertes.
 - Les pertes par les fèces dépassent habituellement les pertes respiratoires. :: Environ 100 mL/24 h, contre 350 mL/24 h par les poumons.
 + Une brûlure étendue peut fortement augmenter les pertes cutanées. :: Jusqu'à 3 à 5 L/24 h.
@@ -50,15 +50,25 @@ Concernant l'osmose et l'osmolarité, quelles propositions sont exactes ?
 - La membrane cellulaire est très perméable aux électrolytes. :: Elle est perméable à l'eau, très peu aux électrolytes.
 + Les osmolarités intra- et extracellulaire s'égalisent en quelques minutes. :: L'eau traverse très vite la membrane cellulaire.
 + Une cellule placée en milieu hypotonique augmente de volume. :: L'eau entre dans la cellule.
-- L'osmolarité exprime la quantité d'eau par litre de plasma. :: C'est le nombre d'osmoles par litre.
+- L'osmolarité exprime la masse de solutés par litre, en grammes. :: C'est le nombre d'osmoles par litre.
 > L'osmose est le passage net d'eau vers le milieu le plus concentré en particules actives. La membrane cellulaire, perméable à l'eau mais pas aux électrolytes, fait dépendre le volume des cellules de l'osmolarité ; l'équilibre se fait en quelques minutes.
 @ p. 22 à 29
+
+QCM · Osmolarité calculée
+Concernant l'osmolarité plasmatique calculée, quelles propositions sont exactes ?
++ Elle additionne le double de la natrémie, la glycémie et l'urée. :: Les trois valeurs sont en mmol/L, le résultat en mOsm/L.
+- L'urée crée un gradient durable entre le plasma et les cellules. :: Elle diffuse entre les secteurs et crée peu de gradient.
++ Une baisse rapide de l'urée en dialyse peut déplacer de l'eau. :: La concentration baisse plus vite dans le plasma que dans les cellules.
+- Les protéines en sont le principal déterminant. :: Elles règlent la pression oncotique ; l'osmolarité dépend surtout du sodium.
+- Sa valeur normale se situe entre 250 et 270 mOsm/L. :: Entre 280 et 295 mOsm/L.
+> Osmolarité calculée = 2 × natrémie + glycémie + urée, normale de 280 à 295 mOsm/L. L'urée crée habituellement peu de gradient.
+@ p. 46 et 162
 
 QCU · Mannitol
 Un patient reçoit du mannitol pour un œdème cérébral. Concernant ses effets sur les compartiments, quelle proposition est exacte ?
 + L'eau quitte les cellules vers le secteur extracellulaire. :: Le mannitol augmente l'osmolarité plasmatique.
-- L'osmolarité plasmatique diminue. :: Elle augmente : c'est le principe de l'osmothérapie.
-- Le volume intracellulaire augmente. :: Il diminue.
+- L'eau quitte le plasma vers l'interstitium, d'où une baisse de volémie. :: Le mannitol attire au contraire l'eau vers le secteur extracellulaire.
+- La natrémie s'élève d'abord, puis attire l'eau des cellules. :: La natrémie peut au contraire baisser : c'est le mannitol lui-même qui attire l'eau.
 - Le transfert d'eau demande plusieurs heures pour s'installer. :: Il se fait en quelques minutes.
 - Il agit en retenant le sodium dans le secteur extracellulaire. :: Il agit par son propre pouvoir osmotique.
 > Le mannitol rend le plasma hyperosmolaire : l'eau sort des cellules en quelques minutes et le volume cellulaire diminue. C'est ainsi qu'on réduit un volume cellulaire en agissant depuis le plasma.
@@ -74,11 +84,21 @@ Concernant la régulation de l'eau libre, quelles propositions sont exactes ?
 > L'osmolarité dépend de l'eau libre : entrées réglées par la soif, sorties par les urines sous ADH. Hyperosmolarité, baisse du volume sanguin et de la PA stimulent la soif et l'ADH ; l'angiotensine II stimule aussi la soif.
 @ p. 31, 32 et 157
 
+QCM · Sécrétion d'ADH adaptée
+Dans quelles situations la sécrétion d'ADH est-elle une réponse adaptée ?
++ Une hyperosmolarité plasmatique. :: Il faut garder l'eau.
++ Une hypotension. :: La baisse de pression stimule l'ADH.
++ Une hypovolémie. :: Un patient qui saigne retient l'eau.
+- Une hypo-osmolarité avec une volémie normale. :: C'est le SIADH : une sécrétion inappropriée.
+- Une boisson abondante qui dilue le plasma. :: L'ADH est alors freinée et les urines sont diluées.
+> L'ADH est adaptée en cas d'hyperosmolarité, d'hypotension ou d'hypovolémie. Sans ces situations, une sécrétion d'ADH est inappropriée (SIADH).
+@ p. 37, 63 et 157
+
 QCM · Concentration des urines
 Concernant la concentration et la dilution des urines, quelles propositions sont exactes ?
 + En cas de manque d'eau, la diurèse peut descendre à environ 500 mL/24 h. :: Avec une osmolarité urinaire jusqu'à 1 400 mOsm/L.
-+ Concentrer les urines suppose une ADH élevée et une médullaire rénale très concentrée. :: Le gradient médullaire attire l'eau hors du tubule.
-- L'ADH agit surtout sur le tube proximal. :: Elle agit sur le tube distal et le tube collecteur.
++ Concentrer les urines demande une ADH élevée et une médullaire concentrée. :: Le gradient de la médullaire attire l'eau hors du tubule.
+- L'ADH agit surtout sur le tube proximal, rendu perméable à l'eau. :: Elle agit sur le tube distal et le tube collecteur.
 + L'insuffisance rénale réduit la capacité à concentrer les urines. :: Le gradient cortico-médullaire se perd.
 - La branche ascendante de Henlé réabsorbe l'eau sous l'effet de l'ADH. :: Elle est imperméable à l'eau, avec ou sans ADH.
 > Excès d'eau : urines diluées (jusqu'à 20 L/24 h et 50 mOsm/L). Manque d'eau : urines concentrées (jusqu'à 500 mL/24 h et 1 400 mOsm/L), grâce à l'ADH (tube distal et collecteur) et au gradient osmotique de la médullaire.
@@ -86,9 +106,9 @@ Concernant la concentration et la dilution des urines, quelles propositions sont
 
 QCM · Système rénine-angiotensine-aldostérone
 Concernant le système rénine-angiotensine-aldostérone, quelles propositions sont exactes ?
-- L'angiotensinogène est produit par le rein. :: Il est produit par le foie ; le rein produit la rénine.
+- L'angiotensinogène est produit par le rein, la rénine par le foie. :: C'est l'inverse.
 - L'enzyme de conversion transforme l'angiotensinogène en angiotensine I. :: C'est le rôle de la rénine ; l'enzyme de conversion forme l'angiotensine II.
-+ L'angiotensine II stimule la sécrétion d'aldostérone et la réabsorption de NaCl. :: D'où la rétention hydrosodée.
++ L'angiotensine II stimule l'aldostérone et la réabsorption de NaCl. :: D'où la rétention hydrosodée.
 - Les ARA2 bloquent la formation de l'angiotensine II. :: Ils bloquent ses récepteurs ; les IEC bloquent sa formation.
 - L'angiotensine II provoque une vasodilatation artériolaire. :: Elle provoque une vasoconstriction.
 > Angiotensinogène (foie) → angiotensine I (rénine) → angiotensine II (enzyme de conversion). L'angiotensine II entraîne vasoconstriction, sécrétion d'aldostérone et d'ADH, réabsorption de NaCl et stimulation sympathique : rétention hydrosodée et hausse de la PA. IEC et ARA2 agissent sur cette cascade.
@@ -124,25 +144,55 @@ Devant une déshydratation extracellulaire, concernant l'origine des pertes, que
 > Pertes extrarénales (digestives, cutanées) : oligurie, natriurèse < 20 mmol/L, urines concentrées. Pertes rénales (diurétiques, polyurie osmotique, néphropathie) : diurèse conservée, natriurèse > 20 mmol/L. Troisième secteur : péritonite, pancréatite, occlusion, rhabdomyolyse.
 @ p. 48 à 50
 
+QCM · Hyperhydratation extracellulaire
+Concernant l'hyperhydratation extracellulaire, quelles propositions sont exactes ?
++ La natrémie peut rester normale. :: Eau et sel sont retenus dans les mêmes proportions.
+- Le volume des cellules augmente en parallèle. :: Si l'osmolarité est normale, le secteur intracellulaire ne change pas.
++ La prise de poids en est un signe majeur. :: Avec les œdèmes, l'HTA et l'œdème pulmonaire.
+- L'hématocrite et les protides s'élèvent. :: Ils baissent : c'est une hémodilution.
++ La cirrhose décompensée peut en être la cause. :: Comme l'insuffisance cardiaque et le syndrome néphrotique.
+> Rétention d'eau et de sel (bilan sodé positif) : œdèmes, OAP, HTA, prise de poids, hémodilution. Traitement : moins de sel, diurétiques, cause.
+@ p. 52 et 53
+
 QCM · Déshydratation intracellulaire
 Concernant la déshydratation intracellulaire, quelles propositions sont exactes ?
 + Elle s'accompagne d'une hypernatrémie et d'une hyperosmolarité plasmatique. :: Natrémie > 145 mmol/L, osmolarité > 300 mOsm/L.
 + Une soif intense en est un signe évocateur. :: Avec la sécheresse des muqueuses.
 - Elle exclut une perte de sel associée. :: Dans la déshydratation globale, eau et sel sont perdus, l'eau davantage.
 + Sa gravité dépend de la rapidité d'installation et des signes neurologiques. :: Une même natrémie n'a pas le même retentissement selon sa cinétique.
-- Le déficit en eau calculé doit être perfusé en totalité dans l'heure. :: La correction est progressive : risque d'œdème cérébral.
+- Le déficit en eau se corrige vite, pour limiter la souffrance du cerveau. :: La correction est progressive : une correction rapide expose à un œdème cérébral.
 > Hyperosmolarité (hypernatrémie) : l'eau quitte les cellules. Soif, muqueuses sèches, signes neurologiques peu spécifiques. Évaluer à part le secteur extracellulaire (déshydratation globale, perte d'eau pure ou excès de sel). Déficit en eau = 0,6 × poids × (natrémie/140 − 1), corrigé progressivement.
 @ p. 54 à 59
+
+QCM · Hypernatrémie et secteur extracellulaire
+Devant une hypernatrémie, concernant l'examen du secteur extracellulaire, quelles propositions sont exactes ?
++ S'il est diminué, le patient a perdu de l'eau et du sel, surtout de l'eau. :: C'est la déshydratation globale.
++ S'il est normal, le patient a perdu de l'eau pure. :: Déshydratation intracellulaire pure.
+- S'il est augmenté, les cellules ne peuvent pas être déshydratées. :: Un excès de sel supérieur à l'excès d'eau déshydrate les cellules.
+- La valeur de la natrémie permet d'estimer ce secteur. :: Elle renseigne sur les cellules ; ce secteur s'évalue par la clinique et le poids.
+- S'il est augmenté, l'excès d'eau dépasse l'excès de sel. :: Ici, c'est l'excès de sel qui domine.
+> Hypernatrémie = déshydratation des cellules. Le secteur extracellulaire donne la cause : diminué (eau et sel perdus), normal (eau pure), augmenté (excès de sel).
+@ p. 54 à 58
 
 QCM · Hyponatrémie
 Devant une hyponatrémie, quelles propositions sont exactes ?
 + Une hyperglycémie majeure peut l'expliquer avec une osmolarité élevée. :: Le glucose attire l'eau hors des cellules et dilue le sodium.
-- Elle signe une hyperhydratation intracellulaire, quelle que soit l'osmolarité. :: Il faut d'abord éliminer les fausses hyponatrémies.
+- Elle signe une hyperhydratation des cellules, même à osmolarité normale. :: Il faut d'abord éliminer les fausses hyponatrémies.
 - Un SIADH s'accompagne d'un secteur extracellulaire augmenté avec œdèmes. :: Le secteur extracellulaire est cliniquement normal : excès d'eau pure.
 + Une correction trop rapide expose à une myélinolyse centropontine. :: Complication neurologique grave, parfois retardée.
 - Une soif intense est un signe habituel d'hyperhydratation intracellulaire. :: Il n'y a pas de soif, voire un dégoût de l'eau.
 > Avant de conclure à une hyperhydratation intracellulaire, éliminer les fausses hyponatrémies (hyperprotidémie, hypertriglycéridémie, hyperglycémie, alcools, mannitol). Céphalées, nausées, obnubilation, pas de soif. Correction lente : restriction hydrique, avec ou sans NaCl selon le mécanisme.
 @ p. 60 à 65
+
+QCU · Hyponatrémie et hyperglycémie
+Un patient diabétique a une glycémie à 50 mmol/L et une natrémie à 124 mmol/L. Quelle proposition est exacte ?
+- Ses cellules sont hyperhydratées, car sa natrémie est basse. :: Le glucose attire l'eau hors des cellules.
++ Son plasma peut être hyperosmolaire malgré cette natrémie. :: Le glucose compte fortement dans l'osmolarité.
+- Il faut restreindre l'eau et apporter du sel concentré. :: Il faut d'abord reconnaître la fausse hyponatrémie et traiter l'hyperglycémie.
+- Sa natrémie basse signe un manque de sel. :: La natrémie est une concentration, pas un stock.
+- Cette hyponatrémie s'accompagne d'une osmolarité normale. :: C'est le cas de l'hyperprotidémie et de l'hypertriglycéridémie.
+> Hyponatrémie avec hyperosmolarité : hyperglycémie majeure, alcools, mannitol. Les cellules sont déshydratées, pas gonflées.
+@ p. 46, 60, 61 et 162
 
 QCM · Solutés
 Concernant l'effet des solutés sur les compartiments, quelles propositions sont exactes ?
@@ -176,23 +226,33 @@ Concernant les forces de la filtration glomérulaire, quelles propositions sont 
 
 QCU · Artériole efférente
 Concernant une vasoconstriction de l'artériole efférente, quelle proposition est exacte ?
-- Elle diminue d'emblée la pression hydrostatique glomérulaire. :: C'est l'effet d'une vasoconstriction afférente.
-+ Elle augmente d'abord la filtration, puis la limite par hausse de la pression oncotique. :: Le débit baisse et les protéines se concentrent dans le capillaire.
-- Elle augmente le débit sanguin qui traverse le rein. :: Elle le diminue.
+- Elle diminue aussitôt la pression hydrostatique glomérulaire. :: C'est l'effet d'une vasoconstriction afférente.
++ Elle augmente la filtration, puis la limite par la pression oncotique. :: Le débit baisse et les protéines se concentrent dans le capillaire.
+- Elle augmente le débit sanguin qui traverse le rein et le glomérule. :: Elle le diminue.
 - Elle diminue la part du plasma filtrée par le glomérule. :: Elle l'augmente.
-- Elle est sans effet sur la filtration, étant située après le glomérule. :: Elle modifie la pression dans le glomérule.
+- Elle modifie peu la filtration, car elle se situe après le glomérule. :: Elle modifie la pression dans le glomérule.
 > Vasoconstriction afférente : pression glomérulaire et filtration diminuées. Vasoconstriction efférente : pression et filtration d'abord augmentées, puis débit sanguin rénal diminué, fraction filtrée augmentée, pression oncotique augmentée, d'où une filtration de nouveau diminuée.
 @ p. 81 et 82
 
 QCM · Régulation du DFG
 Concernant la régulation du débit de filtration glomérulaire, quelles propositions sont exactes ?
-+ L'autorégulation maintient le DFG malgré les variations de PA, dans une plage physiologique. :: Par exemple lors du passage à la position debout.
-- La stimulation sympathique augmente le DFG. :: Elle le diminue, par vasoconstriction afférente et efférente.
++ L'autorégulation garde le DFG stable quand la PA varie modérément. :: Par exemple lors du passage à la position debout.
+- La stimulation sympathique augmente le DFG en élevant la pression. :: Elle le diminue, par vasoconstriction afférente et efférente.
 + La macula densa participe à l'autorégulation selon le NaCl qui lui arrive. :: Elle appartient à l'appareil juxtaglomérulaire.
-- L'anesthésie renforce l'autorégulation rénale. :: L'anesthésie et les médicaments peuvent la perturber.
+- Une hormone vasoconstrictrice agit de la même façon sur chaque vaisseau. :: La réponse dépend des récepteurs présents dans chaque territoire.
 - Grâce à l'autorégulation, la diurèse reste indépendante de la PA. :: La diurèse et la natriurèse de pression persistent.
 > L'autorégulation (appareil juxtaglomérulaire, macula densa) maintient le DFG dans une plage de PA, avec des limites (hypotension ou HTA marquées, anesthésie). Sympathique, catécholamines et angiotensine II diminuent le DFG.
 @ p. 83, 84 et 160
+
+QCU · Notion de clairance
+Que représente la clairance rénale d'une substance ?
+- La quantité de cette substance éliminée dans les urines en une minute. :: C'est une étape du calcul, pas la clairance.
+- La part du débit sanguin rénal qui est filtrée. :: C'est la fraction de filtration.
++ Un volume théorique de plasma totalement épuré par minute. :: Clairance = concentration urinaire × débit urinaire / concentration plasmatique.
+- Le volume d'urine produit en une minute. :: C'est le débit urinaire.
+- Le rapport entre sa concentration urinaire et sa concentration plasmatique. :: Il faut encore le multiplier par le débit urinaire.
+> La clairance est un volume théorique de plasma épuré par unité de temps. Elle égale le DFG si la substance est filtrée sans être réabsorbée ni sécrétée.
+@ p. 80 et 86 à 89
 
 QCM · Estimation du DFG
 Concernant l'estimation du DFG à partir de la créatinine, quelles propositions sont exactes ?
@@ -200,9 +260,29 @@ Concernant l'estimation du DFG à partir de la créatinine, quelles propositions
 + Les formules d'estimation sont peu fiables en insuffisance rénale aiguë. :: La fonction rénale change trop vite.
 - Une même créatininémie correspond au même DFG chez deux adultes. :: Elle dépend notamment de la masse musculaire.
 + La clairance de l'inuline reflète le DFG, car l'inuline est filtrée sans être réabsorbée ni sécrétée. :: C'est la référence, peu utilisée en pratique.
-- Ces formules sont particulièrement adaptées au patient obèse ou à la femme enceinte. :: Ce sont justement des limites.
+- La formule de Cockcroft et Gault devient plus fiable après 75 ans. :: C'est une de ses limites, comme l'obésité et la grossesse.
 > La clairance d'une substance filtrée, ni réabsorbée ni sécrétée, mesure le DFG. La créatinine est pratique mais dépend de la masse musculaire. Cockcroft et Gault, MDRD : non valables chez l'obèse, au-delà de 75 ans, pendant la grossesse, en réanimation et en insuffisance rénale aiguë.
 @ p. 87 à 91
+
+QCM · Même créatininémie, deux patients
+Deux hommes ont une créatininémie à 110 µmol/L et une diurèse de 2 L : l'un a 26 ans et pèse 110 kg, l'autre a 79 ans et pèse 59 kg. Quelles propositions sont exactes ?
++ Le plus âgé a une filtration nettement plus basse. :: Environ 37 mL/min contre 101 mL/min.
++ La masse musculaire explique une production de créatinine différente. :: Le sujet musclé en produit et en élimine davantage.
+- Une diurèse identique traduit une filtration identique. :: Filtrer et produire de l'urine sont deux choses différentes.
+- La créatininémie augmente en proportion de la baisse du DFG. :: La relation n'est pas linéaire.
+- Cette valeur suffit à rassurer pour le patient âgé. :: Une valeur qui paraît normale peut cacher une fonction altérée.
+> Une même créatininémie peut correspondre à des filtrations très différentes : tenir compte de l'âge, de la masse musculaire et des valeurs antérieures.
+@ p. 88 à 90 et 163
+
+QCU · Créatininémie et baisse de la filtration
+La filtration glomérulaire d'un patient passe de la normale à la moitié de la normale. Que fait sa créatininémie, une fois stable ?
+- Elle reste inchangée, car l'autre moitié de la filtration compense. :: Elle augmente, car la même production est éliminée moins vite.
++ Elle double environ. :: Sur la courbe, elle passe de 1 à 2 mg/100 mL : une hausse modeste pour une perte de moitié.
+- Elle est multipliée par quatre, la courbe étant raide dès le début. :: La pente est faible au début ; elle devient raide quand la filtration est très basse.
+- Elle baisse, car le patient filtre moins de créatinine. :: La créatinine non filtrée s'accumule dans le sang.
+- Elle augmente de moitié, en proportion de la baisse de filtration. :: La relation n'est pas proportionnelle.
+> La courbe est presque plate au début, puis très raide : une petite hausse de créatininémie peut cacher une grande perte de filtration, alors qu'à un stade avancé une petite perte la fait beaucoup monter. Comparer aux valeurs antérieures.
+@ p. 90
 
 QCM · Insuffisance rénale aiguë
 Concernant l'insuffisance rénale aiguë, quelles propositions sont exactes ?
@@ -214,23 +294,43 @@ Concernant l'insuffisance rénale aiguë, quelles propositions sont exactes ?
 > IRA : baisse brutale de la filtration, avec diurèse conservée ou oligo-anurie. Comparer la créatinine aux valeurs antérieures (KDIGO). Gravité : surcharge (OAP), hyperkaliémie (ECG), acidose. Éliminer une rétention urinaire.
 @ p. 93 à 96
 
+QCM · Insuffisance rénale aiguë ou chronique
+Devant une créatininémie élevée, concernant la distinction entre insuffisance rénale aiguë et chronique, quelles propositions sont exactes ?
++ Les valeurs antérieures sont recherchées en premier. :: Une petite valeur de base qui double est déjà significative.
++ Une rhabdomyolyse peut donner une hypocalcémie dans une forme aiguë. :: L'hypocalcémie ne suffit donc pas à affirmer la chronicité.
+- Des reins de taille normale écartent une forme chronique. :: Certains reins chroniquement atteints gardent une taille normale.
++ Une atrophie des deux reins oriente vers une forme chronique. :: Comme l'anémie et l'hypocalcémie, à confronter au contexte.
+- Une créatininémie dans les normes écarte une forme aiguë. :: C'est la variation par rapport à la valeur de base qui compte.
+> En faveur du chronique : anciens résultats, anémie, hypocalcémie, petits reins. Chaque argument a ses pièges (hémorragie, rhabdomyolyse, reins de taille normale).
+@ p. 93 à 95
+
+QCU · Absence d'urines chez un patient sondé
+En SSPI, un patient sondé n'a plus d'urine dans la poche depuis une heure. Que vérifier en premier ?
+- La natriurèse, pour reconnaître une forme fonctionnelle. :: Elle vient après la recherche d'un obstacle.
+- L'effet d'une injection de furosémide. :: Un diurétique ne lève pas un obstacle.
+- L'effet d'un remplissage de 500 mL. :: Le volume ne corrige pas un problème d'évacuation.
++ La perméabilité de la sonde et l'existence d'un globe. :: Une sonde en place n'exclut pas une rétention : elle peut être bouchée ou coudée.
+- L'échographie des reins, à la recherche d'une atrophie. :: Elle cherche une forme chronique, sans urgence ici.
+> Devant une baisse de diurèse, éliminer une rétention, même chez le patient sondé, avant de conclure à une insuffisance rénale.
+@ p. 95 et 100
+
 QCM · IRA fonctionnelle et organique
 Concernant l'insuffisance rénale aiguë fonctionnelle et organique, quelles propositions sont exactes ?
 + L'IRA fonctionnelle est liée à une hypoperfusion rénale. :: Elle est dite pré-rénale.
 + Dans l'IRA fonctionnelle, la natriurèse est habituellement inférieure à 20 mmol/L. :: L'aldostérone fait réabsorber le sodium.
 + Une fraction excrétée du sodium inférieure à 1 % oriente vers une IRA fonctionnelle. :: Elle traduit une économie de sodium.
-+ Dans l'IRA fonctionnelle, l'urée augmente proportionnellement plus que la créatinine. :: Réabsorption d'eau sous ADH : urée/créatinine > 100.
-+ Dans le rein septique, l'atteinte associe inflammation, apoptose et microthromboses. :: Le remplissage seul ne suffit donc pas.
+- Dans l'IRA fonctionnelle, l'urée augmente moins que la créatinine. :: Elle augmente davantage, car l'ADH fait réabsorber l'eau : rapport urée/créatinine > 100.
+- Dans le rein septique, l'atteinte se résume à un défaut de perfusion. :: S'y ajoutent inflammation, mort cellulaire et microthromboses.
 > IRA fonctionnelle : hypoperfusion, vasoconstriction efférente, aldostérone (Na/K urinaire < 1) et ADH (oligurie). Natriurèse < 20 mmol/L, FeNa < 1 %. IRA organique : atteinte tubulaire, glomérulaire, interstitielle ou vasculaire, natriurèse > 40 mmol/L. Ces marqueurs orientent sans trancher.
 @ p. 101 à 104
 
 QCM · Prévention de l'IRA
 Concernant la prévention de l'insuffisance rénale aiguë périopératoire, quelles propositions sont exactes ?
-+ Le diabète est un terrain à risque d'insuffisance rénale aiguë. :: Comme l'athérome et l'HTA.
+- Les produits de contraste ont le même risque par voie veineuse et artérielle. :: Les deux voies sont à distinguer.
 + Les AINS sont à éviter chez le patient à risque rénal. :: Ils sont néphrotoxiques.
 + Les aminosides font partie des néphrotoxiques à surveiller. :: Dose, durée de perfusion et conditions de réinjection.
-- L'hyperhydratation préventive protège le rein quel que soit le terrain. :: Il faut éviter le déficit comme l'excès d'eau.
-+ Les produits de contraste iodés exposent à une atteinte rénale. :: Surtout chez le patient à risque.
+- Une hyperhydratation préventive protège le rein du patient diabétique. :: Le diabète est un terrain à risque, mais l'excès d'eau est à éviter comme le déficit.
++ L'athérome et l'HTA sont des terrains à risque. :: Comme le diabète.
 > Prévenir : repérer les terrains (diabète, athérome, HTA), éviter les néphrotoxiques (AINS, aminosides, produits de contraste ; IEC selon l'indication) et maintenir une hydratation adaptée.
 @ p. 105
 
@@ -244,6 +344,36 @@ Concernant l'anesthésie de l'insuffisant rénal chronique, quelles propositions
 > Hypnotiques (propofol, midazolam, étomidate) : pas d'accumulation, mais fraction libre augmentée et hypotension au bolus. Morphine : métabolites actifs qui s'accumulent. Sufentanil, fentanyl, rémifentanil : inchangés. Succinylcholine : hyperkaliémie. Atracurium : inchangé.
 @ p. 112, 114 et 115
 
+QCM · Bilan préopératoire du dialysé
+Avant l'anesthésie d'un patient dialysé, quelles propositions sont exactes ?
++ Le poids sec est un repère pour juger de son hydratation. :: Les variations de poids reflètent l'eau retenue.
+- La diurèse résiduelle a peu d'intérêt, puisqu'il est dialysé. :: Il faut savoir si elle est conservée : elle guide les apports.
++ Sa fistule est repérée et son fonctionnement vérifié. :: C'est l'accès à la dialyse, à protéger.
++ Un trouble des plaquettes est possible malgré un taux normal. :: C'est la thrombopathie urémique.
+- Son anémie est surtout due à une hémolyse en dialyse. :: Elle vient du défaut d'EPO.
+> Dialysé : rythme de dialyse, poids sec, fistule, volémie, kaliémie, acidose, anémie (EPO), hémostase (thrombopathie urémique).
+@ p. 110 et 113
+
+QCM · Abords et remplissage du dialysé
+Au bloc, chez un patient dialysé porteur d'une fistule, quelles propositions sont exactes ?
++ Les voies veineuses et artérielles se posent du côté opposé à la fistule. :: On limite aussi les abords à un seul bras.
+- La voie sous-clavière est préférée, pour épargner les veines du bras. :: Elle est à éviter chez ce patient.
++ Les solutés de remplissage ne contiennent pas de potassium. :: Le volume est guidé par le monitorage.
+- Un hydroxyéthylamidon convient si le remplissage est monitoré. :: Il n'est pas utilisé chez l'insuffisant rénal.
+- La dose d'anesthésique local est réduite de moitié. :: Elle n'est pas modifiée ; on vérifie l'hémostase.
+> Préserver le capital veineux : abords sur un bras, opposé à la fistule, pas de sous-clavière. Remplissage monitoré, sans potassium ni hydroxyéthylamidon.
+@ p. 115 à 117
+
+QCM · Analgésie postopératoire et insuffisance rénale chronique
+Concernant l'analgésie postopératoire de l'insuffisant rénal chronique, quelles propositions sont exactes ?
+- Le paracétamol se prescrit à 4 g par 24 heures. :: 3 g par 24 heures au maximum.
++ Les doses de néfopam sont diminuées. :: Sa fraction libre augmente.
++ Les prises de tramadol sont espacées de 12 heures. :: Son élimination est rénale.
+- Un AINS reste possible en cure de 48 heures. :: Les AINS sont à éviter.
++ La morphine se titre sous surveillance renforcée. :: Ses métabolites actifs s'accumulent.
+> Pas d'AINS ; paracétamol 3 g/24 h ; néfopam réduit ; tramadol toutes les 12 h ; morphine titrée et surveillée.
+@ p. 118
+
 QCM · Transferts de potassium
 Concernant les mouvements de potassium entre les cellules et le plasma, quelles propositions sont exactes ?
 - L'alcalose fait sortir le potassium des cellules. :: Elle le fait entrer : risque d'hypokaliémie.
@@ -253,6 +383,16 @@ Concernant les mouvements de potassium entre les cellules et le plasma, quelles 
 - Les bêta-2-mimétiques favorisent l'hyperkaliémie. :: Ils font entrer le potassium dans les cellules.
 > La kaliémie ne représente que 2 % du potassium : un petit transfert la modifie beaucoup. Sortie des cellules : acidose, lyse, bêtabloquants, déficit en insuline ou en aldostérone. Entrée : alcalose, insuline, bêta-2-mimétiques, aldostérone.
 @ p. 120 à 126
+
+QCM · Hyperkaliémie à plusieurs causes
+Un patient sous IEC, déshydraté par une diarrhée, reçoit une perfusion contenant du potassium. Sa kaliémie est à 6,3 mmol/L. Quelles propositions expliquent cette valeur ?
++ L'hypoperfusion du rein diminue l'élimination du potassium. :: C'est l'insuffisance rénale fonctionnelle.
++ L'IEC freine l'aldostérone, qui élimine le potassium. :: Même effet avec un ARA2.
+- La diarrhée retient le potassium dans le plasma. :: Elle fait perdre du potassium.
++ L'apport de potassium s'ajoute au défaut d'élimination. :: Cause iatrogène.
+- L'acidose liée à la diarrhée fait entrer le potassium dans les cellules. :: L'acidose l'en fait sortir, ce qui aggrave l'hyperkaliémie.
+> Association classique : déshydratation avec insuffisance rénale fonctionnelle, IEC et apport de potassium. Chercher apport, élimination et transfert.
+@ p. 125, 134 à 136 et 141
 
 QCM · Hyperkaliémie
 Concernant une hyperkaliémie menaçante, quelles propositions sont exactes ?
@@ -264,22 +404,42 @@ Concernant une hyperkaliémie menaçante, quelles propositions sont exactes ?
 > Trois temps : protéger le cœur (gluconate de calcium), faire entrer le potassium dans les cellules (insuline-glucose, aérosols de bêta-2-mimétiques, bicarbonates si acidose), éliminer (Kayexalate, furosémide, épuration extrarénale). Éliminer une fausse hyperkaliémie par hémolyse.
 @ p. 106, 130 et 132
 
+QCM · Hyperkaliémie et ECG
+Un patient en insuffisance rénale aiguë a une kaliémie à 7,2 mmol/L. L'ECG montre des ondes T pointues, des ondes P absentes et des QRS élargis. Quelles propositions sont exactes ?
++ Le gluconate de calcium passe en premier. :: Il protège le cœur.
+- L'élargissement des QRS est un signe de début. :: Les ondes T amples viennent d'abord ; les QRS larges annoncent l'arythmie ventriculaire.
++ Un aérosol de bêta-2-mimétique se met en route rapidement. :: Il fait entrer le potassium dans les cellules.
+- Si l'ECG se normalise sous calcium, l'élimination devient inutile. :: Le calcium n'abaisse pas la kaliémie.
++ On traite pendant que l'épuration extrarénale se prépare. :: Sa mise en route prend du temps.
+> Évolution ECG : T amples, P absentes, BAV, QRS larges, TV ou FV. Calcium, puis transfert (insuline-glucose, bêta-2-mimétiques), puis élimination.
+@ p. 98, 106, 131 et 132
+
 QCM · Hypokaliémie
 Concernant l'hypokaliémie, quelles propositions sont exactes ?
 + Elle peut faire apparaître une onde U à l'ECG. :: Avec un sous-décalage de ST et une onde T aplatie.
 + Les diurétiques de l'anse et les thiazidiques peuvent en être la cause. :: Ce sont des pertes rénales.
 - Une kaliurèse inférieure à 20 mmol/L oriente vers une perte rénale. :: Elle oriente vers une perte digestive.
 + Elle peut se compliquer de torsades de pointes. :: Parmi les troubles du rythme ventriculaire.
-- Le KCl d'urgence se donne en bolus intraveineux rapide. :: À la seringue électrique, sur voie centrale, 1,5 g/h au maximum.
+- Le KCl d'urgence peut se perfuser à 3 g/h sur voie centrale. :: Le maximum est de 1,5 g/h, réservé aux formes sévères.
 > Kaliémie < 3,5 mmol/L. ECG : sous-décalage de ST, onde T aplatie, onde U, QRS élargis, extrasystoles, torsades, FV. Causes : apports insuffisants, pertes digestives (kaliurèse < 20) ou rénales (diurétiques, hyperaldostéronisme), transfert (alcalose, insuline, salbutamol).
 @ p. 138 à 142
 
 QCU · Calcémie
 Concernant l'interprétation de la calcémie, quelle proposition est exacte ?
 - Environ 90 % du calcium plasmatique est lié aux protéines. :: Environ 40 % ; la moitié est ionisée.
-+ Une hypoalbuminémie abaisse la calcémie totale sans modifier le calcium ionisé. :: Fausse hypocalcémie : corriger ou doser le calcium ionisé.
++ Une albumine basse diminue le calcium total, pas le calcium ionisé. :: Fausse hypocalcémie : corriger ou doser le calcium ionisé.
 - La PTH diminue la calcémie et augmente la phosphorémie. :: C'est l'inverse : calcémie augmentée, phosphorémie diminuée.
-- La vitamine D diminue l'absorption digestive du calcium. :: Elle l'augmente.
-- La calcitonine augmente la calcémie et la phosphorémie. :: Elle diminue les deux.
+- La vitamine D augmente la calcémie et diminue la phosphorémie. :: Elle augmente les deux ; c'est la PTH qui diminue la phosphorémie.
+- La calcitonine augmente la calcémie et diminue la phosphorémie. :: Elle diminue les deux.
 > Calcémie ≈ 2,4 mmol/L : 50 % ionisée, 40 % liée aux protéines, 10 % liée aux anions. Calcémie corrigée = calcium + 0,02 × (40 − albumine), ou dosage du calcium ionisé. PTH et vitamine D augmentent la calcémie, la calcitonine la diminue.
 @ p. 144 à 146
+
+QCM · Hypercalcémie
+Concernant l'hypercalcémie, quelles propositions sont exactes ?
++ Elle entraîne une polyurie et une soif, donc une déshydratation. :: Syndrome polyuro-polydipsique.
+- L'ECG montre des ondes T amples et pointues. :: Elles sont plates ; les T pointues évoquent l'hyperkaliémie.
++ Une confusion et une hypotonie peuvent la révéler. :: Avec des douleurs abdominales.
++ La première mesure est de restaurer la volémie. :: Les bisphosphonates viennent ensuite.
+- Une albumine basse fait surestimer la calcémie totale. :: Elle la fait sous-estimer : corriger ou doser le calcium ionisé.
+> Hypercalcémie : polyurie, soif, déshydratation, confusion, douleurs abdominales, T plates. Réhydrater d'abord.
+@ p. 146 à 148

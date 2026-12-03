@@ -1,17 +1,17 @@
-// Quiz – Thermorégulation (UE 2.2), réécrit le 18 novembre 2026 d'après le support « Thermoregulation avec notes ».
+// Quiz – Thermorégulation (UE 2.2), relu et complété le 3 décembre 2026 d'après le support « Thermoregulation avec notes ».
 // Questions type examen sur les notions générales : homéothermie, seuils, effets de l'anesthésie, redistribution, pertes, terrains à risque, conséquences, préchauffage, réchauffement cutané et des fluides, monitorage. Les chiffres des études ne sont pas repris.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Physiologie – Thermorégulation
 
-QCU · Homéothermie
-Concernant l'homéothermie, quelle proposition est exacte ?
-- La température centrale suit celle de l'environnement. :: C'est le propre des organismes poïkilothermes.
-+ La température centrale est maintenue relativement indépendante du milieu ambiant. :: Grâce à la production de chaleur et au contrôle des échanges.
-- L'équilibre thermique suppose une production de chaleur supérieure aux pertes. :: À l'équilibre, la production égale les pertes.
-- Elle caractérise les organismes qui dépendent d'une source de chaleur externe. :: C'est l'inverse : le lézard cherche le soleil, l'homme produit sa chaleur.
-- Elle est renforcée par l'anesthésie générale. :: L'anesthésie altère justement les mécanismes de régulation.
-> L'homme est homéotherme : il maintient sa température centrale grâce à une production de chaleur égale aux pertes et à un contrôle des échanges. Cette capacité a des limites, et l'anesthésie la perturbe.
+QCM · Homéothermie
+Concernant l'homéothermie et l'équilibre thermique, quelles propositions sont exactes ?
++ Un homéotherme garde une température centrale peu dépendante du milieu ambiant. :: Le poïkilotherme, comme le lézard, dépend d'une source de chaleur extérieure.
+- À l'équilibre, la production de chaleur dépasse légèrement les pertes. :: Le contenu en chaleur est stable quand la production égale les pertes.
++ L'organisme agit à la fois sur sa production de chaleur et sur ses échanges. :: Le métabolisme produit la chaleur, les vaisseaux de la peau règlent les échanges.
+- À l'état éveillé, la peau et les organes centraux sont à la même température. :: Environ 31 °C pour la peau, 32 à 33 °C pour la périphérie, 37 °C pour le centre.
+- L'homéothermie reste intacte sous anesthésie tant que le patient est couvert. :: Les agents anesthésiques altèrent la régulation elle-même ; couvrir limite seulement les pertes.
+> L'homme est homéotherme : il maintient sa température centrale en produisant autant de chaleur qu'il en perd et en contrôlant ses échanges. Cette capacité a des limites, et l'anesthésie la perturbe.
 @ p. 23 et 24
 
 QCM · Compartiments thermiques
@@ -19,7 +19,7 @@ Concernant les compartiments thermiques de l'organisme, quelles propositions son
 + Le compartiment central regroupe les organes dont le fonctionnement doit être protégé. :: Il est proche de 37 °C.
 - La température mesurée reflète directement le contenu en chaleur de l'organisme. :: C'est une jauge du réservoir, pas le contenu lui-même.
 + Le compartiment périphérique, plus froid, sert de zone d'échange avec l'environnement. :: Il est autour de 32 à 33 °C, les membres notamment.
-- La vasodilatation retient la chaleur dans le compartiment central. :: Elle favorise au contraire son passage vers la périphérie.
+- Le compartiment périphérique est à une température proche de celle de la salle. :: Il est vers 32 à 33 °C, la salle vers 19 à 22 °C.
 + La vasoconstriction cutanée limite le passage de chaleur vers la périphérie. :: Elle protège le compartiment central.
 > Un centre chaud (organes) et une périphérie plus froide (membres, peau) sont séparés fonctionnellement par la vasoconstriction. La vasodilatation met les deux compartiments en communication.
 @ p. 24
@@ -27,7 +27,7 @@ Concernant les compartiments thermiques de l'organisme, quelles propositions son
 QCM · Boucle de thermorégulation
 Concernant la boucle de thermorégulation, quelles propositions sont exactes ?
 + Les informations thermiques viennent de la peau, de la moelle et des tissus profonds. :: Ce sont les voies afférentes.
-- La sudation fait partie des défenses contre le froid. :: C'est une réponse à la chaleur, avec la vasodilatation.
+- La moelle épinière est le principal centre d'intégration thermique. :: Elle transmet des informations ; l'intégration revient à l'hypothalamus.
 + L'hypothalamus intègre les informations et déclenche les réponses. :: C'est la « tour de contrôle ».
 + Se couvrir ou changer d'environnement sont des réponses comportementales. :: Très importantes chez le sujet éveillé, impossibles sous anesthésie.
 + Face au froid, les réponses autonomes sont la vasoconstriction, la thermogenèse et le frisson. :: Elles conservent puis produisent de la chaleur.
@@ -36,11 +36,11 @@ Concernant la boucle de thermorégulation, quelles propositions sont exactes ?
 
 QCU · Seuils thermiques
 Concernant les seuils thermiques chez le sujet éveillé, quelle proposition est exacte ?
-- L'écart entre les seuils de sudation et de vasoconstriction atteint plusieurs degrés. :: Il est d'environ 0,2 °C : la régulation est très précise.
-- Un seuil thermique est la température cutanée ressentie par le patient. :: C'est la température qui déclenche une réponse de thermorégulation.
+- L'écart entre les seuils de sudation et de vasoconstriction est d'environ 2 °C. :: Il est d'environ 0,2 °C : la régulation est très précise.
+- Un seuil thermique est la température cutanée à laquelle le sujet ressent le froid. :: C'est la température qui déclenche une réponse de thermorégulation.
 + Le frisson se déclenche à une température plus basse que la vasoconstriction. :: Les défenses contre le froid ne démarrent pas en même temps.
-- La vasoconstriction est une réponse à la chaleur. :: C'est la première défense contre le froid.
-- Lors d'un refroidissement, la sudation précède la vasoconstriction. :: La sudation répond à la chaleur.
+- Le frisson et la vasoconstriction se déclenchent à la même température. :: La vasoconstriction vient d'abord, le frisson plus bas.
+- La sudation se déclenche à une température plus basse que la vasoconstriction. :: C'est l'inverse : la sudation répond au chaud, la vasoconstriction au froid.
 > Seuil thermique : température déclenchant une réponse. Chez l'éveillé, sudation et vasoconstriction sont séparées d'environ 0,2 °C ; le frisson survient plus bas que la vasoconstriction.
 @ p. 27
 
@@ -50,27 +50,27 @@ Concernant l'effet des agents anesthésiques sur la thermorégulation, quelles p
 + Ils abaissent les seuils de vasoconstriction et de frisson. :: La zone sans réponse efficace s'élargit.
 - Les morphiniques n'interviennent pas dans cette inhibition. :: Hypnotiques, halogénés et morphiniques inhibent la thermorégulation.
 + L'absence de frisson sous anesthésie ne signifie pas l'absence de refroidissement. :: La réponse a été retardée ou inhibée.
-- Le patient anesthésié conserve ses réponses comportementales. :: Il ne peut ni se couvrir ni se déplacer.
-> Les agents anesthésiques abaissent les seuils de défense contre le froid. Privé aussi de ses réponses comportementales, le patient se refroidit sans se défendre.
+- L'écart entre les seuils de sudation et de vasoconstriction se réduit. :: Il s'élargit : la température peut baisser longtemps sans réponse efficace.
+> Les agents anesthésiques (hypnotiques, halogénés, morphiniques) abaissent les seuils de défense contre le froid. Privé aussi de ses réponses comportementales, le patient se refroidit sans se défendre.
 @ p. 26 et 28
 
 QCM · Causes de l'hypothermie peropératoire
 Concernant les mécanismes de l'hypothermie peropératoire, quelles propositions sont exactes ?
-+ L'inhibition de la thermorégulation par les agents anesthésiques. :: Les défenses contre le froid ne se déclenchent plus normalement.
-+ La baisse de la production de chaleur, liée à la diminution de la VO2. :: Le métabolisme oxydatif produit moins de chaleur sous anesthésie.
-+ L'exposition à un environnement froid, patient découvert. :: Les pertes cutanées augmentent.
-+ La redistribution interne de chaleur du centre vers la périphérie. :: Elle domine la chute initiale.
-+ La perfusion de solutés à température ambiante. :: Elle apporte une charge froide.
-> Trois facteurs (inhibition de la thermorégulation, baisse de la production, environnement froid) et deux mécanismes (redistribution interne, pertes cutanées et liées aux fluides). Le bilan devient négatif.
-@ p. 29, 30 et 35
++ La production de chaleur baisse parce que la consommation d'oxygène diminue. :: Le métabolisme oxydatif ralentit : environ 30 % de chaleur produite en moins.
+- Les pertes cutanées diminuent grâce à l'immobilité du patient. :: Elles augmentent de 20 à 25 % : vasodilatation et peau découverte.
++ La chaleur passe du centre vers une périphérie plus froide. :: C'est la redistribution interne, qui domine la chute initiale.
+- Les pertes par les voies aériennes constituent l'essentiel du déficit. :: Elles sont minimes ; les pertes sont surtout cutanées, puis liées aux perfusions.
++ Les perfusions à température ambiante ajoutent une charge froide. :: Elles creusent le déficit, d'autant plus que le volume est grand.
+> Trois facteurs (inhibition de la thermorégulation, baisse de la production, environnement froid) et deux mécanismes (redistribution interne, pertes par la peau et les fluides). Le déficit atteint 50 à 70 W.
+@ p. 29, 30, 35 et 47
 
 QCU · Redistribution interne
 Concernant la redistribution interne de chaleur après l'induction, quelle proposition est exacte ?
-- Elle correspond à une perte de chaleur vers la salle d'opération. :: C'est un transfert à l'intérieur du corps, pas une perte vers l'extérieur.
-- Elle s'installe progressivement après plusieurs heures. :: Elle est très rapide et domine la première heure.
+- Elle diminue aussitôt le contenu total en chaleur de l'organisme. :: La chaleur est déplacée à l'intérieur du corps ; elle n'est pas encore perdue.
+- Elle domine surtout à partir de la troisième heure d'anesthésie. :: Elle domine la première heure ; ensuite les pertes externes prennent plus de place.
 + La vasodilatation fait passer la chaleur du centre vers une périphérie plus froide. :: Le centre se refroidit pendant que la périphérie se réchauffe.
-- Elle est évitée par une anesthésie neuraxiale. :: Sa part est encore plus grande sous bloc central.
-- Elle est surtout limitée par le réchauffement des perfusions. :: C'est le préchauffage, en réduisant le gradient, qui la limite.
+- Elle est évitée par une anesthésie neuraxiale, qui bloque les afférences. :: Sa part est encore plus grande sous bloc central.
+- Elle est surtout limitée par le réchauffement des perfusions à l'induction. :: C'est le préchauffage, en réduisant le gradient, qui la limite.
 > À l'induction, vasodilatation et inhibition de la thermorégulation mettent en communication un centre chaud et une périphérie froide, comme de l'eau chaude mêlée à de l'eau froide : la Tc chute vite.
 @ p. 30, 32 et 37
 
@@ -97,29 +97,49 @@ Concernant les pertes de chaleur par la peau, quelles propositions sont exactes 
 QCM · Anesthésie neuraxiale
 Lors d'une rachianesthésie, concernant le risque d'hypothermie, quelles propositions sont exactes ?
 + Le bloc sympathique provoque une vasodilatation sous le niveau du bloc. :: La redistribution vers les membres inférieurs est facilitée.
-- La redistribution interne y est négligeable. :: Elle domine la baisse de la première heure, plus encore que sous AG.
+- La redistribution y pèse moins que sous anesthésie générale. :: Elle domine la baisse de la première heure, plus encore que sous AG.
 + Le blocage des afférences diminue la perception du froid. :: L'intégration centrale est modifiée.
 + La vasoconstriction des membres inférieurs ne peut pas se produire. :: Le plateau protecteur ne se constitue pas.
 + Une patiente éveillée peut être hypotherme sans se plaindre du froid. :: C'est le cas de la césarienne sous rachianesthésie.
 > Sous bloc central : vasodilatation sous le bloc, afférences bloquées, pas de vasoconstriction donc pas de plateau. Le patient éveillé se refroidit sans le ressentir : la prévention doit commencer avant le bloc.
 @ p. 37, 41, 65 et 67
 
+QCM · Césarienne
+Une patiente de 30 ans a une césarienne programmée sous rachianesthésie. Concernant la prévention de l'hypothermie, quelles propositions sont exactes ?
+- Son âge et sa masse musculaire la protègent de la redistribution. :: La redistribution vient du bloc central ; elle survient aussi chez une femme jeune.
++ L'air pulsé débuté après le bloc manque de temps pour corriger la chute. :: L'acte est court : il faut agir avant.
++ L'installation et le contact avec le nouveau-né réduisent la surface à réchauffer. :: Il faut adapter les moyens : préchauffage, fluides réchauffés.
+- Réchauffer les solutés suffit à la maintenir au-dessus de 36 °C. :: La baisse est limitée d'environ 0,4 °C, mais l'hypothermie reste fréquente.
++ La morphine associée à la rachianesthésie contribue à l'hypothermie. :: Elle s'ajoute au bloc sympathique et au blocage des afférences.
+> Césarienne : acte court, surface limitée, bloc sympathique et morphine. On anticipe avant le bloc et on associe les moyens ; les fluides réchauffés limitent la baisse sans la supprimer.
+@ p. 65 à 67
+
 QCM · Phase de plateau
 Concernant la phase de plateau de la température centrale, quelles propositions sont exactes ?
 - Elle signifie que le patient a retrouvé son contenu en chaleur initial. :: Seul le centre est protégé ; la dette persiste.
 + Le contenu en chaleur des membres inférieurs peut continuer à baisser. :: La vasoconstriction isole une périphérie qui refroidit encore.
-- La levée d'un garrot de cuisse fait alors remonter la température centrale. :: Le sang revient d'un membre froid : la Tc baisse.
+- Une sonde œsophagienne renseigne alors sur le refroidissement des membres. :: Elle peut rester stable alors que la cuisse et la jambe se refroidissent encore.
 - La température centrale remonte spontanément au réveil. :: Le retour des échanges avec la périphérie froide peut la faire baisser à nouveau.
 - Elle apparaît plus tôt sous bloc central que sous AG. :: Sous bloc central, le plateau ne se constitue pas.
-> Pendant le plateau, la vasoconstriction protège le centre mais la périphérie continue de se refroidir. Au réveil ou à la levée d'un garrot, la mise en communication fait de nouveau baisser la Tc.
+> Pendant le plateau, la vasoconstriction protège le centre mais la périphérie continue de se refroidir. Au réveil, la reprise des échanges fait de nouveau baisser la Tc.
 @ p. 39 à 41
+
+QCU · Levée de garrot
+Lors d'une prothèse de genou, la température centrale baisse de 0,4 °C juste après la levée du garrot de cuisse. Quelle en est l'explication ?
++ Le sang revient d'un membre qui s'est refroidi pendant l'intervention. :: La circulation remet en communication un membre froid et le centre chaud.
+- La levée du garrot déclenche une sudation réflexe. :: La sudation répond à la chaleur, pas à la levée d'un garrot.
+- L'ischémie du membre a consommé la chaleur du compartiment central. :: Le membre isolé se refroidit sans puiser dans le centre.
+- La vasoconstriction du centre disparaît quand le garrot est levé. :: La vasoconstriction concerne la périphérie, où elle limite les échanges.
+- La sonde mesure alors une température périphérique. :: La sonde mesure toujours le centre, qui reçoit du sang froid.
+> À la levée d'un garrot, le rétablissement de la circulation vers un membre froid fait baisser la Tc d'environ 0,3 à 0,6 °C : même mécanisme qu'au réveil après un plateau.
+@ p. 40
 
 QCM · Terrains à risque
 Concernant les patients les plus exposés à l'hypothermie, quelles propositions sont exactes ?
 + Le sujet âgé déclenche plus tardivement ses défenses contre le froid. :: Sa thermorégulation décline et sa perception du froid est moins nette.
 - Un IMC élevé accélère le refroidissement. :: C'est une faible masse grasse qui expose à une baisse plus rapide.
 + La sarcopénie limite la production de chaleur par le frisson. :: Moins de muscle, moins de chaleur produite.
-- L'absence de plainte de froid permet de conclure à la normothermie. :: Elle reste peu rassurante, surtout chez le sujet âgé.
+- La prémédication par benzodiazépine protège de l'hypothermie avant l'induction. :: Elle est au contraire associée à une Tc inférieure à 36 °C avant l'induction, comme l'âge.
 + Une attente prolongée en tenue légère peut refroidir le patient avant l'induction. :: Une partie des patients est déjà hypotherme avant l'anesthésie.
 > Âge, sarcopénie, faible masse grasse et attente en tenue légère s'additionnent. Il faut couvrir dès l'attente et mesurer la température de départ, sans se fier à la plainte du patient.
 @ p. 21, 42 et 43
@@ -129,36 +149,46 @@ Concernant les conséquences de l'hypothermie périopératoire, quelles proposit
 + Elle augmente le risque d'infection du site opératoire. :: Immunité diminuée et vasoconstriction réduisent l'apport d'oxygène, de cellules et d'antibiotique à la plaie.
 - Elle diminue la consommation d'oxygène au réveil. :: Les frissons et les réponses au froid l'augmentent.
 + Elle augmente le saignement et le recours à la transfusion. :: L'agrégation plaquettaire et la coagulation dépendent de la température.
-+ Un bilan de coagulation normal peut méconnaître ce trouble. :: Les automates analysent l'échantillon réchauffé, pas à la température du patient.
++ Elle augmente le catabolisme protidique après l'intervention. :: L'organisme dégrade davantage ses protéines.
 + Elle expose le patient coronarien à une ischémie myocardique au réveil. :: Le cœur doit répondre à une demande métabolique accrue.
 > L'hypothermie a des conséquences infectieuses (ISO), hémorragiques (plaquettes, coagulation) et cardiovasculaires (frissons, hausse de la VO2). Le réchauffement actif réduit ces complications.
-@ p. 12 à 15
+@ p. 12 à 16
+
+QCM · Saignement et hypothermie
+Un patient à 34,8 °C saigne en nappe en fin d'intervention ; son TP et son TCA sont normaux. Quelles propositions sont exactes ?
++ Le laboratoire réchauffe l'échantillon avant de l'analyser. :: Le résultat ne reflète pas la coagulation à la température du patient.
+- Ce bilan normal écarte le rôle de l'hypothermie dans le saignement. :: Le trouble existe à 34,8 °C et disparaît dans l'automate réchauffé.
++ L'agrégation de ses plaquettes peut être diminuée. :: L'agrégation plaquettaire et la cascade de la coagulation dépendent de la température.
++ La durée du refroidissement compte autant que sa profondeur. :: Le temps passé sous 37 °C est lié au risque de transfusion.
+- Le réchauffer risque d'aggraver le saignement par vasodilatation. :: Réchauffer améliore l'hémostase et réduit les transfusions.
+> Le froid altère les plaquettes et la coagulation sans que le bilan le montre, car l'automate réchauffe l'échantillon. Le traitement est aussi thermique : réchauffer le patient.
+@ p. 13
 
 QCM · Hypothermie et médicaments
 Concernant l'effet de l'hypothermie sur les médicaments de l'anesthésie, quelles propositions sont exactes ?
-- Elle accélère les réactions enzymatiques d'élimination. :: Elles ralentissent quand la température baisse.
+- Elle agit sur le vécuronium, mais l'atracurium y échappe. :: Les deux sont prolongés : environ +100 % pour le vécuronium, +60 % pour l'atracurium.
 + Elle prolonge la durée d'action des curares. :: Celle du vécuronium et de l'atracurium augmente nettement.
-- Elle accélère l'élimination de Hofmann de l'atracurium. :: Cette dégradation dépend de la température : elle ralentit.
+- L'élimination de Hofmann compense le ralentissement des enzymes. :: Elle dépend elle aussi de la température : elle ralentit.
 + Elle augmente les concentrations plasmatiques de propofol. :: L'élimination est plus lente.
-- Elle raccourcit le délai de réveil. :: Le réveil est au contraire retardé.
+- Elle modifie la curarisation, mais peu le délai de réveil. :: L'élimination des hypnotiques ralentit aussi : le réveil est retardé.
 > Le froid ralentit le métabolisme des médicaments : curarisation prolongée, concentrations de propofol plus élevées, réveil plus lent.
 @ p. 16
 
 QCU · Objectif de température
 Concernant l'objectif de température en anesthésie, quelle proposition est exacte ?
-- Atteindre 36 °C en fin d'intervention suffit. :: 36 °C est le seuil qui définit l'hypothermie, pas l'objectif.
-- Une température de 35,5 °C est acceptable si le patient ne frissonne pas. :: L'absence de frisson ne protège pas des complications.
-+ Viser une température centrale d'au moins 36,5 °C à l'arrivée en SSPI. :: Cible plus proche de la température physiologique, à comparer à la mesure préopératoire.
-- Une légère hypothermie est recherchée pour protéger les organes. :: L'hypothermie périopératoire est involontaire et à prévenir.
-- La température préopératoire est sans intérêt pour l'évaluation. :: Retrouver la température de départ signe une prévention efficace.
+- Une Tc de 36 °C en fin d'intervention, seuil de la normothermie. :: 36 °C est le seuil qui définit l'hypothermie, pas la cible de prévention.
+- Une Tc de 35,5 °C chez le sujet âgé, dont les seuils sont plus bas. :: Ses défenses retardées l'exposent davantage : la cible ne baisse pas.
++ Une Tc d'au moins 36,5 °C, à comparer à la température de départ. :: Cible plus proche de la température physiologique ; retrouver la valeur de départ signe une bonne prévention.
+- Une Tc de 37 °C, obtenue en ajoutant 0,5 °C à la mesure axillaire. :: Cette correction n'est pas justifiée, et le site est éloigné du centre.
+- Une absence de frisson au réveil, meilleur reflet de la normothermie. :: Les agents résiduels peuvent masquer le frisson d'un patient froid.
 > L'objectif est une Tc ≥ 36,5 °C à l'arrivée en SSPI, et idéalement la température mesurée avant l'anesthésie.
-@ p. 17 à 20
+@ p. 17 à 20, 28 et 75
 
 QCM · Dette thermique
 Concernant la dette thermique et les moyens de la limiter, quelles propositions sont exactes ?
 + Elle correspond au déficit de chaleur accumulé quand les pertes dépassent la production. :: Il faut la « rembourser » en apportant de l'énergie.
-- Le déficit sous anesthésie vient surtout d'une hausse de la production de chaleur. :: La production baisse et les pertes cutanées augmentent.
-+ Couvrir le patient limite les pertes sans compenser seul la dette. :: Efficace mais non suffisant : l'isolation n'apporte pas d'énergie.
+- Elle vient d'une production de chaleur diminuée, les pertes restant stables. :: Les deux s'ajoutent : la production baisse et les pertes cutanées augmentent.
++ Couvrir le patient limite les pertes mais n'apporte pas l'énergie manquante. :: Efficace mais non suffisant : une isolation ne transfère pas de chaleur.
 - Une couverture de survie suffit à apporter l'énergie manquante. :: C'est une mesure passive ; seul un réchauffement actif transfère de la chaleur.
 + Lors d'un geste, ne découvrir que la zone nécessaire limite les pertes. :: Poser une voie veineuse ne justifie pas de dénuder tout le patient.
 > Sous anesthésie, le bilan thermique devient déficitaire (production diminuée, pertes augmentées). Couvrir réduit les pertes ; seul le réchauffement actif apporte l'énergie qui compense la dette.
@@ -166,17 +196,27 @@ Concernant la dette thermique et les moyens de la limiter, quelles propositions 
 
 QCU · Préchauffage
 Concernant le préchauffage, quelle proposition est exacte ?
-- Il vise à créer une hyperthermie centrale avant l'induction. :: Le centre reste proche de 37 °C ; c'est la périphérie qui se réchauffe.
+- Il élève la température centrale au-dessus de 37 °C avant l'induction. :: Le centre reste proche de 37 °C ; c'est la périphérie qui se réchauffe.
 + Il réchauffe la périphérie avant l'induction pour réduire le gradient centre-périphérie. :: La redistribution provoque alors une chute centrale plus faible.
-- Il est sans intérêt avant une rachianesthésie. :: La redistribution domine aussi sous bloc central.
-- Il ne devient efficace qu'après une heure. :: Une dizaine de minutes est déjà utile.
-- Il dispense du réchauffement peropératoire. :: L'association des deux est plus efficace que chacun seul.
+- Il a peu d'intérêt avant une rachianesthésie, qui respecte la conscience. :: La redistribution domine aussi sous bloc central.
+- Il demande au moins une heure pour limiter la chute de température. :: Une dizaine de minutes est déjà utile.
+- Il dispense du réchauffement peropératoire si la chirurgie est courte. :: L'association des deux est plus efficace que chacun seul.
 > Le préchauffage cible le mécanisme dominant du début, la redistribution : une périphérie moins froide refroidit moins le centre. Il se commence dès l'arrivée et se prolonge par le réchauffement peropératoire.
 @ p. 53 à 57
 
+QCU · Préchauffage mal toléré
+Pendant le préchauffage à l'air pulsé, un patient conscient se plaint d'avoir trop chaud. Quelle conduite est proposée ?
+- Garder le réglage et couper le chauffage de la salle. :: L'air soufflé resterait mal toléré et la salle froide accentuerait la perte de chaleur.
+- Arrêter le préchauffage et le reprendre après l'induction. :: La redistribution ne serait plus prévenue.
++ Réduire le débit d'air plutôt que sa température. :: Le patient tolère mieux le préchauffage, qui reste efficace.
+- Retirer la couverture et laisser le tuyau souffler sous le drap. :: Le tuyau posé seul expose à des brûlures.
+- Remplacer l'air pulsé par une couverture de survie. :: C'est une mesure passive, qui n'apporte pas de chaleur.
+> Si le préchauffage est mal toléré, on réduit d'abord le débit d'air. On ne l'interrompt pas et on ne détourne pas le matériel.
+@ p. 50 et 59
+
 QCM · Réchauffement cutané actif
 Concernant le réchauffement cutané actif, quelles propositions sont exactes ?
-+ Il doit porter sur la plus grande surface cutanée possible. :: Réchauffer une petite zone ne garantit pas un gain global.
+- Une surface réchauffée de 10 % suffit si l'appareil est réglé au maximum. :: Il faut environ 20 % de surface au minimum, et viser la plus grande possible.
 + Il agit en élevant la température cutanée moyenne pour inverser le flux de chaleur. :: Le flux passe de la perte au gain.
 + Débuté seulement après l'induction, il corrige mal la chute initiale d'une chirurgie courte. :: Il ne peut pas empêcher la redistribution.
 + Il doit se poursuivre sans interruption pendant les transferts. :: Le transport sans couverture fait encore perdre de la chaleur.
@@ -188,7 +228,7 @@ QCU · Sécurité de l'air pulsé
 Concernant la sécurité du réchauffement par air pulsé, quelle proposition est exacte ?
 - Le tuyau d'air chaud peut être glissé directement sous le drap du patient. :: Cette utilisation expose à des brûlures.
 - Le débat sur le risque infectieux en orthopédie justifie d'y renoncer. :: Le bénéfice du réchauffement sur les ISO l'emporte.
-- Un simple drap peut remplacer la couverture prévue. :: Seule la couverture adaptée diffuse correctement l'air chaud.
+- Un patient endormi risque moins une brûlure qu'un patient éveillé. :: Endormi, il ne signale ni la chaleur ni la douleur : la surveillance revient à l'équipe.
 + Le filtre de l'appareil doit être changé selon les règles du constructeur. :: L'air est aspiré puis filtré : l'entretien conditionne la sécurité.
 - La température affichée par l'appareil est celle de la peau du patient. :: Ce sont deux grandeurs distinctes.
 > L'air pulsé est sûr s'il est bien utilisé : couverture adaptée, jamais le tuyau seul sur la peau, filtre entretenu avec le service biomédical.
@@ -199,20 +239,40 @@ Concernant le réchauffement des solutés et des produits sanguins, quelles prop
 + Il complète le réchauffement cutané sans le remplacer. :: Il n'efface pas la redistribution initiale.
 + Son apport de chaleur dépend du volume perfusé. :: Un petit volume réchauffé transfère peu d'énergie.
 + Il est indiqué lors d'une transfusion de produits sanguins labiles. :: Ces produits sont conservés à basse température.
-+ Il est utile quand la surface cutanée disponible est réduite. :: Ou quand l'acte est court sans préchauffage.
+- Il apporte en général un gain de 1 à 2 °C sur la température centrale. :: Le gain habituel est de 0,3 à 0,5 °C.
 + Une longue tubulure après le réchauffeur abaisse la température du liquide reçu. :: Le liquide reperd sa chaleur avant d'atteindre le patient.
-> Réchauffer les fluides si l'acte dure moins de 60 minutes sans préchauffage, si moins de 25 % de la peau est accessible, ou lors d'une transfusion. L'efficacité dépend du volume, du débit adapté au matériel et du montage.
+> Le réchauffement des fluides s'ajoute au réchauffement cutané. Son efficacité dépend du volume, d'un débit adapté au matériel et du montage ; le gain habituel est modeste (0,3 à 0,5 °C).
 @ p. 63 à 70 et 72
+
+QCM · Indications des fluides réchauffés
+Dans quelles situations le réchauffement des fluides est-il indiqué, en plus du réchauffement cutané ?
++ Une intervention de 45 minutes, sans préchauffage. :: Acte de moins de 60 minutes sans préchauffage.
+- Une intervention de 40 minutes après 30 minutes de préchauffage. :: Le préchauffage a déjà limité la redistribution.
++ Une chirurgie qui laisse 20 % de la peau accessible au réchauffement. :: Le seuil retenu est une surface disponible inférieure à 25 %.
++ Une transfusion de deux concentrés de globules rouges. :: Les produits sanguins sont froids ; on les réchauffe avec un matériel dédié.
+- Une cœlioscopie préchauffée, avec 500 mL perfusés en deux heures. :: Un petit volume réchauffé transfère peu d'énergie.
+> Trois situations : acte de moins de 60 minutes sans préchauffage, surface cutanée disponible inférieure à 25 %, transfusion de produits sanguins labiles.
+@ p. 63, 64, 68 et 72
+
+QCM · Liquides d'irrigation
+Lors d'une résection endoscopique de prostate sous rachianesthésie avec irrigation abondante, quelles propositions sont exactes ?
++ Une irrigation à température ambiante participe au refroidissement. :: De grands volumes froids sont au contact du patient.
+- Réchauffer le liquide d'irrigation dispense de l'air pulsé. :: Cette mesure seule est insuffisante.
+- Le patient éveillé signalera le froid avant que sa température baisse. :: Les afférences du territoire bloqué n'informent plus correctement l'hypothalamus.
++ Le haut du corps reste disponible pour un réchauffement cutané actif. :: On utilise les zones accessibles selon le champ opératoire.
+- La vasoconstriction des jambes limitera la baisse par un effet de plateau. :: Le bloc sympathique l'empêche : le plateau ne se constitue pas.
+> Réchauffer les liquides d'irrigation aide, à condition d'y associer un réchauffement cutané actif. Sous bloc central, ni plateau ni plainte de froid n'alertent.
+@ p. 41, 59 et 71
 
 QCM · Température en SSPI
 Concernant la prise en charge thermique en SSPI, quelles propositions sont exactes ?
 - Un patient extubé et conscient a retrouvé une thermorégulation normale. :: Les effets résiduels des agents et de certains antalgiques persistent.
 + Un patient arrivé normotherme peut devenir hypotherme en SSPI. :: Effets résiduels, exposition et environnement froid peuvent encore le refroidir.
 - La SSPI suffit en général à rattraper la dette constituée au bloc. :: Un patient froid à l'arrivée reste souvent froid à la sortie.
-- La couverture peut être retirée dès l'arrivée en SSPI. :: Il faut la maintenir et poursuivre la prise en charge.
+- La température varie peu entre la sortie de salle et l'arrivée en SSPI. :: Une baisse de 0,2 à 0,3 °C est décrite : couverture retirée trop tôt, transport sans protection.
 - L'audit des pratiques porte sur la température en début d'intervention. :: Il porte sur la Tc à l'arrivée en SSPI.
 > La prise en charge thermique se poursuit en SSPI : la thermorégulation n'y est pas encore rétablie. L'audit régulier de la Tc à l'arrivée en SSPI évalue la prévention.
-@ p. 8, 60 et 72
+@ p. 8, 52, 60 et 72
 
 QCM · Monitorage de la température
 Concernant la mesure de la température périopératoire, quelles propositions sont exactes ?
@@ -223,3 +283,13 @@ Concernant la mesure de la température périopératoire, quelles propositions s
 - Deux mesures discordantes se résolvent en faisant leur moyenne. :: Il faut rechercher une erreur technique.
 > Choisir un site proche du compartiment central (œsophage, vessie, tympan, nasopharynx…) et une technique correcte. La mesure évalue la prise en charge ; elle ne remplace pas le réchauffement.
 @ p. 73 à 76
+
+QCM · Parcours du patient
+Concernant la prévention de l'hypothermie, du service à la sortie de SSPI, quelles propositions sont exactes ?
++ La température est mesurée dans le service, avant le départ pour le bloc. :: Elle dépiste une hypothermie déjà présente et sert de référence.
++ La salle d'opération est à 20 °C à l'accueil et pendant l'induction. :: Le patient y est découvert et perd ses défenses contre le froid.
+- Le réchauffement actif débute une fois l'installation chirurgicale terminée. :: Il commence avant l'induction, puis se poursuit.
+- Réchauffer les gaz inspirés fait partie des mesures recommandées. :: Il n'y a pas de recommandation sur le réchauffement des gaz, faute de consensus.
++ La température est mesurée à l'arrivée puis à la sortie de la SSPI. :: La première sert à l'audit, la seconde vérifie la correction.
+> Service : lutter contre le froid et mesurer. Bloc : salle à 20 °C, réchauffement avant et pendant l'anesthésie, Tc ≥ 36,5 °C sans passer sous 36 °C. SSPI : mesurer à l'arrivée et à la sortie, réchauffer.
+@ p. 71 et 77

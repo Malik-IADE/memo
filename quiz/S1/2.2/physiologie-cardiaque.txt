@@ -1,47 +1,76 @@
-// Quiz – Physiologie cardiaque (UE 2.2), refondu le 24 novembre 2026 d'après le support « Physiologie - Cardiaque - UE 2.2 - avec notes ».
+// Quiz – Physiologie cardiaque (UE 2.2), refondu le 24 novembre 2026 d'après le support « Physiologie - Cardiaque - UE 2.2 - avec notes », relu et complété le 3 décembre 2026.
 // Questions orientées pratique IADE : anatomie et coronaires, électrophysiologie et ECG, hyperkaliémie, cycle cardiaque et Frank-Starling, monitorage du débit, pression artérielle, catécholamines, interactions cœur-poumon et choc cardiogénique. Sans calcul arithmétique.
+// Non repris : ECMO, systèmes portes, comparaison chiffrée des moniteurs. Ajouté au support : atropine et éphédrine sur le cœur greffé, anémie et hypoxémie dans la balance en O2, FA dans le rétrécissement aortique.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Physiologie – Cardiaque
 
 QCM · Circulations et valves cardiaques
 Concernant l'organisation anatomique des circulations et des valves cardiaques, quelles propositions sont exactes ?
-+ Une artère se définit par le fait qu'elle quitte le cœur, indépendamment de la teneur en oxygène du sang qu'elle transporte. :: L'artère pulmonaire quitte le ventricule droit avec du sang désoxygéné ; les veines pulmonaires ramènent du sang oxygéné à l'oreillette gauche.
-+ Les valves cardiaques s'ouvrent et se ferment passivement sous l'effet des gradients de pression entre cavités. :: Elles ne possèdent pas d'activité contractile propre et imposent un sens unique au flux sanguin.
-- La valve mitrale sépare l'oreillette droite du ventricule droit et prévient le reflux lors de la systole droite. :: C'est la valve tricuspide qui siège à droite ; la valve mitrale sépare l'oreillette gauche du ventricule gauche.
-- La petite circulation part du ventricule gauche pour irriguer les capillaires pulmonaires avant de revenir à l'oreillette droite. :: La circulation pulmonaire va du ventricule droit aux poumons puis à l'oreillette gauche.
-- La valve aortique s'ouvre dès le début de la dépolarisation ventriculaire pour permettre une éjection immédiate. :: Elle ne s'ouvre qu'au terme de la contraction isovolumique, lorsque la pression ventriculaire dépasse la pression aortique.
-> Petite circulation : VD → artère pulmonaire → poumons → veines pulmonaires → OG. Grande circulation : VG → aorte → organes → veines caves → OD. Valves atrioventriculaires : tricuspide (droite), mitrale (gauche), toutes commandées passivement par les gradients de pression.
-@ p. 5 à 8, 62 et 63
++ Une artère se définit par son trajet, qui part du cœur, et non par l'oxygène qu'elle transporte. :: L'artère pulmonaire quitte le ventricule droit avec du sang désoxygéné.
+- La valve mitrale possède trois feuillets et sépare les cavités droites. :: C'est la tricuspide. La mitrale a deux feuillets et sépare l'oreillette gauche du ventricule gauche.
++ Une valve s'ouvre ou se ferme selon la différence de pression entre ses deux côtés. :: Le mouvement est passif : la valve ne possède pas d'énergie propre.
+- La circulation pulmonaire part du ventricule gauche et revient à l'oreillette droite. :: Elle va du ventricule droit aux poumons, puis revient à l'oreillette gauche.
++ Les veines pulmonaires ramènent du sang oxygéné vers l'oreillette gauche. :: Ce sont les veines de la petite circulation : elles arrivent au cœur, avec du sang oxygéné.
+> Petite circulation : VD → artère pulmonaire → poumons → veines pulmonaires → OG. Grande circulation : VG → aorte → organes → veines caves → OD. Les valves suivent les pressions : c'est la clé du cycle cardiaque.
+@ p. 5 à 8
+
+QCM · De l'aorte aux capillaires
+Concernant la circulation systémique, de l'aorte aux capillaires, quelles propositions sont exactes ?
++ L'écoulement ralentit dans les capillaires, ce qui laisse du temps aux échanges. :: Le débit se répartit dans un très grand nombre de petits vaisseaux.
+- Le ventricule gauche garde, comme l'aorte, une pression d'environ 80 mmHg en diastole. :: La pression du ventricule varie d'environ 0 à 120 mmHg ; celle de l'aorte, de 80 à 120 mmHg.
++ La section cumulée des capillaires dépasse largement celle de l'aorte. :: Chaque capillaire est minuscule, mais leur nombre crée une grande surface d'échange.
+- La pression est la plus pulsatile dans les capillaires, au contact des tissus. :: Les oscillations s'atténuent dès les artérioles.
+- La pression capillaire avoisine 60 mmHg, proche de la pression artérielle moyenne. :: Elle est inférieure à 20 mmHg.
+> Les gros vaisseaux transportent, la microcirculation échange. De l'aorte aux capillaires, la pression baisse et devient moins pulsatile, la section totale augmente et le sang ralentit.
+@ p. 9 et 94 à 97
+
+QCU · Répartition du volume sanguin
+Chez un adulte au repos, où se trouve la plus grande partie du volume sanguin ?
+- Dans l'aorte et les grosses artères, où la pression est la plus haute. :: Elles contiennent peu de sang : c'est la pression qui y est élevée.
+- Dans les artérioles, qui règlent les résistances. :: Leur volume est le plus petit du circuit.
+- Dans les capillaires, dont la section cumulée est la plus grande. :: Leur section est très grande, mais leur volume reste modeste.
++ Dans les veines, qui jouent le rôle de réserve. :: C'est pourquoi une veinodilatation réduit nettement le retour veineux.
+> Section cumulée la plus grande : capillaires. Volume le plus grand : veines. À l'induction, la veinodilatation retient du sang dans cette réserve et la précharge baisse.
+@ p. 95
 
 QCM · Circulation coronaire
 Concernant la vascularisation et la perfusion coronaire du myocarde, quelles propositions sont exactes ?
-+ Les artères coronaires naissent à la racine de l'aorte, juste au-dessus de la valve aortique. :: Elles s'alimentent directement à partir de la pression aortique.
-+ Le tronc commun coronaire gauche se divise en artère interventriculaire antérieure (IVA) et artère circonflexe. :: Une sténose du tronc commun menace ainsi une large part du ventricule gauche.
-+ La perfusion du ventricule gauche a lieu principalement en diastole car la contraction systolique comprime les vaisseaux intramyocardiques. :: Une pression artérielle diastolique basse ou une tachycardie (qui raccourcit la diastole) compromettent sa perfusion.
-- La perfusion coronaire est maximale en systole grâce au pic de pression généré par l'éjection ventriculaire. :: La tension pariétale systolique écrase les coronaires du VG : l'essentiel du débit coronaire gauche est diastolique.
-- Les artères coronaires sont dépourvues d'autorégulation et suivent passivement la pression aortique quelle que soit sa valeur. :: La circulation coronaire dispose d'une autorégulation qui maintient le débit sur une plage de pression, avant de devenir pression-dépendante en cas d'hypotension ou de sténose.
-> Le ventricule gauche se perfuse surtout en diastole : maintenir une PAD suffisante et éviter la tachycardie protège la balance apports/besoins en oxygène du myocarde.
++ Le tronc commun gauche se divise en interventriculaire antérieure (IVA) et circonflexe. :: Une sténose du tronc commun menace donc les deux territoires.
+- La perfusion du ventricule gauche est maximale en systole, au pic de pression aortique. :: La contraction comprime les vaisseaux de la paroi : la perfusion est surtout diastolique.
+- Le débit coronaire suit passivement la pression aortique, faute d'autorégulation. :: Il existe une autorégulation, qui adapte le débit coronaire.
++ La perfusion est inégale entre l'épicarde et l'endocarde. :: L'endocarde est la zone la plus exposée aux contraintes de la paroi.
++ Un ventricule très dilaté, avec une forte précharge, est plus difficile à perfuser. :: La pression exercée sur la paroi s'oppose à la perfusion coronaire.
+> Les coronaires naissent à la base de l'aorte. La perfusion du ventricule gauche a surtout lieu au début de la diastole : préserver la PAD et éviter la tachycardie protège le myocarde.
 @ p. 11 à 15
+
+QCU · Territoires coronaires
+Une échographie cardiaque montre une anomalie récente de contraction de la paroi antérieure et du septum. Quelle artère est la plus probablement en cause ?
+- L'artère coronaire droite. :: Elle oriente plutôt vers une anomalie du territoire droit.
++ L'artère interventriculaire antérieure. :: Elle descend sur la face antérieure et participe à la perfusion du septum.
+- L'artère circonflexe. :: Elle contourne le cœur vers sa face postérieure.
+- Une branche marginale de la circonflexe. :: Elle prolonge le territoire de la circonflexe, à distance du septum.
+> IVA : paroi antérieure et septum. Circonflexe : contourne le cœur vers l'arrière. Coronaire droite : territoire droit. Ce n'est qu'une orientation : certains territoires sont partagés. La coronarographie localise la sténose.
+@ p. 11 à 14
 
 QCM · Propriétés cardiaques et système nerveux autonome
 Concernant les propriétés du myocarde et leur régulation par le système nerveux autonome, quelles propositions sont exactes ?
-+ Le parasympathique exerce au repos un frein vagal permanent qui maintient la fréquence sous l'automatisme sinusal intrinsèque. :: Sans frein vagal, la fréquence sinusale spontanée se situe autour de 100/min.
-+ Le sympathique augmente à la fois la fréquence (chronotropisme), la contractilité (inotropisme) et l'excitabilité (bathmotropisme). :: Il agit principalement via les récepteurs β1, ce qui explique aussi le risque arythmogène des catécholamines.
-+ Le dromotropisme désigne la vitesse de conduction de l'influx électrique, et le lusitropisme la capacité de relaxation myocardique. :: Ces termes servent à caractériser l'effet des drogues cardiovasculaires et anesthésiques.
-- Le bathmotropisme correspond à la capacité du ventricule à se relaxer pendant la diastole. :: Le bathmotropisme est l'excitabilité ; la relaxation correspond au lusitropisme.
-- Le frein vagal ne se manifeste que lors de stimulations chirurgicales particulières comme une traction péritonéale. :: Le tonus vagal est permanent au repos ; une traction péritonéale ne fait que le renforcer brutalement.
-> Inotropisme (contractilité), chronotropisme (fréquence), dromotropisme (conduction), bathmotropisme (excitabilité), lusitropisme (relaxation). Au repos, le frein vagal prédomine sur l'automatisme sinusal.
++ Le parasympathique exerce un frein permanent sur la fréquence cardiaque de repos. :: C'est le frein vagal : sans lui, la fréquence avoisine 100/min.
+- Le bathmotropisme désigne la force de contraction des ventricules. :: C'est l'excitabilité. La force de contraction est l'inotropisme.
++ Le sympathique augmente la contractilité, la fréquence, l'excitabilité et la conduction. :: Le parasympathique exerce les effets opposés.
+- Le frein vagal apparaît lors d'une stimulation chirurgicale et reste absent au repos. :: Il est permanent ; une stimulation ne fait que le renforcer.
++ Le dromotropisme désigne la vitesse de conduction, le lusitropisme la relaxation. :: Ces mots servent à décrire l'effet des médicaments sur le cœur.
+> Inotropisme : contractilité. Chronotropisme : fréquence. Dromotropisme : conduction. Bathmotropisme : excitabilité. Lusitropisme : relaxation.
 @ p. 16, 17, 20 et 59
 
 QCM · Cœur transplanté au bloc opératoire
 Un patient ayant bénéficié d'une transplantation cardiaque est programmé pour une chirurgie non cardiaque. Quelles propositions sont exactes ?
-+ Le cœur greffé conserve son automatisme propre grâce au nœud sinusal, sans nécessiter d'innervation externe. :: Il bat spontanément sans qu'un stimulateur permanent soit requis pour chaque battement.
-+ Sa fréquence cardiaque de repos est plus élevée que la normale, autour de 90 à 100/min, en raison de la perte du frein vagal. :: L'innervation autonome parasympathique et sympathique est interrompue lors de la greffe.
-+ Les agents à action indirecte comme l'atropine ou l'éphédrine sont peu ou pas efficaces : on privilégie des agents directs comme l'isoprénaline ou la noradrénaline. :: L'atropine ne peut lever un frein vagal absent, et les terminaisons nerveuses sont dénervées.
-- L'innervation autonome est restaurée dès la fin des anastomoses vasculaires de la transplantation. :: Les sutures vasculaires ne reconnectent pas les fibres nerveuses autonomes.
-- Une bradycardie peropératoire chez un greffé cardiaque se traite en première intention par de fortes doses d'atropine IV. :: En l'absence de tonus vagal sur le greffon, l'atropine est inefficace : on recourt à un agoniste β direct (isoprénaline) ou à un entraînement électrosystolique.
-> Le cœur transplanté est dénervé : fréquence basale élevée (~100/min), adaptation plus lente à l'hypovolémie, inefficacité de l'atropine et réponse diminuée à l'éphédrine → utiliser des agents à action directe.
++ Le greffon garde son automatisme propre, porté par ses cellules nodales. :: La dénervation n'arrête pas l'activité spontanée du cœur.
++ Une fréquence de repos autour de 100/min est attendue. :: Le frein vagal n'agit plus sur le greffon.
+- La dénervation impose un stimulateur cardiaque pour entretenir le rythme. :: Le rythme naît dans le greffon lui-même.
++ L'atropine a peu d'effet en cas de bradycardie. :: Il n'y a plus de frein vagal à lever : on utilise un agoniste direct, comme l'isoprénaline.
+- Les nerfs du cœur sont reconnectés en même temps que les vaisseaux. :: Les connexions vasculaires sont rétablies, pas les nerfs.
+> Cœur greffé : dénervé mais automatique. Fréquence de base élevée, adaptation lente, atropine inefficace et éphédrine moins efficace : préférer les médicaments à action directe.
 @ p. 18
 
 QCU · Trajet normal de la conduction cardiaque
@@ -56,123 +85,338 @@ Quel est l'enchaînement physiologique de la conduction de l'influx électrique 
 
 QCM · Cellules myocardiques, gradients ioniques et période réfractaire
 Concernant l'électrophysiologie cellulaire du myocarde contractile, quelles propositions sont exactes ?
-+ La longue période réfractaire du cardiomyocyte empêche le cœur de se tétaniser et garantit une phase de relaxation entre deux battements. :: Cette relaxation est indispensable au remplissage ventriculaire.
-+ Un canal ionique au repos est fermé mais activable, tandis qu'un canal inactivé est fermé et momentanément non activable. :: L'état inactivé des canaux sodiques fonde la période réfractaire absolue.
-+ La pompe Na+/K+-ATPase consomme de l'ATP pour restaurer les gradients après le potentiel d'action en faisant sortir le sodium et rentrer le potassium. :: Ce transport actif agit contre les gradients électrochimiques (Na+ surtout extracellulaire, K+ surtout intracellulaire).
-- Lors de l'ouverture des canaux voltage-dépendants, le sodium sort de la cellule et le potassium y entre selon son gradient. :: C'est l'inverse : le sodium entre (dépolarisation) et le potassium sort (repolarisation).
-- La restauration des concentrations ioniques après chaque battement se fait par simple diffusion passive sans dépense énergétique. :: Remettre Na+ dehors et K+ dedans va contre leurs gradients : cela exige un transport actif consommateur d'ATP.
-> Na+ extracellulaire (~142 mEq/L), K+ intracellulaire (~140 mEq/L). L'ouverture des canaux suit les gradients (passif), la pompe Na+/K+-ATPase les rétablit (actif, ATP). La longue période réfractaire rend le myocarde non tétanisable.
++ La période réfractaire empêche le cœur de rester contracté comme un muscle après une crampe. :: Le myocarde est non tétanisable : il se relâche entre deux battements.
+- À l'ouverture des canaux, le sodium sort de la cellule et le potassium y entre. :: C'est l'inverse : le sodium entre, le potassium sort.
++ Un canal au repos est fermé mais activable ; un canal inactivé ne l'est pas. :: L'état inactivé correspond à la période réfractaire.
+- La kaliémie d'un ionogramme donne la concentration de potassium dans les cellules. :: Elle renseigne sur le milieu extracellulaire (environ 4 mEq/L, contre 140 dans la cellule).
++ Le retour des ions à leur place, après le potentiel d'action, consomme de l'ATP. :: C'est un transport actif : le sodium ressort, le potassium rentre.
+> Sodium surtout hors de la cellule, potassium surtout dedans. Les canaux laissent passer les ions selon leur gradient (passif) ; les pompes rétablissent ce gradient (actif, ATP).
 @ p. 21, 23, 24, 29 et 32
 
 QCM · Phases du potentiel d'action myocardique
 Concernant les phases du potentiel d'action d'une cellule myocardique contractile, quelles associations sont exactes ?
-+ Phase 0 : dépolarisation rapide par entrée massive de sodium. :: Le potentiel de membrane passe rapidement d'environ −90 mV à +25 mV.
-+ Phase 2 : plateau de dépolarisation maintenu par l'entrée de calcium via les canaux calciques lents. :: Cet apport calcique déclenche le couplage excitation-contraction.
-+ Phase 3 : repolarisation par fermeture des canaux calciques et sortie importante de potassium. :: La membrane revient vers son potentiel de repos.
-+ Phase 4 : potentiel de repos membranaire autour de −90 mV. :: Maintenu par les gradients ioniques et la perméabilité de repos.
-- Phase 1 : entrée prolongée de calcium prolongeant la contraction ventriculaire. :: La phase 1 est une brève repolarisation initiale (fermeture des canaux Na+ et sortie initiale de K+) ; le plateau calcique est la phase 2.
-> Potentiel d'action myocardique : 0 = entrée Na+, 1 = repolarisation initiale (K+), 2 = plateau (entrée Ca2+), 3 = repolarisation (sortie K+), 4 = repos (−90 mV).
-@ p. 25 à 31
++ Phase 0 : dépolarisation brusque par entrée massive de sodium. :: Le potentiel passe d'environ −90 à +25 mV.
+- Phase 1 : dépolarisation maintenue par l'entrée lente de calcium. :: C'est une repolarisation initiale, brève, par sortie de potassium.
++ Phase 2 : plateau entretenu par l'entrée de calcium. :: Les canaux calciques lents maintiennent la dépolarisation.
++ Phase 3 : repolarisation terminale par sortie de potassium. :: Les canaux calciques se ferment, les canaux potassiques s'ouvrent.
+- Phase 4 : repolarisation initiale, brève et peu ample. :: C'est le potentiel de repos, autour de −90 mV.
+> 0 : entrée de Na+. 1 : début de sortie de K+. 2 : entrée de Ca2+ (plateau). 3 : sortie de K+. 4 : repos. Une anomalie du potassium ou du calcium peut donc donner un trouble du rythme.
+@ p. 19 et 25 à 31
 
 QCM · Antiarythmiques (classification de Vaughan-Williams)
 Concernant les classes d'antiarythmiques et leur mécanisme principal, quelles propositions sont exactes ?
-+ Les antiarythmiques de classe I bloquent les canaux sodiques rapides, comme la lidocaïne. :: Ils ralentissent la phase 0 de dépolarisation rapide.
-+ Les antiarythmiques de classe II correspondent aux bêtabloquants, qui réduisent l'influence sympathique sur le cœur. :: Ils ralentissent la fréquence cardiaque et la conduction auriculo-ventriculaire.
-+ Les antiarythmiques de classe III, comme l'amiodarone, bloquent principalement les canaux potassiques et allongent la repolarisation. :: Ils prolongent la durée du potentiel d'action et la période réfractaire.
-+ Les antiarythmiques de classe IV sont des inhibiteurs calciques qui freinent le nœud auriculo-ventriculaire. :: Ils agissent sur les canaux calciques lents (vérapamil, diltiazem).
-- Les antiarythmiques de classe III sont dépourvus de tout effet pro-arythmogène car ils stabilisent la repolarisation. :: L'allongement de la repolarisation (QT) peut favoriser des arythmies : toutes les classes peuvent être pro-arythmogènes.
-> Vaughan-Williams : I = canaux Na+ (lidocaïne), II = bêtabloquants, III = canaux K+ (amiodarone), IV = inhibiteurs calciques. Tous peuvent induire des troubles du rythme.
++ Classe I : blocage des canaux sodiques, comme la lidocaïne. :: C'est aussi un anesthésique local.
+- Classe II : inhibition de la pompe Na+/K+, comme la digoxine. :: La classe II regroupe les bêtabloquants. La digoxine est classée à part.
++ Classe III : action sur les canaux potassiques, comme l'amiodarone. :: Elle allonge la repolarisation.
++ Classe IV : blocage des canaux calciques. :: Ce sont les inhibiteurs calciques, comme le diltiazem.
+- Un antiarythmique bien choisi supprime une arythmie sans pouvoir en provoquer une autre. :: C'est le paradoxe de ces médicaments : ils peuvent eux-mêmes provoquer des troubles du rythme.
+> I : sodium (lidocaïne). II : bêtabloquants, qui freinent le sympathique. III : potassium (amiodarone). IV : calcium.
 @ p. 33
 
 QCM · Lecture de l'ECG et surveillance au scope
 Concernant l'interprétation de l'ECG et du scope au bloc opératoire, quelles propositions sont exactes ?
-+ L'onde P traduit la dépolarisation auriculaire, l'intervalle PR la conduction auriculo-ventriculaire et l'onde T la repolarisation ventriculaire. :: Le complexe QRS correspond à la dépolarisation ventriculaire.
-+ Un bloc de branche retarde l'activation d'un ventricule et se traduit par un élargissement du complexe QRS. :: Le premier repère à examiner devant un aspect inhabituel est la largeur du QRS.
-+ Un sus-décalage du segment ST apparu au scope constitue une alerte qui doit être confirmée par un ECG 12 dérivations. :: Le filtrage et le nombre limité de dérivations du scope ne suffisent pas à poser seuls un diagnostic de SCA ST+.
-- En fibrillation auriculaire, chaque complexe QRS reste précédé d'une onde P régulière mais de faible amplitude. :: La FA abolit l'onde P organisée au profit d'une trémulation de la ligne de base avec des QRS irréguliers.
-- Un tracé de fibrillation ventriculaire au scope laisse un débit cardiaque résiduel permettant d'attendre l'ECG 12 dérivations avant de choquer. :: La FV est un arrêt circulatoire immédiat imposant réanimation cardiopulmonaire et défibrillation sans délai.
-> Onde P (oreillettes), PR (nœud AV), QRS (dépolarisation ventriculaire, élargi si bloc de branche), T (repolarisation). Le scope alerte (ST), l'ECG 12 dérivations confirme ; devant une FV, c'est l'arrêt cardiaque immédiat.
-@ p. 22, 35 à 42 et 49 à 52
++ L'onde P traduit la dépolarisation des oreillettes, l'onde T la repolarisation des ventricules. :: Le QRS correspond à la dépolarisation des ventricules.
+- L'intervalle PR mesure la durée d'activation des ventricules. :: Il reflète la conduction entre oreillettes et ventricules.
++ Des QRS fins témoignent d'une activation des ventricules par les voies normales. :: Un QRS large traduit une activation qui prend plus de temps.
+- Un rythme sinusal irrégulier chez un jeune sportif signe un trouble de conduction. :: Il n'est pas automatiquement pathologique : on analyse le tracé dans son ensemble.
++ Le segment ST normal se situe sur la ligne de base. :: Un décalage doit attirer l'attention.
+> Lecture organisée : une onde P avant chaque QRS, rythme, largeur des QRS, segment ST, ondes T, axe.
+@ p. 22 et 34 à 36
+
+QCM · Sus-décalage du ST au scope
+Au bloc, le scope affiche un aspect de sus-décalage du segment ST chez un patient endormi. Quelles propositions sont exactes ?
++ C'est une alerte qui doit faire réaliser un ECG à plusieurs dérivations. :: Le scope alerte, l'ECG précise.
+- Cet aspect au scope suffit à poser le diagnostic de syndrome coronarien aigu. :: Il ne remplace pas l'analyse d'un ECG complet.
++ L'ECG peut être normal malgré l'aspect inquiétant du scope. :: La dérivation observée et le traitement du signal modifient le tracé affiché.
+- La stabilité de la pression artérielle permet d'attendre la fin de l'intervention. :: Une anomalie du ST se vérifie tout de suite, même si l'hémodynamique est stable.
+- La dérivation affichée explore l'ensemble des territoires du myocarde. :: Chaque dérivation n'offre qu'un point de vue sur l'activité électrique.
+> Séquence à suivre : remarquer l'anomalie, s'en inquiéter, réaliser un ECG, puis interpréter. Ni banaliser, ni conclure trop vite.
+@ p. 34 et 40 à 42
+
+QCM · Troubles du rythme et de la conduction
+Concernant les troubles du rythme et de la conduction visibles au scope, quelles propositions sont exactes ?
++ L'absence d'onde P organisée avant les QRS oriente vers une fibrillation auriculaire. :: C'est l'ACFA : arythmie complète par fibrillation auriculaire.
+- Un PR allongé traduit un retard d'activation du ventricule gauche. :: Il traduit un ralentissement de la conduction auriculo-ventriculaire.
++ Un bloc de branche élargit le QRS en retardant l'activation d'un territoire. :: Le territoire est activé plus tard, par un autre trajet.
+- Dans un bloc de branche gauche, le ventricule gauche n'est plus activé. :: L'activation arrive par un autre trajet, avec retard.
+- Une fibrillation ventriculaire laisse le temps de réaliser un ECG avant de masser. :: C'est un arrêt cardiaque : massage et réanimation immédiats.
+> Pas d'onde P organisée : FA. PR long : conduction auriculo-ventriculaire ralentie. QRS large : bloc de branche. FV : arrêt cardiaque, on masse.
+@ p. 22, 37 à 39 et 49 à 52
 
 QCM · Hyperkaliémie : signes ECG et traitement d'urgence
 Un patient insuffisant rénal présente au bloc une hyperkaliémie sévère (> 6 mmol/L) avec anomalies à l'ECG. Quelles propositions sont exactes ?
-+ Les premiers signes ECG associent des ondes T amples et pointues, suivies d'un aplatissement des ondes P, d'un allongement du PR puis d'un élargissement des QRS. :: L'hyperkaliémie ralentit l'automatisme et la conduction, avec un risque d'aspect sinusoïdal et d'arrêt cardiaque.
-+ Le calcium intraveineux protège rapidement le myocarde en stabilisant la membrane cellulaire, sans faire baisser la kaliémie. :: Son effet est quasi immédiat mais transitoire.
-+ L'insuline (associée au glucose pour prévenir l'hypoglycémie) et les β2-mimétiques font entrer le potassium dans les cellules. :: Ils abaissent la kaliémie plasmatique en 15 à 30 minutes par transfert intracellulaire.
-- L'administration de calcium IV fait baisser la kaliémie plasmatique en favorisant son élimination rénale immédiate. :: Le calcium n'abaisse pas la kaliémie : il antagonise la toxicité membranaire du potassium sur le cœur.
-- Un affinement progressif des complexes QRS traduit l'aggravation électrique de l'hyperkaliémie. :: L'aggravation se traduit au contraire par un élargissement progressif des QRS jusqu'à la fibrillation ventriculaire ou l'asystolie.
-> Hyperkaliémie menaçante (> 6 mmol/L ou signes ECG) : 1) protéger le cœur (calcium IV, sans baisser la K+), 2) transférer le K+ dans les cellules (insuline-glucose, salbutamol), 3) éliminer le K+ (diurétiques, épuration extrarénale).
++ Des ondes T amples, une onde P aplatie et élargie et des QRS larges sont évocateurs. :: L'hyperkaliémie ralentit l'automatisme et la conduction.
+- L'aggravation se fait vers une tachycardie à QRS fins, avant l'arrêt cardiaque. :: Elle se fait vers une bradycardie et des QRS de plus en plus larges.
++ Le calcium IV agit vite sur les troubles ECG, sans faire baisser la kaliémie. :: Il rétrécit les QRS ; le potassium sanguin, lui, ne change pas.
++ L'insuline fait entrer le potassium dans les cellules ; le glucose évite l'hypoglycémie. :: Les β2-mimétiques ont aussi cet effet de transfert.
+- Le bicarbonate molaire est surtout indiqué en l'absence d'acidose. :: Il s'utilise au contraire surtout en contexte d'acidose.
+> Hyperkaliémie menaçante : 1) protéger le cœur (gluconate de calcium) ; 2) faire entrer le potassium dans les cellules (insuline-glucose, β2-mimétique, bicarbonate si acidose) ; 3) transfert en réanimation, dialyse si besoin.
 @ p. 43 à 48
 
 QCM · Débit cardiaque, index cardiaque et adaptation à l'effort
 Concernant le débit cardiaque (DC), l'index cardiaque (IC) et la distribution du débit, quelles propositions sont exactes ?
-+ Le débit cardiaque est le produit de la fréquence cardiaque par le volume d'éjection systolique (DC = FC × VES). :: Au repos chez l'adulte, il se situe autour de 5 à 6 L/min.
-+ L'index cardiaque rapporte le débit cardiaque à la surface corporelle afin de comparer des patients de gabarits différents. :: Sa valeur normale se situe entre 2,5 et 4 L/min/m².
-+ À l'effort musculaire, le débit cardiaque augmente fortement et se redistribue vers les muscles, tandis que le débit cérébral reste stable et le débit rénal diminue. :: Le débit peut atteindre 15 à 20 L/min à l'effort intense par vasodilatation musculaire et vasoconstriction splanchnique/rénale.
-- Le volume d'éjection systolique correspond à la somme du volume télédiastolique et du volume télésystolique. :: VES = VTD − VTS (différence entre le volume en fin de remplissage et le volume restant après l'éjection).
-- À l'échographie cardiaque, le débit se déduit de la seule fréquence cardiaque sans mesurer l'intégrale temps-vitesse (ITV). :: L'échographie estime le VES par le produit ITV sous-aortique × surface de la chambre de chasse, puis le multiplie par la FC.
-> DC = FC × VES ; IC = DC / surface corporelle (2,5–4 L/min/m²) ; VES = VTD − VTS (largeur de la boucle pression-volume). À l'effort, le débit augmente et se redistribue vers les muscles tout en préservant le cerveau.
-@ p. 54 à 58, 65, 71, 72 et 90
++ L'index cardiaque rapporte le débit à la surface corporelle, en L/min/m². :: Il permet de comparer des patients de gabarits différents.
+- Le volume d'éjection systolique (VES) est le volume du ventricule en fin de diastole. :: Ce volume est le VTD. VES = VTD − VTS.
+- Deux patients de même débit ont le même index, même si leur taille diffère. :: À débit égal, l'index est plus bas chez le plus grand.
++ À l'effort, le débit passe d'environ 5-6 L/min à 15-20 L/min. :: Il augmente et se redistribue vers les muscles.
+- À l'effort, le débit de chaque organe augmente dans la même proportion. :: Le débit musculaire monte beaucoup, celui du cerveau reste stable, celui des reins baisse.
+> DC = FC × VES, 5-6 L/min au repos. IC = DC / surface corporelle, plus de 3 L/min/m². VES = VTD − VTS.
+@ p. 54 à 58, 71 et 85
+
+QCM · Répartition du débit cardiaque
+Concernant la répartition du débit cardiaque entre les organes, quelles propositions sont exactes ?
++ Au repos, les reins reçoivent un débit proche de celui des muscles. :: Environ 1 100 mL/min pour les reins et 1 200 mL/min pour les muscles.
+- À l'effort, le débit musculaire est multiplié par deux ou trois. :: Il est multiplié par dix environ (1 200 à 12 500 mL/min).
++ À l'effort, le débit du cerveau reste stable. :: Il se maintient autour de 750 mL/min.
+- À l'effort, le débit rénal augmente pour éliminer les déchets musculaires. :: Il diminue : les reins passent de 1 100 à 600 mL/min environ.
++ Un AINS pris pendant un effort prolongé expose à une insuffisance rénale. :: Les reins reçoivent déjà moins de sang : c'est l'exemple du marathonien.
+> L'organisme augmente le débit et choisit où l'envoyer. À l'effort, les muscles, la peau et le cœur reçoivent plus de sang ; le rein, le foie et l'intestin en reçoivent moins.
+@ p. 57 et 58
 
 QCM · Cycle cardiaque et remplissage ventriculaire
 Concernant les phases du cycle cardiaque gauche, quelles propositions sont exactes ?
-+ Pendant la contraction et la relaxation isovolumiques, les valves mitrale et aortique sont fermées toutes les deux et le volume ventriculaire reste constant. :: Seule la pression ventriculaire varie fortement jusqu'à l'ouverture de la valve suivante.
-+ La valve mitrale s'ouvre lorsque la pression du ventricule gauche devient inférieure à celle de l'oreillette gauche, déclenchant le remplissage rapide. :: Suivent le diastasis (remplissage lent) puis la systole auriculaire.
-+ La systole auriculaire suit l'onde P et apporte 20 à 30 % du remplissage ventriculaire, ce qui devient crucial chez un patient au ventricule rigide. :: D'où la mauvaise tolérance fréquente d'un passage en fibrillation auriculaire.
-- La relaxation isovolumique correspond à la phase initiale de remplissage rapide du ventricule gauche. :: Tant que la mitrale est fermée (relaxation isovolumique), aucun sang n'entre dans le ventricule.
-- Une tachycardie modérée allonge proportionnellement la diastole et améliore le remplissage ventriculaire. :: La tachycardie raccourcit préférentiellement la diastole, réduisant à la fois le remplissage ventriculaire et la perfusion coronaire.
-> Cycle gauche : contraction isovolumique (valves fermées) → éjection (ouverture aortique) → relaxation isovolumique (valves fermées) → remplissage rapide, diastasis et systole auriculaire (ouverture mitrale).
++ Pendant la contraction isovolumique, les valves mitrale et aortique sont fermées. :: La pression monte, le volume ne change pas.
+- La relaxation isovolumique marque le début du remplissage du ventricule. :: La mitrale est encore fermée : le sang n'entre pas.
++ La mitrale s'ouvre quand la pression du ventricule passe sous celle de l'oreillette. :: Le remplissage rapide commence, de façon passive.
+- La systole auriculaire assure la plus grande part du remplissage. :: Elle complète un remplissage déjà réalisé en grande partie.
++ La tachycardie raccourcit surtout la phase de remplissage lent. :: C'est le diastasis, dont la durée dépend de la fréquence cardiaque.
+> Contraction isovolumique → éjection → relaxation isovolumique → remplissage rapide, diastasis, systole auriculaire.
 @ p. 60 à 69
+
+QCU · Fermeture de la valve aortique
+Quelle phase du cycle cardiaque débute à la fermeture de la valve aortique ?
+- L'éjection ventriculaire lente. :: Elle précède cette fermeture : le sang sort encore du ventricule.
+- Le remplissage rapide du ventricule. :: Il débute plus tard, à l'ouverture de la mitrale.
++ La relaxation isovolumique. :: Les valves d'éjection viennent de se fermer et la mitrale l'est encore.
+- La contraction isovolumique. :: Elle débute à la fermeture de la mitrale.
+- Le diastasis. :: C'est le remplissage lent, qui suit le remplissage rapide.
+> La valve aortique se ferme quand la pression de l'aorte dépasse celle du ventricule. Le ventricule se relâche alors à volume constant, jusqu'à l'ouverture de la mitrale.
+@ p. 64 et 65
+
+QCM · Éjection ventriculaire
+Concernant l'éjection du ventricule gauche, quelles propositions sont exactes ?
++ Elle débute quand la pression du ventricule dépasse celle de l'aorte. :: Ce gradient ouvre la valve aortique.
+- Elle débute avec le QRS, en même temps que la contraction. :: La contraction est d'abord isovolumique, valve aortique fermée.
++ Elle se poursuit alors que la pression du ventricule commence à baisser. :: C'est l'éjection lente.
+- Elle vide presque complètement le ventricule à chaque battement. :: Il reste le volume télésystolique (VTS).
+- L'oreillette gauche se remplit après la fin de l'éjection. :: Elle commence à se remplir pendant que le ventricule éjecte.
+> QRS → contraction isovolumique → ouverture de la valve aortique → éjection rapide, puis lente → fermeture de la valve aortique.
+@ p. 62 à 65
+
+QCM · Boucle pression-volume
+Concernant la boucle pression-volume du ventricule gauche, quelles propositions sont exactes ?
++ Sa largeur représente le volume d'éjection systolique. :: C'est l'écart entre VTD et VTS.
+- La relaxation isovolumique correspond à son bord droit. :: Le bord droit est la contraction isovolumique, le gauche la relaxation.
++ La relation entre pression et volume télésystoliques renseigne sur la contractilité. :: Elle se lit au point de fin d'éjection.
++ Le remplissage ventriculaire s'y lit sur la partie basse. :: La courbe de remplissage renseigne sur la précharge.
+- Une hausse de postcharge l'élargit, par augmentation de la pression. :: Elle la rétrécit : le VTS augmente et le VES diminue.
+> Volume en abscisse, pression en ordonnée : remplissage en bas, contraction à droite, éjection en haut, relaxation à gauche.
+@ p. 71 à 73 et 84
 
 QCM · Précharge, postcharge, contractilité et loi de Frank-Starling
 Concernant les déterminants du volume d'éjection systolique et la précharge-dépendance, quelles propositions sont exactes ?
-+ La précharge correspond à l'étirement des fibres myocardiques en fin de diastole, tandis que la postcharge correspond aux forces s'opposant à l'éjection. :: Un obstacle comme un rétrécissement aortique augmente la postcharge, élève le VTS et réduit le VES.
-+ Sur la partie ascendante de la courbe de Frank-Starling, le remplissage augmente le VES (patient précharge-dépendant) ; sur le plateau, il expose à la congestion pulmonaire sans gain de débit. :: La pente de la courbe dépend de la contractilité myocardique, propre à chaque patient.
-+ Le lever passif de jambes mobilise environ 300 mL de sang veineux de façon réversible pour tester la précharge-dépendance sans perfuser. :: Le test n'est interprétable que si l'on mesure la variation du VES ou du débit (gain > 10 à 15 % = répondeur).
-- Augmenter la précharge par un remplissage vasculaire améliore directement la contractilité intrinsèque (inotropisme) du myocarde. :: Le remplissage augmente le VES via la loi de Frank-Starling (étirement des fibres), mais la contractilité intrinsèque reste inchangée.
-- Une pression veineuse centrale ou une PAPO basse suffit à affirmer que le patient augmentera son débit après un remplissage. :: Les pressions statiques ne prédisent pas la réponse au remplissage ; seuls les tests dynamiques (variation du VES) le font.
-> Le VES dépend de précharge, postcharge et contractilité. Remplir ne change pas l'inotropisme. Pour savoir si un patient est sur la partie ascendante de Starling, on réalise un test dynamique (lever de jambes, épreuve de remplissage) en mesurant le VES.
++ Sur la partie ascendante de la courbe, augmenter la précharge augmente le VES. :: C'est la définition de la précharge-dépendance.
+- Le remplissage vasculaire améliore la contractilité propre du myocarde. :: Il étire les fibres et déplace le patient le long de sa courbe, sans changer l'inotropisme.
++ Sur le plateau, le remplissage expose à l'œdème pulmonaire sans gain notable de débit. :: Le point se déplace vers la droite, la courbe est plate.
+- Une pression de l'oreillette droite basse suffit à prédire l'effet d'un remplissage. :: Un même niveau de remplissage peut correspondre à des pentes différentes.
++ Une baisse de contractilité abaisse la courbe : moins de débit à précharge égale. :: C'est le cas de l'insuffisance cardiaque.
+> Précharge : étirement avant la contraction. Postcharge : ce qui s'oppose à l'éjection. Contractilité : elle déplace toute la courbe vers le haut ou le bas.
 @ p. 59 et 74 à 85
+
+QCM · Tester la précharge-dépendance
+Avant de remplir un patient hypotendu au bloc, vous recherchez une précharge-dépendance. Quelles propositions sont exactes ?
++ Le lever passif de jambes augmente de façon transitoire le retour veineux. :: C'est un remplissage réversible, sans perfusion.
+- Une PAPO basse établit que le débit augmentera au remplissage. :: L'absence de surcharge ne prouve pas la réponse au volume.
++ Une petite épreuve de remplissage se juge sur le VES ou le débit, avant et après. :: L'échocardiographie permet cette comparaison.
+- Une hausse de la pression de l'oreillette droite signe une réponse positive. :: Elle montre que la précharge a changé, pas que le débit a suivi.
++ Une grande variation respiratoire de la pression pulsée est un argument favorable. :: C'est le delta-PP, lié aux interactions cœur-ventilation.
+> Principe commun : faire varier la précharge, puis regarder si le volume éjecté augmente.
+@ p. 78, 81, 89, 90 et 122
+
+QCM · Remplissage et insuffisance cardiaque
+Au bloc, un patient insuffisant cardiaque est rempli sans gain de débit, puis sa SpO2 baisse. Quelles propositions sont exactes ?
++ Il se situe probablement sur le plateau de sa courbe de Frank-Starling. :: Le volume ajouté n'est plus transformé en éjection.
+- Un nouveau remplissage devrait élargir sa boucle pression-volume. :: Sur le plateau, le VES n'augmente presque plus.
++ Un œdème aigu pulmonaire par surcharge est à évoquer. :: La congestion se fait en amont du ventricule gauche.
++ Un inotrope peut augmenter son débit, à précharge inchangée. :: Il déplace la courbe vers le haut.
+- Une transfusion aurait augmenté le débit sans ce risque de surcharge. :: C'est aussi un apport de volume : le risque est le même.
+> Deux façons d'agir sur le débit : se déplacer le long de la courbe (précharge) ou déplacer la courbe (contractilité). Ici, la première ne marche plus.
+@ p. 77, 79 et 80
 
 QCM · Monitorage hémodynamique : Swan-Ganz, ScvO2 et lactate
 Concernant le cathéter de Swan-Ganz et les marqueurs d'adéquation entre apports et besoins en oxygène, quelles propositions sont exactes ?
-+ Le cathéter de Swan-Ganz mesure les pressions droites, la pression artérielle pulmonaire d'occlusion (reflet de l'oreillette gauche) et le débit cardiaque par thermodilution. :: Invasif, il est réservé à des situations sélectionnées.
-+ La ScvO2 reflète l'équilibre entre apport et consommation d'oxygène et doit être prélevée sur une voie cave supérieure (et non fémorale). :: Elle chute en cas de bas débit, d'anémie, d'hypoxémie ou d'hyperconsommation d'O2.
-+ Dans un choc septique, une ScvO2 normale ou élevée associée à une hyperlactatémie peut traduire un défaut d'extraction tissulaire de l'oxygène. :: Les tissus ne parviennent plus à utiliser l'oxygène apporté.
-- La ScvO2 et le dosage du lactate fournissent une mesure directe et chiffrée du débit cardiaque en L/min. :: Ce sont des indicateurs indirects de la perfusion et de l'oxygénation tissulaires, jamais une mesure directe du débit.
-- Une PAPO basse mesurée au Swan-Ganz garantit une réponse positive au remplissage vasculaire. :: Comme la PVC, la PAPO est un indice statique insuffisant à lui seul pour prédire la précharge-dépendance.
-> Swan-Ganz : thermodilution (référence du débit) et PAPO (précharge gauche). ScvO2 (voie cave supérieure) + lactate : évaluent l'adéquation apports/besoins en O2 (basse si bas débit/anémie/hypoxie ; haute + lactate élevé si défaut d'extraction dans le sepsis).
++ Le Swan-Ganz mesure les pressions droites, la PAPO et le débit par thermodilution. :: C'est une technique invasive, moins utilisée qu'avant.
+- La ScvO2 se prélève de préférence sur un cathéter fémoral. :: Elle se prélève dans le territoire cave supérieur.
++ Une ScvO2 basse peut accompagner un bas débit cardiaque. :: Elle traduit l'équilibre entre apport et consommation d'oxygène.
+- Le lactate et la ScvO2 mesurent directement le débit cardiaque. :: Ce sont des indices indirects.
++ Dans le choc septique, une ScvO2 élevée peut refléter un défaut d'extraction. :: Les tissus n'utilisent plus bien l'oxygène apporté.
+> Mesurer le débit (Swan-Ganz, échographie) et juger s'il suffit aux besoins (ScvO2, lactate) sont deux questions différentes.
 @ p. 87 à 92
+
+QCM · Pression artérielle pulmonaire d'occlusion
+Concernant la pression artérielle pulmonaire d'occlusion (PAPO), quelles propositions sont exactes ?
++ Elle s'obtient en bloquant le flux d'une branche pulmonaire avec un ballonnet. :: La colonne de sang en aval transmet la pression d'amont du cœur gauche.
+- Elle se mesure après passage du cathéter dans l'oreillette gauche. :: Le cathéter reste à droite : oreillette, ventricule, artère pulmonaire.
++ Elle renseigne sur la précharge du ventricule gauche. :: Elle approche la pression de l'oreillette gauche.
+- Elle renseigne sur la postcharge du ventricule gauche. :: La postcharge gauche est liée à la pression aortique.
++ Une valeur trop élevée expose à l'œdème aigu pulmonaire. :: La pression s'élève en amont du ventricule gauche.
+> La PAPO donne un niveau de charge en amont du ventricule gauche. Elle ne dit pas si un remplissage sera efficace.
+@ p. 87 à 89
+
+QCM · Mesurer le débit cardiaque
+Concernant les techniques de mesure du débit cardiaque, quelles propositions sont exactes ?
++ L'échographie multiplie l'ITV sous-aortique, la surface aortique et la fréquence cardiaque. :: ITV × surface aortique donne le VES.
+- L'ITV mesurée au Doppler correspond au débit cardiaque par minute. :: Il faut encore la surface aortique et la fréquence cardiaque.
++ Le PiCCO associe une voie centrale et un cathéter artériel fémoral. :: Il repose sur une thermodilution transpulmonaire.
+- L'analyse de l'onde artérielle est plus fiable en valeur absolue qu'en tendance. :: Son taux d'erreur avoisine 50 % : elle aide plutôt à suivre une évolution.
+- Le Swan-Ganz a un taux d'erreur proche de celui des moniteurs d'onde artérielle. :: Son taux d'erreur est inférieur à 12 %, contre 48 % pour FloTrac/Vigileo.
+> Avant de croire un chiffre de débit, se demander comment il est obtenu et s'il sert de valeur absolue ou de tendance.
+@ p. 88 et 90 à 92
 
 QCM · Effet Windkessel, baroréflexe et régulation hormonale
 Concernant la régulation de la pression artérielle à court et moyen terme, quelles propositions sont exactes ?
-+ L'effet Windkessel correspond au stockage d'énergie par les grosses artères élastiques en systole puis à sa restitution en diastole, transformant une éjection intermittente en écoulement continu. :: Avec le vieillissement et la rigidité artérielle, la PAS monte et la PAD baisse.
-+ En réponse à une hausse brutale de PA, le baroréflexe augmente le tonus vagal et diminue le tonus sympathique en quelques secondes. :: Les agents anesthésiques (propofol, halogénés) émoussent ce réflexe, favorisant l'hypotension d'induction.
-+ Face à une hypovolémie, le système rénine-angiotensine-aldostérone (SRAA) vasoconstricte et retient le sodium, tandis que l'ADH retient l'eau libre de façon adaptée. :: Les IEC et ARA II bloquent le SRAA, ce qui expose à des hypotensions marquées à l'induction.
-- Le baroréflexe corrige les variations tensionnelles de la laryngoscopie principalement grâce à la sécrétion rapide d'aldostérone. :: Le baroréflexe est une boucle nerveuse immédiate (secondes), alors que le SRAA et l'ADH agissent en minutes à heures.
-- Une sécrétion d'ADH déclenchée par une hypovolémie aiguë constitue une anomalie hormonale inappropriée. :: La libération d'ADH en hypovolémie est une réponse physiologique adaptée visant à défendre la volémie.
-> Court terme (secondes) : baroréflexe (émoussé sous AG) et effet Windkessel des grosses artères. Moyen terme (heures) : SRAA (angiotensine II, aldostérone) et ADH.
++ Les grosses artères stockent de l'énergie en systole et la restituent en diastole. :: C'est l'effet Windkessel : l'écoulement continue entre deux systoles.
+- Le baroréflexe répond plus à une PA élevée stable qu'à une hausse rapide. :: C'est la variation rapide qui donne la réponse la plus forte.
++ Une hausse rapide de PA augmente le tonus vagal et diminue le tonus sympathique. :: Fréquence, contractilité et vasoconstriction diminuent.
+- L'aldostérone agit en quelques secondes, en resserrant les artérioles. :: Elle retient sodium et eau, plus lentement.
++ L'ADH libérée en hypovolémie favorise la réabsorption d'eau. :: C'est une réponse adaptée, pas une sécrétion inappropriée.
+> Vite : baroréflexe et chémorécepteurs. Plus lentement : catécholamines surrénaliennes, système rénine-angiotensine-aldostérone, ADH.
 @ p. 98 à 109
+
+QCM · Baroréflexe et induction
+Après l'induction au propofol, la PA d'un patient hypovolémique jusque-là normotendu s'effondre. Quelles propositions sont exactes ?
++ Sa PA était soutenue avant l'induction par la réponse sympathique. :: Une tachycardie et une vasoconstriction peuvent masquer l'hypovolémie.
+- Les barorécepteurs détectent les hausses de PA, mais pas ses baisses. :: La boucle fonctionne dans les deux sens.
++ Le propofol inhibe le baroréflexe, donc la compensation. :: Un patient qui dépendait de cette compensation chute davantage.
+- La réponse la plus rapide viendra du système rénine-angiotensine. :: C'est un système hormonal lent ; la réponse rapide est nerveuse.
+- Le baroréflexe agit sur la fréquence, sans effet sur les vaisseaux. :: Il agit aussi sur la contractilité et le tonus des vaisseaux.
+> Une PA normale avant l'induction peut cacher une hypovolémie compensée. L'induction retire la compensation.
+@ p. 100 à 103
+
+QCM · Système rénine-angiotensine-aldostérone
+Concernant le système rénine-angiotensine-aldostérone, quelles propositions sont exactes ?
++ Il est mis en route par une baisse de la perfusion rénale. :: L'appareil juxtaglomérulaire sécrète la rénine.
+- L'enzyme de conversion transforme la rénine en angiotensine I. :: Elle transforme l'angiotensine I en angiotensine II.
+- L'angiotensine II dilate les artérioles et stimule l'aldostérone. :: Elle stimule bien l'aldostérone, mais elle resserre les artérioles.
++ L'aldostérone augmente la volémie en retenant le sodium et l'eau. :: La précharge augmente, ce qui aide à remonter la PA.
+- Il corrige une chute de PA plus vite que le baroréflexe. :: C'est une régulation lente, à long terme.
+> Rénine → angiotensine I → angiotensine II (vasoconstriction) → aldostérone (sodium et eau). Les IEC bloquent la formation d'angiotensine II.
+@ p. 106 à 108
+
+QCM · Chémorécepteurs
+Concernant les chémorécepteurs carotidiens et aortiques, quelles propositions sont exactes ?
++ Ils sont sensibles à l'oxygène, au CO2 et au pH. :: Ils sont surtout très sensibles à l'hypoxie.
++ Une chute de PA peut les activer. :: Elle réduit leur apport en oxygène.
+- Ils réagissent à l'étirement de la paroi artérielle. :: Ce sont les barorécepteurs.
++ Leur activation stimule le centre vasomoteur. :: La réponse est nerveuse, donc rapide.
++ Une désaturation peut déclencher par leur biais une vasoconstriction. :: Le débit cardiaque augmente aussi, pour mieux apporter l'oxygène.
+> Barorécepteurs : étirement. Chémorécepteurs : oxygène, CO2 et pH. Les deux informent le centre vasomoteur.
+@ p. 104 et 105
 
 QCM · Mesure de la pression artérielle et pression pulsée
 Deux patients en hypotension présentent la même PAM à 60 mmHg : le premier a une PA à 108/35 mmHg (pression pulsée élargie), le second a une PA à 75/45 mmHg (pression pulsée pincée). Quelles propositions sont exactes ?
-+ La PAM est la pression qui varie le moins entre l'aorte et les artères périphériques, ce qui en fait le repère principal de perfusion d'organe. :: La PAS subit en revanche un phénomène d'amplification périphérique et peut être plus élevée en radiale qu'en aortique.
-+ Une PAD très basse avec pression pulsée large oriente plutôt vers une vasoplégie (comme dans le sepsis) ou une rigidité artérielle. :: Une même PAM peut ainsi recouvrir des mécanismes hémodynamiques opposés.
-+ Une pression pulsée pincée oriente vers un volume d'éjection systolique abaissé, comme dans une hypovolémie ou une défaillance myocardique. :: La pression pulsée (PAS − PAD) dépend du VES et de la compliance artérielle.
-+ En mesure auscultatoire, l'apparition du premier bruit de Korotkoff correspond à la PAS et la disparition des bruits à la PAD. :: La qualité de la mesure dépend aussi d'un brassard adapté au tour de bras.
-- La PAS mesurée sur une artère radiale est identique à la PAS aortique centrale chez le sujet jeune. :: L'amplification de l'onde de pouls rend la PAS radiale plus élevée que la PAS aortique centrale.
-> PAM = DC × RVS, stable d'un site artériel à l'autre. Analyser conjointement PAS, PAD et pression pulsée (PP = PAS − PAD) aide à distinguer vasoplégie (PAD basse, PP large) et bas VES (PP pincée).
-@ p. 110 à 125
++ Chez le premier, la PAD très basse oriente vers une vasoplégie. :: Le choc septique en est l'exemple.
++ Chez le premier, une insuffisance aortique est possible. :: La fuite abaisse la diastolique et augmente le volume éjecté total.
+- Chez le second, une bradycardie est la première cause à évoquer. :: La bradycardie allonge la diastole et abaisse la PAD : c'est le profil du premier.
++ Chez le second, la pression pulsée pincée oriente vers un VES bas. :: Choc cardiogénique ou hypovolémie.
+- La PAM identique oriente vers un même mécanisme et un même traitement. :: Une même moyenne peut cacher des mécanismes opposés.
+> PAD basse et pression pulsée large : vasoplégie, bradycardie, artères rigides, insuffisance aortique. Pression pulsée pincée : VES bas.
+@ p. 118 à 123
+
+QCM · Déterminants des pressions
+Concernant les déterminants des différentes pressions artérielles, quelles propositions sont exactes ?
++ La PAM dépend du débit cardiaque et des résistances artériolaires. :: C'est la pression de perfusion des organes.
++ La PAS dépend du VES, de la vitesse d'éjection et de la rigidité artérielle. :: Une PAS basse peut orienter vers un VES faible.
+- La tachycardie abaisse la PAD en raccourcissant la diastole. :: La pression a moins de temps pour redescendre : la PAD peut monter.
++ La PAD dépend du tonus vasomoteur et de la durée de la diastole. :: La compliance artérielle intervient aussi.
++ La pression pulsée augmente quand la compliance artérielle diminue. :: PP = PAS − PAD. Elle augmente aussi avec le VES.
+> PAM : débit et résistances. PAS : éjection et rigidité. PAD : tonus, temps diastolique et compliance.
+@ p. 118 à 121 et 125
+
+QCM · Cathéter artériel et site de mesure
+Concernant la pression artérielle mesurée par cathéter, quelles propositions sont exactes ?
++ Chez le sujet jeune, la PAS est plus haute en périphérie que dans l'aorte. :: Par exemple 150 mmHg en fémoral pour 120 dans l'aorte.
+- Cette amplification s'accentue quand les artères se rigidifient. :: Elle est moins marquée chez le sujet âgé.
+- Elle s'explique surtout par le rétrécissement progressif des artères. :: Elle vient de la propagation et de la réflexion des ondes.
++ La PAM change moins que la PAS d'un site à l'autre. :: L'amplification touche surtout la forme de l'onde et ses extrêmes.
+- La PAD augmente elle aussi en s'éloignant de l'aorte. :: Elle diminue vers la périphérie.
+> Une valeur se lit avec son site, le terrain et la courbe. Un écart de 10 mmHg entre radiale et fémorale peut s'observer et compter près d'une cible.
+@ p. 113 à 117
+
+QCU · Brassard automatisé
+Quelle pression le brassard automatisé reflète-t-il le mieux ?
+- La pression artérielle systolique. :: Elle est à interpréter avec plus de prudence.
+- La pression artérielle diastolique. :: Elle est à interpréter avec plus de prudence.
++ La pression artérielle moyenne. :: C'est aussi la cible utilisée au bloc.
+- La pression pulsée. :: L'analyse fine de l'onde demande un cathéter artériel.
+> Brassard automatisé : PAM, repérée quand les oscillations du brassard sont les plus amples. Méthode auscultatoire : premier bruit = PAS, dernier bruit = PAD. Cathéter artériel : forme de l'onde et toutes les valeurs.
+@ p. 111 à 113
+
+QCU · Delta-PP
+Que représente le delta-PP mesuré chez un patient ventilé ?
+- La différence entre la PAS et la PAD d'un même battement. :: C'est la pression pulsée.
+- La variation de la PAM avant et après un remplissage. :: Ce n'est pas une variation respiratoire.
++ La variation de la pression pulsée au cours du cycle respiratoire. :: Une grande variation peut suggérer une précharge-dépendance.
+- L'écart de pression entre le ventricule gauche et l'aorte. :: C'est le gradient du rétrécissement aortique.
+> L'insufflation modifie la pression dans le thorax, donc le remplissage du cœur et le VES : la pression pulsée varie. C'est un argument à replacer dans la situation du patient.
+@ p. 121, 122 et 138
+
+QCU · Insufflation et pression pulsée
+Chez un patient ventilé et précharge-dépendant, à quel moment la pression pulsée est-elle la plus grande ?
+- En fin d'expiration, quand le retour veineux est rétabli. :: Le sang supplémentaire n'a pas encore traversé les poumons.
++ En fin d'insufflation, quand le ventricule gauche éjecte davantage. :: Sa précharge augmente et sa postcharge diminue.
+- En fin d'insufflation, quand le ventricule droit éjecte davantage. :: Le moment est bon, mais le VES du ventricule droit diminue.
+- En début d'expiration, quand la postcharge du ventricule gauche baisse. :: C'est l'insufflation qui la fait baisser.
+> L'insufflation diminue le VES du ventricule droit et augmente celui du ventricule gauche : pression pulsée et PAS sont maximales en fin d'insufflation. La baisse du VES droit atteint le ventricule gauche ensuite : la pression pulsée diminue à l'expiration.
+@ p. 122 et 138
 
 QCM · Catécholamines et vasopresseurs au bloc
 Concernant les récepteurs adrénergiques et les principaux agents vasoactifs utilisés en anesthésie, quelles propositions sont exactes ?
-+ La noradrénaline exerce un effet vasoconstricteur α1 prédominant, ce qui en fait le vasopresseur de choix pour restaurer la pression artérielle. :: Elle soutient les résistances vasculaires systémiques sans tachycardie marquée.
-+ La dobutamine stimule principalement les récepteurs β1 (inotropisme) mais son effet β2 associé peut aggraver une hypotension artérielle. :: Elle s'utilise pour un bas débit cardiaque, souvent associée à un vasopresseur si la PA est basse.
-+ L'éphédrine agit principalement de façon indirecte en libérant la noradrénaline endogène, ce qui expose à une tachyphylaxie lors d'injections répétées. :: Les stocks de noradrénaline des terminaisons nerveuses s'épuisent progressivement.
-+ La phényléphrine est un agoniste α1 pur pouvant élever la pression artérielle tout en réduisant le débit cardiaque par augmentation de postcharge et bradycardie réflexe. :: Elle convient surtout à une hypotension par vasoplégie avec fréquence cardiaque conservée ou rapide.
-- L'isoprénaline est un vasoconstricteur α1 pur indiqué en première intention dans les chocs vasoplégiques sévères. :: L'isoprénaline est un agoniste β pur (chronotrope et vasodilatateur), utilisé dans les bradycardies sévères ou BAV.
-> α1 = vasoconstriction (noradrénaline, phényléphrine) ; β1 = FC et contractilité (dobutamine, adrénaline, isoprénaline) ; β2 = vasodilatation/bronchodilatation. L'adrénaline agit sur α et β au prix d'une hausse de la consommation d'O2 et d'arythmies.
-@ p. 127 à 137
++ La noradrénaline a un effet α1 prédominant et un effet β1 modeste. :: Son action est surtout vasoconstrictrice.
+- La phényléphrine remonte la PA par un effet inotrope β1. :: C'est un agoniste α direct : vasoconstriction marquée.
++ La dobutamine à forte dose peut aggraver une hypotension. :: L'effet β2 est vasodilatateur.
++ L'éphédrine libère des stocks de noradrénaline qui peuvent s'épuiser. :: Son action directe est modérée : l'effet diminue aux doses répétées.
+- L'isoprénaline est un agoniste α choisi pour son effet vasoconstricteur. :: C'est un agoniste β, choisi pour accélérer le cœur.
+> α1 : vasoconstriction. β1 : force, fréquence, conduction, excitabilité. β2 : vasodilatation et bronchodilatation.
+@ p. 127 à 136
+
+QCM · Adrénaline
+Concernant l'adrénaline, quelles propositions sont exactes ?
++ Elle stimule les récepteurs α et β, avec un effet qui dépend de la dose. :: β puis α.
++ À faible dose (< 0,5 µg/kg/min), l'effet sur le débit cardiaque domine. :: Au-dessus, l'effet sur les résistances vasculaires domine.
+- Son effet β2 resserre les bronches et dilate les pupilles. :: L'effet β2 est bronchodilatateur ; la mydriase, elle, est réelle.
++ Elle augmente la consommation d'oxygène du myocarde. :: C'est le coût de la stimulation cardiaque.
++ Elle expose à des troubles du rythme ventriculaire. :: C'est sa limite dans le choc cardiogénique.
+> Elle augmente à la fois pression et débit, mais au prix d'un risque rythmique. Indication majeure : l'anaphylaxie ; autre usage : l'arrêt cardiaque.
+@ p. 130, 136 et 137
+
+QCU · Phényléphrine et débit cardiaque
+Après un bolus de phényléphrine, la PA remonte. Que peut-il arriver au débit cardiaque ?
+- Il augmente, en parallèle de la pression. :: Pression et débit ne sont pas interchangeables.
++ Il peut diminuer malgré la hausse de pression. :: La vasoconstriction augmente l'opposition à l'éjection.
+- Il augmente par effet β1 sur la contractilité. :: La phényléphrine est un agoniste α.
+- Il augmente par accélération de la fréquence cardiaque. :: Elle n'a pas d'effet β qui accélère le cœur.
+> Un chiffre de PA corrigé ne garantit pas un débit suffisant : se demander quel mécanisme on corrige.
+@ p. 135 et 136
+
+QCU · Catécholamine et fréquence cardiaque
+Un patient en BAV du troisième degré a une bradycardie mal tolérée. Quel médicament est choisi avant tout pour accélérer le cœur ?
+- La noradrénaline. :: Elle agit surtout sur les vaisseaux (α1).
+- La dobutamine. :: Elle est choisie d'abord pour la force de contraction.
++ L'isoprénaline. :: C'est un agoniste β à effet chronotrope marqué.
+- La phényléphrine. :: C'est un vasoconstricteur α, sans effet chronotrope.
+> Isoprénaline : fréquence. Dobutamine : force. Noradrénaline et phényléphrine : vaisseaux.
+@ p. 131 à 136
+
+QCM · Hypotension sous anesthésie
+Un patient est hypotendu sous anesthésie générale. Avant d'augmenter la noradrénaline, quelles attitudes sont adaptées ?
++ Vérifier que la dose d'hypnotique n'est pas excessive. :: L'anesthésie elle-même peut causer l'hypotension.
++ Rechercher un manque de volume à corriger. :: Le vasopresseur ne remplace pas le volume manquant.
+- Considérer qu'une noradrénaline diluée a un effet négligeable. :: La dilution ne supprime pas l'effet du produit.
+- Viser la même PAM chez chaque patient, avec une cible uniforme. :: La cible s'adapte au patient.
+- Remplir largement par précaution, l'excès étant bien toléré. :: L'excès de remplissage est délétère, comme l'excès de vasopresseur.
+> Une hypotension a une cause : trop d'hypnotique, manque de volume, vasoplégie, bas débit. La chercher avant d'augmenter les doses.
+@ p. 123, 131 et 134
 
 QCU · Lien entre ventilation en pression positive et hémodynamique
 Évaluez les deux affirmations et leur lien.
@@ -186,25 +430,81 @@ QCU · Lien entre ventilation en pression positive et hémodynamique
 > La ventilation en pression positive pénalise le cœur droit (retour veineux ↓, postcharge VD ↑) et aide le cœur gauche (postcharge VG ↓) : mal tolérée en choc hémorragique/hypovolémie, bénéfique dans l'OAP cardiogénique.
 @ p. 138 à 140
 
+QCM · Pression positive et ventricules
+Concernant les effets de la ventilation en pression positive sur les deux ventricules, quelles propositions sont exactes ?
++ Elle diminue la précharge du ventricule droit. :: Le retour veineux est freiné.
++ Elle augmente la postcharge du ventricule droit. :: La pression sur la circulation pulmonaire augmente.
++ Elle diminue la postcharge du ventricule gauche. :: L'éjection gauche est facilitée.
++ Elle peut pousser du sang pulmonaire vers le ventricule gauche. :: La précharge gauche augmente alors.
+- Son bénéfice dans l'OAP se limite à la baisse du retour veineux. :: Le mécanisme central est la baisse de la postcharge du ventricule gauche.
+> Ventricule droit : pénalisé (précharge en baisse, postcharge en hausse). Ventricule gauche : aidé (postcharge en baisse).
+@ p. 138 et 139
+
+QCU · Embolie pulmonaire et ventilation
+Un patient en embolie pulmonaire grave doit être intubé. Quel est le principal risque hémodynamique de la mise sous ventilation ?
+- Un œdème pulmonaire, par hausse de précharge gauche. :: Le problème est en amont, au niveau du ventricule droit.
++ Une défaillance droite, par hausse de postcharge. :: La postcharge droite, déjà élevée, augmente encore, et son remplissage diminue.
+- Une hausse de la postcharge du ventricule gauche. :: La pression positive la diminue.
+- Une poussée hypertensive par hausse du retour veineux. :: Le retour veineux diminue.
+> L'embolie augmente déjà la postcharge du ventricule droit. La pression positive en ajoute : la circulation peut se dégrader brutalement.
+@ p. 139
+
+QCU · PEP et volémie
+Un patient hypotendu est ventilé avec une PEP élevée. Sa PA remonte quand on réduit la PEP. Que suggère cette réponse ?
++ Une part de précharge-dépendance. :: Réduire la PEP améliore le retour veineux.
+- Une vasoplégie sévère. :: La PEP agit surtout sur le retour veineux, pas sur le tonus des artères.
+- Un œdème pulmonaire d'origine cardiaque. :: Dans l'OAP, la pression positive aide le ventricule gauche.
+- Une surcharge volémique. :: Un patient surchargé serait peu gêné par la baisse du retour veineux.
+> La pression positive freine le retour veineux. En hypovolémie ou en choc hémorragique, une PEP élevée aggrave l'hypotension.
+@ p. 139 et 140
+
 QCM · Insuffisance cardiaque et choc cardiogénique
 Concernant la physiopathologie de l'insuffisance cardiaque et du choc cardiogénique, quelles propositions sont exactes ?
-+ L'insuffisance ventriculaire gauche se manifeste principalement par une congestion pulmonaire (œdème aigu du poumon), tandis que l'insuffisance droite donne une congestion veineuse systémique. :: Turgescence jugulaire, hépatalgie et œdèmes périphériques caractérisent l'atteinte droite.
-+ Le choc cardiogénique associe un bas débit cardiaque à des signes d'hypoperfusion d'organes au repos (hyperlactatémie, oligurie, marbrures). :: Il peut en outre comporter une composante vasodilatatrice inflammatoire secondaire.
-- Une dyspnée survenant au moindre repos correspond au stade II de la classification NYHA. :: La dyspnée au repos correspond au stade IV (I : aucune gêne, II : effort important, III : effort modéré, IV : repos).
-- Le diagnostic de choc cardiogénique exclut l'existence d'une vasodilatation inflammatoire associée. :: Une réponse inflammatoire systémique peut s'y associer et compliquer le profil hémodynamique.
-- En cas d'inefficacité de la dobutamine dans un choc cardiogénique, la seule mesure consiste à doubler sa posologie sans bilan complémentaire. :: Il faut réévaluer le mécanisme (échographie, précharge, obstacle, ischémie, composante vasoplégique) avant d'escalader les doses.
-> Insuffisance gauche → congestion pulmonaire ; droite → congestion périphérique. NYHA I à IV (repos). Choc cardiogénique = bas débit + hypoperfusion tissulaire au repos, parfois compliqué d'une vasoplégie inflammatoire.
-@ p. 141 à 147
++ L'insuffisance gauche donne une congestion pulmonaire, la droite des œdèmes périphériques. :: La pression monte en amont du ventricule défaillant.
+- Le caractère aigu ou chronique suffit à distinguer les deux situations. :: Une insuffisance cardiaque peut être aiguë.
++ Le choc cardiogénique associe bas débit et hypoperfusion des organes, même au repos. :: Lactates élevés, défaillances rénale et hépatique.
+- Si la dobutamine est inefficace, on augmente la dose avant de réévaluer. :: On réévalue d'abord, par exemple à l'échocardiographie.
+- L'insuffisance cardiaque se définit par des signes présents au repos. :: C'est d'abord une difficulté d'adaptation à l'effort.
+> Insuffisance cardiaque : le cœur ne s'adapte plus à l'effort. Choc cardiogénique : le débit ne suffit plus, même au repos.
+@ p. 132 et 141 à 144
+
+QCM · Cercle vicieux du choc cardiogénique
+Concernant le cercle vicieux du choc cardiogénique après un infarctus, quelles propositions sont exactes ?
++ L'hypotension réduit la perfusion coronaire et entretient l'ischémie. :: L'ischémie aggrave à son tour la dysfonction myocardique.
+- La vasoconstriction compensatrice rompt le cercle en rétablissant le débit. :: Elle répond au défaut de perfusion, mais le cercle s'installe.
++ Une réaction inflammatoire peut abaisser les résistances vasculaires. :: Elle rapproche ce tableau du choc septique.
+- La vasodilatation associée améliore la perfusion des organes. :: Elle aggrave la baisse de pression.
+- La pression de remplissage du ventricule gauche diminue. :: Elle augmente, d'où la congestion pulmonaire et l'hypoxémie.
+> Pompe défaillante → bas débit → hypotension → moins de perfusion coronaire → ischémie → pompe encore plus défaillante.
+@ p. 145 à 147
+
+QCU · Vasoactifs dans le choc cardiogénique
+Un patient en choc cardiogénique est très hypotendu. Quelle stratégie vasoactive est la plus cohérente ?
+- De la dobutamine à forte dose, puis un vasopresseur si besoin. :: À forte dose, la vasodilatation β2 aggrave l'hypotension.
++ De la noradrénaline pour la pression, puis de la dobutamine. :: On soutient d'abord la pression, puis la force de contraction.
+- De la phényléphrine, pour remonter pression et débit. :: Elle remonte la pression, mais le débit tend à baisser.
+- De l'isoprénaline, pour augmenter le débit par la fréquence. :: Elle accélère le cœur sans corriger l'hypotension.
+> L'adrénaline augmente aussi pression et débit, mais avec plus de troubles du rythme que l'association noradrénaline-dobutamine.
+@ p. 132, 135, 137 et 147
+
+QCU · Classification NYHA
+En consultation, un patient insuffisant cardiaque est essoufflé en faisant son ménage ou ses courses, mais pas au repos. Quel est son stade NYHA ?
+- Stade I. :: Le patient n'a pas de symptôme.
+- Stade II. :: La dyspnée survient pour des efforts inhabituels.
++ Stade III. :: La dyspnée survient pour des efforts de la vie quotidienne.
+- Stade IV. :: La dyspnée est permanente, au repos, et s'aggrave au moindre effort.
+> Plus l'effort qui déclenche la dyspnée est petit, plus le stade est élevé et plus la réserve du patient est limitée.
+@ p. 143
 
 QCM · Rétrécissement aortique et postcharge
 Un patient porteur d'un rétrécissement aortique serré est pris en charge au bloc opératoire. Quelles propositions sont exactes ?
-+ L'obstacle à l'éjection élève la pression intraventriculaire gauche, augmente le volume télésystolique et induit une hypertrophie ventriculaire chronique. :: Cette hypertrophie compense transitoirement l'obstacle mais rend le ventricule rigide et vulnérable à l'ischémie.
-- L'hypertrophie ventriculaire gauche compense définitivement l'obstacle sans risque d'évolution vers l'insuffisance cardiaque. :: La surcharge de pression finit par dépasser les capacités d'adaptation et évolue vers la défaillance myocardique.
-- L'obstacle à l'éjection réduit le travail mécanique du ventricule gauche puisque le volume éjecté diminue. :: Le ventricule doit générer une pression beaucoup plus élevée pour franchir l'obstacle, ce qui accroît fortement son travail et ses besoins en O2.
-- Une baisse modérée de la pression artérielle diastolique est bien tolérée car elle soulage la postcharge du ventricule gauche. :: La postcharge reste fixée par la valve sténosée : l'hypotension chute la perfusion coronaire du myocarde hypertrophié et précipite le collapsus.
-- Un passage en fibrillation auriculaire rapide est généralement sans conséquence hémodynamique chez ce patient. :: Le ventricule rigide dépend de la systole auriculaire et d'une diastole suffisamment longue : la FA rapide est très mal tolérée.
-> Le rétrécissement aortique impose une postcharge fixe élevée : le myocarde hypertrophié tolère très mal l'hypotension (chute de perfusion coronaire), la tachycardie et la perte du rythme sinusal.
-@ p. 82 à 84
++ L'obstacle crée un gradient de pression entre le ventricule gauche et l'aorte. :: Le ventricule doit produire plus de pression que l'aorte n'en reçoit.
+- Un remplissage large est bien toléré, car il compense l'obstacle. :: La marge est étroite entre manque de remplissage et surcharge.
++ Le ventricule s'hypertrophie, puis peut se dilater et défaillir. :: L'hypertrophie compense un temps seulement.
+- Le travail du ventricule diminue, puisque le volume éjecté est réduit. :: Il augmente : il faut vaincre l'obstacle à chaque battement.
+- Une baisse de la PAD soulage le ventricule en réduisant sa postcharge. :: L'obstacle est la valve : la baisse de PAD réduit surtout la perfusion coronaire.
+> Postcharge fixe et élevée : VTS en hausse, VES en baisse. Au bloc, éviter l'hypotension, la tachycardie et la perte du rythme sinusal.
+@ p. 15 et 82 à 84
 
 QCM · Déterminants de la perfusion coronaire et de la balance en O2
 Parmi les situations suivantes au bloc opératoire, lesquelles menacent l'équilibre entre apports et besoins en oxygène du myocarde ?
@@ -222,7 +522,7 @@ Un patient en choc septique reste hypotendu (PA 75/38 mmHg, FC 115/min) malgré 
 - L'isoprénaline en titration IV. :: Agoniste β pur, elle accélère encore le cœur et vasodilate, ce qui aggraverait l'hypotension.
 + La noradrénaline en perfusion continue. :: Son effet α1 prédominant restaure les résistances vasculaires systémiques et la PAD dans un tableau vasoplégique.
 - Des bolus répétés d'éphédrine jusqu'à normalisation de la PAM. :: L'éphédrine est un agent indirect exposé à la tachyphylaxie et mal adapté à une vasoplégie sévère persistante.
-- L'atropine IV pour stimuler le retour veineux. :: L'atropine est un parasympatholytique indiqué dans les bradycardies vagales, pas dans un choc vasoplégique tachycarde.
+- L'adrénaline à faible dose, pour augmenter le débit. :: À faible dose, l'effet β domine : fréquence et risque rythmique augmentent, sans corriger la vasoplégie.
 > Devant une hypotension vasoplégique (PAD basse, FC élevée) persistante, la noradrénaline (α1 prédominant) est le vasopresseur de référence pour restaurer la PAM et la perfusion d'organes.
 @ p. 120 à 125 et 130 à 137
 

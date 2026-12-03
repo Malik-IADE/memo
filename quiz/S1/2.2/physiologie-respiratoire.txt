@@ -1,4 +1,4 @@
-// Quiz – Physiologie respiratoire (UE 2.2), réécrit le 18 novembre 2026 d'après le support « Physiologie respi avec notes ».
+// Quiz – Physiologie respiratoire (UE 2.2), réécrit le 18 novembre, relu et complété le 3 décembre 2026, d'après le support « Physiologie respi avec notes ».
 // Questions type examen sur les notions générales : anatomie, circulation pulmonaire, rapports ventilation/perfusion, mécanique, volumes, gaz du sang, transport des gaz, commande, effets de l'anesthésie. Pas de valeurs normales isolées à apprendre.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
@@ -6,17 +6,37 @@
 
 QCM · Voies aériennes supérieures
 Concernant les voies aériennes supérieures, quelles propositions sont exactes ?
-+ Elles filtrent les particules de l'air inspiré. :: Le nez et les cornets épurent les particules et les agents pathogènes.
-- Elles assurent une part notable des échanges gazeux. :: Ce sont des zones de conduction : aucun échange avec le sang ne s'y fait.
-+ Elles réchauffent et humidifient l'air inspiré. :: Ce conditionnement évite notamment la formation de bouchons.
++ Elles filtrent, réchauffent et humidifient l'air inspiré. :: Ce conditionnement évite notamment la formation de bouchons.
+- Les cornets assurent un début d'échange gazeux avec le sang. :: Ce sont des zones de conduction, sans échange avec le sang.
 + Elles font partie de l'espace mort anatomique. :: L'air y circule sans rencontrer de barrière alvéolo-capillaire.
-+ Leurs muscles dilatateurs se contractent à l'inspiration pour éviter le collapsus. :: Cette rigidification, synchrone du diaphragme, garde la filière ouverte.
++ Leurs muscles dilatateurs se contractent à l'inspiration, avec le diaphragme. :: Cette rigidification garde la filière ouverte.
+- À l'inspiration, la pression négative suffit à les maintenir ouvertes. :: Elle tend au contraire à les collaber ; ce sont les muscles qui s'y opposent.
 > Nez, pharynx et larynx conduisent et conditionnent l'air (filtre, réchauffement, humidification) sans échange gazeux. À l'inspiration, les muscles pharyngo-laryngés rigidifient la filière pour qu'elle ne se collabe pas.
-@ p. 10 à 14
+@ p. 10 à 14 et 85
+
+QCM · Repères de l'intubation
+Lors d'une laryngoscopie, vous voyez l'épiglotte mais pas la glotte. Quelles propositions sont exactes ?
++ L'exposition correspond à un grade 3 de Cormack et Lehane. :: Seule l'épiglotte est visible ; au grade 4, elle ne l'est plus.
+- Le grade se note si l'intubation a échoué, pas si elle a réussi. :: Il se note dans le dossier dans les deux cas : il sert à l'anesthésie suivante.
++ La traction sur la lame, dans le sillon épiglottique, soulève l'épiglotte. :: C'est ainsi qu'on cherche à découvrir les cordes vocales.
++ Une sonde poussée sans repère risque d'aller dans l'œsophage, situé en arrière. :: La trachée est en avant de l'œsophage.
+- Le score POGO décrit la position de la lame dans la vallécule. :: Il chiffre le pourcentage d'ouverture glottique vu à l'écran du vidéolaryngoscope.
+> Cormack et Lehane : grade 1, aryténoïdes et cordes vocales bien visibles ; grade 2, cordes moins visibles ; grade 3, épiglotte seule ; grade 4, pas d'épiglotte visible. Le grade doit être tracé et transmis : une exposition de grade 4 fait prévoir une intubation difficile.
+@ p. 13 et 15 à 18
+
+QCU · Trachéotomie et trachéostomie
+Un patient opéré d'un cancer ORL arrive au bloc avec la trachée abouchée à la peau. Comment accéder à ses voies aériennes ?
+- Par la bouche, avec un vidéolaryngoscope, en bouchant l'orifice cervical. :: La voie supérieure ne communique plus avec la trachée.
+- Par masque facial puis masque laryngé, l'orifice servant de secours. :: L'air insufflé par la bouche ne rejoint pas la trachée.
++ Par l'orifice cervical : la voie supérieure ne mène plus à la trachée. :: C'est une trachéostomie.
+- Par la membrane intercricothyroïdienne, voie habituelle après chirurgie ORL. :: C'est un recours en cas d'échec d'accès aux voies aériennes.
+- Par la bouche ou par l'orifice, les deux voies restant perméables. :: C'est le cas de la trachéotomie.
+> Trachéotomie : ouverture de la trachée, voie supérieure conservée. Trachéostomie : trachée abouchée à la peau, plus d'accès par la bouche. Confondre les deux change toute la stratégie : le type d'abord se vérifie à l'arrivée du patient.
+@ p. 19
 
 QCU · Arbre trachéobronchique
 Concernant l'arbre trachéobronchique, quelle proposition est exacte ?
-- Les échanges gazeux commencent dès les bronches souches. :: Les premières générations sont des conduits sans alvéole.
+- Les échanges gazeux débutent vers la 10e génération bronchique. :: Ils débutent à la 17e ; les générations précédentes n'ont pas d'alvéole.
 - Le poumon gauche compte trois lobes et deux scissures. :: C'est le poumon droit ; le gauche a deux lobes et une scissure.
 + La zone de conduction, dépourvue d'alvéoles, ne participe pas aux échanges. :: Elle va jusqu'à la 16e génération et forme l'espace mort anatomique.
 - L'armature cartilagineuse de la trachée est surtout postérieure. :: Les anneaux sont antérieurs ; le muscle lisse est en arrière.
@@ -24,22 +44,32 @@ Concernant l'arbre trachéobronchique, quelle proposition est exacte ?
 > L'arbre bronchique comprend une zone de conduction (trachée jusqu'à la 16e génération, sans échange : espace mort) puis une zone respiratoire (17e à 23e génération) où se font les échanges.
 @ p. 21, 31 et 32
 
+QCM · Sonde sélective et radiographie
+Après une intubation, la ventilation n'est audible qu'à droite. Quelles propositions sont exactes ?
++ La sonde a probablement franchi la carène. :: La trachée mesure environ 12 cm : une sonde trop avancée devient vite sélective.
++ Le départ vers la droite est le plus fréquent dans cette situation. :: Une sonde trop enfoncée devient plus facilement sélective à droite.
+- Sur une radiographie de face, la bronche souche droite est à droite de l'image. :: Le cliché se lit face au patient : sa droite est à gauche de l'image.
+- En fibroscopie, les anneaux cartilagineux indiquent la face postérieure. :: Ils indiquent l'avant ; le muscle lisse est en arrière.
++ En fibroscopie, trois départs lobaires signent le côté droit. :: Le poumon droit a trois lobes, le gauche deux.
+> La trachée est courte (environ 12 cm) : une sonde trop avancée devient sélective, plus souvent à droite. L'auscultation vérifie la position ; en fibroscopie, les anneaux antérieurs et le nombre de départs lobaires (trois à droite, deux à gauche) orientent.
+@ p. 20 à 22, 31 et 32
+
 QCM · Plèvre
 Concernant la plèvre, quelles propositions sont exactes ?
-- Le pneumothorax correspond à du liquide entre les deux feuillets. :: Le pneumothorax est la présence d'air entre les feuillets.
-+ Elle comprend un feuillet pariétal et un feuillet viscéral. :: Ils sont appliqués l'un contre l'autre autour du poumon.
-- Lors d'un pneumothorax, le poumon atteint se distend. :: Il se décolle de la paroi et se rétracte.
-+ La cavité pleurale est virtuelle et à pression négative. :: C'est ce qui maintient le poumon contre la paroi.
-- Un pneumothorax important attire le cœur du côté atteint. :: Le cœur est refoulé du côté opposé.
-> La plèvre forme deux feuillets séparés par une cavité virtuelle à pression négative. L'air entre les feuillets (pneumothorax) décolle le poumon, qui se rétracte ; s'il est important, le médiastin est refoulé du côté opposé.
-@ p. 24 et 25
++ Sa cavité est normalement virtuelle et à pression négative. :: C'est ce qui maintient le poumon contre la paroi.
+- À l'échographie, le glissement pleural évoque un pneumothorax. :: Il se voit chez le patient sans pneumothorax.
+- Lors d'un pneumothorax, le poumon atteint se distend contre la paroi. :: Il se décolle de la paroi et se rétracte.
+- Un pneumothorax important attire le cœur vers le côté atteint. :: Il le refoule vers le côté opposé.
+- Une insufflation en pression positive aide un pneumothorax à se résorber. :: De fortes pressions exposent au contraire au pneumothorax.
+> La plèvre forme deux feuillets (pariétal et viscéral) séparés par une cavité virtuelle à pression négative. L'air entre les feuillets (pneumothorax) décolle le poumon, qui se rétracte ; s'il est important, le cœur est refoulé du côté opposé.
+@ p. 24, 25 et 87
 
 QCM · Muscles respiratoires
 Concernant les muscles de la respiration, quelles propositions sont exactes ?
 + La contraction du diaphragme l'abaisse et augmente le volume thoracique. :: Elle crée la dépression qui aspire l'air.
-- Au repos, l'inspiration est passive et l'expiration active. :: C'est l'inverse : l'effort musculaire est inspiratoire.
+- La remontée du diaphragme crée la dépression qui aspire l'air. :: C'est son abaissement ; sa remontée accompagne l'expiration.
 + Au repos, l'expiration est essentiellement passive. :: Elle accompagne le relâchement des muscles inspiratoires.
-- Les muscles abdominaux participent à chaque expiration de repos. :: Ils interviennent lors d'une expiration forcée.
+- Les muscles abdominaux se contractent à chaque expiration calme. :: Ils interviennent lors d'une expiration forcée.
 + Le recrutement des muscles accessoires traduit un effort ventilatoire important. :: Sterno-cléido-mastoïdiens, intercostaux, abdominaux : on le voit dans la détresse respiratoire.
 > Le diaphragme est le principal muscle inspiratoire : en s'abaissant, il augmente le volume thoracique. L'expiration de repos est passive ; l'expiration forcée et la détresse respiratoire mobilisent les muscles accessoires.
 @ p. 26 à 30
@@ -47,17 +77,17 @@ Concernant les muscles de la respiration, quelles propositions sont exactes ?
 QCM · Surfactant
 Concernant le surfactant pulmonaire, quelles propositions sont exactes ?
 - Il est sécrété par les cellules ciliées des bronches. :: Il est sécrété par les cellules alvéolaires.
-- Il diminue la compliance pulmonaire. :: Il l'augmente en facilitant la distension des alvéoles.
-+ Il réduit la tension superficielle à l'interface air-liquide des alvéoles. :: C'est ce qui aide à garder les alvéoles ouvertes.
-- Sa destruction facilite la réouverture des alvéoles. :: Elle entraîne des occlusions alvéolaires : les atélectasies.
-- Il est produit en abondance chez le grand prématuré. :: Le poumon immature n'en produit pas assez : les alvéoles restent collabées.
++ Il réduit la tension superficielle et garde les alvéoles ouvertes. :: Il agit à l'interface entre l'air et le liquide alvéolaire.
+- Il diminue la compliance en épaississant la paroi alvéolaire. :: Il l'augmente en facilitant la distension des alvéoles.
++ Son insuffisance chez le grand prématuré laisse des alvéoles collabées. :: Le poumon immature n'en produit pas assez.
+- Sa destruction provoque une distension des alvéoles. :: Elle provoque des fermetures alvéolaires : les atélectasies.
 > Film de phospholipides sécrété par les cellules alvéolaires, le surfactant réduit la tension superficielle, maintient les alvéoles ouvertes et augmente la compliance. Son absence ou sa destruction entraîne des atélectasies.
 @ p. 38 et 90
 
 QCM · Circulations pulmonaire et bronchique
 Concernant les circulations pulmonaire et bronchique, quelles propositions sont exactes ?
 + La circulation pulmonaire reçoit la totalité du débit cardiaque. :: Tout le sang du cœur droit traverse les poumons avant de rejoindre le cœur gauche.
-- La circulation bronchique oxygène le sang destiné à l'organisme. :: C'est le rôle de la circulation pulmonaire ; la bronchique nourrit le poumon lui-même.
+- La circulation bronchique assure l'hématose des lobes supérieurs. :: L'hématose relève de la circulation pulmonaire ; la bronchique nourrit le poumon.
 + Les artères pulmonaires transportent du sang désoxygéné. :: Elles conduisent le sang du cœur droit vers les capillaires alvéolaires.
 - La circulation pulmonaire fonctionne à des pressions plus élevées que la systémique. :: Ses pressions sont plus basses ; le ventricule gauche génère les plus hautes.
 + La circulation bronchique est une circulation de soutien à faible débit. :: Environ 1 % du débit cardiaque, pour oxygéner les structures pulmonaires.
@@ -67,20 +97,20 @@ Concernant les circulations pulmonaire et bronchique, quelles propositions sont 
 QCU · Zones de West
 Chez un sujet debout, concernant la répartition de la perfusion pulmonaire, quelle proposition est exacte ?
 - À l'apex, la pression artérielle dépasse la pression alvéolaire. :: À l'apex (zone 1), c'est la pression alvéolaire qui domine : PA > Pa > Pv.
-- La perfusion est homogène du sommet à la base. :: La gravité favorise la perfusion des zones basses.
+- À l'apex, la pression veineuse dépasse la pression artérielle. :: Dans les trois zones, la pression artérielle dépasse la pression veineuse.
 - La zone 2 correspond aux bases pulmonaires. :: La zone 2 est intermédiaire ; les bases correspondent à la zone 3.
 + Aux bases, les pressions vasculaires dépassent la pression alvéolaire. :: Zone 3 : Pa > Pv > PA, la perfusion y est la meilleure.
-- La répartition des zones ne dépend pas de la position du patient. :: En décubitus, les zones se réorientent selon la gravité.
+- En décubitus dorsal, la répartition des zones reste celle du sujet debout. :: Les zones se réorientent selon la gravité.
 > Zones de West : apex PA > Pa > Pv, zone intermédiaire Pa > PA > Pv, bases Pa > Pv > PA. La gravité favorise la perfusion des zones déclives ; changer de position modifie la répartition.
 @ p. 48 et 49
 
 QCM · Vasoconstriction hypoxique
 Concernant la vasoconstriction pulmonaire hypoxique, quelles propositions sont exactes ?
-- Elle s'observe de la même façon dans la circulation cérébrale. :: Dans le cerveau, l'hypoxie entraîne plutôt une vasodilatation.
-+ Elle détourne le sang des zones mal ventilées vers les zones bien ventilées. :: Elle optimise ainsi l'hématose.
-- Elle augmente la perfusion des territoires hypoxiques. :: Elle la réduit : les vaisseaux de ces zones se rétrécissent.
-- Elle dépend principalement d'une commande nerveuse centrale. :: C'est un réflexe essentiellement local.
-+ Prolongée au cours d'une maladie respiratoire chronique, elle peut causer une hypertension pulmonaire. :: L'augmentation durable des résistances élève les pressions pulmonaires.
+- La circulation cérébrale répond à l'hypoxie de la même façon. :: Dans le cerveau, l'hypoxie entraîne plutôt une vasodilatation.
++ Elle redirige le sang vers les zones bien ventilées. :: Elle optimise ainsi l'hématose.
+- Elle dépend surtout d'une commande nerveuse centrale. :: C'est un réflexe essentiellement local.
++ Dans une maladie respiratoire chronique, elle favorise l'hypertension pulmonaire. :: L'augmentation durable des résistances élève les pressions pulmonaires.
+- Installée lors d'une pneumopathie aiguë, elle persiste après guérison. :: Dans les situations aiguës, elle est réversible.
 > Phénomène propre au poumon, réflexe local : les vaisseaux des zones mal oxygénées se contractent pour orienter le sang vers les zones ventilées. Réversible en aigu, elle peut, chronique, mener à l'hypertension pulmonaire.
 @ p. 48 et 50
 
@@ -94,20 +124,40 @@ Concernant l'espace mort, quelles propositions sont exactes ?
 > L'espace mort (anatomique, alvéolaire, instrumental) est ventilé sans être perfusé. Il réduit la ventilation alvéolaire et fait monter la PaCO2.
 @ p. 52 à 57 et 108
 
+QCM · Espace mort instrumental
+Un patient intubé très difficile à ventiler reste hypercapnique. Pour réduire l'espace mort, quelles propositions sont exactes ?
++ Raccourcir les raccords placés entre la sonde et la pièce en Y. :: Leur volume s'ajoute à la zone de conduction.
+- Augmenter la FiO2 pour laver le CO2 resté dans la sonde. :: La FiO2 agit sur l'oxygénation, pas sur le volume d'espace mort.
++ Réexaminer la place du filtre et du système d'humidification. :: Ils font partie du volume instrumental.
+- Diminuer le volume courant pour réduire la part ventilée inutilement. :: La part d'espace mort augmente quand le volume courant diminue.
++ Raccourcir la sonde d'intubation, dans certaines situations extrêmes. :: Sa longueur compte aussi dans l'espace mort instrumental.
+> L'espace mort instrumental (sonde, raccords, filtre) est ventilé sans échange gazeux. Quand les échanges sont très altérés, on réduit ce volume : raccords raccourcis, éléments retirés, parfois sonde raccourcie.
+@ p. 52, 54, 57 et 108
+
 QCU · Embolie pulmonaire
 Concernant l'embolie pulmonaire, quel est le mécanisme initial du trouble des échanges ?
-- Un shunt vrai par passage de sang du cœur droit au cœur gauche. :: Possible par un foramen ovale perméable, mais secondaire.
-+ Un espace mort : le territoire en aval du caillot reste ventilé sans être perfusé. :: C'est le mécanisme primaire.
-- Un effet shunt lié à un encombrement bronchique. :: L'effet shunt de l'embolie vient secondairement de la redistribution du débit.
-- Une baisse de la compliance de la paroi thoracique. :: La paroi n'est pas en cause.
-- Une hypoventilation d'origine centrale. :: La commande n'est pas atteinte ; une hyperventilation réflexe est fréquente.
+- Un shunt vrai par ouverture d'un foramen ovale perméable. :: Possible quand les pressions droites montent, mais secondaire.
++ Un espace mort : un territoire reste ventilé sans être perfusé. :: C'est le mécanisme primaire, en aval du caillot.
+- Un effet shunt par surperfusion des territoires sains. :: Il vient ensuite, par redistribution du débit.
+- Un shunt vrai par atélectasie ou infarctus pulmonaire. :: Il s'observe dans les formes évoluées.
+- Une hypoventilation alvéolaire par épuisement respiratoire. :: Une hyperventilation réflexe est fréquente, avec hypocapnie.
 > Le caillot supprime la perfusion d'un territoire qui reste ventilé : espace mort. Peuvent s'y ajouter un effet shunt (débit redistribué vers les zones saines, surperfusées) puis un shunt vrai (atélectasie, infarctus, foramen ovale).
 @ p. 55, 56 et 61
+
+QCM · Embolie pulmonaire et retentissement
+Une embolie pulmonaire massive survient au bloc. Quelles conséquences sont attendues ?
++ Une dilatation du ventricule droit, visible à l'échographie. :: Le cœur droit éjecte contre un obstacle.
+- Une stase de sang désoxygéné dans les veines pulmonaires. :: Les artères pulmonaires sont obstruées, en amont des poumons.
++ Une hypoxémie, par effet shunt et parfois shunt vrai associés. :: Les trois mécanismes peuvent coexister.
++ Une hypocapnie fréquente si le patient respire spontanément. :: Elle vient de l'hyperventilation réflexe.
++ Un possible passage droite-gauche par un foramen ovale perméable. :: La hausse des pressions droites peut l'ouvrir.
+> Tout le débit cardiaque traverse les poumons : un obstacle artériel pulmonaire dilate le ventricule droit. L'espace mort initial s'associe à un effet shunt, puis parfois à un shunt vrai (atélectasie, infarctus, foramen ovale).
+@ p. 40, 41, 55 et 61
 
 QCM · Shunt
 Concernant le shunt vrai et l'effet shunt, quelles propositions sont exactes ?
 + Ils concernent des territoires perfusés mais non ou mal ventilés. :: Du sang traverse les poumons sans être correctement oxygéné.
-- Leur conséquence principale est une hausse isolée de la PaCO2. :: Leur effet principal est une baisse de la PaO2.
+- Une somme PaO2 + PaCO2 élevée, au-dessus de 120 mmHg, oriente vers un effet shunt. :: C'est une somme inférieure à 120 mmHg qui oriente vers un effet shunt.
 - Augmenter la FiO2 corrige nettement l'hypoxémie d'un shunt vrai. :: Le sang shunté n'est pas exposé à l'O2 apporté : l'oxygénation varie peu.
 + Augmenter la FiO2 améliore l'oxygénation dans un effet shunt. :: La zone reçoit encore de l'air, même insuffisamment.
 - Un foramen ovale perméable réalise un effet shunt. :: C'est un shunt vrai, intracardiaque.
@@ -117,102 +167,212 @@ Concernant le shunt vrai et l'effet shunt, quelles propositions sont exactes ?
 QCU · Ventilation alvéolaire
 Deux patients ont une ventilation minute de 6 L/min : l'un respire 500 mL à 12/min, l'autre 250 mL à 24/min. Concernant leur ventilation alvéolaire, avec un espace mort de 150 mL, quelle proposition est exacte ?
 - Elle est identique, puisque la ventilation minute est la même. :: La ventilation minute inclut l'espace mort, qui pèse plus quand le volume courant baisse.
-- Elle est égale à la ventilation minute chez les deux patients. :: Il faut retrancher l'espace mort à chaque cycle.
+- Elle est plus faible chez celui qui respire lentement et amplement. :: Il perd moins de volume en espace mort chaque minute.
 + Elle est plus faible chez celui qui respire vite et superficiellement. :: (250 − 150) × 24 = 2,4 L/min contre (500 − 150) × 12 = 4,2 L/min.
-- Elle est plus faible chez celui qui respire lentement. :: C'est l'inverse.
-- Elle dépend surtout de la fréquence respiratoire. :: Elle dépend du volume courant, de l'espace mort et de la fréquence.
+- Elle est plus élevée chez celui dont la fréquence est la plus haute. :: Chaque cycle supplémentaire ventile une fois de plus l'espace mort.
+- Elle est identique si la PaO2 est corrigée par une FiO2 élevée. :: La FiO2 ne modifie pas la ventilation alvéolaire.
 > VA = (VT − VD) × Fr. À ventilation minute égale, une respiration rapide et superficielle augmente la part de l'espace mort et réduit la ventilation alvéolaire, seule efficace pour les échanges.
 @ p. 72 et 125
 
 QCM · Ventilation spontanée et mécanique
 Concernant les pressions au cours du cycle respiratoire, quelles propositions sont exactes ?
-+ En ventilation spontanée, l'air entre quand la pression alvéolaire devient inférieure à la pression atmosphérique. :: La dépression naît de l'abaissement du diaphragme.
-+ En ventilation spontanée, l'air sort quand la pression alvéolaire dépasse la pression atmosphérique. :: Le relâchement musculaire la fait remonter.
-+ En fin d'inspiration et en fin d'expiration, les pressions alvéolaire et atmosphérique s'égalisent. :: Le débit s'annule.
-+ En ventilation mécanique, le respirateur insuffle l'air sous pression positive. :: Le régime de pression est inversé par rapport à la ventilation spontanée.
-+ Cette inversion peut déstabiliser un patient hémodynamiquement fragile à l'intubation. :: On parle de « désamorçage » de la pompe cardiaque.
++ En ventilation spontanée, l'air entre quand la pression alvéolaire passe sous la pression atmosphérique. :: La dépression naît de l'abaissement du diaphragme.
+- En ventilation spontanée, la pression pleurale devient positive à l'inspiration. :: Elle devient plus négative.
++ En fin d'inspiration, les pressions alvéolaire et atmosphérique s'égalisent. :: Le débit s'annule ; il en va de même en fin d'expiration.
+- En ventilation mécanique, le respirateur aspire l'air en créant une dépression. :: Il l'insuffle sous pression positive.
++ Le passage en pression positive peut désamorcer la pompe cardiaque d'un patient instable. :: D'où le risque hémodynamique à l'intubation.
 > Ventilation spontanée : Palv < Patm à l'inspiration, Palv > Patm à l'expiration, égalité en fin de phase. La ventilation mécanique pousse l'air en pression positive, ce qui retentit sur l'hémodynamique.
 @ p. 75 à 81
+
+QCM · Ventilation en volume contrôlé
+Au bloc, vous ventilez un patient curarisé en volume contrôlé. Quelles propositions sont exactes ?
++ Le respirateur délivre le volume réglé, sous la pression nécessaire. :: La pression dépend des résistances et de la compliance.
++ La fréquence s'ajuste notamment à la PaCO2. :: Elle fait varier la ventilation alvéolaire.
+- Un rapport I/E de 1/2 donne une inspiration plus longue que l'expiration. :: L'expiration occupe la plus grande part du cycle.
++ Un affichage I/(I+E) ne se lit pas comme un affichage I/E. :: Le même chiffre correspond à des durées différentes.
+- Chez un patient de 150 kg, le volume courant se règle sur le poids réel. :: Les poumons ne grandissent pas avec le poids : on retient le poids idéal.
+> En volume contrôlé, on règle volume courant, fréquence, rapport des temps et FiO2 ; la pression est la conséquence du patient. Le volume courant se rapporte au poids idéal.
+@ p. 68, 80 et 91
 
 QCM · Compliance et élastance
 Concernant la compliance et l'élastance, quelles propositions sont exactes ?
 + La compliance est la variation de volume produite par une variation de pression. :: C = ΔV/ΔP, en mL/cmH2O : c'est la distensibilité.
 - La compliance pulmonaire diminue dans l'emphysème. :: Elle augmente : le poumon détruit se distend facilement mais se rétracte mal.
 + L'élastance est l'inverse de la compliance. :: E = 1/C : c'est la capacité de rétraction.
-+ La fibrose et l'œdème pulmonaires diminuent la compliance. :: Le poumon devient plus rigide.
-+ La compliance totale associe celle du poumon et celle de la paroi thoracique. :: Chez l'obèse, c'est surtout la compliance pariétale qui baisse.
++ Un surfactant efficace augmente la compliance pulmonaire. :: Il diminue la tension de surface ; fibrose et œdème, eux, la diminuent.
+- Chez l'obèse, c'est la compliance pulmonaire qui baisse, la paroi restant souple. :: C'est la compliance pariétale qui est abaissée.
 > Compliance = distensibilité (ΔV/ΔP), élastance = rétractabilité (ΔP/ΔV = 1/C). Compliance augmentée dans l'emphysème, diminuée dans la fibrose et l'œdème ; compliance pariétale abaissée chez l'obèse.
 @ p. 82 et 88 à 91
 
 QCM · Résistances des voies aériennes
 Concernant les résistances des voies aériennes, quelles propositions sont exactes ?
 - Le système parasympathique entraîne une bronchodilatation. :: Il entraîne une bronchoconstriction ; le sympathique dilate.
-- La position allongée diminue les résistances des voies aériennes supérieures. :: La gravité en décubitus tend à les augmenter.
++ La position allongée augmente celles des voies aériennes supérieures. :: La gravité réduit le calibre de la filière.
 - Un bouchon de mucus agit surtout sur la compliance alvéolaire. :: Il obstrue la lumière bronchique et augmente la résistance.
-+ Dans l'asthme, bronchoconstriction et inflammation augmentent les résistances distales. :: Le calibre des voies aériennes inférieures diminue : trouble obstructif.
++ Grossesse et obésité peuvent rétrécir le calibre du pharynx. :: Œdème et poids des tissus réduisent la filière.
 - La traction inspiratoire tend à rétrécir les bronches. :: La pression pleurale négative exerce une traction latérale qui les dilate.
-> Les résistances dépendent du calibre des voies aériennes : bronchomotricité (sympathique = dilatation, parasympathique = constriction), obstruction (mucus, corps étranger), facteurs anatomiques (obésité, grossesse). L'asthme est un trouble obstructif.
+> Les résistances dépendent du calibre des voies aériennes : bronchomotricité (sympathique = dilatation, parasympathique = constriction), obstruction (mucus, corps étranger), facteurs anatomiques (obésité, grossesse), position allongée. L'asthme est un trouble obstructif.
 @ p. 83 à 87
+
+QCM · Asthme au bloc
+Chez un asthmatique ventilé, les pressions montent brutalement. Quelles propositions sont exactes ?
++ Le bronchospasme resserre le muscle lisse et gêne le passage de l'air. :: La résistance augmente dans les petites bronches.
+- La hausse de pression traduit surtout une paroi thoracique plus rigide. :: La paroi n'est pas en cause : c'est la résistance bronchique.
++ L'inflammation et le mucus participent aussi à l'obstruction. :: Ils réduisent la lumière bronchique.
+- Insuffler un volume plus grand lève l'obstruction par effet mécanique. :: Forcer un volume dans un système obstrué augmente encore les pressions.
++ De très fortes pressions exposent à un pneumothorax. :: C'est un risque de l'asthme grave ventilé.
+> Dans l'asthme, bronchoconstriction, inflammation et mucus augmentent les résistances des voies aériennes distales : trouble obstructif. Sous ventilation, les pressions s'élèvent et le risque de pneumothorax apparaît. L'équilibre de l'asthme et les bronchodilatateurs se vérifient avant l'induction.
+@ p. 83, 86, 87 et 103
+
+QCM · Grossesse, obésité et endormissement
+Chez une femme enceinte ou un patient obèse à endormir, quelles propositions sont exactes ?
++ Les réserves ventilatoires de la femme enceinte sont diminuées. :: Le diaphragme remonte.
++ Obésité et grossesse font partie des causes de restriction. :: Les volumes pulmonaires diminuent.
++ La saturation peut chuter vite malgré une préoxygénation. :: La réserve est faible et la courbe de saturation devient raide sous 90 %.
+- Le thorax obèse en décubitus gagne en compliance grâce à la gravité. :: Le poids exercé sur le thorax abaisse la compliance pariétale.
++ La filière des voies aériennes supérieures peut être rétrécie. :: Œdème de la grossesse, tissus chez l'obèse.
+> Obésité et grossesse réduisent le calibre pharyngé et les volumes pulmonaires ; chez l'obèse, la compliance pariétale baisse. La désaturation peut être très rapide pendant l'apnée de l'induction.
+@ p. 85, 91, 99 et 137
 
 QCM · Volumes pulmonaires
 Concernant les volumes et capacités pulmonaires, quelles propositions sont exactes ?
-+ La capacité vitale regroupe le volume courant et les volumes de réserve inspiratoire et expiratoire. :: CV = VRI + VT + VRE : ce sont les volumes mobilisables.
-+ Le volume résiduel reste dans les poumons après une expiration maximale. :: Le poumon n'est pas vide, même en soufflant à fond.
++ La capacité vitale regroupe le volume courant et les deux volumes de réserve. :: CV = VRI + VT + VRE : ce sont les volumes mobilisables.
+- Le volume résiduel est rejeté lors d'une expiration maximale. :: Il reste dans les poumons même en soufflant à fond.
 + La capacité résiduelle fonctionnelle est le volume présent en fin d'expiration normale. :: CRF = VR + VRE.
-+ La capacité résiduelle fonctionnelle ne se mesure pas par une spirométrie simple. :: Elle contient le volume résiduel, non mobilisable : on l'estime par dilution de gaz.
+- La capacité résiduelle fonctionnelle se mesure par une spirométrie simple. :: Elle contient le volume résiduel, non mobilisable : on l'estime par dilution de gaz.
 + La capacité pulmonaire totale est la somme de la capacité vitale et du volume résiduel. :: CPT = CV + VR.
 > Volumes mobilisables (VT, VRI, VRE) = capacité vitale. Le volume résiduel n'est pas mobilisable : CRF = VR + VRE et CPT = CV + VR se mesurent par dilution de gaz ou pléthysmographie.
 @ p. 93 à 98
 
 QCM · Explorations fonctionnelles
 Concernant les explorations fonctionnelles respiratoires, quelles propositions sont exactes ?
-- Une restriction se définit par une capacité pulmonaire totale augmentée. :: Une CPT augmentée est une distension ; la restriction est une CPT diminuée.
-+ Un rapport VEMS/CV abaissé oriente vers un trouble ventilatoire obstructif. :: C'est le rapport de Tiffeneau.
-- Le VEMS est le volume expiré lors d'une expiration lente et complète. :: C'est le volume expiré en une seconde lors d'une expiration forcée.
-- Le test aux bêta-2 mimétiques sert à mesurer le volume résiduel. :: Il recherche une réversibilité de l'obstruction après bronchodilatation.
-- Une grande capacité pulmonaire totale garantit des échanges efficaces. :: Le BPCO distendu a de grands volumes mais de mauvais échanges.
+- Une restriction se définit par un rapport VEMS/CV abaissé. :: Ce rapport définit l'obstruction ; la restriction est une CPT diminuée.
++ Le test aux bêta-2 mimétiques recherche une réversibilité de l'obstruction. :: On compare les débits avant et après bronchodilatation.
+- Le VEMS est le volume expiré pendant une expiration lente et complète. :: C'est le volume expiré en une seconde lors d'une expiration forcée.
+- Le débit expiratoire de pointe exige une cabine de pléthysmographie. :: Le peak flow le mesure au domicile ou aux urgences.
++ Une grande capacité pulmonaire totale peut coexister avec de mauvais échanges. :: C'est le cas du BPCO distendu.
 > Obstruction : VEMS/CV abaissé, réversibilité testée par un bêta-2 mimétique. Distension : CPT > 120 % de la théorique ; restriction : CPT < 80 % (obésité, grossesse, fibrose, déformation thoracique).
-@ p. 99 à 103
+@ p. 93 et 99 à 104
+
+QCM · EFR en consultation d'anesthésie
+Un BPCO doit être opéré : CPT à 130 % de la théorique, VEMS/CV à 45 %, amélioré après bêta-2 mimétique. Quelles propositions sont exactes ?
++ L'obstruction est sévère. :: VEMS/CV < 50 %.
+- La CPT élevée signifie que les échanges sont préservés. :: Un grand volume ne garantit pas des échanges efficaces.
++ Il existe une distension pulmonaire, non sévère. :: CPT > 120 % ; elle est sévère au-dessus de 150 %.
++ Une part de l'obstruction est réversible. :: Elle s'améliore sous bronchodilatateur : intérêt du traitement avant l'intervention.
++ Ces résultats font prévoir des pressions élevées sous ventilation. :: Le risque de pneumothorax augmente aussi.
+> Distension : CPT > 120 % (sévère > 150 %). Obstruction : VEMS/CV < 80 %, sévère < 50 %. Les EFR et le dernier suivi pneumologique servent à vérifier l'équilibre du patient et à prévoir pressions élevées et risque de pneumothorax.
+@ p. 92, 99, 100, 102 et 103
 
 QCM · Gazométrie artérielle
 Concernant la gazométrie artérielle, quelles propositions sont exactes ?
-+ La PaO2 renseigne sur l'oxygénation du sang. :: Elle reflète l'O2 dissous dans le plasma.
++ La PaO2 mesure l'oxygène dissous dans le plasma. :: Elle renseigne sur l'oxygénation, pas sur l'oxygène lié à l'hémoglobine.
 + La PaCO2 renseigne sur l'efficacité de la ventilation alvéolaire. :: Elle monte quand le CO2 est mal éliminé.
-- Dans un trouble métabolique, pH et bicarbonates varient en sens opposé. :: Ils varient dans le même sens ; ce sont pH et PaCO2 qui varient en sens opposé dans un trouble respiratoire.
-+ Les bicarbonates représentent la composante métabolique, régulée par le rein. :: Ils constituent la réserve alcaline.
+- Dans un trouble métabolique, pH et bicarbonates varient en sens opposé. :: Ils varient dans le même sens ; pH et PaCO2 varient en sens opposé dans un trouble respiratoire.
+- Les bicarbonates sont régulés surtout par le poumon. :: Ils relèvent du rein ; le CO2 relève du poumon.
 + Un pH proche de la normale peut masquer un trouble compensé. :: Il faut lire la PaCO2 et les bicarbonates avec le pH.
 > Lecture en trois temps : pH (acidose ou alcalose), origine (PaCO2 = respiratoire, HCO3− = métabolique), compensation. Trouble respiratoire : pH et PaCO2 en sens opposé ; métabolique : pH et HCO3− dans le même sens.
 @ p. 106 et 110 à 113
 
 QCU · Lecture des gaz du sang
 En SSPI, un patient encore sous l'effet des morphiniques a la gazométrie suivante : pH 7,28, PaCO2 60 mmHg, HCO3− 25 mmol/L. Quelle interprétation est exacte ?
-- Acidose métabolique compensée. :: Les bicarbonates sont normaux.
-- Alcalose respiratoire. :: Le pH est bas.
-+ Acidose respiratoire par hypoventilation. :: pH bas, PaCO2 élevée en sens opposé, bicarbonates normaux.
+- Acidose métabolique avec compensation respiratoire. :: Les bicarbonates sont normaux et la PaCO2 est élevée.
+- Acidose respiratoire compensée par le rein. :: Les bicarbonates ne sont pas augmentés : pas encore de compensation.
++ Acidose respiratoire non compensée, par hypoventilation. :: pH bas, PaCO2 élevée en sens opposé, bicarbonates normaux.
 - Acidose mixte, respiratoire et métabolique. :: Il faudrait aussi des bicarbonates abaissés.
-- Alcalose métabolique compensée. :: Le pH est bas et les bicarbonates normaux.
+- Alcalose métabolique avec hypoventilation compensatrice. :: Le pH est bas : c'est une acidose.
 > pH < 7,38 : acidose. PaCO2 élevée, de sens opposé au pH : origine respiratoire. Bicarbonates normaux : pas encore de compensation rénale. Les morphiniques résiduels expliquent l'hypoventilation.
 @ p. 113 et 114
 
+QCM · Gaz du sang et sepsis
+Un patient au bloc pour un sepsis urinaire a la gazométrie suivante : pH 7,25, PaCO2 27 mmHg, HCO3− 12 mmol/L, lactates 4,2 mmol/L. Quelles propositions sont exactes ?
++ Le trouble principal est une acidose métabolique. :: pH et bicarbonates sont abaissés ensemble.
+- La PaCO2 basse prouve une alcalose respiratoire primitive. :: Le pH est bas : la baisse de PaCO2 est une compensation.
++ Le patient hyperventile pour compenser. :: Il élimine du CO2 pour remonter le pH.
++ Les lactates élevés s'accordent avec le contexte septique. :: La valeur normale est inférieure à 2 mmol/L.
+- Une ventilation réglée pour une PaCO2 de 40 mmHg améliorerait le pH. :: Elle supprimerait la compensation : le pH baisserait encore.
+> Acidose métabolique lactique, avec compensation respiratoire. Sous anesthésie, le respirateur remplace l'hyperventilation du patient : ramener la PaCO2 à la normale ferait perdre cette compensation.
+@ p. 107, 111 à 113, 116 et 117
+
+QCM · Gaz du sang et occlusion
+Un patient opéré d'une occlusion, avec vomissements répétés, a la gazométrie suivante : pH 7,57, PaCO2 41 mmHg, HCO3− 37 mmol/L, lactates 1 mmol/L. Quelles propositions sont exactes ?
++ Il s'agit d'une alcalose métabolique. :: pH et bicarbonates sont augmentés ensemble.
++ La PaCO2 montre que la compensation respiratoire n'est pas installée. :: Une compensation l'aurait fait monter.
++ L'aspiration gastrique peut entretenir ce trouble. :: Comme les vomissements, elle fait perdre de l'acide.
++ Un traitement par furosémide peut donner le même profil. :: Les diurétiques sont une cause d'alcalose métabolique.
++ Des diarrhées abondantes auraient eu l'effet inverse. :: Elles font perdre des bicarbonates : acidose métabolique.
+> pH et HCO3− augmentés : alcalose métabolique. Causes : vomissements, aspiration gastrique, diurétiques, hyperaldostéronisme. Les diarrhées donnent l'inverse.
+@ p. 112, 114, 115 et 118
+
+QCU · Gaz du sang et BPCO
+Un BPCO a d'abord : pH 7,35, PaCO2 49 mmHg, HCO3− 28 mmol/L. Après plusieurs jours de diarrhées : pH 7,26, PaCO2 46 mmHg, HCO3− 20 mmol/L. Comment interpréter cette évolution ?
+- Décompensation respiratoire isolée : la ventilation s'est aggravée. :: La PaCO2 n'a pas monté ; ce sont les bicarbonates qui ont chuté.
+- Acidose métabolique avec compensation respiratoire efficace. :: La PaCO2 reste élevée : elle ne compense pas.
+- Retour à l'état habituel avec compensation rénale. :: Le pH s'est abaissé et les bicarbonates ont diminué.
++ Acidose mixte : la perte de bicarbonates s'ajoute au trouble respiratoire. :: PaCO2 élevée et bicarbonates bas tirent le pH dans le même sens.
+- Alcalose métabolique masquée par l'hypercapnie chronique. :: Les bicarbonates sont abaissés.
+> Au départ : trouble respiratoire compensé par le rein. Les diarrhées font perdre des bicarbonates : une acidose métabolique s'ajoute à l'acidose respiratoire. Comparer les deux gazométries permet de le voir.
+@ p. 111 à 114 et 119
+
+QCU · Gaz du sang et insuffisance rénale
+Un patient en insuffisance rénale aiguë débutante, stable sur le plan hémodynamique et sans traitement, va être opéré. Quelle gazométrie est la plus probable ?
+- pH 7,27, PaCO2 26, HCO3− 12, lactates 4,1 mmol/L. :: Les lactates élevés évoquent un état de choc, absent ici.
+- pH 7,29, PaCO2 58, HCO3− 28, lactates 1,1 mmol/L. :: C'est une acidose respiratoire.
++ pH 7,36, PaCO2 35, HCO3− 20, lactates 1,2 mmol/L. :: Acidose métabolique modérée, compensée, sans hyperlactatémie.
+- pH 7,58, PaCO2 39, HCO3− 36, lactates 1,2 mmol/L. :: C'est une alcalose métabolique : vomissements, diurétiques.
+- pH 7,52, PaCO2 28, HCO3− 23, lactates 0,9 mmol/L. :: C'est une alcalose respiratoire par hyperventilation.
+> L'insuffisance rénale donne une acidose métabolique ; sans anomalie hémodynamique, les lactates sont normaux. La bonne gazométrie se choisit en confrontant les chiffres au contexte, pas en retenant le pH le plus anormal.
+@ p. 112 à 114 et 120
+
+QCM · Causes des troubles acido-basiques
+Concernant les causes des troubles acido-basiques en périopératoire, quelles propositions sont exactes ?
++ Une myasthénie peut donner une acidose respiratoire. :: L'atteinte neuromusculaire fait hypoventiler.
+- Une hypoxémie aiguë donne d'abord une acidose respiratoire. :: Elle entraîne une hyperventilation réactionnelle : alcalose respiratoire.
++ Douleur et anxiété peuvent donner une alcalose respiratoire. :: Par hyperventilation.
++ L'acidocétose et la diarrhée abaissent les bicarbonates. :: Ce sont des acidoses métaboliques.
++ L'épuisement respiratoire d'un insuffisant respiratoire donne une acidose respiratoire. :: Le CO2 n'est plus éliminé.
+> Acidose respiratoire : dépresseurs respiratoires, atteinte neuromusculaire, BPCO, épuisement. Acidose métabolique : acidocétose, lactates, insuffisance rénale, diarrhée. Alcalose respiratoire : hypoxémie, douleur, anxiété. Alcalose métabolique : vomissements, aspiration, diurétiques.
+@ p. 114 et 115
+
 QCM · Pressions partielles
 Concernant les pressions partielles d'oxygène, quelles propositions sont exactes ?
-- La PO2 est la même dans l'air ambiant et dans l'alvéole. :: Elle baisse de l'air sec à l'air humidifié, puis dans l'alvéole.
+- La PO2 alvéolaire est proche de celle de l'air ambiant sec. :: Elle passe d'environ 159 mmHg dans l'air sec à 100 mmHg dans l'alvéole.
 + La pression partielle d'un gaz est le produit de sa fraction par la pression totale. :: Loi de Dalton : Pgaz = Fgaz × Patm.
 - L'humidification de l'air inspiré augmente sa PO2. :: La pression de vapeur d'eau se retranche : la PIO2 baisse.
 + Une hypercapnie par hypoventilation abaisse la PO2 alvéolaire. :: Le CO2 accumulé dans l'alvéole prend la place de l'O2.
-- En altitude, la PO2 inspirée augmente car l'air est plus sec. :: La pression atmosphérique baisse, et la PO2 inspirée avec elle.
+- En altitude, la PO2 inspirée baisse car l'air contient moins de 21 % d'O2. :: La fraction d'O2 est la même ; c'est la pression atmosphérique qui baisse.
 > Dalton : Pgaz = Fgaz × Patm. La PO2 chute de l'air ambiant (environ 159 mmHg) à l'air inspiré humidifié (150) puis à l'alvéole (100). L'équation des gaz alvéolaires (PAO2 = PIO2 − PaCO2/R) explique l'hypoxémie de l'hypoventilation.
 @ p. 126 à 129
 
+QCM · Hypoventilation après l'extubation
+Un patient extubé en air ambiant garde une curarisation résiduelle. Quelles propositions sont exactes ?
++ Sa PaCO2 augmente parce que le CO2 est moins bien éliminé. :: La ventilation alvéolaire est insuffisante.
++ Le CO2 accumulé dans l'alvéole fait baisser la PO2 alvéolaire. :: PAO2 = PIO2 − PaCO2/R.
+- Sa PaO2 reste stable tant que la FiO2 vaut 21 %. :: Elle baisse avec la PO2 alvéolaire, parfois rapidement.
+- Sa gazométrie montre d'abord des bicarbonates effondrés. :: C'est une acidose respiratoire : le pH baisse et la PaCO2 monte.
+- Son risque principal vient d'une baisse de la fraction d'oxygène de l'air. :: La fraction inspirée est normale ; c'est la ventilation qui manque.
+> En hypoventilation, la PaCO2 monte et la PO2 alvéolaire baisse. Exemple : une PaCO2 à 80 mmHg en air ambiant donne une PAO2 d'environ 50 mmHg. La curarisation résiduelle et les morphiniques sont deux causes à rechercher au réveil.
+@ p. 114, 127 et 128
+
 QCM · Transport de l'oxygène
 Concernant le transport de l'oxygène par le sang, quelles propositions sont exactes ?
-+ L'oxygène est transporté surtout lié à l'hémoglobine. :: La fraction dissoute est très faible.
-+ Seule la fraction dissoute détermine la pression partielle en oxygène. :: C'est la loi de Henry : la pression ne mesure pas l'O2 lié.
-+ Une molécule d'hémoglobine fixe au plus quatre molécules d'O2. :: Une hémoglobine saturée ne peut pas l'être davantage.
-+ Une PaO2 très élevée ne compense pas une anémie profonde. :: L'O2 dissous reste limité ; le contenu dépend surtout de l'hémoglobine.
++ La fraction dissoute détermine la pression partielle en oxygène. :: La PaO2 ne mesure pas l'O2 lié à l'hémoglobine.
+- Une hémoglobine saturée fixe encore de l'O2 si la FiO2 augmente. :: Une molécule fixe au plus quatre molécules d'O2.
++ Le volume d'O2 dissous dépend aussi de la température et de la solubilité. :: C'est la loi de Henry, avec la pression partielle.
+- Une SaO2 à 100 % signifie que le contenu en O2 est normal. :: Chez l'anémique, l'hémoglobine est saturée mais trop rare.
 + Le transport artériel en oxygène dépend aussi du débit cardiaque. :: TaO2 = CaO2 × débit cardiaque.
 > CaO2 = 1,39 × Hb × SaO2 + 0,003 × PaO2 ; TaO2 = CaO2 × débit cardiaque. L'hémoglobine et le débit cardiaque déterminent l'apport d'O2 aux tissus ; l'O2 dissous est marginal.
 @ p. 132 à 136
+
+QCM · Hémorragie et transport de l'oxygène
+Lors d'une chirurgie hémorragique, l'hémoglobine chute alors que la SpO2 reste à 99 %. Quelles propositions sont exactes ?
++ Le contenu artériel en oxygène a diminué. :: Il dépend surtout de la quantité d'hémoglobine.
+- La SpO2 à 99 % garantit l'apport d'oxygène aux tissus. :: La saturation ne dit rien de la quantité d'hémoglobine.
+- Une FiO2 à 100 % remplace l'hémoglobine perdue. :: L'O2 dissous reste marginal.
++ Les pertes s'évaluent dans les aspirations, les compresses et les champs. :: La pesée des compresses peut aider.
++ Une préparation par fer et érythropoïétine améliore la tolérance aux pertes. :: Elle se prévoit plusieurs semaines avant.
+> CaO2 = 1,39 × Hb × SaO2 + 0,003 × PaO2. Même une PaO2 très haute ne compense pas une hémoglobine effondrée. Connaître l'hémoglobine de départ et estimer les pertes permet d'anticiper.
+@ p. 133 à 136
 
 QCM · Courbe de dissociation de l'hémoglobine
 Concernant la courbe de dissociation de l'oxyhémoglobine, quelles propositions sont exactes ?
@@ -224,32 +384,112 @@ Concernant la courbe de dissociation de l'oxyhémoglobine, quelles propositions 
 > P50 : PO2 donnant 50 % de saturation (environ 27 mmHg). Déplacement à droite (acidose, CO2, chaleur, 2,3-DPG) : affinité diminuée, libération facilitée. À gauche (alcalose, froid, CO, Hb fœtale) : affinité augmentée.
 @ p. 137 à 139
 
+QCU · Désaturation à l'induction
+À l'induction d'un patient obèse, l'intubation est difficile et la SpO2 descend à 90 %. Quelle conduite est la plus adaptée ?
+- Poursuivre la laryngoscopie : la PaO2 reste proche de 100 mmHg. :: À 90 %, elle est déjà proche de 60 mmHg.
++ Réventiler avant une nouvelle tentative. :: On arrive sur la pente raide : la chute va s'accélérer.
+- Attendre 80 % pour réventiler, la courbe étant en plateau jusque-là. :: Le plateau s'arrête vers 60 mmHg, soit environ 90 %.
+- Changer de lame et retenter aussitôt, la réserve étant encore suffisante. :: La réserve de l'obèse est faible et les voies aériennes ne sont pas sécurisées.
+- Vérifier le capteur, une préoxygénation bien faite excluant cette chute. :: Chez l'obèse, la saturation chute vite malgré la préoxygénation.
+> Une saturation de 90 % correspond à une PO2 d'environ 60 mmHg, au bord de la pente raide. Tant que les voies aériennes ne sont pas sécurisées, on réventile avant de retenter.
+@ p. 137
+
+QCM · Affinité de l'hémoglobine
+Chez un opéré, quelles situations diminuent la libération d'oxygène par l'hémoglobine aux tissus ?
++ Une hypothermie peropératoire. :: Courbe déplacée à gauche : affinité augmentée.
+- Une hypercapnie par hypoventilation. :: Déplacement à droite : libération facilitée.
++ Une alcalose par hyperventilation. :: La baisse de PCO2 et de H+ augmente l'affinité.
++ Une intoxication au monoxyde de carbone. :: Le CO déplace la courbe à gauche.
+- Une augmentation du 2,3-DPG. :: Déplacement à droite : l'O2 est mieux libéré.
+> À gauche (P50 basse, affinité augmentée) : alcalose, hypothermie, baisse du 2,3-DPG, CO, hémoglobine fœtale. À droite (P50 haute) : acidose, hypercapnie, chaleur, 2,3-DPG.
+@ p. 137 et 138
+
 QCM · Transport du CO2
 Concernant le transport du CO2 dans le sang, quelles propositions sont exactes ?
 + Une partie est transformée en bicarbonates grâce à l'anhydrase carbonique des hématies. :: Les bicarbonates passent ensuite dans le plasma.
 + Une partie est fixée sur l'hémoglobine, sur un site distinct de celui de l'O2. :: C'est l'hémoglobine carbaminée.
 - Dans les poumons, l'oxygénation de l'hémoglobine retient le CO2 dans le sang. :: Elle chasse au contraire le CO2 et les H+ vers l'alvéole.
 + Dans les tissus, l'hémoglobine désoxygénée fixe davantage de CO2. :: C'est l'effet Haldane.
-+ Les poumons participent à la régulation du pH en éliminant le CO2. :: Les reins complètent par l'élimination des ions H+.
-> Le CO2 circule dissous, combiné à l'hémoglobine (carbaminée) et sous forme de bicarbonates. Effet Haldane : l'Hb désoxygénée capte le CO2 dans les tissus, l'oxygénation le libère dans les poumons.
+- L'anhydrase carbonique se trouve surtout dans le plasma. :: Elle est très présente dans les hématies.
+> Le CO2 circule surtout sous forme de bicarbonates (environ 70 %), puis lié à l'hémoglobine (carbaminée, 23 %) et dissous (7 %). Effet Haldane : l'Hb désoxygénée capte le CO2 dans les tissus, l'oxygénation le libère dans les poumons.
 @ p. 139 à 143
+
+QCU · Oxygénation des tissus
+Un blessé d'incendie a une PaO2 normale mais souffre d'une intoxication au monoxyde de carbone. De quel type d'anoxie s'agit-il ?
+- Hypoxémique : l'oxygène ne passe pas la barrière alvéolo-capillaire. :: La PaO2 est normale.
+- Ischémique : le débit sanguin vers les tissus est insuffisant. :: C'est le cas de l'état de choc ou d'une occlusion artérielle.
++ Anémique : l'hémoglobine ne peut plus transporter l'oxygène. :: Le CO rend l'hémoglobine inefficace.
+- Cytotoxique : la cellule n'utilise plus l'oxygène apporté. :: C'est le cas de l'acide cyanhydrique.
+- Mixte, par effet shunt et espace mort associés. :: Les rapports ventilation-perfusion ne sont pas en cause.
+> Anoxie hypoxémique (pathologie pulmonaire), anémique (hémorragie, CO), ischémique (choc, occlusion artérielle), cytotoxique (acide cyanhydrique).
+@ p. 144
 
 QCU · Commande respiratoire
 Concernant la commande de la ventilation, quelle proposition est exacte ?
-- Les centres respiratoires automatiques sont situés dans le cortex cérébral. :: Ils sont situés dans le tronc cérébral.
-- L'hypoxie diminue l'activité ventilatoire. :: Elle la stimule.
+- Les neurones pace-maker respiratoires se trouvent dans le cortex. :: Ils sont situés dans le tronc cérébral.
+- L'hypoxie est le principal stimulus de la ventilation du sujet sain. :: C'est la PaCO2 ; l'hypoxie stimule aussi, mais moins.
 - Les chémorécepteurs périphériques sont situés dans le bulbe. :: Ils sont carotidiens et aortiques.
 + La PaCO2 est le principal facteur de régulation de la ventilation. :: La réponse au CO2 est plus stimulante que celle à l'O2.
-- Chez le BPCO hypercapnique chronique, l'oxygène à fort débit est sans risque. :: Sa réponse au CO2 est altérée : l'hyperoxygénation est dangereuse.
+- Chez le BPCO hypercapnique chronique, la réponse au CO2 est renforcée. :: Elle est altérée : l'hyperoxygénation est dangereuse.
 > Activité automatique coordonnée, née de neurones pace-maker du tronc cérébral. Principal stimulus : la PaCO2, perçue par des chémorécepteurs centraux et périphériques (carotidiens, aortiques). Réponse altérée chez le BPCO hypercapnique.
 @ p. 146 à 153
+
+QCM · Régulation de la ventilation
+Concernant la réponse ventilatoire aux variations des gaz du sang, quelles propositions sont exactes ?
+- Une acidose métabolique diminue la ventilation. :: Elle l'augmente : la baisse du pH stimule les chémorécepteurs périphériques.
++ Une hausse de la PaCO2 stimule deux types de chémorécepteurs. :: Périphériques et centraux. C'est la réponse la plus forte.
+- Une alcalose respiratoire augmente encore la ventilation. :: La baisse de PaCO2 la diminue.
+- Une hypoxie stimule surtout les chémorécepteurs centraux. :: Elle stimule les récepteurs périphériques, carotidiens et aortiques.
+- Une alcalose métabolique augmente la ventilation. :: La hausse du pH la diminue.
+> Hypoxie, acidose respiratoire et acidose métabolique augmentent la ventilation ; les alcaloses la diminuent. La réponse au CO2 est la plus puissante. Quand l'hypoxie fait hyperventiler, la PaCO2 baisse : les chémorécepteurs centraux freinent alors la réponse.
+@ p. 149 à 151 et 153
+
+QCM · BPCO hypercapnique
+Un BPCO hypercapnique chronique est ventilé au bloc. Quelles propositions sont exactes ?
++ Sa réponse ventilatoire au CO2 est altérée. :: Ses seuils de réponse sont modifiés.
+- Sa PaCO2 doit être ramenée à 40 mmHg avant l'extubation. :: Normaliser les chiffres sans tenir compte de son état habituel peut désadapter son équilibre.
++ Une oxygénation excessive au réveil est dangereuse. :: Sa ventilation dépend moins du CO2.
++ Des bicarbonates élevés peuvent refléter une compensation rénale ancienne. :: Le rein compense l'hypercapnie chronique.
+- Son thorax distendu garantit une bonne réserve d'oxygène. :: De grands volumes peuvent coexister avec de mauvais échanges.
+> Chez le BPCO hypercapnique chronique, la réponse au CO2 est altérée et l'hyperoxygénation dangereuse. Les réglages tiennent compte de ses valeurs habituelles plutôt que de chercher à tout normaliser.
+@ p. 99, 119 et 151
+
+QCM · De la commande aux muscles
+Concernant la chaîne qui va de la commande à la ventilation, quelles propositions sont exactes ?
++ Une lésion du tronc cérébral peut supprimer la ventilation spontanée. :: Les centres automatiques y sont situés.
++ Les morphiniques agissent surtout sur la commande. :: Ils dépriment les centres respiratoires.
+- Les curares agissent en déprimant les centres du tronc cérébral. :: Ils paralysent les muscles ; la commande est intacte.
++ Les halogénés favorisent le collapsus de la filière supérieure. :: Ils dépriment les muscles pharyngés.
+- Le relâchement curarisé épargne les muscles des voies aériennes supérieures. :: Diaphragme, muscles accessoires et filière sont touchés.
+> Commande (tronc cérébral), transmission (moelle puis nerfs), effecteurs (diaphragme, muscles accessoires, filière des voies aériennes supérieures). Chaque classe d'agents atteint un maillon différent.
+@ p. 148, 152, 155 et 156
+
+QCM · Apnées du sommeil
+Un patient porteur d'apnées obstructives du sommeil va être extubé. Quelles propositions sont exactes ?
++ Les effets dépresseurs respiratoires résiduels l'exposent à une obstruction. :: Le réveil et l'extubation sont des moments à risque.
++ Des agents d'action courte sont préférables. :: Leur effet s'épuise plus vite au réveil.
+- Les halogénés résiduels tonifient les muscles du pharynx au réveil. :: Ils les dépriment : la filière se collabe plus facilement.
+- Les morphiniques à longue durée d'action limitent les apnées par l'analgésie. :: Ils dépriment la commande : on limite ces effets au réveil.
++ Le syndrome se recherche avant l'anesthésie. :: Son dépistage permet d'adapter la stratégie.
+> Le syndrome d'apnées obstructives du sommeil se dépiste avant l'anesthésie : au réveil, la dépression respiratoire résiduelle favorise l'obstruction. On choisit des produits d'action courte et on limite les dépresseurs respiratoires.
+@ p. 71, 155 et 156
 
 QCM · Anesthésie et ventilation
 Concernant les effets de l'anesthésie générale sur la ventilation, quelles propositions sont exactes ?
 + La CRF diminue en décubitus, et davantage sous anesthésie et curarisation. :: Le diaphragme remonte sous la poussée des viscères.
-- Les halogénés renforcent le tonus des muscles pharyngés. :: Ils le dépriment et favorisent le collapsus des voies aériennes supérieures.
+- Le pneumopéritoine compense cette baisse en soulevant la paroi. :: Il refoule le diaphragme et diminue encore la CRF.
 + Des atélectasies apparaissent dans les zones déclives. :: Par compression et résorption des gaz alvéolaires.
-- Le pneumopéritoine de cœlioscopie augmente la CRF. :: Il refoule le diaphragme et diminue la CRF.
+- Elles concernent surtout les patients ayant une maladie pulmonaire. :: Elles apparaissent aussi sur des poumons sains au départ.
 + Les réponses ventilatoires à l'hypercapnie et à l'hypoxie sont diminuées. :: Halogénés et morphiniques dépriment la commande respiratoire.
 > L'anesthésie associe collapsus des VAS, dépression de la commande (perte de réponse au CO2 et à l'hypoxie), baisse du volume courant et paralysie (curares). La CRF baisse (décubitus, AG, curares, pneumopéritoine) et des atélectasies apparaissent dans les zones déclives.
 @ p. 155 à 159
+
+QCM · Cœlioscopie
+À l'insufflation du pneumopéritoine, les pressions ventilatoires montent et la SpO2 baisse un peu. Quelles propositions sont exactes ?
++ Le diaphragme refoulé vers le haut réduit la CRF. :: Effet ajouté à ceux du décubitus, de l'anesthésie et de la curarisation.
+- La hausse de pression signe un bronchospasme. :: Le pneumopéritoine suffit à l'expliquer ; le bronchospasme reste à éliminer.
++ Des alvéoles fermées mais perfusées peuvent créer un shunt. :: Les zones comprimées ne participent plus aux échanges.
+- La baisse de SpO2 vient d'un espace mort instrumental accru. :: Le circuit n'a pas changé.
++ Le temps opératoire et le geste en cours aident à interpréter ces changements. :: Les chiffres du scope ne suffisent pas.
+> Le pneumopéritoine ajoute son effet au décubitus, à l'anesthésie et à la curarisation : baisse de la CRF, zones comprimées, pressions plus hautes. L'interprétation tient compte du geste chirurgical.
+@ p. 6, 58 et 157 à 159

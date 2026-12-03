@@ -1,318 +1,488 @@
-// Quiz – Neurophysiologie (UE 2.2), amélioré le 24 novembre 2026 d'après le support « Physiologie - Système nerveux central - UE 2.2 - avec notes ».
-// Questions orientées pratique IADE : surveillance neurologique, prisme anesthésique, monitorages, vascularisation et AVC, moelle et rachianesthésie, pupilles, autorégulation et protection cérébrale. Sans calcul arithmétique.
+// Quiz – Neurophysiologie (UE 2.2), amélioré le 24 novembre, relu et complété le 3 décembre 2026 d'après le support « Physiologie - Système nerveux central - UE 2.2 - avec notes ».
+// Questions orientées pratique IADE : surveillance neurologique, prisme anesthésique, monitorages, vascularisation et AVC, moelle et rachianesthésie, pupilles, autorégulation et protection cérébrale. Les exercices du cours sont repris avec d'autres données.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Physiologie – Système nerveux central
 
 QCM · Éveil, conscience et bilan initial
 Concernant l'évaluation neurologique périopératoire d'un patient, quelles propositions sont exactes ?
-- L'ouverture spontanée des yeux suffit à affirmer que le contenu de la conscience est normal. :: L'ouverture des yeux évalue l'éveil (formation réticulée) ; un patient peut avoir les yeux ouverts tout en étant confus.
-+ La protection des voies aériennes par la déglutition et la toux fait partie des fonctions du SNC à vérifier avant extubation. :: Ces réflexes dépendent du tronc cérébral et conditionnent la sécurité de l'extubation.
-+ La comparaison droite-gauche de la force musculaire aide à repérer un déficit focal. :: Une asymétrie oriente vers une lésion focale plutôt que vers un effet médicamenteux diffus.
-+ Noter l'état neurologique avant l'induction fournit la référence indispensable pour interpréter le réveil. :: Sans examen de départ (Glasgow, pupilles, déficit, langage), il est difficile de distinguer un déficit ancien d'une complication nouvelle.
-- Le score de Glasgow explore la vigilance sur une échelle allant de 0 à 15. :: Chaque composante (Y/4, V/5, M/6) a un minimum de 1 : le score va de 3 à 15, avec un coma défini par un score ≤ 8.
-> Éveil (formation réticulée du tronc) et conscience (cortex et thalamus) sont deux niveaux distincts. L'examen de référence préopératoire (Glasgow 3 à 15, pupilles, motricité symétrique, langage) permet d'interpréter toute anomalie au réveil.
-@ p. 6 à 8, 28 et 29
+- Un patient qui ouvre les yeux spontanément a une conscience normale. :: L'ouverture des yeux évalue l'éveil ; un patient peut être éveillé et confus.
++ Déglutition et toux se vérifient avant l'extubation. :: Ces réflexes du tronc cérébral protègent les voies aériennes.
++ Comparer la force des deux côtés aide à repérer un déficit focal. :: Une asymétrie oriente vers une lésion plutôt que vers un effet médicamenteux diffus.
++ L'état neurologique noté avant l'induction sert de référence au réveil. :: Il permet de distinguer un déficit ancien d'une complication.
+- Un déficit moteur retrouvé au réveil est d'abord attribué aux anesthésiques. :: Hors du territoire d'un bloc, un déficit nouveau fait alerter tout de suite.
+> Éveil (formation réticulée du tronc) et conscience (cortex et thalamus) sont deux niveaux distincts. L'examen de référence préopératoire (Glasgow, pupilles, motricité, langage) permet d'interpréter toute anomalie au réveil.
+@ p. 6 à 8, 28 et 48
+
+QCM · Score de Glasgow
+Avant d'endormir un traumatisé crânien, vous notez : yeux ouverts à la douleur, sons incompréhensibles, retrait du membre stimulé. Quelles propositions sont exactes ?
++ Son score de Glasgow est à 8. :: Y2 + V2 + M4.
++ Il est dans le coma et ses voies aériennes sont à protéger. :: C'est le cas à partir d'un score inférieur ou égal à 8.
+- Le retrait équivaut à localiser la douleur. :: Localiser vaut 5, retirer vaut 4.
+- Le score minimal possible est de 0 chez un patient sédaté. :: Chaque composante vaut au moins 1 : le score va de 3 à 15.
++ Le détail des trois composantes est à noter avec le total. :: Il permet de comparer l'examen suivant, réponse par réponse.
+> Glasgow : yeux 1 à 4, verbal 1 à 5, moteur 1 à 6, total de 3 à 15. Score ≤ 8 : coma, voies aériennes à protéger. Il se note avant la sédation, avec les pupilles.
+@ p. 8, 29 et 113
 
 QCM · Étages du SNC et tronc cérébral
 Concernant l'organisation fonctionnelle des étages du système nerveux central, quelles propositions sont exactes ?
-+ Le mésencéphale contient les noyaux des nerfs crâniens III et IV ainsi que des structures participant à l'éveil. :: Il contrôle notamment la constriction pupillaire (III), l'oculomotricité et l'activation corticale par la substance réticulée.
-- Le pont abrite les centres respiratoires principaux et les noyaux des nerfs de la déglutition. :: Les centres respiratoires et cardiovasculaires ainsi que les nerfs IX à XII (déglutition, toux) siègent dans le bulbe.
-+ Le thalamus joue un rôle de relais vers le cortex pour de nombreuses informations sensitives et d'éveil. :: Il fonctionne comme une gare d'aiguillage entre les voies ascendantes et le cortex.
-- La tente du cervelet sépare le lobe frontal du lobe pariétal. :: C'est le sillon central (rolandique) ; la tente du cervelet sépare l'étage sus-tentoriel de la fosse postérieure sous-tentorielle.
-- La moelle épinière appartient au système nerveux périphérique car elle est située hors du crâne. :: La moelle épinière fait partie du système nerveux central, jusqu'au cône médullaire en L1–L2.
-> Cortex : fonctions cognitives et motricité volontaire ; thalamus : relais ; tronc cérébral en trois étages (mésencéphale III–IV/éveil, pont V–VIII/face et équilibre, bulbe IX–XII/centres vitaux) ; cervelet : coordination ; moelle épinière : voies longues et réflexes.
++ Le mésencéphale porte les nerfs III et IV et participe à l'éveil. :: Pupilles, mouvements des yeux, substance réticulée.
+- Le pont contient les centres respiratoires et les nerfs de la déglutition. :: Ils sont dans le bulbe (nerfs IX à XII).
+- L'hypothalamus relaie vers le cortex la plupart des informations sensitives. :: C'est le thalamus, véritable gare d'aiguillage ; l'hypothalamus règle hormones et système autonome.
+- La tente du cervelet sépare le cervelet du tronc cérébral. :: Elle sépare l'étage sus-tentoriel de la fosse postérieure, qui contient les deux.
+- La moelle épinière appartient au système nerveux périphérique. :: Elle fait partie du système nerveux central, jusqu'à L1–L2.
+> Cortex : fonctions cognitives et motricité volontaire ; thalamus : relais ; tronc cérébral en trois étages (mésencéphale III–IV et éveil, pont V–VIII, bulbe IX–XII et centres vitaux) ; cervelet : coordination ; moelle : voies longues et réflexes.
 @ p. 10, 14 et 15
 
 QCU · Lobes cérébraux et sillon central
 Concernant les lobes cérébraux et leurs fonctions principales, quelle proposition est exacte ?
-- Le lobe frontal est situé en arrière du sillon central et assure l'intégration sensitive. :: Le lobe frontal est en avant du sillon central et assure la motricité volontaire, la planification et le langage expressif (Broca).
-- Le lobe pariétal traite principalement la vision et la reconnaissance visuelle. :: La vision dépend du lobe occipital ; le lobe pariétal traite la sensibilité, le schéma corporel et les praxies.
-+ Le lobe temporal intervient dans l'audition, la mémoire et la compréhension du langage. :: Il contient le cortex auditif, l'hippocampe (mémoire) et l'aire de Wernicke.
-- L'homonculus moteur attribue une surface corticale proportionnelle à la taille anatomique de chaque membre. :: La représentation dépend de la finesse fonctionnelle : la main et la langue occupent une surface beaucoup plus grande que le tronc.
-- L'insula contrôle exclusivement la coordination fine des mouvements volontaires. :: La coordination dépend du cervelet ; l'insula intervient dans l'intéroception, le goût et la régulation végétative.
-> Le sillon central sépare la motricité volontaire (lobe frontal, en avant) de la sensibilité (lobe pariétal, en arrière). Le lobe temporal porte audition, mémoire et compréhension du langage ; le lobe occipital porte la vision.
+- Le lobe frontal, en arrière du sillon central, reçoit la sensibilité. :: Il est en avant et porte la motricité volontaire et la planification.
+- Le lobe pariétal porte la vision et la reconnaissance des visages. :: La vision dépend du lobe occipital ; le pariétal porte sensibilité et schéma corporel.
++ Le lobe temporal porte audition, mémoire et compréhension du langage. :: Cortex auditif, hippocampe, aire de Wernicke.
+- L'homonculus moteur est proportionnel à la taille de chaque membre. :: La main et la langue y occupent une place bien plus grande que leur taille.
+- L'insula règle la coordination fine des mouvements volontaires. :: La coordination dépend du cervelet ; l'insula sert à l'intéroception, au goût et à la régulation végétative.
+> Le sillon central sépare la motricité (frontal, en avant) de la sensibilité (pariétal, en arrière). Temporal : audition, mémoire, compréhension du langage ; occipital : vision.
 @ p. 11 à 13
 
 QCM · Circulation du liquide cérébrospinal
 Concernant la production et la circulation du liquide cérébrospinal (LCR), quelles propositions sont exactes ?
-+ Il est produit par les plexus choroïdes à un rythme d'environ 500 mL par jour. :: Pour un volume total d'environ 150 mL, il est renouvelé 3 à 4 fois par jour.
-+ Les trous de Monro relient les ventricules latéraux au 3e ventricule. :: Le LCR quitte ensuite le 3e ventricule par l'aqueduc de Sylvius vers le 4e ventricule.
-+ Après le 4e ventricule, le LCR gagne les espaces sous-arachnoïdiens autour du cerveau et de la moelle. :: C'est dans ce compartiment lombaire que l'on injecte lors d'une rachianesthésie.
-+ Sa résorption se fait dans les sinus veineux par l'intermédiaire des granulations arachnoïdiennes. :: Elle dépend notamment du gradient de pression avec le système veineux.
-- L'aqueduc de Sylvius relie le 4e ventricule aux espaces sous-arachnoïdiens périmédullaires. :: L'aqueduc de Sylvius relie le 3e au 4e ventricule ; son obstruction provoque une hydrocéphalie.
-> Trajet du LCR : plexus choroïdes → ventricules latéraux → trous de Monro → 3e ventricule → aqueduc de Sylvius → 4e ventricule → espaces sous-arachnoïdiens → granulations arachnoïdiennes → sinus sagittal supérieur.
++ Les plexus choroïdes en produisent environ 500 mL par jour. :: Pour un volume d'environ 150 mL, renouvelé 3 à 4 fois par jour.
++ Les trous de Monro relient les ventricules latéraux au 3e ventricule. :: L'aqueduc de Sylvius mène ensuite au 4e.
++ Après le 4e ventricule, il gagne les espaces sous-arachnoïdiens. :: C'est dans ce compartiment que l'on injecte une rachianesthésie.
+- Il est résorbé par les plexus choroïdes des ventricules latéraux. :: Ils le produisent ; la résorption passe par les granulations arachnoïdiennes.
+- L'aqueduc de Sylvius relie le 4e ventricule à la moelle. :: Il relie le 3e au 4e ventricule.
+> Trajet : plexus choroïdes → ventricules latéraux → trous de Monro → 3e ventricule → aqueduc de Sylvius → 4e ventricule → espaces sous-arachnoïdiens → granulations arachnoïdiennes → sinus sagittal supérieur.
 @ p. 16 à 19
+
+QCU · Hydrocéphalie par obstacle
+Une tumeur bouche l'aqueduc de Sylvius. Quelles cavités se dilatent en amont de l'obstacle ?
+- Le 4e ventricule et les espaces sous-arachnoïdiens. :: Ils sont en aval de l'aqueduc.
++ Les ventricules latéraux et le 3e ventricule. :: Le LCR produit s'accumule avant l'aqueduc.
+- Les ventricules latéraux, le 3e ventricule restant de taille normale. :: Cela évoquerait un obstacle des trous de Monro.
+- Le 3e et le 4e ventricule, de part et d'autre de l'aqueduc. :: Le 4e ventricule se trouve en aval.
+- Les quatre ventricules, par défaut de résorption. :: C'est le mécanisme d'un blocage des granulations arachnoïdiennes.
+> L'aqueduc de Sylvius se place entre le 3e et le 4e ventricule. Un obstacle à cet endroit bloque le LCR en amont et peut justifier une dérivation.
+@ p. 16 à 20
 
 QCM · Dérivation ventriculaire externe (DVE)
 Un patient porteur d'une DVE ouverte réglée à +15 cmH2O doit être mobilisé pour une installation au bloc. Quelles propositions sont exactes ?
-+ Le niveau zéro de la réglette s'aligne sur le tragus, repère anatomique des trous de Monro. :: La hauteur prescrite est relative au patient, et doit être refaite après chaque changement de position.
-+ Si l'on redresse la tête du patient sans relever la DVE restée sur le pied à perfusion, il existe un risque d'hyperdrainage. :: La chambre se retrouve trop basse par rapport au tragus, ce qui abaisse le seuil de drainage.
-+ La DVE doit être clampée pendant la mobilisation, puis réouverte uniquement après avoir refait le zéro. :: Cette précaution évite les variations brutales de drainage lors du déplacement.
-- La pression intracrânienne se lit de façon fiable lorsque la DVE est laissée ouverte en drainage continu. :: La PIC doit être lue DVE fermée, sinon la mesure reflète la pression de la colonne de drainage.
-- Une poche de rinçage sous pression est branchée sur la ligne de DVE pour éviter son obstruction. :: Jamais de poche de rinçage sous pression sur une DVE : système clos, aseptique et clairement étiqueté pour ne pas la confondre avec une voie veineuse.
-> DVE : zéro au tragus à refaire après chaque changement de position, clampage pendant les mobilisations, surveillance horaire (volume habituel 10–20 mL/h, prévenir si > 15–20 mL/h, couleur, oscillations) et mesure de la PIC DVE fermée.
++ Le zéro s'aligne sur le tragus, repère des trous de Monro. :: Il est à refaire à chaque changement de position.
++ Si la tête monte sans la DVE, le patient risque un hyperdrainage. :: La chambre se retrouve trop basse par rapport au tragus.
++ On ferme pendant le geste, on refait le zéro, puis on rouvre. :: Cela évite un drainage brutal pendant le déplacement.
+- La PIC se lit sur une DVE laissée ouverte au drainage. :: Elle se lit DVE fermée.
+- Une poche de rinçage sous pression évite l'obstruction. :: Jamais de poche de rinçage sur une DVE : système clos, aseptique et étiqueté.
+> DVE : zéro au tragus à refaire après chaque changement de position, fermeture pendant la mobilisation, surveillance horaire (10–20 mL/h habituels, prévenir au-delà de 15–20 mL en 1 h, couleur, oscillations), PIC lue DVE fermée.
+@ p. 20 et 21
+
+QCU · DVE et changement de position
+Une DVE ouverte est réglée à +10 cmH2O du tragus. La table est baissée de 20 cm, la DVE reste accrochée au pied à perfusion. Que se passe-t-il ?
+- Rien : une hauteur prescrite en cmH2O ne dépend pas de la position. :: Elle se compte à partir du tragus du patient.
+- Le LCR s'écoule trop vite et le patient est hyperdrainé. :: Ce serait le cas si la tête montait par rapport à la DVE.
+- Le LCR reflue de la poche vers le ventricule. :: Le seuil monte ; le liquide ne fait pas demi-tour dans le système.
++ Le seuil de drainage monte : le LCR s'écoule moins et la PIC peut monter. :: La chambre se trouve désormais 30 cm au-dessus du tragus.
+- Le zéro se corrige de lui-même dès que le patient est stable. :: Il faut le refaire à la main après chaque changement de position.
+> Le LCR s'écoule quand la PIC dépasse la hauteur de la chambre au-dessus du tragus. Tête qui descend : drainage insuffisant ; tête qui monte : hyperdrainage.
 @ p. 20 et 21
 
 QCM · Prisme de l'anesthésie
 Concernant les composantes du prisme de l'anesthésie balancée, quelles propositions sont exactes ?
-+ La nociception désigne la transmission du signal nocif, tandis que la douleur est l'expérience consciente exprimée par le patient. :: Sous anesthésie générale, on vise l'antinociception (blocage du signal au niveau médullaire et central).
-+ L'amnésie et l'hypnose sont deux objectifs distincts, l'amnésie étant obtenue à des concentrations plus faibles. :: L'hippocampe est très sensible : la mémorisation disparaît avant la perte de conscience.
-- Une IRM cérébrale sous anesthésie demande le même niveau d'antinociception qu'une incision chirurgicale. :: Une IRM n'est pas douloureuse : les priorités sont l'immobilité, l'hypnose légère ou l'anxiolyse et la stabilité.
-- Les morphiniques assurent la myorelaxation en bloquant la jonction neuromusculaire. :: Les morphiniques agissent sur l'antinociception (corne dorsale de la moelle, tronc, cerveau) ; seuls les curares bloquent la jonction neuromusculaire.
-- Augmenter la dose d'un seul hypnotique suffit à couvrir de façon équilibrée l'ensemble des facettes du prisme. :: C'est l'inverse de l'anesthésie balancée : forcer un seul agent expose au surdosage hémodynamique sans traiter spécifiquement chaque composante.
-> L'anesthésie balancée ajuste chaque facette (hypnose, amnésie, antinociception, immobilité, myorelaxation, stabilité hémodynamique) avec le médicament adapté au geste et au patient, tout en préservant perfusion et homéostasie.
++ La nociception est le signal ; la douleur est l'expérience du patient. :: Sous AG, on vise l'antinociception.
+- L'hypnose s'obtient à plus faible dose que l'amnésie. :: C'est l'inverse : on oublie avant de s'endormir.
+- Une IRM sous anesthésie demande une forte antinociception. :: L'examen n'est pas douloureux : immobilité, hypnose légère et stabilité priment.
+- Les morphiniques assurent la myorelaxation. :: Ce sont les curares ; les morphiniques agissent sur la nociception.
+- Un hypnotique à forte dose couvre bien les six facettes. :: Forcer un agent expose au surdosage sans traiter chaque facette.
+> L'anesthésie balancée ajuste chaque facette (hypnose, amnésie, antinociception, immobilité, myorelaxation, stabilité) avec le médicament adapté au geste et au patient, tout en préservant la perfusion.
 @ p. 23 à 27 et 51
+
+QCM · Sites d'action
+Concernant le lieu d'action des médicaments de l'anesthésie, quelles propositions sont exactes ?
++ Les hypnotiques agissent sur le thalamus, le cortex et le tronc cérébral. :: C'est là que se jouent éveil et conscience.
++ L'amnésie implique l'hippocampe. :: Elle apparaît dès de faibles doses.
++ L'antinociception implique la corne dorsale de la moelle. :: Morphiniques et anesthésie locorégionale y contribuent.
++ L'immobilité sous halogéné implique les motoneurones de la moelle. :: Les morphiniques y aident.
+- La myorelaxation vient d'une action des curares sur la corne antérieure. :: Ils agissent à la jonction neuromusculaire.
+> Hypnose : thalamus, cortex, tronc ; amnésie : hippocampe ; antinociception : corne dorsale, tronc, cerveau ; immobilité : moelle ; myorelaxation : jonction neuromusculaire ; stabilité : système autonome, cœur, vaisseaux.
+@ p. 26 et 35
 
 QCM · MAC des halogénés
 Concernant la concentration alvéolaire minimale (MAC) des anesthésiques halogénés, quelles propositions sont exactes ?
-+ À 1 MAC, 50 % des patients ne bougent pas lors d'une incision chirurgicale. :: C'est une valeur médiane de population qui mesure l'immobilité, et non une garantie individuelle.
-+ En augmentant progressivement la fraction de MAC, on obtient l'amnésie, puis la perte de conscience, puis l'immobilité, et enfin le blocage adrénergique. :: Repères : amnésie ≈ 0,25 MAC, perte de conscience ≈ 0,3–0,5 MAC, immobilité 1 MAC, blocage adrénergique ≈ 1,5 MAC.
-+ L'âge avancé, l'hypothermie, la grossesse et l'association de morphiniques diminuent la MAC. :: Les besoins en halogéné diminuent d'environ 6 % par décennie d'âge.
-- L'alcoolisme chronique et l'hyperthermie diminuent la MAC au même titre que les sédatifs. :: Alcoolisme chronique, hyperthermie et jeune âge (nourrisson) augmentent au contraire la MAC.
-- Une fraction expirée égale à 1 MAC garantit à elle seule le blocage complet des réactions hémodynamiques à la chirurgie. :: Le blocage des réponses adrénergiques nécessite environ 1,5 MAC d'halogéné seul, d'où l'association aux morphiniques.
-> La MAC est un repère de population d'immobilité à l'incision. L'ordre d'apparition des effets (amnésie < hypnose < immobilité < blocage adrénergique) et les facteurs de variation (âge, température, morphiniques) guident la titration.
++ À 1 MAC, la moitié des patients ne bougent pas à l'incision. :: C'est un repère de population, pas une garantie individuelle.
++ L'amnésie apparaît avant la perte de conscience. :: Environ 0,25 MAC, puis 0,3 à 0,5 MAC.
++ L'âge, l'hypothermie, la grossesse et les morphiniques la diminuent. :: Environ 6 % de moins par décennie d'âge.
+- L'alcoolisme chronique et l'hyperthermie la diminuent. :: Ils l'augmentent, comme le jeune âge (nourrisson).
+- À 1 MAC, la réponse adrénergique à la chirurgie est bloquée. :: Il faut environ 1,5 MAC d'halogéné sans autre agent.
+> La MAC est un repère d'immobilité à l'incision. Ordre des effets : amnésie, perte de conscience, immobilité, blocage adrénergique. Âge, température et médicaments associés la modifient.
+@ p. 31 et 32
+
+QCU · Halogéné à faible dose
+Un adulte reçoit 0,5 MAC d'halogéné, sans autre agent. Que peut-on attendre à l'incision ?
+- Il est immobile, mais garde le souvenir du geste. :: L'amnésie vient bien avant l'immobilité.
+- Il est conscient et immobile, la moelle étant la première touchée. :: L'immobilité demande davantage : 1 MAC pour la moitié des patients.
++ Il dort et ne mémorise probablement pas, mais il bougera. :: Amnésie vers 0,25 MAC, perte de conscience vers 0,3 à 0,5, immobilité à 1.
+- Il dort, il est immobile, mais il garde sa réponse tachycarde. :: L'immobilité n'est pas attendue à cette dose.
+- Ses réponses motrices et adrénergiques sont supprimées. :: Il faudrait environ 1,5 MAC pour la réponse adrénergique.
+> Les effets de l'halogéné apparaissent dans un ordre fixe : on oublie, on s'endort, on ne bouge plus, puis la réponse adrénergique est bloquée.
 @ p. 31 et 32
 
 QCM · Immobilité et action médullaire
 Concernant les mécanismes de l'immobilité sous anesthésie générale, quelles propositions sont exactes ?
-+ L'immobilité produite par les halogénés repose essentiellement sur leur action au niveau de la moelle épinière. :: Les expériences sur modèle décérébré ou cerveau isolé montrent que la MAC dépend surtout de l'inhibition de l'arc réflexe médullaire.
-- L'absence de mouvement à l'incision sous halogéné prouve que le cortex est en état de silence électrique. :: L'immobilité est un effet principalement médullaire, qui ne reflète pas directement la profondeur corticale.
-- L'administration d'un curare permet de réduire la concentration d'hypnotique puisque le patient ne peut plus réagir. :: Le curare bloque la jonction neuromusculaire sans effet hypnotique ; il masque le mouvement et impose une vigilance accrue sur l'hypnose.
-- Un curare non dépolarisant potentialise l'effet amnésiant des hypnotiques en franchissant la barrière hémato-encéphalique. :: Les curares ne franchissent pas la barrière hémato-encéphalique et n'ont aucune action sur l'hypnose ni l'amnésie.
-- La MAC est mesurée en évaluant la disparition de la réponse verbale à l'appel. :: La MAC est définie par l'absence de mouvement à un stimulus nociceptif (incision), donc sur un réflexe moteur.
-> Sous halogénés, l'immobilité se joue surtout dans la moelle épinière. Les curares agissent uniquement à la jonction neuromusculaire : un patient immobile sous curare peut être conscient si l'hypnose est insuffisante.
++ Celle des halogénés vient surtout de leur action sur la moelle. :: L'arc réflexe de retrait y est inhibé.
+- L'absence de mouvement prouve que le cortex est silencieux. :: L'immobilité ne renseigne pas sur la profondeur corticale.
+- Une fois le curare injecté, l'hypnotique peut être baissé. :: Le curare masque le mouvement sans endormir : le risque de mémorisation augmente.
+- Le curare renforce l'amnésie en agissant sur l'hippocampe. :: Il agit à la jonction neuromusculaire, sans effet sur la mémoire.
+- La MAC se mesure sur la perte de la réponse à l'appel. :: Elle se mesure sur le mouvement à l'incision.
+> Sous halogénés, l'immobilité se joue surtout dans la moelle. Un patient immobile sous curare peut être conscient si l'hypnose est insuffisante.
 @ p. 34 et 35
 
 QCM · Mémorisation peropératoire
 Parmi les situations suivantes, lesquelles exposent à un risque accru de mémorisation peropératoire ?
-+ Une curarisation complète qui supprime les mouvements de défense. :: Le patient ne peut plus manifester un sous-dosage hypnotique par un mouvement.
-+ Une réduction importante de l'hypnotique décidée pour corriger une hypotension artérielle. :: L'hypotension doit être traitée par ses propres leviers (vasopresseur, remplissage) sans sacrifier l'hypnose.
-+ Une césarienne en urgence ou une chirurgie cardiaque avec instabilité hémodynamique. :: Ces contextes conduisent souvent à des doses cibles réduites ou à des séquences rapides.
-+ Une intubation difficile prolongée après une induction en séquence rapide. :: Les réinjections d'hypnotique risquent d'être oubliées pendant la gestion des voies aériennes.
-- Une anesthésie pour examen peu douloureux comme une IRM protège du risque de mémorisation. :: Un stimulus faible peut au contraire inciter à trop alléger l'hypnotique, surtout si le patient est curarisé et hypotendu.
-> Facteurs de risque de mémorisation : curarisation, doses hypnotiques réduites (choc, césarienne, chirurgie cardiaque), urgence et intubation difficile, bas débit cardiaque, antécédent de mémorisation, psychotropes au long cours.
++ Une curarisation complète. :: Le patient ne peut plus signaler un sous-dosage par un mouvement.
++ Une baisse de l'hypnotique décidée pour corriger une hypotension. :: La pression se traite par ses propres leviers.
++ Une césarienne en urgence sous anesthésie générale. :: Doses réduites et geste très rapide.
++ Une intubation difficile prolongée. :: La réinjection d'hypnotique peut être oubliée.
++ Un traitement psychotrope au long cours. :: Les besoins en hypnotique sont modifiés.
+> Facteurs de risque : curarisation, doses réduites (choc, césarienne, chirurgie cardiaque), séquence rapide, intubation difficile, bas débit, antécédent de mémorisation, psychotropes au long cours.
+@ p. 36, 37 et 51
+
+QCM · IRM, curare et hypotension
+Un patient sous psychotropes, intubé et curarisé, attend longtemps son IRM. Sa pression baisse. Quelles propositions sont exactes ?
+- La pression basse montre que l'hypnose est suffisante. :: La pression ne mesure pas la conscience.
++ Garder une dose d'hypnotique suffisante. :: Le curare l'empêche de signaler un réveil.
++ Traiter la pression à part, par vasopresseur ou remplissage. :: Chaque facette a ses propres moyens.
+- Réduire l'hypnotique est logique puisque l'examen n'est pas douloureux. :: L'absence de stimulation incite à trop alléger : risque de mémorisation.
+- Un BIS correct dispense de vérifier la dose administrée. :: L'indice se lit avec la dose cible ou la fraction expirée.
+> Le stimulus faible et l'hypotension poussent à alléger l'hypnotique ; sous curare, rien ne signale le réveil. On maintient l'hypnose et on corrige la pression séparément.
 @ p. 36, 37 et 51
 
 QCM · Fenêtre thérapeutique et titration
 Concernant la fenêtre thérapeutique des hypnotiques au bloc opératoire, quelles propositions sont exactes ?
-+ Elle est plus étroite chez le sujet âgé et fragile, qui passe plus vite du sous-dosage au surdosage. :: La sensibilité cérébrale est augmentée et les réserves de compensation hémodynamique sont réduites.
-+ Un surdosage en sévoflurane à forte concentration peut provoquer une activité épileptique. :: Outre hypotension, bradycardie et retard de réveil, le sévoflurane à forte dose peut induire des anomalies épileptiformes.
-- Une pression artérielle basse sous anesthésie confirme que l'hypnose se situe dans la zone optimale. :: La pression artérielle dépend du tonus vasculaire et de la volémie ; elle ne mesure pas le niveau de conscience.
-- Administrer une dose élevée d'hypnotique puis compenser l'hypotension par des vasopresseurs est la méthode recommandée pour rester dans la fenêtre optimale. :: L'objectif est de titrer l'hypnotique au plus juste selon le terrain et le stimulus, pour éviter toxicité et retard de réveil.
-- Un laryngospasme ou une hypertension artérielle peropératoire traduisent un surdosage en hypnotique. :: Mouvement, toux, HTA, tachycardie et laryngospasme sont des signes de sous-dosage.
-> La titration adapte la dose au terrain, au stimulus et à la réponse clinique. Sous-dosage : mouvement, toux, HTA, tachycardie, laryngospasme, mémorisation. Surdosage : hypotension, bradycardie, retard de réveil, activité épileptique (sévoflurane).
++ Elle est plus étroite chez le sujet âgé et fragile. :: Il passe plus vite du sous-dosage au surdosage.
++ Le sévoflurane à forte dose peut donner une activité épileptique. :: C'est un effet du surdosage.
+- Une pression basse confirme que l'hypnose est dans la bonne zone. :: La pression ne mesure pas le niveau de conscience.
+- Surdoser puis compenser par un vasopresseur y maintient le patient. :: On titre l'hypnotique au plus juste.
+- Un laryngospasme ou une hypertension traduisent un surdosage. :: Ce sont des signes de sous-dosage, comme la toux et la tachycardie.
+> Sous-dosage : mouvement, toux, HTA, tachycardie, laryngospasme, mémorisation. Surdosage : hypotension, bradycardie, retard de réveil, activité épileptique (sévoflurane).
 @ p. 38
 
 QCM · Hypotension à l'induction
 Quels mécanismes contribuent à la baisse de pression artérielle lors de l'induction d'une anesthésie générale ?
-+ Une vasodilatation artérielle diminuant les résistances vasculaires systémiques. :: Effet direct de la plupart des agents d'induction et de la baisse du tonus sympathique.
-+ Une veinodilatation réduisant le retour veineux et la précharge. :: Le sang stagne davantage dans le secteur veineux capacitif.
-+ Une diminution du tonus sympathique central et de la contractilité myocardique. :: Les agents anesthésiques réduisent la commande sympathique issue du SNC.
-+ Un émoussement du baroréflexe au niveau du bulbe. :: La réponse compensatrice normale (tachycardie et vasoconstriction) est atténuée.
-+ La mise sous ventilation en pression positive qui freine le retour veineux thoracique. :: La hausse de pression intrathoracique diminue la précharge ventriculaire.
-> L'hypotension d'induction est multifactorielle : vasodilatation artérielle, veinodilatation, baisse du tonus sympathique et de la contractilité, baroréflexe émoussé et ventilation en pression positive. Elle est majorée chez le sujet âgé, hypertendu, hypovolémique ou sous IEC/ARA2/bêtabloquants.
++ Une vasodilatation artérielle. :: Les résistances diminuent.
++ Une veinodilatation qui réduit la précharge. :: Le sang stagne dans les veines.
+- Un baroréflexe renforcé, qui ralentit le cœur. :: Il est émoussé : la compensation par la tachycardie manque.
++ Une baisse de la contractilité et du tonus sympathique. :: Les agents réduisent la commande sympathique.
++ La ventilation en pression positive. :: Elle freine le retour veineux.
+> L'hypotension d'induction a plusieurs causes : vasodilatation, veinodilatation, baisse du tonus sympathique et de la contractilité, baroréflexe émoussé, pression positive. Terrains à risque : âge, HTA, hypovolémie, IEC, ARA2, bêtabloquants.
 @ p. 39
 
 QCU · Vasopresseurs et récepteurs à l'induction
 Lors d'une anesthésie générale, un patient présente une hypotension artérielle isolée avec une fréquence cardiaque conservée, sans signe de saignement majeur. D'après les effets attendus des récepteurs adrénergiques, quel choix est le plus cohérent en première intention ?
-- Atropine, pour stimuler les récepteurs α1 vasculaires. :: L'atropine bloque les récepteurs muscariniques M2 cardiaques : elle accélère la fréquence cardiaque mais n'est pas un vasoconstricteur.
-+ Phényléphrine, pour obtenir une vasoconstriction artérielle et veineuse par effet α1 pur. :: Elle augmente les résistances et le retour veineux lorsque la fréquence cardiaque est conservée.
-- Dobutamine, pour provoquer une vasoconstriction périphérique rapide par effet β2. :: La dobutamine agit surtout sur β1 (contractilité, FC) ; l'activation β2 provoque une vasodilatation.
-- Éphédrine, car elle agit exclusivement en bloquant le nerf vague cardiaque. :: L'éphédrine agit sur les récepteurs α1 et β1 ; elle est plutôt privilégiée quand une bradycardie accompagne l'hypotension.
-- Adrénaline en bolus, car son action β2 est le traitement usuel de l'hypotension d'induction simple. :: L'adrénaline est réservée aux situations sévères (collapsus, anaphylaxie, arrêt) ; l'hypotension simple relève de phényléphrine, éphédrine ou noradrénaline selon la FC et la persistance.
-> Repères fonctionnels : α1 (vaisseaux) → vasoconstriction (phényléphrine, noradrénaline) ; β1 (cœur) → FC et contractilité (éphédrine, dobutamine, adrénaline) ; M2 bloqué par atropine → FC ↑. Si l'hypotension persiste, passer à la noradrénaline et rechercher sa cause (hypovolémie, saignement, anaphylaxie).
+- Atropine, pour stimuler les récepteurs α1 des vaisseaux. :: Elle bloque les récepteurs M2 du cœur et accélère la fréquence.
++ Phényléphrine, pour son effet vasoconstricteur α1. :: Elle augmente résistances et retour veineux.
+- Dobutamine, pour son effet vasoconstricteur β2. :: Elle agit surtout sur β1 ; l'effet β2 dilate.
+- Éphédrine, pour son effet de blocage du nerf vague. :: Elle agit sur α1 et β1 ; on la préfère en cas de bradycardie.
+- Adrénaline, pour son effet bronchodilatateur et vasodilatateur. :: Elle est réservée aux situations graves.
+> α1 (vaisseaux) : vasoconstriction (phényléphrine, noradrénaline) ; β1 (cœur) : FC et contractilité ; M2 bloqué par l'atropine : FC augmentée. Hypotension persistante : noradrénaline et recherche de la cause.
 @ p. 40
 
 QCU · Réveil agité (stade II de Guedel)
 En fin d'intervention, un patient encore intubé s'agite, mord la sonde, présente des pupilles dilatées et une respiration irrégulière, sans répondre aux ordres simples. Quelle conduite est la plus adaptée ?
-- L'extuber rapidement afin de supprimer l'irritation causée par la sonde trachéale. :: Extuber au stade II expose à un risque majeur de laryngospasme et d'inhalation.
-- Le stimuler vigoureusement à la voix et par des manœuvres tactiles pour accélérer son éveil. :: Les stimulations aggravent l'hyperréactivité des voies aériennes ; on privilégie le calme (« no touch »).
-+ Ne pas l'extuber, éviter les stimulations inutiles en attendant un réveil calme, ou réapprofondir l'anesthésie si la situation devient dangereuse. :: On attend le retour d'un contact calme aux ordres simples pour extuber en sécurité.
-- Administrer un bolus de curare pour lever la contracture des mâchoires et faciliter la ventilation. :: Recurariser masque l'agitation sans traiter l'hypnose insuffisante et prolonge l'exposition au risque de mémorisation.
-- Administrer de la naloxone pour lever l'excitation liée aux morphiniques. :: Ce tableau signe la traversée du stade II de Guedel (levée du contrôle cortical sur un tronc encore réactif), pas un surdosage morphinique.
-> Au stade II de Guedel (excitation), le cortex est encore inhibé tandis que les réflexes du tronc sont exacerbés : risque élevé de laryngospasme et de vomissements. Ne jamais extuber « entre deux eaux ».
+- L'extuber pour supprimer l'irritation due à la sonde. :: Extuber au stade II expose au laryngospasme et à l'inhalation.
+- Le stimuler à la voix et au toucher pour accélérer le réveil. :: Les stimulations aggravent l'hyperréactivité.
++ Le laisser intubé, au calme, ou approfondir s'il y a danger. :: On extube au retour d'un contact calme.
+- Le recurariser pour relâcher la mâchoire et le ventiler. :: Cela masque l'agitation sans traiter l'hypnose insuffisante.
+- Injecter de la naloxone pour lever l'agitation des morphiniques. :: Le tableau est celui du stade II, pas d'un surdosage morphinique.
+> Au stade II de Guedel, le cortex est encore inhibé et les réflexes du tronc sont exacerbés : risque de laryngospasme et de vomissements. On n'extube pas « entre deux eaux ».
 @ p. 30 et 41
+
+QCM · Objectifs et moniteurs
+Concernant ce que mesure chaque moniteur au bloc, quelles propositions sont exactes ?
++ La fraction expirée d'halogéné renseigne sur l'hypnose. :: Avec la clinique et l'EEG frontal.
+- Le train-de-quatre renseigne sur l'immobilité due aux halogénés. :: Il mesure la jonction neuromusculaire.
+- L'ANI et la pupillométrie renseignent sur la profondeur de l'hypnose. :: Ils explorent la réponse à la nociception.
++ L'amnésie n'a pas de moniteur direct. :: On s'assure de doses suffisantes.
++ Un brassard mal adapté fausse le suivi de la stabilité. :: Sa taille et sa position comptent.
+> Hypnose : clinique, EEG, fraction expirée ou cible ; antinociception : clinique, ANI, NOL, pupille ; myorelaxation : TOF ; stabilité : PA, ECG. La clinique s'ajoute à chaque ligne.
+@ p. 43 et 44
 
 QCM · EEG frontal et BIS
 Concernant la surveillance de l'hypnose par l'EEG frontal et le BIS, quelles propositions sont exactes ?
-+ Sous anesthésie générale adaptée, le tracé EEG comporte des ondes lentes associées à un rythme alpha frontal. :: À l'éveil, les rythmes sont rapides et de faible amplitude.
-+ Une valeur de BIS inférieure à 20 avec bouffées-suppressions traduit une anesthésie trop profonde. :: Les bouffées-suppressions correspondent à une alternance d'activité et de silence électrique.
-+ L'activité des muscles frontaux, la kétamine et le protoxyde d'azote peuvent fausser la lecture du BIS. :: Les âges extrêmes (nourrisson, sujet âgé) et certaines pathologies neurologiques limitent aussi sa fiabilité.
-- Un chiffre de BIS entre 40 et 60 dispense de vérifier la fraction expirée d'halogéné ou la cible de propofol. :: Le BIS est un algorithme commercial établi sur des cohortes : il doit être confronté à la clinique et aux doses administrées.
-- L'apparition d'ondes rapides et de faible amplitude à l'EEG signe un surdosage hypnotique profond. :: Ce profil caractérise l'éveil ; un surdosage donne un ralentissement puis des bouffées-suppressions.
-> BIS 100–80 : éveil ; 80–60 : sédation ; 60–40 : cible d'AG ; 40–20 : hypnose profonde ; < 20 : bouffées-suppressions. Toujours confronter le chiffre au tracé brut, à l'EMG, aux doses délivrées et à la clinique.
++ Sous AG adaptée, on voit des ondes lentes et un rythme alpha frontal. :: À l'éveil, les rythmes sont rapides et peu amples.
++ Des bouffées-suppressions traduisent une anesthésie trop profonde. :: Le BIS passe alors sous 20.
++ Kétamine, protoxyde d'azote et activité musculaire faussent l'indice. :: Le grand âge et le jeune âge aussi.
+- Un BIS entre 40 et 60 dispense de vérifier la dose d'hypnotique. :: L'indice se confronte à la clinique et aux doses.
+- Des ondes rapides et peu amples signent un surdosage. :: C'est le profil de l'éveil.
+> BIS 100–80 : éveil ; 80–60 : sédation ; 60–40 : cible d'AG ; 40–20 : hypnose profonde ; < 20 : bouffées-suppressions. Le chiffre se confronte au tracé, aux doses et à la clinique.
 @ p. 43 et 45
 
 QCM · Monitorage de la nociception
 Concernant les outils de monitorage de la nociception (ANI, NOL, pupillométrie), quelles propositions sont exactes ?
-+ L'ANI analyse la variabilité de la fréquence cardiaque liée à la respiration, qui reflète le tonus vagal. :: Sur une échelle de 0 à 100, une valeur de 50 à 70 correspond à une analgésie adaptée, et < 50 à une nociception mal contrôlée.
-+ Le NOL combine plusieurs paramètres physiologiques, dont la fréquence cardiaque, la pléthysmographie et la conductance cutanée. :: Contrairement à l'ANI, il est multiparamétrique ; un score > 25 évoque une réponse nociceptive.
-- L'ANI et le NOL sont deux noms commerciaux d'une même mesure fondée uniquement sur l'EEG. :: Ils reposent sur des signaux végétatifs différents et n'analysent pas l'EEG.
-- La pupillométrie observe un myosis réflexe lorsqu'une stimulation nociceptive n'est pas suffisamment couverte. :: La nociception déclenche un réflexe de dilatation pupillaire (mydriase).
-- Les bêtabloquants et l'âge du patient n'influencent pas l'interprétation des indices de nociception. :: L'âge, les bêtabloquants, le terrain et la profondeur d'anesthésie modifient la réponse végétative : ces indices se confrontent à la clinique.
-> ANI (variabilité respiratoire de la FC), NOL (multiparamétrique) et pupillométrie (réflexe de dilatation pupillaire) explorent des réponses autonomes à la nociception. Aucun n'est parfait : ils complètent la clinique (PA, FC, larmes, sueurs).
++ L'ANI suit la variabilité cardiaque liée à la respiration. :: Elle reflète le tonus vagal : 50–70 adapté, < 50 insuffisant.
++ Le NOL combine plusieurs signaux, dont la conductance de la peau. :: Au-dessus de 25, il évoque une réponse nociceptive.
+- L'ANI et le NOL analysent le signal de l'EEG frontal. :: Ils reposent sur des signaux végétatifs.
+- La pupille se resserre quand une stimulation est mal couverte. :: Elle se dilate.
+- Un traitement bêtabloquant améliore la précision de ces indices. :: Il complique l'interprétation, comme l'âge et d'autres médicaments.
+> ANI (variabilité de la FC), NOL (plusieurs signaux) et pupillométrie explorent des réponses végétatives. Ils complètent la clinique : PA, FC, larmes, sueurs.
 @ p. 43, 44 et 46
 
 QCM · Train-de-quatre et décurarisation
 Concernant le monitorage de la curarisation par le train-de-quatre (TOF), quelles propositions sont exactes ?
-+ Quatre réponses visibles à l'œil nu ne suffisent pas à écarter une curarisation résiduelle. :: L'œil ne détecte plus l'épuisement lorsque le rapport T4/T1 dépasse environ 0,4 ; seule la mesure quantitative est fiable.
-+ L'objectif de récupération avant extubation est un rapport T4/T1 ≥ 0,9 mesuré de façon quantitative. :: On stimule le nerf ulnaire (4 stimulations à 2 Hz) pour évaluer l'adducteur du pouce.
-+ En l'absence de réponse au TOF, le compte post-tétanique (PTC) permet d'évaluer un bloc profond. :: Une stimulation tétanique provoque des réponses transitoires qui situent la profondeur du bloc.
-- Le nombre de réponses au TOF et le rapport T4/T1 mesurent exactement la même étape de récupération. :: Le compte (0 à 4) évalue la profondeur du bloc ; le rapport T4/T1 évalue la récupération finale.
-- La présence de quatre réponses au TOF garantit que le patient est suffisamment profondément endormi. :: Le TOF n'explore que la jonction neuromusculaire, jamais la conscience ni l'hypnose.
-> On distingue le compte TOF (0 à 4, profondeur), le PTC (si TOF = 0, bloc profond) et le rapport T4/T1 quantitatif (≥ 0,9 requis avant extubation).
++ Quatre réponses visibles n'écartent pas une curarisation résiduelle. :: L'œil ne voit pas un bloc résiduel : il faut mesurer le rapport.
++ On extube avec un rapport T4/T1 mesuré à 0,9 ou plus. :: Nerf ulnaire, adducteur du pouce.
++ Sans réponse au TOF, le compte post-tétanique situe le bloc profond. :: La stimulation tétanique fait réapparaître des réponses.
+- Le nombre de réponses et le rapport T4/T1 mesurent la même étape. :: Le compte suit la profondeur ; le rapport suit la récupération.
+- Quatre réponses au TOF montrent que l'hypnose est suffisante. :: Le TOF n'explore que la jonction neuromusculaire.
+> Compte TOF (0 à 4) : profondeur ; PTC si TOF à 0 : bloc profond ; rapport T4/T1 ≥ 0,9 mesuré : extubation possible.
 @ p. 47 et 48
 
 QCM · Retour des fonctions au réveil et réveil retardé
 Concernant le réveil normal et la démarche face à un réveil retardé, quelles propositions sont exactes ?
-+ Au réveil, la ventilation spontanée et les réflexes de protection reviennent avant l'éveil, la conscience puis l'orientation. :: Le SNC se rallume par étages, du bulbe vers le cortex et l'hippocampe.
-+ Un patient peut être extubé lorsqu'il répond aux ordres simples, ventile efficacement, protège ses voies aériennes, est normotherme et a un T4/T1 ≥ 0,9. :: L'ouverture isolée des yeux ne suffit pas.
-+ Devant un réveil retardé, on recherche d'abord une cause médicamenteuse, puis métabolique, puis neurologique. :: Médicaments (hypnotiques, morphiniques, curares, benzodiazépines), métabolisme (glycémie, température, capnie, natrémie), puis cerveau (AVC, hématome, HTIC).
-+ Une hyponatrémie peut expliquer un retard de réveil après certains gestes comme une résection endoscopique de prostate. :: Elle fait partie des causes métaboliques à évoquer selon le contexte chirurgical.
-- L'orientation temporo-spatiale complète est la première fonction à revenir après l'arrêt des agents anesthésiques. :: Orientation et mémoire reviennent en dernier, d'où la fréquence d'une confusion transitoire au réveil.
-> Ordre du réveil : 1 ventilation spontanée (bulbe) → 2 déglutition/toux (tronc) → 3 éveil → 4 réponse aux ordres → 5 orientation/mémoire. Devant un retard : médicaments, métabolisme, puis complication cérébrale.
++ La ventilation spontanée revient avant la réponse aux ordres. :: Le SNC se rallume du bulbe vers le cortex.
++ L'extubation demande aussi une température normale. :: Avec ordres simples, toux, ventilation efficace et T4/T1 ≥ 0,9.
++ Les médicaments sont la première cause de retard à chercher. :: Puis le métabolisme, puis le cerveau.
++ Une hyponatrémie est à évoquer après une résection de prostate. :: C'est une cause métabolique de retard.
+- L'orientation revient avant l'ouverture des yeux à l'appel. :: Orientation et mémoire reviennent en dernier.
+> Ordre : ventilation spontanée, déglutition et toux, éveil, réponse aux ordres, orientation et mémoire. Retard : médicaments, métabolisme (glycémie, température, capnie, natrémie), cerveau.
 @ p. 48 et 49
 
 QCU · Retard de réveil en SSPI
 En SSPI, 40 minutes après une anesthésie générale, un patient reste difficilement réveillable ; sa fréquence respiratoire est à 6/min, ses pupilles sont en myosis serré et symétrique, et il n'y a pas de déficit moteur focal. Quelle est l'hypothèse prioritaire ?
-- Un AVC ischémique du tronc cérébral. :: Il donnerait volontiers des signes asymétriques, des atteintes de nerfs crâniens ou des anomalies pupillaires asymétriques.
-- Une curarisation résiduelle profonde. :: Elle entraîne une faiblesse musculaire et une détresse ventilatoire avec agitation, sans provoquer de myosis serré.
-- Une hypoglycémie sévère isolée. :: Elle doit être vérifiée systématiquement par une glycémie capillaire, mais elle n'explique pas un myosis serré symétrique typique.
-+ Un surdosage en morphinique. :: L'association dépression respiratoire (bradypnée), somnolence/coma et myosis serré bilatéral en est la signature classique.
-- Un engagement temporal débutant. :: Un engagement temporal se manifeste par une mydriase unilatérale aréactive associée à un coma, pas par un myosis symétrique.
-> Bradypnée + coma + myosis serré bilatéral = surdosage morphinique jusqu'à preuve du contraire. Conduite : stimuler, libérer les voies aériennes, oxygéner/ventiler, appeler le médecin et titrer la naloxone (sans oublier de contrôler glycémie et TOF).
+- Un AVC du tronc cérébral. :: Il donnerait plutôt des signes de nerfs crâniens ou des pupilles asymétriques.
+- Une curarisation résiduelle. :: Elle ne donne pas de myosis ; elle se vérifie au TOF.
+- Une hypoglycémie. :: Elle se contrôle, mais n'explique pas le myosis serré.
++ Un surdosage en morphinique. :: Coma, bradypnée et myosis bilatéral.
+- Un engagement temporal. :: Il donne une mydriase d'un côté.
+> Bradypnée + coma + myosis serré bilatéral : surdosage morphinique jusqu'à preuve du contraire. On stimule, on libère les voies aériennes, on ventile, on appelle ; glycémie et TOF se contrôlent en parallèle.
 @ p. 48, 49, 61 et 102
+
+QCU · Retard de réveil sans myosis
+En SSPI, un patient qui a reçu du rocuronium respire mal, bouge peu, ses pupilles sont normales et il suit du regard. Quel examen oriente le mieux ?
+- Une glycémie capillaire, à la recherche d'une hypoglycémie. :: L'hypoglycémie altère l'éveil ; ici le patient suit du regard.
+- Une pupillométrie, à la recherche d'un effet morphinique. :: Les pupilles sont normales.
++ Un train-de-quatre, avec mesure du rapport T4/T1. :: Faiblesse et éveil conservé évoquent une curarisation résiduelle.
+- Un EEG frontal, à la recherche d'une hypnose résiduelle. :: L'éveil est conservé ; le muscle est en cause.
+- Un essai de naloxone, à visée de test. :: Ni myosis ni trouble de l'éveil : un morphinique est peu probable.
+> Éveil conservé, faiblesse et ventilation inefficace : penser curarisation résiduelle et mesurer le rapport T4/T1. La naloxone répond à coma, bradypnée et myosis.
+@ p. 47 à 49
 
 QCM · Débit cérébral et polygone de Willis
 Concernant la vascularisation cérébrale et le polygone de Willis, quelles propositions sont exactes ?
-+ Le cerveau représente environ 2 % du poids du corps mais reçoit environ 15 % du débit cardiaque et consomme 20 % de l'O2 et du glucose. :: Sans réserve énergétique, un arrêt circulatoire provoque une perte de connaissance en une dizaine de secondes.
-+ Les artères carotides internes donnent les artères cérébrales antérieures et moyennes, irriguant la circulation antérieure. :: Les deux artères vertébrales s'unissent en tronc basilaire, qui donne les artères cérébrales postérieures (circulation postérieure).
-+ Les artères communicantes antérieure et postérieures permettent des suppléances en cas de sténose progressive d'un axe artériel. :: La communicante antérieure relie les deux ACA ; les communicantes postérieures relient circulation antérieure et postérieure.
-- Le polygone de Willis est anatomiquement complet chez la quasi-totalité des adultes, garantissant une suppléance identique d'un patient à l'autre. :: Les variantes anatomiques (communicante absente ou hypoplasique) sont fréquentes et expliquent une tolérance très variable à une occlusion.
-- Un débit sanguin cérébral inférieur à 50 mL/100 g/min entraîne immédiatement une mort neuronale irréversible. :: 50 mL/100 g/min est la valeur normale ; le silence électrique survient sous 20 et la mort neuronale sous 10 mL/100 g/min.
-> Cerveau : ≈ 50 mL/100 g/min (< 20 pénombre/silence électrique, < 10 mort neuronale). Le polygone de Willis relie systèmes carotidien et vertébro-basilaire, mais ses nombreuses variantes conditionnent la qualité des suppléances.
-@ p. 53 à 56
++ Le cerveau reçoit environ 15 % du débit cardiaque pour 2 % du poids. :: Il consomme environ 20 % de l'O2 et du glucose, sans réserve.
++ Les carotides internes donnent les cérébrales antérieures et moyennes. :: Les vertébrales forment le tronc basilaire, qui donne les postérieures.
+- Les artères cérébrales moyennes ferment le polygone en arrière. :: Ce sont les communicantes postérieures ; les moyennes partent sur le côté.
++ Une sténose progressive peut être compensée par les communicantes. :: Le sang vient de l'autre côté ou de l'arrière.
+- Le polygone est complet et identique chez la plupart des adultes. :: Les variantes sont fréquentes et changent la tolérance à une occlusion.
+> Débit normal ≈ 50 mL/100 g/min ; silence électrique sous 20, mort neuronale sous 10. En arrêt circulatoire : perte de connaissance en 10 s environ, lésions irréversibles en 5 min environ. Le polygone relie systèmes carotidien et vertébro-basilaire ; ses variantes conditionnent les suppléances.
+@ p. 53 à 56 et 94
+
+QCM · Territoires artériels
+Concernant l'occlusion d'une artère cérébrale, quelles associations sont exactes ?
++ Cérébrale antérieure gauche : déficit surtout de la jambe droite. :: Avec troubles du comportement (lobe frontal).
++ Cérébrale moyenne superficielle gauche : face et bras droits, aphasie. :: L'hémisphère gauche est le plus souvent dominant.
+- Cérébrale moyenne profonde droite : déficit de la face droite, sans le bras. :: Le déficit est à gauche et touche face, bras et jambe.
++ Cérébrale postérieure : perte d'une moitié du champ visuel. :: Hémianopsie latérale homonyme.
+- Tronc basilaire : aphasie sans trouble de l'éveil. :: Il donne des troubles de l'éveil, des pupilles et des nerfs crâniens.
+> Antérieure : jambe. Moyenne superficielle : face et bras, aphasie à gauche. Moyenne profonde : trois étages. Postérieure : vision. Basilaire : éveil, pupilles, nerfs crâniens. Le déficit est du côté opposé.
+@ p. 57
 
 QCU · Territoire d'un AVC hémisphérique
 Un patient de 65 ans en fibrillation atriale non anticoagulée présente brutalement une hémiplégie gauche touchant de manière égale la face, le bras et la jambe. Quelle artère est la plus probablement occluse ?
-- L'artère cérébrale antérieure droite. :: Son occlusion donne un déficit moteur prédominant à la jambe controlatérale, souvent associé à des troubles frontaux.
-+ L'artère cérébrale moyenne droite (territoire profond). :: Son territoire profond irrigue la capsule interne droite, où convergent les fibres motrices de la face, du bras et de la jambe avant leur croisement bulbaire.
-- L'artère cérébrale moyenne gauche (territoire superficiel). :: Elle provoquerait un déficit droit prédominant à la face et au bras, accompagné d'une aphasie si l'hémisphère est dominant.
-- L'artère cérébrale postérieure droite. :: Elle irrigue le lobe occipital et donne surtout une hémianopsie latérale homonyme gauche.
-- Le tronc basilaire. :: Son occlusion provoque plutôt un coma, des vertiges, des atteintes de nerfs crâniens et des déficits souvent bilatéraux.
-> Déficit gauche → hémisphère droit (les voies motrices croisent dans le bulbe). Hémiplégie proportionnelle aux trois étages (face, bras, jambe) → convergence des fibres dans la capsule interne, irriguée par l'artère cérébrale moyenne profonde.
+- L'artère cérébrale antérieure droite. :: Elle donne un déficit surtout à la jambe gauche.
++ L'artère cérébrale moyenne droite. :: Son territoire profond irrigue la capsule interne, où convergent les voies de la face, du bras et de la jambe.
+- L'artère cérébrale moyenne gauche. :: Le déficit serait à droite, souvent avec une aphasie.
+- L'artère cérébrale postérieure droite. :: Elle donne surtout une hémianopsie.
+- Le tronc basilaire. :: Il donne un coma, des vertiges et des signes souvent bilatéraux.
+> Déficit gauche : hémisphère droit. Trois étages touchés également : capsule interne, irriguée par l'artère cérébrale moyenne profonde.
 @ p. 57 à 60 et 62
 
 QCU · Coma brutal et circulation postérieure
 Un patient en fibrillation atriale présente brutalement des céphalées, des vertiges, une anisocorie et un coma d'emblée nécessitant l'intubation. Quel territoire vasculaire est le plus probablement concerné ?
-- Le territoire carotidien droit. :: Il provoque surtout un déficit hémicorporel gauche, rarement un coma brutal d'emblée avec vertiges et atteinte du III.
-- Le territoire carotidien gauche. :: Il donne classiquement un déficit droit et une aphasie plutôt qu'un tableau initial du tronc cérébral.
-+ Le territoire vertébro-basilaire. :: Il irrigue le tronc cérébral (substance réticulée de l'éveil, noyau du III), le cervelet et les lobes occipitaux.
-- Le sinus veineux sagittal supérieur. :: Une thrombose veineuse cérébrale s'installe habituellement de façon plus progressive, sans ce tableau embolique aigu du tronc.
-- L'artère cérébrale antérieure bilatérale. :: Elle touche les faces internes des lobes frontaux (jambes, comportement), sans expliquer l'anisocorie ni les vertiges.
-> Coma brutal + signes du tronc cérébral (anisocorie par atteinte du III, vertiges cérébelleux/vestibulaires) = évoquer une thrombose du tronc basilaire, urgence absolue de reperfusion (thrombectomie).
+- Carotidien droit. :: Il donne surtout un déficit du côté gauche.
+- Carotidien gauche. :: Il donne un déficit droit et une aphasie.
++ Vertébro-basilaire. :: Il irrigue le tronc (éveil, noyau du III), le cervelet et l'occipital.
+- Veineux (sinus sagittal supérieur). :: Il n'explique pas l'ensemble des signes du tronc.
+- Cérébral antérieur des deux côtés. :: Il touche les jambes et le comportement.
+> Coma brutal + signes du tronc (anisocorie, vertiges) : penser à une thrombose du tronc basilaire, urgence de reperfusion.
 @ p. 63 à 65
 
 QCM · Conduite devant un AVC en SSPI
 Au réveil en SSPI, un patient présente une asymétrie faciale et une faiblesse nouvelle du bras droit, hors territoire d'un bloc locorégional. Quelles actions sont adaptées ?
-+ Comparer immédiatement à l'examen neurologique préopératoire et noter l'heure du début ou de la dernière normalité. :: L'horaire conditionne l'accès aux traitements de reperfusion (thrombolyse ≤ 4 h 30, thrombectomie jusqu'à 24 h selon l'imagerie).
-+ Alerter sans délai le médecin anesthésiste et la filière AVC pour une imagerie cérébrale urgente. :: Un déficit focal nouveau au réveil ne doit pas être attribué d'emblée aux médicaments de l'anesthésie.
-+ Contrôler la glycémie capillaire, la pression artérielle, la SpO2 et la température, et éviter les solutés glucosés. :: L'hypoglycémie peut mimer un AVC ; fièvre, hyperglycémie et hypoxémie aggravent les lésions ischémiques.
-+ Maintenir le patient à jeun jusqu'à évaluation de la déglutition et ne pas faire baisser la pression artérielle sans prescription. :: La pénombre ischémique dépend de la PA ; l'oxygène n'est administré que si la SpO2 est ≤ 94 %.
-- Administrer un antihypertenseur IV dès que la PAS dépasse 150 mmHg pour prévenir un saignement. :: Abaisser brutalement la PA sans prescription menace la perfusion de la pénombre ischémique.
-> Devant un signe VITE nouveau en SSPI : comparer à l'état de base, dater, vérifier glycémie/PA/SpO2/T°, alerter immédiatement la filière AVC, laisser à jeun, pas de glucosé, pas de baisse intempestive de la PA, O2 seulement si SpO2 ≤ 94 %.
++ Noter l'heure du début ou de la dernière normalité. :: Elle conditionne thrombolyse (≤ 4 h 30) et thrombectomie (jusqu'à 24 h selon l'imagerie).
++ Alerter sans délai le médecin anesthésiste et la filière AVC. :: Même filière et même horloge qu'en ville.
++ Contrôler glycémie, pression, SpO2 et température. :: Ces anomalies aggravent les lésions ou imitent un AVC.
+- Baisser la pression dès 150 mmHg pour éviter un saignement. :: Pas de baisse sans prescription : la pénombre en dépend.
+- Donner de l'oxygène pour une SpO2 à 97 % et un soluté glucosé. :: O2 si SpO2 ≤ 94 % ; pas de soluté glucosé.
+> Signe VITE nouveau en SSPI : comparer à l'état de base, dater, vérifier glycémie, PA, SpO2, température, alerter, laisser à jeun, ne pas faire baisser la PA sans prescription.
 @ p. 66
 
 QCM · Pénombre ischémique et thrombectomie
 Un patient est pris en charge sous anesthésie générale pour thrombectomie d'un AVC ischémique. Quelles propositions sont exactes ?
-+ La pénombre est un tissu encore viable mais privé d'autorégulation, dont le débit suit directement la pression artérielle. :: Toute chute de PA à l'induction réduit sa perfusion collatérale et agrandit le cœur de l'infarctus.
-+ Avant la recanalisation, on vise classiquement une PAS entre 140 et 180 mmHg (PAD < 105 mmHg) avec un vasopresseur prêt avant l'induction. :: L'anticipation de l'hypotension d'induction est une priorité majeure de l'IADE.
-+ La ventilation doit maintenir une normocapnie, car l'hypocapnie vasoconstricte les artères collatérales. :: On vise une PaCO2 de 35 à 45 mmHg et l'absence d'hypoxémie.
-- Après une recanalisation réussie, un abaissement intensif de la PAS en dessous de 140 mmHg est recommandé pour protéger le parenchyme. :: Après recanalisation, on maintient la PA ≤ 180/105 mmHg pendant 24 h en évitant un abaissement intensif (< 140 mmHg).
-- L'anesthésie générale protège la pénombre d'une hypotension transitoire en divisant par dix les besoins du cerveau. :: L'AG réduit le métabolisme mais ne compense pas l'effondrement du débit dans une zone ayant perdu son autorégulation.
-> En thrombectomie, la pénombre est pression-dépendante : vasopresseur prêt avant l'induction (PAS 140–180 avant recanalisation, ≤ 180/105 après sans descendre activement sous 140), normocapnie, normothermie, glycémie 1,4–1,8 g/L, sans retarder la ponction.
++ Le débit de la pénombre suit directement la pression artérielle. :: Elle a perdu son autorégulation.
++ Le vasopresseur est prêt avant l'induction. :: Objectif de PAS : 140 à 180 mmHg avant recanalisation.
+- Une hypocapnie modérée améliore le débit des collatérales. :: Elle les contracte ; on vise la normocapnie.
+- Après recanalisation, on ramène la PAS sous 140 mmHg. :: On reste sous 180/105 pendant 24 h, sans abaissement intensif.
+- L'AG protège la pénombre d'une chute de pression transitoire. :: Chaque chute de pression agrandit le cœur de l'infarctus.
+> La pénombre dépend de la pression : vasopresseur prêt, PAS 140–180 avant recanalisation, < 180/105 après, normocapnie, normothermie, glycémie contrôlée, sans retarder la ponction.
 @ p. 67, 68 et 111
+
+QCU · Hypotension pendant une thrombectomie
+Juste après l'induction d'une AG pour thrombectomie, la PAS passe de 165 à 105 mmHg. Quelle est la priorité ?
+- Hyperventiler pour redistribuer le débit vers la zone ischémique. :: L'hypocapnie contracte les collatérales.
+- Attendre la recanalisation, qui rétablira le débit. :: Pendant l'attente, le cœur de l'infarctus s'étend.
++ Remonter la pression sans délai par un vasopresseur. :: La pénombre a perdu son autorégulation.
+- Baisser la température pour réduire les besoins du cerveau. :: On vise la normothermie.
+- Arrêter l'hypnotique et réveiller le patient. :: On retarderait le geste ; la pression se corrige à part.
+> Dans la pénombre, le débit suit la pression : la chute de PA à l'induction se prévient et se corrige tout de suite.
+@ p. 67 et 68
 
 QCM · Topographie des déficits : central, périphérique et médullaire
 Concernant l'orientation topographique d'un déficit moteur à l'examen clinique, quelles propositions sont exactes ?
-+ Un syndrome pyramidal (atteinte centrale) associe classiquement, après une phase initiale parfois flasque, des réflexes ostéotendineux vifs, une spasticité et un signe de Babinski. :: À l'inverse, une atteinte périphérique (racine ou nerf) donne des réflexes abolis, une hypotonie et une amyotrophie précoce avec fasciculations.
-+ L'association d'un niveau sensitivo-moteur précis, de signes bilatéraux sous ce niveau, de troubles sphinctériens et d'une face épargnée oriente vers la moelle épinière. :: On distingue ainsi le syndrome lésionnel (au niveau de l'atteinte) et le syndrome sous-lésionnel (voies longues).
-+ Une atteinte du tronc cérébral peut réaliser un syndrome alterne, touchant un nerf crânien du côté de la lésion et les membres du côté opposé. :: Les voies longues n'ont pas encore croisé ou viennent de croiser selon l'étage, alors que le nerf crânien est homolatéral.
-- Un déficit sensitif suit exactement la même carte cutanée qu'il soit d'origine radiculaire ou tronculaire. :: Les dermatomes (racines) et les territoires tronculaires (nerfs terminaux) ont des répartitions différentes après le brassage des plexus.
-- Des réflexes ostéotendineux vifs aux membres inférieurs écartent une compression médullaire cervicale. :: Ils témoignent au contraire d'une atteinte des voies pyramidales centrales au-dessus du niveau testé.
-> Bien décrire la répartition (face épargnée ou non, un ou deux côtés, niveau, ROT) permet d'orienter entre hémisphère (controlatéral), tronc (alterne), moelle (lésionnel + sous-lésionnel, face épargnée) et nerf périphérique (ROT abolis, hypotonie).
-@ p. 70 à 72, 76 à 78
++ Réflexes vifs, spasticité et Babinski évoquent une atteinte centrale. :: Après une phase parfois flasque.
++ Une face épargnée et un niveau évoquent la moelle. :: Surtout avec des signes bilatéraux et des troubles sphinctériens.
++ Un syndrome alterne évoque le tronc cérébral. :: Nerf crânien du côté de la lésion, corps du côté opposé.
+- Réflexes abolis et fasciculations évoquent une lésion de la capsule interne. :: Ils évoquent une atteinte périphérique.
+- Une racine et un nerf terminal ont le même territoire sensitif. :: Les cartes diffèrent après le brassage des plexus.
+> Hémisphère : déficit opposé. Tronc : alterne. Moelle : face épargnée, niveau, signes en dessous. Périphérie : réflexes abolis, hypotonie, amyotrophie précoce.
+@ p. 72 et 76 à 78
+
+QCU · Chute, jambes faibles et dysurie
+Quelques jours après une chute, une patiente a des fourmillements d'une épaule, marche mal, urine difficilement. Ses réflexes sont vifs aux jambes, sa face et son langage sont normaux. Où est la lésion ?
+- Dans l'hémisphère opposé à l'épaule. :: Le déficit toucherait un côté du corps, souvent la face.
+- Dans le tronc cérébral. :: Des signes de nerfs crâniens seraient attendus.
++ Dans la moelle cervicale. :: L'épaule donne le niveau ; les voies longues sont touchées en dessous.
+- Dans le plexus brachial. :: Il n'explique ni les jambes ni la dysurie.
+- Dans les nerfs périphériques des jambes. :: Les réflexes seraient abolis.
+> Niveau lésionnel (épaule) + signes sous-lésionnels (jambes, réflexes vifs, sphincters) + face épargnée : moelle cervicale, IRM médullaire en urgence.
+@ p. 70 à 72
 
 QCM · Traumatisé médullaire au bloc
 Un patient présente une lésion médullaire traumatique cervicale ou thoracique haute. Quelles propositions sont exactes pour sa prise en charge anesthésique ?
-+ Une lésion entre C3 et C5 menace le nerf phrénique et le diaphragme, rendant souvent une ventilation mécanique nécessaire. :: Au-dessus de C3 survient une apnée ; entre C5 et C8, la capacité vitale chute fortement et la toux devient inefficace.
-+ Une lésion au-dessus de T6 expose à un choc neurogène associant hypotension et bradycardie, mais impose aussi de rechercher une hémorragie associée. :: L'interruption sympathique entraîne une vasoplégie et empêche le cœur de s'accélérer (fibres T1–T4).
-+ À distance de la phase aiguë, une lésion en T6 ou au-dessus expose à une hyperréflexie autonome (HTA brutale et bradycardie) lors d'un geste chirurgical sous-lésionnel. :: C'est pourquoi un patient paraplégique doit être anesthésié même s'il ne ressent pas la douleur.
-+ La succinylcholine ne peut être utilisée que dans les 48 premières heures suivant le traumatisme médullaire. :: Au-delà de 48 h, la surexpression des récepteurs nicotiniques expose à une hyperkaliémie gravissime.
-- Chez un traumatisé médullaire aigu, la PAM doit être maintenue basse (autour de 55 mmHg) pour limiter l'œdème médullaire. :: Il faut au contraire perfuser la moelle : PAM ≥ 75–80 mmHg sans dépasser activement 90–95 mmHg, pendant 3 à 7 jours.
-> Traumatisé médullaire : rachis en rectitude à l'intubation, risque ventilatoire cervical (C3–C5 phrénique), choc neurogène (> T6, atropine prête à l'aspiration), succinylcholine ≤ 48 h seulement, perfusion médullaire maintenue, et risque chronique d'hyperréflexie autonome (> T6).
++ Une lésion de C3 à C5 menace le diaphragme. :: Par le nerf phrénique ; au-dessus de C3, c'est l'apnée.
++ Une lésion au-dessus de T6 peut donner hypotension et bradycardie. :: C'est le choc neurogène ; une hémorragie est à chercher aussi.
+- La PAM est maintenue basse pour limiter l'œdème de la moelle. :: On perfuse la moelle : PAM ≥ 75–80 mmHg.
++ L'atropine est prête pour l'aspiration trachéale. :: Le geste peut déclencher une bradycardie.
+- La succinylcholine se discute surtout après la première semaine. :: Elle se limite aux 48 premières heures.
+> Rachis en rectitude, risque ventilatoire cervical, choc neurogène (> T6), succinylcholine dans les 48 premières heures, perfusion médullaire maintenue (PAM 75–80 mmHg ou plus, sans dépasser activement 90–95).
+@ p. 73
+
+QCU · Paraplégique ancien
+Un paraplégique T4 ancien, qui ne sent rien, a une cystoscopie sans anesthésie. Sa pression monte à 220/110 et son pouls tombe à 42/min. Quelle est l'explication ?
+- Un choc neurogène. :: Il donne une hypotension, à la phase aiguë.
+- Un réflexe de Cushing par hypertension intracrânienne. :: Rien n'évoque une cause crânienne ; le geste vésical déclenche.
++ Une hyperréflexie autonome. :: Une stimulation sous la lésion la déclenche quand celle-ci est en T6 ou au-dessus.
+- Un surdosage d'anesthésique local urétral. :: Il donnerait des signes neurologiques et cardiaques d'un autre type.
+- Une réponse vagale simple au remplissage de la vessie. :: Elle donnerait une hypotension, pas une poussée d'hypertension.
+> Lésion à T6 ou au-dessus : après la phase aiguë et à vie, une stimulation sous la lésion (vessie, chirurgie) peut donner HTA brutale et bradycardie. Un paraplégique s'anesthésie même s'il ne sent rien.
 @ p. 73
 
 QCM · Croisement des voies et hémisection médullaire
 Un patient présente une lésion touchant uniquement la moitié droite de la moelle épinière thoracique (syndrome de Brown-Séquard). Sous le niveau lésionnel, quelles anomalies sont attendues ?
-+ Un déficit moteur et une perte de la proprioception du côté droit. :: Le faisceau pyramidal et les cordons postérieurs (voie lemniscale) croisent plus haut, dans le bulbe : leur lésion médullaire donne un déficit homolatéral.
-+ Une perte de la sensibilité à la douleur et à la température du côté gauche. :: Les fibres de la voie spinothalamique croisent dès leur entrée dans la moelle : le déficit thermoalgique est controlatéral.
-- Une perte de la sensibilité proprioceptive du côté gauche et un déficit moteur du côté gauche. :: Ces deux voies ont déjà croisé (ou croiseront) dans le bulbe ; dans la moelle, elles cheminent du même côté que le membre concerné.
-- Une abolition isolée de la sensibilité thermoalgique du côté droit. :: La voie spinothalamique est la seule des trois grandes voies à donner un déficit du côté opposé à l'hémisection.
-- Une paralysie faciale droite associée au déficit du membre inférieur droit. :: Les nerfs crâniens émergent au-dessus de la moelle : la face est épargnée dans une atteinte médullaire.
-> Voies pyramidale (motricité) et lemniscale (tact fin, proprioception) croisent dans le bulbe → déficit homolatéral en cas d'hémisection médullaire. Voie spinothalamique (douleur, température) croise d'emblée dans la moelle → déficit controlatéral.
++ Un déficit moteur à droite. :: La voie pyramidale a déjà croisé dans le bulbe.
++ Une perte de la proprioception à droite. :: Les cordons postérieurs croisent plus haut, dans le bulbe.
++ Une perte de la sensibilité à la douleur et au froid à gauche. :: La voie spinothalamique croise dès l'entrée dans la moelle.
+- Une perte du tact fin et de la vibration à gauche. :: Ils suivent les cordons postérieurs, du même côté que la lésion.
+- Une paralysie faciale droite associée. :: La face est épargnée dans une atteinte médullaire.
+> Voies pyramidale et lemniscale : croisement dans le bulbe, donc déficit du côté de la lésion médullaire. Voie spinothalamique : croisement dans la moelle, donc déficit du côté opposé.
 @ p. 74, 75, 79 et 82
 
 QCM · Paralysie faciale centrale et périphérique
 Au réveil d'une intervention, vous observez une asymétrie du visage et demandez au patient de fermer les yeux, plisser le front et montrer les dents. Quelles propositions sont exactes ?
-+ Une paralysie faciale centrale touche le bas du visage du côté opposé à la lésion cérébrale, tout en épargnant le front. :: Le haut du visage reçoit une commande bilatérale des deux hémisphères, ce qui protège le front.
-+ Une paralysie faciale périphérique touche l'ensemble de l'hémivisage du même côté que la lésion, empêchant de fermer l'œil et de plisser le front. :: Elle résulte d'une atteinte du noyau ou du nerf facial (VII) après la convergence des commandes corticales.
-- L'impossibilité de plisser le front et de fermer l'œil signe une atteinte corticale controlatérale. :: L'atteinte du territoire supérieur de la face oriente au contraire vers une paralysie périphérique homolatérale.
-- Dans une paralysie faciale centrale, la déviation de la bouche se situe du même côté que l'AVC hémisphérique. :: Le bas du visage est commandé par l'hémisphère opposé : la faiblesse de la bouche est controlatérale à la lésion.
-- Demander au patient de serrer les dents suffit à distinguer une paralysie faciale centrale d'une paralysie périphérique. :: L'élément discriminant est l'examen du haut du visage (fermeture des yeux et plissement du front).
-> Front épargné + atteinte du bas du visage controlatérale = paralysie faciale centrale (AVC hémisphérique). Front atteint + œil qui ne ferme pas + bas du visage homolatéral = paralysie faciale périphérique (nerf facial).
++ Un front épargné oriente vers une paralysie centrale. :: Le front est commandé par les deux hémisphères.
+- Un œil qui ne se ferme pas oriente vers une lésion du cortex. :: Il oriente vers une atteinte périphérique.
++ La paralysie périphérique touche tout l'hémivisage du côté de la lésion. :: Le noyau ou le nerf facial est atteint.
+- La paralysie centrale touche le bas du visage du côté de la lésion. :: Elle touche le côté opposé à la lésion.
+- Montrer les dents suffit à distinguer les deux formes. :: C'est le haut du visage qui les distingue.
+> Front épargné + bas du visage opposé à la lésion : centrale. Front atteint + œil qui ne ferme pas + même côté : périphérique.
 @ p. 80 et 81
 
 QCM · Rachianesthésie : repères et extension haute
 Concernant les repères anatomiques de la rachianesthésie et la gestion d'une extension trop haute, quelles propositions sont exactes ?
-+ Chez l'adulte, la ponction se réalise en L3–L4 ou L4–L5, sous le cône médullaire qui se termine en L1–L2. :: La ligne de Tuffier (crêtes iliaques) constitue un repère voisin de L4.
-+ L'apparition d'une bradycardie marquée traduit l'atteinte des fibres cardio-accélératrices T1–T4, et des fourmillements des mains signalent une extension vers C6–C8. :: Si le bloc atteint C3–C5, le nerf phrénique est touché avec risque d'apnée.
-+ En cas de bloc trop haut, il faut surélever les jambes sans mettre en Trendelenburg et, si une intubation est nécessaire, endormir le patient avant d'intuber. :: Le Trendelenburg ferait encore monter une solution hyperbare ; un patient paralysé peut rester parfaitement conscient.
-+ Le niveau sensitif se teste au froid, des deux côtés, en visant par exemple T10 (ombilic) pour la hanche ou T4 (mamelons) pour une césarienne. :: Le test au froid explore la voie spinothalamique et doit être répété pour suivre l'évolution du bloc.
-- Lorsqu'une rachianesthésie atteint les mains, la patiente perd d'emblée conscience avant toute gêne respiratoire. :: En C6–C8, la patiente ressent des fourmillements des mains et une dyspnée (intercostaux paralysés) mais parle encore ; la perte de conscience survient lors d'une rachianesthésie totale atteignant le tronc.
-> Repères : cône L1–L2, ponction L3–L4/L4–L5, T10 ombilic, T6 xiphoïde, T4 mamelons. Bloc trop haut : appel à l'aide, O2, vasopresseurs/atropine/remplissage, jambes surélevées sans Trendelenburg (DLG chez la femme enceinte), ventilation et intubation après induction hypnotique.
-@ p. 83 à 85
++ On ponctionne en L3–L4 ou L4–L5, sous le cône médullaire. :: Chez l'adulte, il se termine en L1–L2.
++ La ligne de Tuffier passe près de L4. :: Elle relie les crêtes iliaques.
++ Le niveau se teste au froid, des deux côtés, jusqu'à la levée du bloc. :: Le froid explore la voie spinothalamique.
+- Le niveau T6 correspond aux mamelons. :: T4 : mamelons ; T6 : xiphoïde ; T10 : ombilic.
+- Le Trendelenburg améliore le retour veineux d'un bloc qui monte. :: Il ferait encore monter le produit ; on surélève les jambes.
+> Cône L1–L2, ponction L3–L4 ou L4–L5 ; T4 mamelons (césarienne), T6 xiphoïde, T10 ombilic, L1 pli inguinal, S2–S5 périnée. Bloc trop haut : jambes surélevées, sans Trendelenburg.
+@ p. 83 et 84
+
+QCM · Césarienne et mains qui fourmillent
+Dix minutes après une rachianesthésie pour césarienne, la patiente a les mains engourdies, la PA à 75/40, la FC à 44/min, et parle normalement. Quelles propositions sont exactes ?
++ Le bloc atteint les niveaux C6–C8. :: Les mains en dépendent.
++ La bradycardie vient de l'atteinte des fibres T1–T4. :: Ce sont les fibres cardio-accélératrices.
++ Une dyspnée est possible à ce stade. :: Intercostaux et abdominaux sont paralysés.
++ L'extension suivante menace le diaphragme. :: C3–C5, nerf phrénique.
++ S'il faut l'intuber, elle est d'abord endormie. :: Paralysée ne veut pas dire endormie.
+> Appel à l'aide, O2, rester à la tête ; vasopresseur, atropine si bradycardie, adrénaline si collapsus, remplissage ; jambes surélevées et décubitus latéral gauche ; assister la ventilation, intuber après induction.
+@ p. 84 et 85
 
 QCM · Pupilles et engagements cérébraux
 Un patient victime d'un traumatisme crânien présente un score de Glasgow à 5, une mydriase droite aréactive et un enroulement de l'hémicorps gauche. Quelles propositions sont exactes ?
-+ La mydriase droite s'explique par la compression du nerf oculomoteur (III) droit lors d'un engagement temporal droit. :: Le nerf III véhicule la voie parasympathique qui resserre la pupille ; sa compression laisse la pupille dilatée du même côté.
-+ L'enroulement gauche résulte de la compression des voies motrices droites au-dessus de leur croisement bulbaire. :: L'effet de masse comprime le pédoncule cérébral droit et menace rapidement le tronc cérébral.
-+ L'association d'une hypertension artérielle et d'une bradycardie (réflexe de Cushing) est un signe d'alarme d'HTIC sévère et d'engagement. :: Un engagement amygdalien de fosse postérieure expose en outre à des troubles du rythme et ventilatoires brutaux.
-- La mydriase unilatérale est compatible avec une imprégnation morphinique résiduelle. :: Les morphiniques provoquent un myosis serré bilatéral, jamais une mydriase unilatérale.
-- Un engagement central ou de fosse postérieure se révèle uniquement par une mydriase unilatérale précoce. :: Un engagement central peut débuter par un myosis et une respiration de Cheyne-Stokes ; l'engagement amygdalien donne torticolis, troubles ventilatoires et rythmiques.
-> Voie parasympathique (Edinger-Westphal → III → sphincter) : myosis. Coma + mydriase unilatérale + déficit controlatéral = engagement temporal : urgence neurochirurgicale absolue (osmothérapie, évacuation).
-@ p. 86 à 90 et 92
++ La mydriase vient de la compression du nerf III droit. :: Il porte la voie qui resserre la pupille.
++ L'enroulement gauche vient du pédoncule cérébral droit comprimé. :: Les voies motrices n'ont pas encore croisé.
+- La mydriase évoque un surdosage morphinique associé. :: Les morphiniques donnent un myosis des deux côtés.
+- Le scanner attendu montre un hématome à gauche. :: La masse est du côté de la mydriase, à droite.
++ L'osmothérapie et l'avis neurochirurgical sont urgents. :: Coma et mydriase unilatérale signent l'engagement.
+> Coma + mydriase unilatérale + déficit opposé : engagement temporal. L'hémisphère comprimé coince le III, puis le tronc. Urgence neurochirurgicale.
+@ p. 86 à 88 et 90
+
+QCM · Types d'engagement
+Concernant les engagements cérébraux, quelles propositions sont exactes ?
++ L'engagement amygdalien menace le rythme cardiaque et la ventilation. :: Les centres du bulbe sont comprimés.
+- L'engagement sous la faux donne une mydriase précoce. :: Il est souvent peu symptomatique ; la mydriase évoque l'engagement temporal.
++ L'engagement central peut donner une respiration de Cheyne-Stokes. :: Avec des troubles de la vigilance.
+- L'absence de mydriase permet d'écarter un engagement. :: Un engagement central peut débuter autrement, parfois par un myosis.
++ Hypertension et bradycardie associées sont un signe d'alarme. :: C'est le réflexe de Cushing.
+> Sous-falcoriel : souvent peu symptomatique. Temporal : mydriase unilatérale. Central : vigilance, Cheyne-Stokes. Amygdalien : torticolis, troubles du rythme et de la ventilation.
+@ p. 92
 
 QCU · Pupille après bloc interscalénique
 Après réalisation d'un bloc interscalénique droit pour chirurgie de l'épaule, un patient parfaitement réveillé et cohérent présente un myosis et un ptosis de l'œil droit. Quelle est l'explication la plus probable ?
-+ Un syndrome de Claude Bernard-Horner par diffusion locale vers le sympathique cervical. :: Le sympathique dilate la pupille et soulève la paupière ; son blocage homolatéral donne myosis et ptosis bénins, qui régressent avec le bloc.
-- Une compression du nerf oculomoteur (III) droit par un hématome cervical profond. :: Une atteinte du nerf III provoquerait une mydriase (perte du tonus parasympathique constricteur), et non un myosis.
-- Une intoxication systémique précoce aux anesthésiques locaux après passage vasculaire. :: Elle se manifesterait par des signes neurologiques centraux (goût métallique, acouphènes, confusion, convulsions) ou cardiaques, pas par un myosis unilatéral isolé.
-- Un surdosage en morphinique administré en prémédication avant la réalisation du bloc. :: Un effet morphinique est bilatéral et s'accompagne volontiers de somnolence et d'une baisse de la fréquence respiratoire.
-- Une ischémie aiguë du tronc cérébral par ponction accidentelle de l'artère vertébrale. :: Le patient est bien réveillé sans autre signe neurologique, alors que le contexte du bloc cervical explique directement le tableau.
-> La voie sympathique pupillaire descend de l'hypothalamus au centre cilio-spinal (C8–T2) puis remonte par le ganglion cervical supérieur. Sa proximité avec le plexus brachial explique le syndrome de Claude Bernard-Horner (myosis + ptosis homolatéral), effet attendu et transitoire.
++ Un bloc du sympathique cervical (Claude Bernard-Horner). :: Le sympathique dilate la pupille ; son blocage la resserre.
+- Une compression du nerf III par un hématome cervical. :: Elle donnerait une mydriase.
+- Une intoxication systémique aux anesthésiques locaux. :: Elle donnerait des signes généraux, neurologiques ou cardiaques.
+- Un surdosage morphinique de la prémédication. :: Le myosis serait bilatéral, avec somnolence et bradypnée.
+- Une ischémie du tronc cérébral par ponction vertébrale. :: Le patient est réveillé, sans autre signe.
+> Le sympathique pupillaire passe par le ganglion cervical supérieur, proche du bloc. Myosis et ptosis du même côté : effet attendu, qui régresse avec le bloc.
 @ p. 89 à 91
+
+QCM · Lire une pupille
+Concernant la taille des pupilles au bloc et en SSPI, quelles propositions sont exactes ?
++ Le nerf III porte la voie qui resserre la pupille. :: Parasympathique, depuis le mésencéphale.
+- Le sympathique naît du mésencéphale et resserre la pupille. :: Il part de l'hypothalamus et dilate la pupille.
++ Deux pupilles serrées avec bradypnée évoquent un morphinique. :: L'effet est bilatéral.
++ Une mydriase aréactive avec coma évoque un nerf III comprimé. :: C'est le tableau de l'engagement temporal.
+- Une anisocorie au réveil se surveille deux heures avant d'alerter. :: Une anisocorie nouvelle fait alerter tout de suite.
+> Parasympathique (III) : myosis. Sympathique (hypothalamus, C8–T2, ganglion cervical supérieur) : mydriase. La pupille se lit avec l'état de conscience et le contexte.
+@ p. 48, 89 et 90
 
 QCM · Autorégulation cérébrale et réactivité vasculaire
 Concernant l'autorégulation cérébrale et son évaluation chez le patient hypertendu ou cérébrolésé, quelles propositions sont exactes ?
-+ La pression de perfusion cérébrale correspond à la différence entre la pression artérielle moyenne et la pression intracrânienne (PPC = PAM − PIC). :: Une baisse de PAM comme une hausse de PIC diminuent la pression motrice disponible pour le cerveau.
-+ L'autorégulation réelle offre une protection étroite, individuelle et non instantanée (délai d'environ 5 à 10 secondes). :: Une chute brutale de PA (induction, lâcher de garrot) atteint le cerveau avant que les artérioles ne se dilatent.
-+ Chez l'hypertendu chronique, la courbe d'autorégulation est décalée vers la droite : une PAM de 65 mmHg peut déjà entraîner une hypoperfusion. :: On se réfère à la PA habituelle en évitant une chute relative de plus de 20 %.
-+ Si la PIC diminue lorsque la PAM augmente (PRx < 0), la réactivité vasculaire est conservée ; si la PIC monte avec la PAM (PRx > 0), le cerveau est pression-passif. :: À autorégulation conservée, la hausse de PAM provoque une vasoconstriction qui réduit le volume sanguin cérébral et donc la PIC.
-- Selon la loi de Poiseuille, diviser par deux le rayon d'une artériole cérébrale double simplement sa résistance à l'écoulement. :: La résistance est inversement proportionnelle au rayon à la puissance 4 : diviser le rayon par 2 multiplie la résistance par 16.
-> L'autorégulation amortit les variations de débit par le diamètre artériolaire, mais reste imparfaite, lente (5–10 s) et décalée à droite chez l'hypertendu. En réanimation, un PRx < 0 (PAM ↑ → PIC ↓) signe une autorégulation conservée, contrairement au PRx > 0 (cerveau pression-passif).
-@ p. 94, 97 à 99 et 106 à 110
++ Une hausse de PIC diminue la pression de perfusion cérébrale. :: PPC = PAM − PIC.
++ L'autorégulation met plusieurs secondes à s'adapter. :: Environ 5 à 10 secondes : une chute brutale atteint d'abord le cerveau.
+- Sur le plateau, le débit reste parfaitement constant. :: Il varie un peu : la protection est étroite et en pente.
++ Chez l'hypertendu chronique, la courbe est décalée vers la droite. :: Une PAM de 65 mmHg peut être trop basse.
+- Quand la pression baisse, les artérioles cérébrales se contractent. :: Elles se dilatent ; elles se contractent quand la pression monte.
+> L'autorégulation règle le diamètre des artérioles pour amortir les variations de débit. Elle est imparfaite, individuelle, lente (5–10 s) et décalée à droite chez l'hypertendu.
+@ p. 94 et 97 à 99
+
+QCU · Induction d'un hypertendu
+Un hypertendu a une PAM habituelle de 115 mmHg. Après l'induction, elle est à 66 mmHg. Que penser de sa perfusion cérébrale ?
+- Elle est assurée, la PAM dépassant 65 mmHg. :: Ce repère ne suffit pas chez l'hypertendu chronique.
+- Elle est assurée, sa courbe revenant à la normale sous anesthésie. :: La courbe ne s'adapte pas aussitôt.
+- Elle est excessive, l'hypertendu perdant son plateau vers le haut. :: L'hyperhémie menace quand la pression dépasse la limite haute.
++ Elle est menacée : la PAM peut être sous sa limite inférieure. :: Sa courbe est décalée vers la droite, et la chute dépasse 20 %.
+- Elle est inchangée entre 60 et 150 mmHg de PAM. :: Ces bornes classiques sont théoriques et varient selon le patient.
+> Viser la PA habituelle du patient : PAM ≥ 65 mmHg et pas de chute de plus de 20 %. Chez l'hypertendu chronique, une PAM « normale » peut être insuffisante.
+@ p. 39, 97 à 99 et 111
+
+QCM · Réglage du diamètre des artérioles
+Concernant ce qui règle le diamètre des artérioles cérébrales, quelles propositions sont exactes ?
++ L'étirement de la paroi par la pression entraîne une contraction. :: C'est le mécanisme myogénique.
++ Un neurone actif dilate les vaisseaux voisins. :: C'est le couplage neurovasculaire.
++ L'hypoxémie profonde dilate fortement les artérioles. :: En dessous de 50–60 mmHg de PaO2.
+- Une petite baisse de PaO2, de 100 à 80 mmHg, double le débit cérébral. :: L'effet de l'O2 est à seuil : rien ne change au-dessus de 50–60 mmHg.
+- Diviser par deux le rayon d'une artériole double sa résistance. :: La résistance est multipliée par 16.
+> Quatre mécanismes agissent sur un même levier, le diamètre : pression (myogénique), activité des neurones (métabolique), CO2, pH et O2 (chimique), nerfs (neurogène).
+@ p. 94, 100 et 101
 
 QCU · Lien entre PaCO2 et débit sanguin cérébral
 Évaluez les deux affirmations et leur lien.
@@ -328,10 +498,70 @@ QCU · Lien entre PaCO2 et débit sanguin cérébral
 
 QCM · HTIC, traumatisé crânien et position assise
 Concernant la protection cérébrale au bloc opératoire (HTIC, traumatisé crânien grave, position assise), quelles propositions sont exactes ?
-+ Selon la loi de Monro-Kellie, une fois le LCR et le sang veineux déplacés, un petit volume supplémentaire fait monter brutalement la PIC. :: La courbe pression-volume devient très raide au-delà de la phase de compensation (seuil d'HTIC > 20–22 mmHg).
-+ Une baisse de PPC déclenche une vasodilatation compensatrice qui augmente le volume sanguin cérébral et aggrave encore la PIC. :: C'est le cercle vicieux de l'HTIC, entretenu par les ACSOS (hypotension, hypoxémie, dyscapnie, hyperthermie, dysglycémie, hyponatrémie, anémie).
-+ Chez le traumatisé crânien grave opéré avant monitorage de la PIC, les objectifs incluent une PAS > 110 mmHg, une normocapnie, une normothermie et la tête surélevée à 30° dans l'axe. :: On associe aussi une SpO2 > 90 %, une glycémie entre 1,4 et 1,8 g/L, et l'absence de soluté hypotonique ou de N2O.
-+ En position assise, la pression artérielle au niveau du cerveau est plus basse qu'au brassard huméral, ce qui impose de référencer un capteur artériel au tragus. :: En neurochirurgie assise, une chute brutale de l'EtCO2 doit en outre faire évoquer une embolie gazeuse.
-- Chez un patient opéré d'une hémorragie sous-arachnoïdienne dont l'anévrisme est déjà sécurisé, l'objectif prioritaire reste une hypotension contrôlée. :: Avant sécurisation, on évite HTA sévère et à-coups (PAS < 160 mmHg) ; une fois l'anévrisme sécurisé, il faut au contraire éviter l'hypotension en raison du risque de vasospasme.
-> Protéger le cerveau au bloc : prévenir les ACSOS (hypotension en premier lieu), adapter l'objectif tensionnel à la pathologie (TC grave PAS > 110 / PPC 60–70 ; HIC ≈ 140 ; HSA non sécurisé < 160 vs sécurisé pas d'hypotension), et mesurer la PA au niveau du tragus en position assise.
-@ p. 103, 104, 111, 113, 114 et 116
++ Une fois la compensation épuisée, un petit volume fait monter la PIC. :: LCR et sang veineux ont déjà été chassés.
++ Une PPC basse dilate les artérioles et aggrave la PIC. :: C'est le cercle vicieux de l'HTIC.
++ Anémie et hyponatrémie font partie des agressions secondaires. :: Avec hypotension, hypoxémie, dyscapnie, hyperthermie, convulsions, dysglycémie.
++ Tête à 30° et cou dans l'axe font partie de l'installation. :: Avec PAS > 110 mmHg, normocapnie, normothermie.
+- Un soluté hypotonique limite l'œdème cérébral. :: Il est à éviter.
+> Monro-Kellie : le crâne est une boîte fermée. PPC basse → vasodilatation → volume sanguin augmenté → PIC augmentée. Prévenir les agressions secondaires, l'hypotension en premier.
+@ p. 103, 104 et 113
+
+QCM · Réponse de la PIC à la pression
+Chez un traumatisé crânien, la PAM passe de 72 à 88 mmHg sous noradrénaline ; la PIC passe de 28 à 20 mmHg. Quelles propositions sont exactes ?
++ La pression de perfusion cérébrale a augmenté. :: PPC = PAM − PIC : 44 puis 68 mmHg.
++ L'autorégulation semble conservée. :: PIC et PAM varient en sens inverse (PRx négatif).
++ La vasoconstriction a réduit le volume sanguin intracrânien. :: C'est ce qui fait baisser la PIC.
+- Une PIC qui monterait avec la PAM aurait la même signification. :: Elle évoquerait un cerveau pression-passif (PRx positif).
+- La PIC a baissé parce que le débit sanguin cérébral a chuté. :: Il est maintenu : les vaisseaux se contractent pour amortir la hausse de pression.
+> PAM et PIC en sens inverse : vaisseaux réactifs, autorégulation conservée. PAM et PIC dans le même sens : autorégulation altérée, débit dépendant de la pression.
+@ p. 94, 95 et 104 à 110
+
+QCU · Paramètre à corriger
+Un traumatisé crânien grave est opéré d'un hématome sous-dural, sans capteur de PIC ni signe d'engagement. Quel paramètre faut-il corriger en premier ?
+- PAS 124 mmHg. :: L'objectif est une PAS > 110 mmHg.
+- Glycémie 1,6 g/L. :: L'objectif est 1,4 à 1,8 g/L.
++ EtCO2 24 mmHg. :: L'objectif est 30–35 mmHg ; l'hypocapnie expose à l'ischémie.
+- SpO2 97 %. :: L'objectif est une SpO2 > 90 %.
+- Température 36,7 °C. :: La normothermie est recherchée.
+> Objectifs : PAS > 110 mmHg avant capteur de PIC, SpO2 > 90 %, EtCO2 30–35 mmHg (PaCO2 35–40), glycémie 1,4–1,8 g/L, normothermie. L'hyperventilation n'est qu'un sauvetage bref.
+@ p. 101, 113 et 114
+
+QCM · Anesthésie du traumatisé crânien
+Concernant l'induction et l'entretien chez un traumatisé crânien grave opéré en urgence, quelles propositions sont exactes ?
++ L'estomac est considéré comme plein. :: Induction en séquence rapide.
++ Le rachis cervical est considéré comme instable. :: Jusqu'à preuve du contraire.
+- Un engagement impose d'attendre la stabilisation tensionnelle. :: C'est une urgence : aucun retard au bloc.
+- Le protoxyde d'azote est intéressant en entretien. :: Il est écarté ; propofol ou halogéné à moins de 1 MAC.
++ En cas d'instabilité, étomidate ou kétamine sont préférés au propofol. :: L'hypnotique se choisit selon l'hémodynamique.
+> Séquence rapide, rachis protégé, lésions associées recherchées, Glasgow et pupilles notés avant sédation, entretien par propofol ou halogéné < 1 MAC, sans N2O. Engagement : mannitol ou sérum salé hypertonique.
+@ p. 113
+
+QCU · Pression au niveau du cerveau
+Épaule en position assise : la PAM au bras est à 75 mmHg, le tragus est 20 cm au-dessus du brassard. Que vaut environ la PAM au niveau du cerveau ?
+- 90 mmHg : la hauteur s'ajoute à la pression mesurée. :: En hauteur, la pression baisse.
+- 75 mmHg : la mesure au bras reflète la pression cérébrale. :: Elle la surestime quand la tête est plus haute.
+- 55 mmHg : on retire 1 mmHg par centimètre. :: 1 cm correspond à 0,77 mmHg.
++ 60 mmHg : on retire environ 0,77 mmHg par centimètre. :: 20 × 0,77 ≈ 15 mmHg.
+- 70 mmHg : la circulation cérébrale compense la plupart de l'écart. :: L'écart est hydrostatique ; il ne se compense pas.
+> Tête au-dessus du brassard : PAM cérébrale plus basse (1 cm ≈ 0,77 mmHg). Le capteur artériel se règle au tragus ; le brassard se met au bras, pas à la jambe.
+@ p. 116 et 117
+
+QCM · Chirurgie en position assise
+Lors d'une neurochirurgie en position assise, l'EtCO2 chute brutalement et la pression baisse. Quelles propositions sont exactes ?
++ Une embolie gazeuse est à évoquer. :: L'air peut entrer dans un sinus veineux ouvert en pression négative.
++ Le chirurgien est prévenu et la FiO2 passe à 1. :: Ce sont les premières mesures.
+- Une hypotension modérée est recherchée dans cette position. :: On garde une pression cérébrale proche de la pression de base.
+- Le capteur artériel se règle au niveau du cœur pour calculer la PPC. :: Il se règle au tragus.
+- L'hypertendu tolère mieux la baisse de pression au cerveau. :: Sa courbe est décalée à droite : il la tolère moins bien.
+> Position assise : embolie gazeuse (chute de l'EtCO2), pression cérébrale plus basse qu'au bras, zéro au tragus, pas d'hypotension délibérée.
+@ p. 18 et 116
+
+QCM · Objectifs de pression selon la lésion
+Concernant les objectifs tensionnels en pathologie cérébrale, quelles propositions sont exactes ?
++ Le traumatisé crânien muni d'un capteur vise une PPC de 60 à 70 mmHg. :: Avant capteur : PAS > 110 mmHg.
++ L'hémorragie intracérébrale vise une PAS proche de 140 mmHg. :: Entre 130 et 150 mmHg.
+- L'anévrisme rompu sécurisé demande une hypotension contrôlée. :: On évite l'hypotension, à cause du vasospasme.
++ L'anévrisme non sécurisé craint les à-coups et l'HTA sévère. :: L'hypotension aussi est à éviter.
+- Après thrombolyse, la PAS est laissée libre jusqu'à 220 mmHg. :: On reste sous 180/105 mmHg pendant 24 h.
+> L'objectif dépend de la lésion : traumatisme crânien (PPC 60–70), hémorragie (PAS ≈ 140), anévrisme avant et après sécurisation, AVC thrombolysé (< 180/105). Dans chaque cas, connaître la PA habituelle.
+@ p. 111

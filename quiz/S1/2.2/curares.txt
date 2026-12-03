@@ -1,287 +1,367 @@
-// Quiz – Jonction neuromusculaire et curares (UE 2.2), amélioré le 24 novembre 2026 d'après le support « Physiologie - Jonction neuromusculaire et curares - UE 2.2 - avec notes ».
-// Questions orientées pratique IADE : physiologie de la plaque motrice, pharmacocinétique, non-dépolarisants, succinylcholine, interactions, allergie, recommandations sur les voies aériennes et terrains particuliers. Sans calcul arithmétique.
+// Quiz – Jonction neuromusculaire et curares (UE 2.2), relu et complété le 3 décembre 2026 d'après le support « Physiologie - Jonction neuromusculaire et curares - UE 2.2 - avec notes ».
+// Questions orientées pratique IADE : physiologie de la plaque motrice, pharmacocinétique, non-dépolarisants, succinylcholine, interactions, allergie, voies aériennes et terrains particuliers. Sans calcul arithmétique.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Physiologie – Jonction neuromusculaire et curares
 
 QCM · Anatomie et physiologie de la plaque motrice
 Concernant l'organisation et le fonctionnement de la jonction neuromusculaire (JNM), quelles propositions sont exactes ?
-+ L'unité motrice regroupe un motoneurone et l'ensemble des fibres musculaires qu'il innerve, chaque fibre recevant une seule JNM. :: L'axone perd sa gaine de myéline à sa terminaison et se ramifie vers plusieurs fibres musculaires.
-+ Le calcium intervient à deux étapes distinctes : il déclenche l'exocytose présynaptique de l'acétylcholine dans le nerf, puis se fixe sur la troponine dans le muscle pour déclencher la contraction. :: Ces deux rôles du calcium sont séparés dans l'espace et le temps.
-- Les récepteurs nicotiniques sont situés au fond des replis synaptiques tandis que les canaux sodiques voltage-dépendants tapissent les crêtes. :: C'est l'inverse : les récepteurs nicotiniques sont sur les crêtes, face aux zones de libération, et les canaux sodiques au fond des replis et le long de la fibre.
-- La pompe Na+/K+-ATPase assure l'entrée rapide et passive de sodium qui déclenche le potentiel d'action musculaire. :: La pompe entretient activement les gradients de repos (−70 mV) ; la dépolarisation passe par l'ouverture passive des canaux sodiques.
-- Le passage du signal entre la terminaison nerveuse et la fibre musculaire est purement électrique grâce à des jonctions communicantes. :: Le message est électrique dans le nerf et le muscle, mais la transmission dans la fente synaptique (50 nm) est chimique, médiée par l'acétylcholine.
-> Le potentiel d'action axonal (conduction saltatoire aux nœuds de Ranvier) ouvre des canaux calciques présynaptiques → exocytose d'ACh → ouverture des récepteurs nicotiniques sur les crêtes → ouverture des canaux sodiques au fond des replis → PA musculaire → Ca2+ sur troponine → contraction.
++ Une unité motrice comprend un motoneurone et les fibres musculaires qu'il innerve. :: L'axone se ramifie ; chaque branche rejoint une fibre, qui ne reçoit qu'une jonction.
++ Le calcium agit dans le nerf pour libérer l'acétylcholine, puis dans le muscle. :: Dans le muscle, il se fixe sur la troponine et déclenche la contraction.
+- Les récepteurs nicotiniques sont au fond des replis, les canaux sodiques sur les crêtes. :: C'est l'inverse : récepteurs sur les crêtes, canaux sodiques au fond des replis.
+- La pompe Na+/K+-ATPase laisse entrer le sodium qui déclenche le potentiel d'action. :: La pompe entretient les gradients en consommant de l'énergie ; le sodium entre par les canaux sodiques.
+- L'entrée de sodium dans la terminaison nerveuse provoque la fusion des vésicules. :: C'est l'entrée de calcium ; le sodium propage le signal le long de l'axone.
+> Potentiel d'action nerveux → entrée de calcium → libération d'acétylcholine → récepteurs nicotiniques → canaux sodiques → potentiel d'action musculaire → calcium sur la troponine → contraction.
 @ p. 5 à 12 et 15 à 22
+
+QCU · Ordre des étapes de la transmission
+Dans quel ordre se succèdent les étapes de la transmission neuromusculaire ?
+- Entrée de calcium, ouverture des canaux sodiques musculaires, fixation de l'acétylcholine. :: Les canaux sodiques musculaires s'ouvrent après les récepteurs nicotiniques.
++ Entrée de calcium, fixation de deux acétylcholines, potentiel de plaque, canaux sodiques. :: Le potentiel de plaque local doit atteindre un seuil pour ouvrir les canaux sodiques voisins.
+- Fixation de l'acétylcholine, entrée de calcium dans le nerf, potentiel de plaque. :: Le calcium entre dans le nerf avant la libération de l'acétylcholine.
+- Potentiel de plaque, libération d'acétylcholine, ouverture des canaux calciques du nerf. :: Le potentiel de plaque est la conséquence de la libération d'acétylcholine.
+- Ouverture des canaux sodiques musculaires, potentiel de plaque, fixation sur la troponine. :: Le potentiel de plaque vient avant l'ouverture des canaux sodiques.
+> Deux portes successives : le récepteur nicotinique, ouvert par l'acétylcholine, puis le canal sodique, ouvert par le voltage si le seuil est atteint.
+@ p. 15, 18, 20, 21 et 25
 
 QCM · Récepteur nicotinique et potentiel de plaque
 Concernant le récepteur nicotinique musculaire et le déclenchement du potentiel d'action musculaire, quelles propositions sont exactes ?
-+ Il faut la fixation de deux molécules d'acétylcholine sur les deux sous-unités alpha pour ouvrir le pore du récepteur. :: Une seule molécule d'ACh ne provoque pas le changement de conformation nécessaire à l'ouverture.
-+ Le pore du récepteur nicotinique est non sélectif et laisse passer des entrées de sodium et de calcium ainsi qu'une sortie de potassium. :: Cette sortie de potassium explique la hausse de kaliémie observée lors de l'ouverture massive par la succinylcholine.
-- La libération spontanée d'une ou deux vésicules d'acétylcholine suffit à déclencher un potentiel d'action propagé selon la loi du tout ou rien. :: Une libération minime crée un petit potentiel de plaque sous le seuil ; il faut 200 à 300 vésicules pour atteindre le seuil des canaux sodiques.
-- Le récepteur nicotinique musculaire est un canal voltage-dépendant activé par la dépolarisation de la terminaison nerveuse. :: Le récepteur nicotinique répond à un ligand (ACh) ; seuls les canaux sodiques périjonctionnels sont voltage-dépendants.
-- Un récepteur nicotinique adulte mature est composé de cinq sous-unités comprenant une sous-unité gamma. :: La sous-unité gamma caractérise le récepteur immature extra-jonctionnel ; le récepteur mature porte une sous-unité epsilon (2αβδε).
-> Deux étapes successives : liaison de 2 ACh sur le récepteur nicotinique (ligand-dépendant) → potentiel de plaque local ; si le seuil est atteint, ouverture des canaux sodiques voltage-dépendants → potentiel d'action propagé selon la loi du tout ou rien.
++ L'ouverture du pore demande la fixation de deux molécules d'acétylcholine. :: Une sur chacune des deux sous-unités alpha.
++ Le pore laisse entrer du sodium et du calcium, et sortir du potassium. :: Cette sortie de potassium explique la hausse de kaliémie sous succinylcholine.
+- La libération d'une ou deux vésicules déclenche un potentiel d'action propagé. :: Elle reste sous le seuil ; il faut 200 à 300 vésicules.
+- Le récepteur nicotinique s'ouvre quand la membrane voisine se dépolarise. :: Il répond à l'acétylcholine ; ce sont les canaux sodiques voisins qui répondent au voltage.
+- Le récepteur mature de l'adulte contient une sous-unité gamma. :: Gamma signe le récepteur immature ; le récepteur mature porte une sous-unité epsilon.
+> Liaison de 2 acétylcholines → potentiel de plaque local. Si le seuil est atteint, les canaux sodiques s'ouvrent : potentiel d'action propagé, selon la loi du tout ou rien.
 @ p. 17 à 21, 25 et 28
 
 QCM · Cholinestérases : fente synaptique et plasma
 Concernant l'acétylcholinestérase et la butyrylcholinestérase (pseudocholinestérase), quelles propositions sont exactes ?
-+ L'acétylcholinestérase siège dans la fente synaptique, hydrolyse rapidement l'acétylcholine et permet le recyclage de la choline par le neurone. :: Cette hydrolyse en quelques millisecondes rend la contraction maximale mais brève.
-+ La butyrylcholinestérase est synthétisée par le foie, circule dans le plasma et hydrolyse la succinylcholine et le mivacurium. :: Son site d'action plus large et non spécifique la distingue de l'acétylcholinestérase synaptique.
-+ Un déficit en pseudocholinestérase prolonge la durée d'action de la succinylcholine et du mivacurium, mais pas celle de l'atracurium. :: L'atracurium est dégradé par la voie de Hofmann et des estérases plasmatiques non spécifiques distinctes de la BChE.
-- La succinylcholine est immédiatement détruite dans la fente synaptique par l'acétylcholinestérase, ce qui explique sa durée ultra-courte. :: La succinylcholine résiste à l'acétylcholinestérase de la fente ; c'est la butyrylcholinestérase plasmatique qui assure sa dégradation.
-- Une insuffisance hépatique sévère n'a pas d'impact sur le métabolisme du mivacurium car son élimination est uniquement plasmatique. :: L'enzyme plasmatique qui dégrade le mivacurium (BChE) est synthétisée par le foie : son activité diminue en cas d'insuffisance hépatique.
-> Acétylcholinestérase (fente synaptique) : met fin au signal de l'ACh. Butyrylcholinestérase (plasma, origine hépatique) : dégrade succinylcholine et mivacurium. L'atracurium dépend de la voie de Hofmann et d'autres estérases.
++ L'acétylcholinestérase agit dans la fente et permet de recycler la choline. :: Elle arrête le signal en quelques millisecondes : la contraction est forte mais brève.
++ La butyrylcholinestérase plasmatique dégrade la succinylcholine et le mivacurium. :: Son site d'action accepte davantage de substrats que l'acétylcholinestérase.
+- Un déficit en pseudocholinestérase prolonge aussi l'effet de l'atracurium. :: L'atracurium dépend de la voie de Hofmann et d'autres estérases plasmatiques.
+- L'acétylcholinestérase de la fente explique la brièveté de la succinylcholine. :: La succinylcholine lui résiste ; c'est l'enzyme du plasma qui la dégrade.
+- Le mivacurium garde une durée stable en insuffisance hépatique, car il est dégradé dans le plasma. :: L'enzyme du plasma est fabriquée par le foie : la durée s'allonge.
+> Acétylcholinestérase : dans la fente, met fin au signal. Butyrylcholinestérase : dans le plasma, fabriquée par le foie, dégrade succinylcholine et mivacurium.
 @ p. 23, 24, 27, 48, 50 et 65
 
 QCM · Récepteurs présynaptiques et décrément au TOF
 Sous curare non dépolarisant, la quatrième réponse du train-de-quatre (TOF) est plus faible que la première. Quelles propositions expliquent ce phénomène ?
-+ Des récepteurs nicotiniques présynaptiques, activés par l'acétylcholine lors de stimulations répétées, favorisent la mobilisation des vésicules de réserve. :: Ce rétrocontrôle positif maintient normalement la libération d'ACh au fil des influx rapprochés.
-+ En bloquant ces récepteurs présynaptiques, les curares non dépolarisants épuisent le stock d'acétylcholine disponible d'une stimulation à l'autre. :: Les réponses diminuent progressivement de T1 à T4 : c'est le décrément (fatigue).
-- Le décrément traduit l'ouverture prolongée du pore nicotinique et l'inactivation des canaux sodiques par le curare non dépolarisant. :: Ce mécanisme correspond au bloc dépolarisant de la succinylcholine ; un non-dépolarisant n'ouvre pas le canal.
-- L'affaiblissement de T4 par rapport à T1 résulte d'une déplétion rapide de l'acétylcholinestérase dans la fente synaptique. :: L'enzyme n'est pas épuisée ; le phénomène vient du blocage du rétrocontrôle présynaptique.
-- Ce décrément est absent avec les curares non dépolarisants stéroïdiens comme le rocuronium et ne s'observe qu'avec les benzylisoquinolines. :: Tous les curares non dépolarisants produisent un bloc avec décrément au TOF.
-> Lors des 4 stimulations rapprochées du TOF, le blocage des récepteurs nicotiniques présynaptiques empêche la mobilisation des vésicules de réserve d'ACh : les réponses s'affaiblissent et le rapport T4/T1 mesure la récupération.
-@ p. 13, 29 et 43
++ Des récepteurs situés côté nerf mobilisent normalement les vésicules de réserve. :: Ils s'activent lors de stimulations rapprochées : c'est un rétrocontrôle positif.
++ Le curare bloque ces récepteurs, et la libération d'acétylcholine s'épuise. :: Chaque réponse est plus faible que la précédente : c'est le décrément.
+- Le curare garde le pore ouvert, ce qui inactive les canaux sodiques. :: C'est le mécanisme de la succinylcholine ; un non-dépolarisant n'ouvre pas le pore.
+- L'acétylcholinestérase s'épuise au fil des quatre stimulations. :: L'enzyme n'est pas en cause ; c'est la mobilisation des vésicules qui manque.
+- L'acétylcholine s'accumule dans la fente et désensibilise les récepteurs. :: Elle est détruite dès qu'elle quitte le récepteur ; c'est sa libération qui diminue.
+> Le bloc des récepteurs présynaptiques empêche de mobiliser les vésicules de réserve : T4 est plus faible que T1.
+@ p. 13, 24, 29 et 43
 
 QCM · Marge de sécurité et bloc non dépolarisant
 Concernant le mécanisme d'action des curares non dépolarisants et la marge de sécurité de la plaque motrice, quelles propositions sont exactes ?
-+ Les curares non dépolarisants sont des antagonistes compétitifs et réversibles des récepteurs nicotiniques postsynaptiques. :: En augmentant la concentration d'acétylcholine (néostigmine), l'équilibre peut être déplacé en faveur de la transmission.
-+ La fixation d'une seule molécule de curare sur l'un des deux sites alpha suffit à empêcher l'ouverture du récepteur. :: Alors qu'il faut deux molécules d'ACh pour ouvrir le pore.
-+ Au moins 75 % des récepteurs doivent être bloqués pour inhiber la dépolarisation musculaire, et environ 90 % pour le diaphragme. :: Cette marge de sécurité explique qu'une jonction contenant déjà du curare puisse rester fonctionnelle.
-+ Ils n'entraînent pas de dépolarisation initiale de la plaque motrice et ne provoquent donc pas de fasciculations. :: Ils empêchent la génération du potentiel de plaque sans ouvrir le canal.
-- Dès que 25 % des récepteurs nicotiniques sont occupés par un curare non dépolarisant, la paralysie du muscle est complète. :: 25 % de récepteurs libres suffisent au contraire à maintenir une transmission efficace.
-> Antagonisme compétitif réversible : 1 molécule de CND bloque un récepteur sans l'ouvrir. Grâce à la marge de sécurité, il faut bloquer ≥ 75 % des récepteurs (90 % au diaphragme) pour abolir la contraction.
++ Ce sont des antagonistes compétitifs et réversibles du récepteur nicotinique. :: Plus d'acétylcholine dans la fente peut déplacer l'équilibre.
++ Une molécule de curare sur un des deux sites empêche l'ouverture du récepteur. :: Il faut au contraire deux acétylcholines pour l'ouvrir.
++ Une jonction qui contient encore du curare peut fonctionner normalement. :: C'est la marge de sécurité : il faut bloquer au moins 75 % des récepteurs.
+- Le diaphragme se bloque dès 50 % de récepteurs occupés. :: Il en faut environ 90 % : c'est un muscle résistant.
++ Le bloc se fait sans fasciculations, car le pore reste fermé. :: Il n'y a ni potentiel de plaque ni dépolarisation.
+> Antagonisme compétitif réversible : une molécule bloque un récepteur sans l'ouvrir. Il faut bloquer au moins 75 % des récepteurs (90 % au diaphragme) pour abolir la contraction.
 @ p. 25, 43 et 44
 
 QCM · Récepteurs nicotiniques, muscariniques et système autonome
 Concernant la distinction entre récepteurs nicotiniques et muscariniques en pratique anesthésique, quelles propositions sont exactes ?
-+ Les récepteurs muscariniques appartiennent au système parasympathique et sont responsables de bradycardie, de bronchoconstriction et d'hypersécrétion lorsqu'ils sont stimulés. :: Ils constituent une cible distincte des récepteurs nicotiniques de la plaque motrice.
-+ L'atropine est un antagoniste muscarinique utilisé notamment pour contrer les effets parasympathiques de la néostigmine lors d'une décurarisation. :: La néostigmine élève l'ACh partout, sur les récepteurs nicotiniques mais aussi muscariniques.
-+ L'effet vagolytique (tachycardie, HTA) observé historiquement avec certains stéroïdes comme le pancuronium est quasi inexistant en pratique avec le rocuronium. :: Le rocuronium présente une bonne stabilité cardiovasculaire vis-à-vis du système autonome.
-- L'atropine lève directement le bloc des curares non dépolarisants en déplaçant la molécule du récepteur nicotinique. :: L'atropine agit sur les récepteurs muscariniques, pas sur la plaque motrice.
-- Les benzylisoquinolines provoquent leur hypotension principalement par un blocage des récepteurs muscariniques cardiaques. :: Leur retentissement hémodynamique vient d'une histaminolibération non spécifique, surtout avec l'atracurium.
-> Nicotinique = plaque motrice (curares). Muscarinique = parasympathique (bloqué par l'atropine). Distinguer effet vagolytique (historique chez les stéroïdes, quasi nul pour le rocuronium) et histaminolibération (benzylisoquinolines).
-@ p. 30, 54 et 59
++ Stimuler les récepteurs muscariniques ralentit le cœur et resserre les bronches. :: Les sécrétions augmentent aussi.
++ L'atropine s'oppose aux effets muscariniques de la néostigmine. :: La néostigmine augmente l'acétylcholine sur les deux types de récepteurs.
+- L'atropine accélère la levée du bloc en libérant la plaque motrice. :: Elle agit sur les récepteurs muscariniques, pas sur la plaque.
+- Le rocuronium provoque une tachycardie marquée par effet vagolytique. :: Cet effet, net avec le pancuronium, est quasi inexistant avec le rocuronium.
+- L'hypotension de l'atracurium vient d'un blocage muscarinique cardiaque. :: Elle vient de l'histamine libérée.
+> Nicotinique = plaque motrice, cible des curares. Muscarinique = parasympathique, bloqué par l'atropine. Effet vagolytique et histaminolibération sont deux mécanismes différents.
+@ p. 30, 46, 54 et 59
 
 QCM · Pharmacocinétique, hystérésis et loi d'action de masse
 Concernant les propriétés pharmacocinétiques générales des curares, quelles propositions sont exactes ?
-+ Les curares sont des molécules fortement ionisées et hydrosolubles au pH physiologique, ce qui limite leur distribution à l'espace extracellulaire. :: Leur volume de distribution est faible et leur passage placentaire ou hémato-encéphalique reste très limité.
-+ L'hystérésis correspond au décalage temporel entre le pic plasmatique après l'injection IV et l'obtention du bloc maximal à la plaque motrice. :: Le médicament doit diffuser du sang vers le site d'action neuromusculaire.
-+ Selon la loi d'action de masse, un curare moins puissant s'administre en plus grande quantité de molécules, ce qui tend à raccourcir son délai d'installation. :: C'est pourquoi le rocuronium (peu puissant, DA95 élevée) s'installe plus vite que le cisatracurium (puissant, DA95 faible).
-+ Un bas débit cardiaque ou un état de choc allonge le délai d'installation du bloc, même à dose identique. :: Le délai dépend du transport sanguin : il est plus long chez le sujet âgé que chez l'adulte jeune ou l'enfant.
-- Un curare à forte affinité pour le récepteur nicotinique (DA95 basse) s'installe plus rapidement qu'un curare peu puissant. :: C'est la relation inverse : plus un curare est puissant, plus la quantité injectée est faible et plus son délai d'action tend à être long.
-> Molécules ionisées et hydrosolubles → Vd extracellulaire faible, passage placentaire et BHE minimes. Le délai d'installation dépend du débit cardiaque, de la dose et de la puissance (loi d'action de masse : moins puissant = installation plus rapide).
++ Ionisés et hydrosolubles, ils se distribuent surtout dans l'espace extracellulaire. :: Leur volume de distribution est faible ; ils traversent peu le placenta et la barrière hémato-encéphalique.
++ L'hystérésis est le décalage entre le pic sanguin et l'effet maximal. :: Le produit doit encore atteindre la plaque motrice.
++ Un état de choc retarde l'installation du bloc. :: Le délai dépend du débit cardiaque et du débit musculaire.
+- Plus un curare est puissant, plus il s'installe vite. :: C'est l'inverse : moins de molécules injectées, donc saturation plus lente.
+- Le délai d'installation est plus long chez l'enfant que chez l'adulte. :: Il est plus court chez l'enfant, plus long chez le sujet âgé.
+> Le délai d'installation dépend du débit cardiaque, de la dose et de la puissance : à effet égal, un curare moins puissant s'installe plus vite (loi d'action de masse).
 @ p. 35, 36, 61 et 62
 
 QCU · Puissance (DA95) et repères temporels
 Concernant les définitions pharmacologiques utilisées pour comparer les curares, quelle proposition est exacte ?
-- La DA95 est la dose d'intubation recommandée pour obtenir un bloc complet du larynx en deux minutes. :: La DA95 déprime de 95 % l'adducteur du pouce ; la dose d'intubation correspond à 2 à 3 fois (parfois 3 à 4 fois) la DA95.
-- La durée d'action clinique correspond au temps nécessaire pour atteindre un rapport T4/T1 de 0,90 après l'injection. :: La durée clinique mesure la récupération de 25 % de la force initiale (T1) ; le rapport T4/T1 ≥ 0,9 juge l'absence de curarisation résiduelle avant extubation.
-+ La durée d'action totale correspond au délai entre la fin de l'injection et la récupération de 90 % de la force musculaire initiale. :: Les trois repères (délai, durée clinique à 25 %, durée totale à 90 %) partent de la fin de l'injection et se réfèrent à la force calibrée avant curare.
-- Une DA95 élevée caractérise un curare de forte puissance ayant une très haute affinité pour le récepteur nicotinique. :: Une DA95 élevée signifie qu'il faut davantage de produit pour le même effet : le curare est moins puissant (exemple : rocuronium).
-- Le délai d'action se mesure entre la fin de l'injection et la disparition de la quatrième réponse du train-de-quatre. :: Le délai d'action va de la fin de l'injection jusqu'à l'obtention du bloc maximal.
-> DA95 = dose déprimant de 95 % l'adducteur du pouce (basse = puissant). Depuis la fin de l'injection : délai = bloc maximal ; durée clinique = 25 % de force initiale ; durée totale = 90 % de force initiale.
+- La DA95 est la dose qui donne 95 % de bonnes conditions d'intubation. :: Elle déprime de 95 % la réponse de l'adducteur du pouce ; on intube avec 2 à 3 DA95.
+- La durée clinique s'arrête quand le rapport T4/T1 atteint 0,9. :: Elle s'arrête à 25 % de la force initiale ; le rapport T4/T1 est une autre mesure.
++ La durée totale va de la fin de l'injection à 90 % de la force initiale. :: Les trois repères partent de la fin de l'injection.
+- Une DA95 élevée traduit une forte affinité pour le récepteur. :: Elle traduit une affinité faible : le curare est moins puissant.
+- Le délai d'action s'arrête à la disparition de la quatrième réponse au TOF. :: Il s'arrête au bloc maximal.
+> DA95 basse = curare puissant. Depuis la fin de l'injection : délai = bloc maximal ; durée clinique = 25 % de la force initiale ; durée totale = 90 %.
 @ p. 34, 36 et 40
 
 QCM · Sensibilité différente des muscles aux curares
 Concernant les différences de cinétique entre les groupes musculaires après un bolus de curare, quelles propositions sont exactes ?
-+ Le diaphragme et les muscles laryngés reçoivent le curare plus vite que l'adducteur du pouce, tout en étant plus résistants au bloc et en récupérant plus tôt. :: Perfusion locale (vitesse d'arrivée) et sensibilité intrinsèque du muscle sont deux paramètres distincts.
-+ Une dose égale à une seule DA95 mesurée à l'adducteur du pouce ne garantit pas des conditions satisfaisantes d'intubation au larynx. :: C'est pourquoi la dose d'intubation représente 2 à 3 DA95 (voire 3 à 4 DA95 pour le cisatracurium).
-- Si les muscles du larynx ont récupéré leur tonicité, on peut en conclure que l'adducteur du pouce a récupéré aussi. :: Le larynx récupère avant le pouce ; l'adducteur du pouce est plus lent et plus exigeant, d'où son intérêt comme muscle de référence pour écarter une curarisation résiduelle.
-- Le diaphragme est le muscle le plus sensible aux curares non dépolarisants et se bloque dès 50 % d'occupation des récepteurs. :: Le diaphragme est au contraire plus résistant : il nécessite environ 90 % de récepteurs bloqués contre 75 % pour les muscles périphériques.
-- L'adducteur du pouce atteint son bloc maximal avant le diaphragme car sa masse musculaire est plus faible. :: Le diaphragme est mieux perfusé : son délai d'installation est plus court que celui des muscles périphériques.
-> Diaphragme et larynx : plus perfusés (installation plus rapide), plus résistants (90 % de récepteurs pour le diaphragme) et récupération plus précoce que l'adducteur du pouce.
++ Le bloc s'installe plus vite au diaphragme qu'à l'adducteur du pouce. :: Le diaphragme est mieux perfusé.
+- Une dose d'une DA95 relâche le larynx autant que le pouce. :: La DA95 se mesure au pouce ; on intube avec 2 à 3 DA95.
+- Des muscles laryngés qui ont récupéré prouvent que le pouce a récupéré. :: Le larynx récupère avant le pouce.
+- Un muscle mieux perfusé est aussi plus sensible au curare. :: Perfusion et sensibilité sont deux paramètres distincts : le diaphragme est bien perfusé et résistant.
+- L'adducteur du pouce récupère avant le diaphragme, plus volumineux. :: Il récupère après ; c'est pour cela qu'on le surveille.
+> Diaphragme et larynx : installation plus rapide, résistance plus grande, récupération plus précoce que l'adducteur du pouce.
 @ p. 35, 36, 40 et 43
 
 QCM · Doses d'intubation et profils des curares
 Concernant les doses d'intubation usuelles chez l'adulte et les catégories de durée d'action, quelles propositions sont exactes ?
-+ La succinylcholine s'administre à 1 mg/kg avec un délai de 1 à 1,5 minute et une durée d'action ultra-courte de 6 à 12 minutes. :: La paralysie est maximale juste après la fin des fasciculations.
-+ Le mivacurium s'administre à 0,2 mg/kg (3 DA95) avec un délai de 2 à 3 minutes et une durée d'action courte de 15 à 20 minutes. :: Son installation reste plus lente que celle de la succinylcholine malgré sa durée courte.
-+ L'atracurium (0,5 mg/kg) et le rocuronium en induction standard (0,6 mg/kg) sont des curares de durée intermédiaire (30 à 40 minutes). :: Le rocuronium s'installe en 1,5 à 2 min à 0,6 mg/kg, contre 2 à 3 min pour l'atracurium.
-+ Le cisatracurium s'administre à 0,15–0,20 mg/kg (3 à 4 DA95) avec un délai de 3 à 5 minutes et une durée intermédiaire à longue de 40 à 50 minutes. :: Plus puissant que l'atracurium, il s'installe plus lentement.
-- En séquence rapide, le rocuronium à 0,9–1,2 mg/kg conserve une durée d'action courte inférieure à 20 minutes. :: Augmenter la dose raccourcit le délai vers 60 secondes mais prolonge nettement la durée du bloc.
-> Repères adulte : succinylcholine 1 mg/kg (1–1,5 min / 6–12 min), mivacurium 0,2 mg/kg (2–3 min / 15–20 min), atracurium 0,5 mg/kg (2–3 min / 30–40 min), rocuronium 0,6 mg/kg (1,5–2 min / 30–40 min ; ISR 0,9–1,2 mg/kg → 1 min mais bloc long), cisatracurium 0,15–0,20 mg/kg (3–5 min / 40–50 min).
-@ p. 38, 41, 48, 50, 52, 56, 67 et 81
++ Succinylcholine 1 mg/kg : délai de 1 à 1,5 min, durée de 6 à 12 min. :: La paralysie est maximale après les fasciculations.
+- Mivacurium 0,2 mg/kg : délai proche d'une minute, durée de 15 à 20 min. :: Durée courte, mais installation en 2 à 3 minutes.
++ Atracurium 0,5 mg/kg et rocuronium 0,6 mg/kg : durée de 30 à 40 min. :: Ce sont deux curares de durée intermédiaire.
+- Cisatracurium 0,15 mg/kg : installation plus rapide que l'atracurium. :: Plus puissant, il s'installe plus lentement : 3 à 5 minutes.
+- Rocuronium 1,2 mg/kg : délai d'une minute, durée inférieure à 20 min. :: Le délai raccourcit, mais le bloc s'allonge.
+> Succinylcholine 1 mg/kg, mivacurium 0,2, atracurium 0,5, rocuronium 0,6 (0,9 à 1,2 en séquence rapide), cisatracurium 0,15 à 0,20 mg/kg. Délai court et durée courte sont deux choses différentes.
+@ p. 37, 38, 41, 48, 50, 52, 56, 67 et 81
+
+QCM · Familles de curares
+Concernant la classification des curares, quelles propositions sont exactes ?
+- Le rocuronium et le mivacurium appartiennent à la même famille chimique. :: Le rocuronium est un stéroïde, le mivacurium une benzylisoquinoline.
++ Le cisatracurium est une benzylisoquinoline très peu histaminolibératrice. :: L'atracurium libère davantage d'histamine.
++ Le suxaméthonium, la succinylcholine et la Célocurine sont une même molécule. :: C'est le curare dépolarisant.
+- Les stéroïdes libèrent plus d'histamine que les benzylisoquinolines. :: Les stéroïdes n'en libèrent pas, ce qui n'exclut pas l'allergie.
++ Le rocuronium a une faible affinité pour le récepteur : il est peu puissant. :: D'où une dose en mg/kg plus élevée et une installation plus rapide.
+> Benzylisoquinolines : atracurium, cisatracurium, mivacurium. Stéroïdes : rocuronium. Dépolarisant : succinylcholine.
+@ p. 33, 46, 50, 52 et 54
+
+QCM · Entretien de la curarisation
+Concernant l'entretien d'une curarisation, quelles propositions sont exactes ?
++ La réinjection d'un curare intermédiaire représente environ un tiers de la dose initiale. :: Le repère est de 35 % de la dose initiale.
+- La succinylcholine peut s'entretenir par perfusion si le bloc est monitoré. :: La perfusion continue est exclue : risque de bloc de phase II.
++ La perfusion continue se prescrit en mg/kg/h, les bolus en mg/kg. :: Confondre les deux unités expose à une erreur de dose.
+- La réinjection d'atracurium se fait à heure fixe, sa durée étant prévisible. :: Température, pH et interactions modifient la durée : le monitorage guide la réinjection.
+- Le mivacurium s'entretient avec les mêmes intervalles que l'atracurium. :: Environ 15 minutes pour le mivacurium, 30 minutes pour l'atracurium.
+> Réinjection : environ 35 % de la dose initiale pour les curares intermédiaires ; perfusion en mg/kg/h. La durée théorique ne remplace pas le monitorage.
+@ p. 36, 39, 48, 50, 74 et 81
 
 QCM · Présentations, dilutions et chaîne du froid
 Concernant la préparation et la conservation des curares au bloc opératoire, quelles propositions sont exactes ?
-+ Le cisatracurium existe en deux concentrations différentes : 2 mg/mL en ampoule (10 mg/5 mL ou 20 mg/10 mL) et 5 mg/mL en flacon de 150 mg/30 mL. :: Toujours vérifier la concentration sur le conditionnement pour éviter une erreur d'un facteur 2,5.
-+ Les deux ampoules de mivacurium (10 mg/5 mL et 20 mg/10 mL) ont la même concentration de 2 mg/mL. :: Seul le volume total change, pas la concentration en mg/mL.
-+ La succinylcholine doit être conservée entre 2 et 8 °C et ne doit pas être réutilisée en cas de rupture de la chaîne du froid ou de congélation. :: Une alerte sanitaire a conduit à ces règles strictes, face à l'hypothèse d'un lien avec le risque anaphylactique.
-+ Pour la succinylcholine, les ampoules sont d'utilisation immédiate tandis que les seringues préremplies (10 mg/mL) sont utilisables dans les 30 jours. :: Les conditions d'utilisation ne se transposent pas d'une présentation à l'autre.
-- L'ampoule de succinylcholine à 100 mg/2 mL a la même concentration que la seringue préremplie prête à l'emploi. :: L'ampoule brute est à 50 mg/mL et se dilue chez l'adulte dans un volume final de 10 mL pour obtenir 10 mg/mL.
-> Sécurité de préparation : vérifier le mg/mL (double concentration du cisatracurium), diluer la succinylcholine en volume final de 10 mL (10 mg/mL) et respecter strictement la chaîne du froid (2–8 °C).
++ Le cisatracurium existe à 2 mg/mL en ampoule et à 5 mg/mL en flacon. :: Le même volume ne contient pas la même dose : lire la concentration.
+- Les ampoules de mivacurium de 5 et de 10 mL ont des concentrations différentes. :: 10 mg/5 mL et 20 mg/10 mL : 2 mg/mL dans les deux cas.
++ La succinylcholine se conserve entre 2 et 8 °C et ne s'utilise plus après congélation. :: Une rupture de la chaîne du froid est suspectée de favoriser l'anaphylaxie.
++ L'ampoule de succinylcholine s'utilise dès son ouverture, la seringue préremplie sous 30 jours. :: Les règles d'une présentation ne se transposent pas à l'autre.
+- L'ampoule de succinylcholine de 100 mg/2 mL est déjà à 10 mg/mL. :: Elle est à 50 mg/mL ; on l'amène à un volume final de 10 mL.
+> Lire la concentration en mg/mL, amener la succinylcholine à 10 mL de volume final (10 mg/mL) et respecter la chaîne du froid.
 @ p. 47, 49, 51, 55, 64 et 73
 
 QCM · Insuffisance rénale et hépatique
 Une intervention est programmée chez un patient présentant une insuffisance rénale et hépatique. Quelles propositions sont exactes ?
-+ Il est probablement recommandé de privilégier l'atracurium ou le cisatracurium en raison de leur élimination par la voie de Hofmann, indépendante du foie et du rein. :: La voie de Hofmann est une dégradation chimique spontanée non enzymatique, sensible toutefois à la température et au pH.
-+ Il est recommandé de ne pas modifier la dose initiale d'intubation en cas d'insuffisance rénale ou hépatique, quel que soit le curare choisi. :: Recommandation forte (Grade 1+) : la dysfonction d'organe allonge la récupération, pas le besoin initial.
-+ Si le rocuronium est utilisé sur ce terrain, son délai d'installation reste identique mais sa durée d'action est prolongée. :: Sa clairance est à la fois hépatique et rénale, ce qui le rend moins maniable en durée sur ce terrain.
-- Le mivacurium est indépendant de la fonction hépatique au même titre que le cisatracurium. :: Il dépend de la butyrylcholinestérase plasmatique, synthétisée par le foie : son bloc peut être prolongé en cas d'insuffisance hépatique.
-- En cas d'insuffisance rénale sévère, la dose d'induction du rocuronium doit être réduite de moitié pour éviter un bloc immédiat trop profond. :: La dose initiale ne se réduit pas pour ce motif (Grade 1+) ; c'est le monitorage et l'espacement des réinjections qui adaptent l'entretien.
-> Insuffisance rénale ou hépatique : privilégier atracurium ou cisatracurium (Hofmann, Grade 2+), ne pas modifier la dose initiale quel que soit le curare (Grade 1+). Attention : le mivacurium dépend d'une enzyme hépatique.
++ L'atracurium ou le cisatracurium sont probablement à privilégier. :: Grade 2+ : la voie de Hofmann ne dépend ni du foie ni du rein.
++ La dose d'intubation du curare choisi reste inchangée. :: Grade 1+ : le terrain allonge la récupération, il ne réduit pas la dose initiale.
++ Le rocuronium garderait le même délai, mais son effet durerait plus longtemps. :: Son élimination est hépatique et rénale.
+- Le mivacurium offre la même sécurité que le cisatracurium. :: Il dépend d'une enzyme fabriquée par le foie.
+- La voie de Hofmann garantit une durée d'action stable chez ce patient. :: L'hypothermie et l'acidose la ralentissent.
+> Insuffisance rénale ou hépatique : atracurium ou cisatracurium (2+), dose initiale inchangée (1+). Le mivacurium dépend d'une enzyme hépatique.
 @ p. 48, 50, 52, 56, 57 et 98
 
 QCM · Facteurs prolongeant le bloc non dépolarisant
 Parmi les éléments suivants, lesquels peuvent prolonger la durée d'action d'un curare non dépolarisant ?
-+ Une anesthésie entretenue par des agents halogénés. :: Les halogénés potentialisent le bloc neuromusculaire par rapport à une anesthésie intraveineuse pure.
-+ L'administration de magnésium ou une hypermagnésémie. :: Le magnésium diminue la libération présynaptique d'acétylcholine, situation classique en obstétrique.
-+ Une antibiothérapie par aminosides ou l'administration d'anesthésiques locaux. :: Les aminosides interfèrent avec la transmission neuromusculaire et les anesthésiques locaux bloquent les canaux sodiques.
-+ Une hypocalcémie ou l'association à des inhibiteurs calciques ou au lithium. :: Le calcium est indispensable à la libération présynaptique d'ACh.
-+ Une hypothermie ou une acidose. :: Elles ralentissent les réactions enzymatiques et la dégradation chimique de Hofmann.
-> La durée d'un curare n'est pas un chronomètre fixe : halogénés, aminosides, anesthésiques locaux, inhibiteurs calciques, magnésium, lithium, cimétidine, hypocalcémie, hypothermie et acidose prolongent le bloc. Seul le monitorage évalue la récupération réelle.
++ Un entretien par halogéné plutôt que par voie intraveineuse. :: Les halogénés renforcent le bloc.
++ Une perfusion de magnésium. :: Elle diminue la libération d'acétylcholine ; situation classique en obstétrique.
++ Une antibiothérapie par aminoside. :: Elle gêne la transmission neuromusculaire.
++ Une prise de lithium. :: Elle fait partie des médicaments qui renforcent le bloc, avec les inhibiteurs calciques.
++ Une hypothermie. :: Elle ralentit les réactions enzymatiques et la voie de Hofmann.
+> Prolongent le bloc : halogénés, aminosides, anesthésiques locaux, inhibiteurs calciques, magnésium, lithium, cimétidine, hypocalcémie, hypothermie, acidose.
 @ p. 39, 50, 52 et 58
+
+QCM · Curare et magnésium en obstétrique
+Une patiente pré-éclamptique sous sulfate de magnésium doit avoir une césarienne en urgence sous anesthésie générale. Quelles propositions sont exactes ?
++ La succinylcholine reste une indication pour cette induction. :: Césarienne sous AG et risque d'inhalation.
++ Le magnésium peut prolonger un non-dépolarisant donné ensuite. :: Il diminue la libération d'acétylcholine.
+- Les curares sont à éviter avant l'extraction, car ils endorment le fœtus. :: Ionisés et volumineux, ils traversent peu le placenta et ont peu d'effet sur le fœtus.
++ La grossesse peut diminuer l'activité des pseudocholinestérases. :: C'est une cause de déficit acquis : le bloc peut durer plus longtemps.
+- Après succinylcholine, le non-dépolarisant agit moins longtemps. :: La succinylcholine potentialise le non-dépolarisant suivant.
+> Plusieurs facteurs prolongent le bloc chez la même patiente : magnésium, grossesse, succinylcholine avant le non-dépolarisant. Le monitorage est la bonne réponse.
+@ p. 39, 58, 61, 68, 70 et 75
 
 QCM · Curare, EMG et profondeur d'anesthésie
 Après l'injection d'un bolus de curare non dépolarisant à dose d'hypnotique constante, les mouvements cessent, l'indice EMG diminue et le BIS passe de 65 à 48. Quelles propositions sont exactes ?
-+ La baisse du BIS peut s'expliquer uniquement par la suppression de l'activité électromyographique frontale, sans approfondissement réel de l'hypnose. :: L'activité musculaire parasite le signal EEG frontal ; sa disparition abaisse artificiellement l'indice.
-- La baisse conjointe de l'EMG et du BIS confirme que le curare a potentialisé l'effet cortical de l'hypnotique. :: Les curares passent très peu la barrière hémato-encéphalique et n'ont pas d'effet hypnotique central.
-- En cas de rupture de la barrière hémato-encéphalique, les curares non dépolarisants produisent une sédation profonde utilisable en réanimation. :: Même en cas de rupture de la barrière hémato-encéphalique, il n'y a peu ou pas de conséquences cliniques centrales.
-- L'immobilité complète sous curare permet de réduire prudemment la fraction expirée d'halogéné lorsque la chirurgie est peu stimulante. :: Le curare masque le mouvement, principal signe d'alerte d'un réveil : il impose au contraire de sécuriser l'hypnose.
-- Une valeur de BIS inférieure à 50 après curarisation écarte le risque de mémorisation peropératoire sans autre vérification. :: Il faut toujours vérifier la composante EMG, les doses d'hypnotique administrées et la clinique.
-> Le curare agit uniquement à la jonction neuromusculaire. En abolissant l'EMG frontal, il peut faire chuter le BIS sans endormir davantage : un patient curarisé et immobile reste exposé à la mémorisation si l'hypnose est insuffisante.
++ La baisse du BIS peut venir de la disparition de l'activité musculaire. :: Le signal des muscles du front s'ajoutait à celui du cerveau.
+- La baisse conjointe du BIS et de l'EMG prouve un effet cortical du curare. :: Les curares passent très peu la barrière hémato-encéphalique.
+- Si la barrière hémato-encéphalique est rompue, le curare devient sédatif. :: Même dans ce cas, il y a peu ou pas de conséquence clinique.
+- L'immobilité autorise à réduire l'hypnotique si la chirurgie est peu stimulante. :: Le curare masque le mouvement, signe d'alerte d'un éveil.
+- Un BIS inférieur à 50 après curare écarte le risque de mémorisation. :: Il faut vérifier l'EMG, les doses d'hypnotique et la clinique.
+> Le curare agit à la jonction neuromusculaire. Il peut faire baisser le BIS sans endormir davantage : il ne traite ni l'éveil ni la douleur.
 @ p. 62 et 93
 
 QCM · Bloc dépolarisant et bloc de phase II
 Concernant le mécanisme d'action de la succinylcholine et le bloc de phase II, quelles propositions sont exactes ?
-+ La succinylcholine est un agoniste partiel du récepteur nicotinique, insensible à l'acétylcholinestérase, qui déclenche une dépolarisation initiale suivie de fasciculations. :: Ses liaisons répétées maintiennent la plaque motrice dépolarisée.
-+ La paralysie résulte de l'inactivation des canaux sodiques périjonctionnels, qui ne peuvent redevenir excitables tant que la membrane ne s'est pas repolarisée. :: Un canal inactivé est différent d'un canal fermé au repos et empêche la propagation de nouveaux potentiels d'action.
-+ Après une exposition prolongée ou cumulée (4 à 6 mg/kg), un bloc de phase II peut apparaître et prendre les caractéristiques d'un bloc non dépolarisant. :: C'est pourquoi la perfusion continue de succinylcholine est proscrite.
-- La succinylcholine paralyse la fibre musculaire en se fixant directement dans le pore des canaux sodiques pour les obstruer. :: Elle agit sur le récepteur nicotinique ; l'inactivation des canaux sodiques est la conséquence indirecte de la dépolarisation entretenue.
-- Un bloc de phase II permet d'entretenir une curarisation chirurgicale stable et facilement réversible par perfusion continue de succinylcholine. :: Le bloc de phase II est une complication de prolongation imprévisible, jamais une modalité d'entretien.
-> Succinylcholine : agoniste non détruit par l'AChE → ouverture initiale (fasciculations) → dépolarisation prolongée → inactivation des canaux sodiques voisins (paralysie). À forte dose cumulée (4–6 mg/kg) : bloc de phase II de type non dépolarisant (jamais de PSE).
++ La succinylcholine ouvre d'abord le récepteur nicotinique, d'où les fasciculations. :: C'est un agoniste, insensible à l'acétylcholinestérase.
++ La paralysie vient de canaux sodiques voisins devenus inactivés. :: Ils redeviennent disponibles quand la membrane retrouve son état de repos.
+- La succinylcholine obstrue directement le pore des canaux sodiques. :: Leur inactivation est une conséquence de la dépolarisation prolongée.
++ Après 4 à 6 mg/kg cumulés, le bloc peut ressembler à un bloc non dépolarisant. :: C'est le bloc de phase II.
+- Un canal sodique inactivé équivaut à un canal fermé au repos. :: Le canal fermé peut s'ouvrir ; le canal inactivé doit d'abord récupérer.
+> Succinylcholine : ouverture du récepteur → fasciculations → dépolarisation prolongée → canaux sodiques inactivés → paralysie. Forte dose cumulée : bloc de phase II.
 @ p. 65 à 67 et 74
 
 QCU · Indications actuelles de la succinylcholine
 Dans quelle situation la succinylcholine conserve-t-elle aujourd'hui une indication validée chez l'adulte sans contre-indication ?
-- Une intubation programmée pour une chirurgie courte de 15 minutes chez un patient à jeun. :: Les interventions de durée brève chez un patient à jeun ne sont plus une indication de la succinylcholine.
-- Une intubation difficile prévisible chez un patient à jeun, pour bénéficier d'une récupération spontanée rapide. :: L'intubation difficile prévisible ne fait plus partie des indications retenues.
-+ Une anesthésie générale pour césarienne ou une induction en séquence rapide sur estomac plein. :: Les indications conservées sont l'estomac plein / risque d'inhalation, l'IOT en urgence, l'AG de césarienne et l'électroconvulsivothérapie.
-- La pose programmée d'un dispositif supraglottique de deuxième génération chez un patient obèse à jeun. :: Un curare n'est pas recommandé systématiquement pour la pose d'un DSG, et la succinylcholine n'est pas indiquée hors urgence ou risque d'inhalation.
-- L'entretien d'un relâchement profond par bolus répétés lors d'une chirurgie ORL au laser. :: Les injections répétées exposent au bloc de phase II et aux effets indésirables ; on utilise un curare non dépolarisant.
-> Indications actuelles de la succinylcholine : estomac plein / risque d'inhalation, intubation en urgence, AG de césarienne, électroconvulsivothérapie. Retirées : chirurgies brèves et intubation difficile prévisible.
-@ p. 68
+- Une intubation pour une chirurgie de 15 minutes, patient à jeun. :: Une chirurgie brève n'est plus une indication.
+- Une intubation difficile prévue, patient à jeun. :: L'intubation difficile prévisible a été retirée des indications.
++ Une anesthésie générale pour césarienne. :: S'y ajoutent l'estomac plein, l'intubation en urgence et l'électroconvulsivothérapie.
+- La pose d'un dispositif supraglottique chez un patient obèse à jeun. :: La pose ne justifie pas de curare de principe.
+- L'entretien par bolus répétés en chirurgie ORL au laser. :: Les doses répétées exposent au bloc de phase II.
+> Indications : estomac plein ou risque d'inhalation, intubation en urgence, AG de césarienne, électroconvulsivothérapie. Retirées : chirurgie brève et intubation difficile prévue.
+@ p. 68, 74 et 90
+
+QCM · Effets indésirables de la succinylcholine
+Concernant les effets indésirables de la succinylcholine, quelles propositions sont exactes ?
++ Les myalgies du lendemain sont liées aux fasciculations. :: Effet fréquent et bénin.
++ La kaliémie monte d'environ 0,5 mmol/L chez un sujet sans terrain à risque. :: L'ouverture des récepteurs laisse sortir du potassium.
+- Un spasme bref des masséters impose d'évoquer une allergie. :: Un spasme de courte durée fait partie des effets fréquents et bénins.
++ Les pressions intracrânienne et intraoculaire augmentent. :: D'où les contre-indications relatives : HTIC et plaie du globe.
+- L'hyperthermie maligne survient surtout avec le propofol associé. :: Elle est aggravée par les halogénés.
+> Fréquents et bénins : fasciculations, myalgies, spasme bref des masséters, hausse de PIC et PIO, K+ +0,5. Rares et graves : anaphylaxie, hyperthermie maligne, hyperkaliémie massive, bloc prolongé.
+@ p. 69 et 72
 
 QCM · Récepteurs immatures et hyperkaliémie à la succinylcholine
 Un patient paraplégique depuis trois semaines, avec une kaliémie préopératoire à 4,0 mmol/L, doit être intubé en urgence. Quelles propositions expliquent le risque lié à la succinylcholine ?
-+ Une dénervation installée depuis plus de 48 heures induit une surexpression de récepteurs nicotiniques matures et immatures sur toute la membrane musculaire. :: La surface membranaire capable de répondre à la succinylcholine augmente massivement.
-+ Les récepteurs immatures (sous-unité γ) restent ouverts environ 6 ms contre 1 ms pour les récepteurs matures, majorant fortement la sortie de potassium. :: Leur sensibilité à la succinylcholine est également augmentée.
-+ Une kaliémie normale avant l'induction ne protège pas contre une hyperkaliémie brutale pouvant entraîner des troubles du rythme ventriculaire et un arrêt cardiaque. :: L'hyperkaliémie naît de la fuite intracellulaire soudaine lors de l'ouverture des canaux, dès la première minute.
-+ Les brûlures étendues, l'immobilisation prolongée et la curarisation prolongée en réanimation exposent au même mécanisme physiopathologique. :: Tous ces terrains provoquent une régulation à la hausse des récepteurs nicotiniques extra-jonctionnels.
-- Chez un sujet sain sans dénervation, la succinylcholine ne modifie pas du tout la kaliémie plasmatique. :: Même chez le sujet sain, l'ouverture des récepteurs élève habituellement la kaliémie d'environ 0,5 mmol/L (effet bénin hors terrain à risque).
-> Après 48 h de dénervation, brûlure étendue ou immobilisation prolongée, les récepteurs immatures (SU γ, ouverture 6 ms) prolifèrent hors de la plaque. La succinylcholine déclenche une fuite massive de K+ → troubles du rythme / arrêt cardiaque, même si la kaliémie de départ est normale.
-@ p. 28, 69, 71 et 72
++ Son muscle dénervé exprime des récepteurs hors de la plaque motrice. :: Le risque existe dès 48 heures de déficit.
++ Ses récepteurs immatures restent ouverts 6 ms au lieu de 1 ms. :: Plus de potassium sort, et ils sont plus sensibles à la succinylcholine.
+- Sa kaliémie normale limite la hausse à 0,5 mmol/L. :: Ce repère ne vaut pas sur ce terrain : la sortie de potassium est massive.
++ Une brûlure étendue expose au même mécanisme. :: Les récepteurs s'y multiplient aussi hors de la plaque.
++ Une immobilisation prolongée en réanimation expose au même risque. :: Elle augmente aussi le nombre de récepteurs.
+> Dénervation de plus de 48 h, brûlure étendue, immobilisation prolongée : les récepteurs se multiplient hors de la plaque. La succinylcholine provoque une hyperkaliémie massive, même si la kaliémie de départ est normale.
+@ p. 28 et 69 à 72
+
+QCU · Choix du curare en urgence
+Un patient hémiplégique depuis trois semaines est opéré en urgence d'une occlusion. Quel curare choisir pour l'induction ?
+- La succinylcholine à 1 mg/kg, l'estomac plein étant prioritaire. :: La dénervation de plus de 48 h est une contre-indication absolue.
+- La succinylcholine à demi-dose, après un contrôle de la kaliémie. :: Une kaliémie normale ne protège pas, et une dose réduite ne supprime pas le risque.
+- Le rocuronium à 0,6 mg/kg, dose d'intubation standard. :: Le délai de 1,5 à 2 minutes laisse les voies aériennes sans protection trop longtemps.
++ Le rocuronium à 1 mg/kg, avec un délai proche d'une minute. :: Dose de séquence rapide (0,9 à 1,2 mg/kg), au prix d'un bloc plus long.
+- Le cisatracurium à 0,2 mg/kg, sans effet sur la kaliémie. :: Son délai de 3 à 5 minutes ne convient pas à une séquence rapide.
+> Séquence rapide avec contre-indication à la succinylcholine : rocuronium 0,9 à 1,2 mg/kg.
+@ p. 52, 56, 71, 72 et 88
 
 QCM · Contre-indications absolues et relatives de la succinylcholine
 Concernant les contre-indications de la succinylcholine, quelles propositions sont exactes ?
-+ Un antécédent personnel ou familial d'hyperthermie maligne constitue une contre-indication absolue. :: La succinylcholine est un agent déclenchant, en particulier associée aux halogénés dont elle aggrave l'expression.
-+ Une myopathie ou dystrophie musculaire est une contre-indication absolue en raison du risque de rhabdomyolyse aiguë et d'hyperkaliémie. :: La membrane musculaire fragilisée ne tolère pas la dépolarisation de la succinylcholine.
-+ L'insuffisance rénale sévère, les brûlures étendues et le déficit connu en pseudocholinestérase figurent parmi les contre-indications absolues. :: S'y ajoutent l'allergie documentée, la dénervation > 48 h et l'immobilisation prolongée.
-+ Une plaie du globe oculaire ou une hypertension intracrânienne sont des contre-indications relatives : en urgence, le risque d'estomac plein prime. :: La succinylcholine augmente transitoirement la PIO et la PIC, mais ne doit pas faire retarder la protection des voies aériennes si elle est la seule option rapide.
-- Une hyperthermie maligne n'est à craindre que si le patient présente lui-même un antécédent documenté, pas en cas d'antécédent familial. :: L'hyperthermie maligne a une transmission génétique : un antécédent familial impose la même contre-indication absolue.
-> Contre-indications absolues : HM personnelle/familiale, allergie, risque d'hyperkaliémie (dénervation > 48 h, brûlure étendue, immobilisation prolongée, maladies neuromusculaires, IR sévère), myopathies (rhabdomyolyse), déficit PChE. Relatives : plaie du globe et HTIC (l'estomac plein prime en urgence).
-@ p. 69 et 72
++ Un antécédent familial d'hyperthermie maligne est une contre-indication absolue. :: Au même titre qu'un antécédent personnel.
+- Une plaie du globe interdit la succinylcholine, même en cas d'estomac plein. :: C'est une contre-indication relative : en urgence, l'estomac plein prime.
++ Une myopathie expose à une rhabdomyolyse et à une hyperkaliémie. :: Contre-indication absolue.
++ Une insuffisance rénale sévère figure parmi les contre-indications absolues. :: Elle est classée avec le risque d'hyperkaliémie.
+- Un déficit en pseudocholinestérase demande de réduire la dose de moitié. :: C'est une contre-indication absolue.
+> Absolues : hyperthermie maligne personnelle ou familiale, allergie, risque d'hyperkaliémie, myopathie, déficit en pseudocholinestérase. Relatives : plaie du globe et HTIC.
+@ p. 69, 71 et 72
 
 QCM · Déficit en pseudocholinestérase
 Trente minutes après une dose unique de succinylcholine, le patient reste totalement curarisé au monitorage. Quelles propositions sont exactes ?
-+ Un déficit congénital en butyrylcholinestérase peut prolonger le bloc de quelques minutes à plus de 8 heures. :: La sévérité dépend du caractère hétérozygote partiel ou homozygote sévère.
-+ Un déficit acquis peut survenir sans antécédent familial lors d'une grossesse, d'une insuffisance hépatique ou d'un cancer. :: La baisse de synthèse hépatique ou d'activité enzymatique ralentit l'hydrolyse plasmatique (également lors d'infections).
-+ La conduite associe poursuite de la ventilation et de la sédation sous monitorage, puis dosage de BChE et conseil génétique. :: Le maintien de l'hypnose évite une mémorisation sous paralysie prolongée.
-- L'injection de néostigmine associée à l'atropine permet de lever immédiatement ce bloc dépolarisant prolongé. :: La néostigmine inhibe les cholinestérases et peut aggraver ou prolonger un bloc à la succinylcholine ; la conduite repose sur l'attente sous ventilation et sédation.
-- Ce déficit enzymatique expose également à une paralysie prolongée en cas d'utilisation ultérieure de cisatracurium. :: Seuls la succinylcholine et le mivacurium dépendent de la butyrylcholinestérase ; le cisatracurium est dégradé par la voie de Hofmann.
-> Paralysie prolongée après succinylcholine (ou mivacurium) → évoquer un déficit en BChE (congénital ou acquis). Conduite : ventilation + sédation entretenue + monitorage jusqu'à récupération complète, puis dosage plasmatique et conseil génétique.
-@ p. 27, 48 et 70
++ Un déficit congénital peut prolonger le bloc de quelques minutes à plus de 8 heures. :: La durée dépend de la sévérité du déficit.
+- L'absence d'antécédent familial écarte ce diagnostic. :: Le déficit peut être acquis : grossesse, insuffisance hépatique, cancer, infection.
++ Il faut poursuivre la ventilation et la sédation jusqu'à la récupération. :: Le patient immobile peut être conscient.
++ Un dosage de la butyrylcholinestérase et un conseil génétique sont prévus. :: Ils confirment le déficit et protègent la famille.
++ Le mivacurium exposerait ce patient au même risque. :: Il est dégradé par la même enzyme ; le cisatracurium, lui, dépend de la voie de Hofmann.
+> Bloc prolongé après succinylcholine ou mivacurium : penser au déficit en butyrylcholinestérase. Ventiler, maintenir la sédation, monitorer, doser l'enzyme, conseil génétique.
+@ p. 27, 48, 52 et 70
 
 QCM · Associations et succession de curares
 Concernant l'association ou la succession de plusieurs curares au cours d'une même anesthésie, quelles propositions sont exactes ?
-+ Associer deux curares non dépolarisants de familles chimiques différentes (par exemple atracurium et rocuronium) produit un effet synergique. :: À l'inverse, deux molécules de la même famille (atracurium et cisatracurium) ont un effet simplement additif.
-+ Administrer de la succinylcholine avant un curare non dépolarisant potentialise le bloc du non-dépolarisant suivant. :: Son délai d'action est raccourci et sa durée d'action augmentée.
-- Administrer une faible dose de curare non dépolarisant avant la succinylcholine potentialise la succinylcholine et permet d'en réduire la dose. :: C'est l'inverse : le non-dépolarisant bloque des récepteurs dont la succinylcholine a besoin pour dépolariser, ce qui antagonise son effet et oblige à augmenter sa dose.
-- L'ordre d'administration entre succinylcholine et curare non dépolarisant ne modifie pas le résultat pharmacodynamique. :: L'ordre inverse complètement l'interaction : antagonisme si CND avant succinylcholine, potentialisation si succinylcholine avant CND.
-- Deux benzylisoquinolines associées exercent un effet synergique car elles se fixent sur des sites différents du récepteur nicotinique. :: Deux curares de même famille ont un effet additif ; la synergie s'observe entre familles différentes.
-> Même famille de CND = additif ; familles différentes = synergique. CND puis succinylcholine = antagonisme ; succinylcholine puis CND = potentialisation du CND.
++ L'association atracurium-rocuronium a un effet synergique. :: Deux familles différentes, deux sites de fixation.
+- L'association atracurium-cisatracurium a un effet synergique. :: Même famille : l'effet est additif.
+- Un peu de non-dépolarisant avant la succinylcholine permet d'en réduire la dose. :: Il l'antagonise : il faut au contraire augmenter la dose.
++ La succinylcholine donnée en premier allonge le bloc non dépolarisant suivant. :: Le délai est plus court et la durée plus longue.
+- Le non-dépolarisant donné après la succinylcholine s'installe plus lentement. :: Il s'installe plus vite.
+> Même famille : additif ; familles différentes : synergique. Non-dépolarisant puis succinylcholine : antagonisme. Succinylcholine puis non-dépolarisant : potentialisation.
 @ p. 75
 
 QCM · Histaminolibération et anaphylaxie aux curares
 Cinq minutes après un bolus d'atracurium, un patient développe un érythème diffus, une hypotension et un bronchospasme. Quelles propositions sont exactes ?
-+ L'histaminolibération non spécifique des benzylisoquinolines dépend de la dose et de la vitesse d'injection, ce qui justifie une injection lente d'atracurium. :: Elle est plus fréquente avec l'atracurium et le mivacurium, et rare avec le cisatracurium.
-+ L'aspect clinique seul ne permet pas d'éliminer une réaction anaphylactique IgE-médiée : un bilan allergologique différé reste indispensable. :: Rougeur, hypotension et bronchospasme se recouvrent dans les deux mécanismes.
-+ Une allergie à un curare peut survenir dès la première anesthésie générale, par sensibilisation préalable à un ammonium quaternaire. :: Certains produits industriels ou la pholcodine (retirée en 2022) ont pu induire des IgE anti-ammonium quaternaire, sans toutefois contre-indiquer les curares par principe.
-+ En cas d'allergie documentée à l'atracurium, passer à un curare stéroïdien comme le rocuronium ne garantit pas la sécurité en raison des réactions croisées. :: Les réactions croisées sont fréquentes, imprévisibles et indépendantes de la classe chimique ; seul le bilan allergologique identifie les molécules utilisables.
-- Le rocuronium n'étant pas histaminolibérateur, il présente un risque allergique négligeable comparé à l'atracurium. :: Histaminolibération et pouvoir allergisant sont distincts : le rocuronium est au contraire le non-dépolarisant le plus allergisant dans les enquêtes.
-> Distinguer histaminolibération (non immunologique, dose/débit-dépendante, surtout atracurium) et anaphylaxie (IgE anti-ammonium quaternaire, indépendante de la dose, réactions croisées imprévisibles entre familles). Seul le bilan allergologique tranche.
-@ p. 46, 54, 60 et 76 à 80
++ L'histaminolibération dépend de la dose et de la vitesse d'injection. :: D'où l'injection lente de l'atracurium.
+- L'injection rapide suffit à expliquer ces signes : un bilan est inutile. :: Les signes des deux mécanismes se recouvrent ; le bilan est nécessaire.
++ Une allergie est possible même si c'est sa première anesthésie. :: Sensibilisation préalable par des ammoniums quaternaires (produits industriels, pholcodine).
+- Le rocuronium, non histaminolibérateur, serait sûr pour la suite. :: C'est le non-dépolarisant le plus allergisant, et les réactions croisées sont imprévisibles.
++ Un bilan allergologique dira quels curares restent utilisables. :: Changer de famille chimique ne garantit rien.
+> Histaminolibération : non allergique, liée à la dose et à la vitesse. Anaphylaxie : possible dès le premier contact, réactions croisées imprévisibles. Le bilan tranche.
+@ p. 46, 54, 57, 60 et 76 à 80
 
 QCU · Hypersensibilité immédiate aux curares
 Concernant l'anaphylaxie peranesthésique liée aux curares, quelle proposition est exacte ?
-- Elle survient habituellement plus d'une heure après l'injection, le plus souvent lors du réveil en SSPI. :: Le délai habituel entre l'exposition et la réaction est inférieur à 30 minutes, le plus souvent quelques minutes après l'injection.
-- Elle reste sans mortalité significative dès lors que l'adrénaline IV est administrée de façon précoce. :: La mortalité d'une hypersensibilité immédiate liée à un curare reste estimée autour de 4 % malgré une administration précoce d'adrénaline.
-+ Les curares constituent la première cause d'anaphylaxie peranesthésique, devant les antibiotiques, le bleu patenté et le latex. :: Ils représentent environ 60 % des accidents (incidence ≈ 1/6 500 AG avec curare, 1/10 000 toutes AG confondues).
-- Le grade II de sévérité correspond à un arrêt circulatoire et respiratoire imposant une réanimation immédiate. :: L'arrêt circulatoire et/ou respiratoire correspond au grade IV ; le grade II est une atteinte multiviscérale modérée avec signes cutanéomuqueux.
-- Comparer le risque allergique de deux curares repose directement sur le nombre brut de réactions déclarées. :: Il faut rapporter le nombre de réactions à l'exposition (rapport R/E ou incidence par ampoules vendues), car un curare très utilisé génère plus de cas bruts.
-> Curares = > 50 % des anaphylaxies peranesthésiques (60 %), délai souvent de quelques minutes (< 30 min), grades I (cutanéomuqueux) à IV (arrêt), mortalité ~4 % malgré adrénaline. Le risque par molécule s'interprète toujours au regard de son exposition.
+- Elle survient le plus souvent une à deux heures après l'injection. :: Le délai est en général de quelques minutes, inférieur à 30 minutes.
+- Elle devient très rarement mortelle si l'adrénaline est donnée tôt. :: La mortalité reste estimée à 4 % malgré une adrénaline précoce.
++ Les curares en sont la première cause, devant les antibiotiques. :: Environ 60 % des cas, puis antibiotiques, bleu patenté et latex.
+- Le grade II correspond à une atteinte sévère qui menace la vie. :: C'est le grade III ; le grade II est une atteinte modérée, le grade IV un arrêt.
+- Le curare qui cumule le plus de réactions déclarées est le plus allergisant. :: Il faut rapporter les réactions au nombre d'expositions.
+> Curares : première cause d'anaphylaxie peranesthésique. Délai de quelques minutes, grades I à IV, mortalité d'environ 4 %. Le risque d'une molécule se juge selon son exposition.
 @ p. 76 à 78
+
+QCM · Lire une recommandation
+Concernant la lecture d'une recommandation, quelles propositions sont exactes ?
++ Grade 1 traduit une recommandation forte, grade 2 une recommandation faible. :: « Il faut » pour le grade 1, « il faut probablement » pour le grade 2.
+- Le signe « − » indique que les preuves sont faibles. :: Il indique le sens : ne pas faire.
+- « Pas de recommandation » équivaut à une contre-indication. :: Cela traduit un manque de données.
++ « Grade 2− » se lit : il n'est probablement pas recommandé de faire. :: Le chiffre donne la force, le signe donne le sens.
+- Un avis d'expert a la même valeur qu'un grade 1+. :: Il est formulé en l'absence de preuve suffisante.
+> Le chiffre donne la force (1 forte, 2 faible), le signe donne le sens (+ faire, − ne pas faire). Avis d'expert et absence de recommandation sont deux choses différentes.
+@ p. 83 et 96
 
 QCM · Voies aériennes et curares
 Concernant la ventilation au masque et l'intubation chez l'adulte sans critère de difficulté, quelles propositions sont exactes ?
-+ En l'absence de critère de ventilation au masque difficile, il n'est probablement pas recommandé de tester la ventilation au masque avant d'administrer le curare. :: Recommandation Grade 2− : ce test n'a pas de bénéfice démontré et allonge le temps d'apnée.
-+ Il est probablement recommandé d'administrer un curare pour faciliter la ventilation au masque facial. :: Recommandation Grade 2+ : le relâchement musculaire améliore les conditions de ventilation au masque.
-+ Il est recommandé d'administrer un curare pour faciliter l'intubation trachéale et réduire les traumatismes pharyngés et laryngés. :: Recommandations fortes (Grade 1+) : l'intubation sans curare est un facteur de risque indépendant d'intubation difficile.
-+ En l'absence de critère d'intubation difficile, le vidéolaryngoscope est recommandé en première intention, et les experts suggèrent d'y associer un curare. :: Meilleure visibilité ne supprime pas l'intérêt du relâchement des cordes vocales (avis d'expert).
-- Une recommandation classée « Grade 2− » signifie que le niveau de preuve est nul et que la pratique est laissée au libre choix sans orientation. :: En méthodologie GRADE, le chiffre indique la force (1 forte, 2 faible) et le signe le sens (+ faire, − ne pas faire) : Grade 2− = « il n'est probablement pas recommandé de faire ».
-> Voies aériennes de l'adulte sans critère de difficulté : ne probablement pas tester la VMF avant curare (2−), curare pour faciliter VMF (2+), curare recommandé pour IOT et limiter les traumatismes (1+), vidéolaryngoscope en 1re intention (1+) avec curare suggéré (avis d'expert).
-@ p. 83 et 85 à 87
+- Il faut vérifier la ventilation au masque avant d'injecter le curare. :: Ce test n'est probablement pas recommandé (2−) : il allonge l'apnée.
++ Le curare facilite probablement la ventilation au masque facial. :: Grade 2+ : le relâchement aide avant même le bloc maximal.
++ Le curare réduit les traumatismes du pharynx et du larynx. :: Grade 1+ : cordes plus ouvertes, moins de toux.
+- La vidéolaryngoscopie rend le curare inutile grâce à une meilleure vue. :: Une bonne vue ne relâche pas les cordes ; les experts suggèrent d'associer un curare.
++ Le vidéolaryngoscope est recommandé en première intention. :: Grade 1+ pour le succès à la première tentative.
+> Sans critère de difficulté : ne pas tester la ventilation avant le curare (2−), curare pour ventiler (2+) et pour intuber (1+), vidéolaryngoscope en première intention (1+).
+@ p. 85 à 87
 
 QCM · Séquence rapide et intubation difficile prévue
 Concernant le choix du curare lors d'une induction en séquence rapide (ISR) ou d'une intubation difficile prévue chez l'adulte, quelles propositions sont exactes ?
-+ En ISR, l'objectif du curare d'action rapide est de réduire au minimum l'intervalle entre la perte de conscience et la protection des voies aériennes. :: On recherche avant tout un délai d'installation court.
-+ En cas de contre-indication à la succinylcholine, le rocuronium à 0,9–1,2 mg/kg offre des conditions d'intubation comparables, au prix d'un bloc prolongé. :: À 0,6 mg/kg, le délai est plus long et les conditions en ISR sont inférieures à celles de la succinylcholine.
-+ En cas d'intubation difficile prévue avec ventilation au masque potentiellement difficile, le couple rocuronium (0,6 à 1 mg/kg) + sugammadex (8 à 16 mg/kg) permet une réversion rapide sous couvert du monitorage. :: Le sugammadex encapsule les curares stéroïdiens (et non les benzylisoquinolines).
-- La réversion immédiate du rocuronium par sugammadex suffit à restaurer spontanément la conscience et la ventilation du patient. :: Lever le bloc neuromusculaire ne supprime pas les effets résiduels des hypnotiques et des morphiniques.
-- Le sugammadex peut être utilisé indifféremment pour antagoniser en urgence un bloc profond au cisatracurium ou au rocuronium. :: Le sugammadex est spécifique des curares stéroïdiens et est sans effet sur l'atracurium ou le cisatracurium.
-> ISR : succinylcholine 1 mg/kg ou rocuronium 0,9–1,2 mg/kg (réversible par sugammadex 8–16 mg/kg). En intubation difficile prévue : anesthésie profonde avec agents rapidement réversibles et monitorage systématique ; la décurarisation ne réveille pas le patient.
++ En séquence rapide, on recherche d'abord un délai d'installation court. :: Pour réduire le temps entre la perte de conscience et la protection des voies aériennes.
++ Au-delà de 0,9 mg/kg, le rocuronium égale la succinylcholine pour intuber. :: À dose standard, les conditions sont moins bonnes.
+- Le sugammadex réveille le patient curarisé au rocuronium. :: Il lève le bloc, pas l'effet des hypnotiques ni des morphiniques.
+- En intubation difficile prévue, il vaut mieux se passer de curare. :: Un curare court ou vite réversible est probablement à utiliser, sous monitorage.
++ En intubation difficile prévue, l'anesthésie doit rester profonde. :: Avec des agents rapidement réversibles (grade 1+).
+> Séquence rapide : succinylcholine 1 mg/kg ou rocuronium 0,9 à 1,2 mg/kg. Intubation difficile prévue : anesthésie profonde, agents réversibles, monitorage. Décurariser n'est pas réveiller.
 @ p. 56, 68, 88 et 89
 
 QCM · Dispositif supraglottique et indications chirurgicales
 Une cœlioscopie programmée est prévue chez un adulte à jeun, sans facteur de risque d'estomac plein, avec un dispositif supraglottique (DSG) de deuxième génération. Quelles propositions sont exactes ?
-+ Il n'est probablement pas recommandé d'administrer systématiquement un curare dans le seul but de poser un dispositif supraglottique. :: Grade 2− : le taux de succès de pose et la qualité de ventilation sont satisfaisants sans curare.
-+ En cas d'obstruction des voies aériennes par laryngospasme sous DSG, l'administration d'un curare est probablement recommandée. :: Grade 2+ : si l'approfondissement au propofol ne suffit pas, un curare lève efficacement le spasme laryngé.
-+ L'utilisation d'un DSG de deuxième génération n'empêche pas de curariser le patient si l'acte chirurgical (laparoscopie) le justifie. :: En chirurgie abdominale (laparotomie ou laparoscopie), le curare est recommandé (Grade 1+) pour l'exposition, la mise en place des trocarts et la fermeture.
-+ En chirurgie ORL au laser, il est probablement recommandé d'administrer un curare pour réduire les mouvements des cordes vocales et améliorer l'exposition. :: L'indication chirurgicale se distingue de l'indication liée à la gestion initiale des voies aériennes.
-- Un dispositif supraglottique de deuxième génération offre la même protection contre l'inhalation qu'une sonde d'intubation trachéale et convient donc à un estomac plein. :: Il est privilégié uniquement en l'absence de facteur de risque d'estomac plein : il ne remplace pas une sonde trachéale sur estomac plein.
-> Distinguer pose du DSG (curare non systématique, 2−), complication type laryngospasme (curare 2+) et besoin chirurgical (laparotomie/laparoscopie 1+, ORL au laser 2+, orthopédie/réduction difficile).
+- Un curare est recommandé pour faciliter la pose du dispositif. :: Grade 2− : la pose réussit très bien sans curare.
++ Un laryngospasme sous ce dispositif peut justifier un curare. :: Grade 2+ ; le propofol suffit dans environ trois cas sur quatre.
++ Le curare reste indiqué si la chirurgie le demande. :: Cœlioscopie : meilleure exposition, trocarts plus sûrs, fermeture facilitée (1+).
+- Ce dispositif protège de l'inhalation comme une sonde trachéale. :: Non : il est réservé aux patients sans risque d'estomac plein.
+- L'immobilité sous curare permet de juger l'anesthésie assez profonde. :: L'immobilité ne renseigne ni sur l'hypnose ni sur l'analgésie.
+> Trois questions différentes : poser le dispositif (pas de curare de principe), traiter un laryngospasme (curare possible), faciliter la chirurgie (curare recommandé en chirurgie abdominale).
 @ p. 90 à 93
+
+QCM · Électroconvulsivothérapie
+Concernant le curare lors d'une électroconvulsivothérapie, quelles propositions sont exactes ?
++ Il limite les morsures, les fractures et les luxations. :: Il atténue les effets musculaires de la crise.
+- Il diminue l'activité cérébrale provoquée par la stimulation. :: Il agit sur le muscle, pas sur la crise cérébrale.
++ La succinylcholine est le curare recommandé. :: Le geste est bref : il faut un curare à délai court.
+- En cas de contre-indication, le mivacurium est l'alternative retenue. :: L'alternative est l'association rocuronium-sugammadex.
+- Le curare dispense d'une hypnose, car le geste dure quelques minutes. :: Le curare n'endort pas.
+> Électroconvulsivothérapie : curare à délai court (2+), succinylcholine, ou rocuronium-sugammadex si contre-indication.
+@ p. 68 et 94
 
 QCM · Obésité massive et curares
 Concernant l'utilisation des curares chez un adulte en obésité massive (IMC ≥ 40 kg/m²), quelles propositions sont exactes ?
-+ Il est probablement recommandé d'utiliser un curare à délai d'action court pour faciliter l'intubation, car la réserve en oxygène est réduite. :: La baisse de capacité résiduelle fonctionnelle raccourcit le délai avant désaturation.
-+ La succinylcholine s'administre à 1 mg/kg calculé sur la masse réelle du patient. :: Grade 2+ : les conditions d'intubation sont meilleures qu'en calculant sur la masse idéale ou maigre.
-+ Les curares non dépolarisants se calculent sur la masse maigre, approchée en pratique par le poids idéal théorique majoré de 20 %. :: Ils se distribuent dans le compartiment maigre et extracellulaire, et non dans la masse grasse.
-- La masse maigre d'un patient en obésité massive est identique à son poids idéal théorique. :: Chez l'obèse, la masse maigre augmente aussi avec le poids total : le poids idéal théorique la sous-estime (d'où l'approximation + 20 %).
-- Les curares non dépolarisants lipophiles doivent être calculés sur le poids réel chez l'obèse pour éviter un sous-dosage. :: Les curares sont hydrosolubles et ionisés : calculer un CND sur le poids réel expose au surdosage et à un bloc très prolongé.
-> Obésité massive (IMC ≥ 40) : curare rapide recommandé ; succinylcholine 1 mg/kg sur le poids réel ; non-dépolarisants sur la masse maigre (en pratique poids idéal théorique + 20 %).
+- Un non-dépolarisant lent est préféré, pour éviter les fasciculations. :: Un curare rapide est probablement recommandé : la réserve avant désaturation est réduite.
++ La succinylcholine se calcule sur la masse réelle. :: 1 mg/kg de masse réelle : de meilleures conditions d'intubation.
+- Le rocuronium se calcule aussi sur la masse réelle. :: Les non-dépolarisants se calculent sur la masse maigre.
+- La masse maigre est égale au poids idéal théorique. :: Elle est augmentée chez l'obèse : on prend le poids idéal + 20 %.
+- Les curares se distribuent dans la graisse, d'où une dose plus élevée. :: Ils se distribuent dans la masse maigre et l'espace extracellulaire.
+> Obésité massive : succinylcholine 1 mg/kg de poids réel ; non-dépolarisants sur la masse maigre (poids idéal théorique + 20 %).
 @ p. 35 et 95
 
 QCM · Enfant et sujet âgé
 Concernant la curarisation chez l'enfant et chez le sujet âgé, quelles propositions sont exactes ?
-+ Chez l'enfant, hors séquence rapide, un curare non dépolarisant est probablement recommandé lors d'une induction IV pour améliorer les conditions d'intubation et éviter des doses excessives d'hypnotiques. :: Intuber sans curare impose des doses d'hypnotiques élevées avec un risque hémodynamique accru.
-+ Chez le sujet âgé, la baisse du débit cardiaque allonge le délai d'installation, et la baisse de clairance rénale ralentit l'élimination du rocuronium. :: Installation comme récupération peuvent être prolongées, imposant le monitorage.
-- Chez l'enfant en séquence rapide classique, les curares non dépolarisants à installation lente sont préférés à la succinylcholine en première intention. :: En ISR classique chez l'enfant, un curare d'action rapide est recommandé (Grade 1+), avec la succinylcholine en première intention (rocuronium en cas de CI).
-- L'absence de recommandation chez l'enfant pour la curarisation sous dispositif supraglottique équivaut à une contre-indication formelle. :: « Pas de recommandation » traduit un manque de données dans la littérature, non une interdiction.
-- Chez le sujet âgé, il est recommandé de diviser par deux la dose initiale d'atracurium ou de cisatracurium. :: Les données sont insuffisantes pour établir une recommandation spécifique de réduction de dose sur le seul critère de l'âge.
-> Enfant : CND recommandé en induction IV hors ISR (2+) ; en ISR, curare rapide (1+) avec succinylcholine en 1re intention ou rocuronium si CI (2+). Sujet âgé : délai plus lent (débit cardiaque) et élimination plus lente du rocuronium, sans recommandation de baisse systématique de dose.
++ Chez l'enfant, un non-dépolarisant améliore probablement l'intubation programmée. :: Grade 2+ ; sans curare, il faut de fortes doses d'hypnotique.
+- Chez l'enfant, le rocuronium est le premier choix en séquence rapide. :: C'est la succinylcholine ; le rocuronium si elle est contre-indiquée.
++ Chez le sujet âgé, le bloc s'installe plus lentement. :: Le débit cardiaque est plus bas.
++ Chez le sujet âgé, l'effet du rocuronium peut durer plus longtemps. :: Son élimination est ralentie.
+- Chez le sujet âgé, la dose initiale doit être réduite de moitié. :: Les données sont insuffisantes pour recommander une dose selon l'âge.
+> Enfant : non-dépolarisant hors séquence rapide (2+), succinylcholine en séquence rapide (2+). Sujet âgé : installation plus lente, récupération plus longue, pas de dose recommandée selon l'âge.
 @ p. 35, 96 et 97
 
 QCM · Maladies neuromusculaires : myasthénie et myopathies
 Concernant l'utilisation des curares chez un patient atteint de myasthénie ou de myopathie primitive, quelles propositions sont exactes ?
-+ Dans la myasthénie (anticorps anti-récepteurs nicotiniques), la sensibilité aux curares non dépolarisants est très augmentée, imposant de faibles doses titrées, un monitorage et une surveillance d'au moins 24 h en SSPI. :: La réduction du nombre de récepteurs fonctionnels abaisse fortement la marge de sécurité.
-+ Dans une myopathie primitive, la succinylcholine est formellement contre-indiquée en raison du risque de rhabdomyolyse et d'hyperkaliémie, tandis que la sensibilité aux non-dépolarisants est généralement augmentée. :: Si un CND est indispensable : titration prudente, monitorage et surveillance prolongée (24 h en SSPI).
-- Dans la myasthénie, la succinylcholine est formellement contre-indiquée au même titre que dans les myopathies primitives. :: La succinylcholine n'est pas contre-indiquée dans la myasthénie : elle s'accompagne au contraire d'une résistance relative (besoins augmentés).
-- La résistance relative à la succinylcholine décrite dans la myasthénie s'applique aussi aux curares non dépolarisants, qui nécessitent des doses majorées. :: Les profils sont opposés : résistance relative à la succinylcholine, mais hypersensibilité marquée aux non-dépolarisants.
-- Si l'on utilise un curare de courte durée comme le mivacurium chez un patient myasthénique, le monitorage de la curarisation devient facultatif. :: Le monitorage est indispensable (Grade 2+) dès qu'un curare est administré sur un terrain de maladie neuromusculaire.
-> Myasthénie : hypersensibilité aux CND (titration, monitorage, SSPI ≥ 24 h) ; succinylcholine non contre-indiquée (besoins augmentés). Myopathies primitives : CI absolue à la succinylcholine (rhabdomyolyse + hyperkaliémie) et sensibilité accrue aux CND.
++ Le myasthénique est très sensible aux non-dépolarisants. :: Ses récepteurs sont bloqués par des anticorps : faibles doses, titration, monitorage.
+- Le myasthénique a une contre-indication à la succinylcholine. :: Elle n'est pas contre-indiquée ; il en faut davantage.
++ La myopathie contre-indique la succinylcholine. :: Risque de rhabdomyolyse et d'hyperkaliémie.
+- Le myopathe résiste aux non-dépolarisants. :: Sa sensibilité est augmentée.
+- Le myasthénique rejoint sa chambre dès que le TOF est récupéré. :: La surveillance prolongée est d'au moins 24 heures.
+> Myasthénie : très sensible aux non-dépolarisants, succinylcholine possible (besoins augmentés). Myopathie : succinylcholine contre-indiquée. Dans les deux cas : titration, monitorage, 24 h de surveillance.
 @ p. 57 et 99 à 101
 
 QCU · Lien entre dose de rocuronium et délai d'installation
@@ -302,7 +382,7 @@ QCU · Lien entre cisatracurium, élimination et histaminolibération
 2. Le cisatracurium est très peu histaminolibérateur par rapport à l'atracurium.
 - Les deux affirmations sont vraies et la seconde explique la première. :: L'intérêt en insuffisance rénale ou hépatique ne dépend pas de l'histaminolibération mais de la dégradation chimique par la voie de Hofmann.
 + Les deux affirmations sont vraies, mais la seconde n'explique pas la première. :: Les deux propriétés sont exactes mais indépendantes : la première relève de la voie de Hofmann, la seconde de la tolérance hémodynamique.
-- La première affirmation est vraie, la seconde est fausse. :: La seconde est vraie : le cisatracurium provoque quasiment pas d'histaminolibération, contrairement à l'atracurium.
+- La première affirmation est vraie, la seconde est fausse. :: La seconde est vraie : le cisatracurium ne provoque quasiment pas d'histaminolibération, contrairement à l'atracurium.
 - La première affirmation est fausse, la seconde est vraie. :: La première est vraie : la voie de Hofmann est indépendante du foie et du rein (Grade 2+).
 - Les deux affirmations sont fausses. :: Les deux affirmations sont vraies, sans relation de cause à effet entre elles.
 > L'intérêt du cisatracurium en dysfonction rénale ou hépatique vient de la voie de Hofmann (dégradation chimique spontanée) ; son très faible pouvoir histaminolibérateur est une propriété distincte, qui explique sa bonne tolérance hémodynamique.
