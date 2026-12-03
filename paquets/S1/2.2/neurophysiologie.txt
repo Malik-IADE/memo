@@ -1,29 +1,39 @@
 // Cours 2.2 – Physiologie du système nerveux central
-// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées).
+// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées). Relues et complétées le 3 décembre 2026.
 // Format Mémo : « question :: réponse » ; \n = puce ; \n- = sous-puce ; « Titre : texte » en gras.
 
 # IADE – Physiologie – Système nerveux central
 
 // ---------- Organisation du système nerveux ----------
-Jusqu'à quel niveau vertébral descend la moelle épinière chez l'adulte ? :: Jusqu'à L1-L2 (cône médullaire)
 Quelle est la différence entre l'éveil et la conscience ? :: Éveil (vigilance) : porté par la formation réticulée du tronc cérébral, qui active thalamus et cortex ; son atteinte donne un coma\nConscience (contenu) : cortex et thalamus → percevoir, penser, se souvenir\nUn patient peut être éveillé, les yeux ouverts, mais confus
+À quoi servent les quatre lobes du cerveau ? :: Frontal : motricité volontaire, planification, parole (Broca)\nPariétal : sensibilité, schéma corporel\nTemporal : audition, mémoire, compréhension (Wernicke)\nOccipital : vision
+Que porte chaque étage du tronc cérébral ? :: Mésencéphale (III, IV) : pupilles, mouvements des yeux, éveil\nPont (V à VIII) : sensibilité et mouvements de la face, audition, équilibre\nBulbe (IX à XII) : déglutition, toux, respiration, circulation
+Quel est le trajet du liquide cérébrospinal, et que bloque un obstacle de l'aqueduc de Sylvius ? :: Plexus choroïdes → ventricules latéraux → trous de Monro → 3e ventricule → aqueduc → 4e ventricule → espaces sous-arachnoïdiens → sinus veineux\nObstacle de l'aqueduc : les ventricules latéraux et le 3e se dilatent
+Comment gérer une dérivation ventriculaire externe quand on bouge le patient ? :: Fermer pendant le geste, refaire le zéro au tragus, rouvrir\nTête qui monte sans la DVE : hyperdrainage\nTête qui descend : drainage insuffisant\nPIC lue DVE fermée ; pas de poche de rinçage
 
 // ---------- Surveillance neurologique ----------
 Que signifie l'association d'une HTA et d'une bradycardie chez un patient cérébrolésé ? :: Un réflexe de Cushing : signe d'alarme d'hypertension intracrânienne
+Que noter de l'état neurologique avant d'endormir, et pourquoi ? :: Glasgow (Y, V, M), pupilles, déficit, langage\nC'est la référence pour comparer au réveil\nGlasgow ≤ 8 : coma, voies aériennes à protéger
+Sur quoi agit chaque médicament de l'anesthésie ? :: Hypnotiques : thalamus, cortex, tronc (hypnose) ; hippocampe (amnésie)\nMorphiniques, anesthésie locorégionale : corne dorsale de la moelle (antinociception)\nHalogénés : motoneurones de la moelle (immobilité)\nCurares : jonction neuromusculaire
 
 // ---------- Anesthésie et cerveau ----------
 Pourquoi un patient immobile sous anesthésie n'est-il pas forcément endormi ? :: Les curares bloquent la jonction neuromusculaire : immobilité sans sommeil\nUn patient curarisé ne peut pas signaler par un mouvement une hypnose insuffisante\n→ maintenir des doses d'hypnotique suffisantes et surveillées
-Pourquoi le stade II de Guedel est-il dangereux ? :: Le patient est inconscient mais ses réflexes sont exacerbés : agitation, mâchoires serrées, pupilles dilatées, respiration irrégulière\nRisques : laryngospasme, vomissements\nNe pas stimuler, ne pas extuber
-Que faire devant un patient qui s'agite au réveil, serre les dents sur la sonde et ne répond pas aux ordres ? :: C'est le stade II de Guedel : ne pas l'extuber (risque de laryngospasme)\nAttendre au calme, sans stimulation, ou approfondir l'anesthésie\nExtuber quand il répond aux ordres simples
-Quels états du patient diminuent la MAC des halogénés ? :: Âge (environ −6 % par décennie)\nHypothermie\nGrossesse\nMorphiniques et sédatifs associés
+//= Pourquoi le stade II de Guedel est-il dangereux ?
+Pourquoi ne faut-il ni stimuler ni extuber au stade II de Guedel ? :: Le cortex dort encore, mais les réflexes sont exacerbés : agitation, mâchoires serrées, pupilles dilatées, respiration irrégulière\nRisques : laryngospasme, vomissements\nAttendre au calme ou approfondir ; extuber aux ordres simples
+//= Quels états du patient diminuent la MAC des halogénés ?
+Qu'est-ce qui diminue ou augmente la MAC des halogénés ? :: Diminue : âge (environ −6 % par décennie), hypothermie, grossesse, morphiniques, sédatifs\nAugmente : nourrisson, alcoolisme chronique, hyperthermie
+Dans quel ordre apparaissent les effets d'un halogéné quand la dose augmente ? :: Amnésie : environ 0,25 MAC\nPerte de conscience : 0,3 à 0,5 MAC\nImmobilité à l'incision (un patient sur deux) : 1 MAC\nBlocage de la réponse adrénergique : environ 1,5 MAC
 Quelles situations exposent à une mémorisation peropératoire ? :: Curarisation\nDoses d'hypnotique réduites : césarienne, choc, chirurgie cardiaque\nSéquence rapide, intubation difficile\nAntécédent de mémorisation, psychotropes au long cours
-Quel piège favorise la mémorisation peropératoire face à une hypotension ? :: Réduire l'hypnotique pour remonter la pression artérielle\nTraiter la PA à part (vasopresseur) et garder une hypnose suffisante
-Quels signes évoquent un sous-dosage en hypnotique ? :: Mouvement, toux\nHTA, tachycardie\nLaryngospasme, bronchospasme\nRisque de mémorisation
-Quels signes évoquent un surdosage en hypnotique ? :: Hypotension, bradycardie\nRetard de réveil\nActivité épileptique (sévoflurane à forte dose)
+//= Quel piège favorise la mémorisation peropératoire face à une hypotension ?
+Un patient curarisé devient hypotendu pendant un examen peu douloureux : pourquoi ne pas baisser l'hypnotique ? :: Risque de mémorisation : il ne peut pas bouger pour signaler un réveil\nUne pression basse ne prouve pas qu'il dort\nTraiter la pression à part (vasopresseur, remplissage)
+//= Quels signes évoquent un sous-dosage en hypnotique ?
+Quels signes évoquent un sous-dosage ou un surdosage en hypnotique ? :: Sous-dosage : mouvement, toux, HTA, tachycardie, laryngospasme, mémorisation\nSurdosage : hypotension, bradycardie, retard de réveil, activité épileptique (sévoflurane à forte dose)\nMarge plus étroite chez le sujet âgé
 Pourquoi la pression artérielle baisse-t-elle à l'induction ? :: Vasodilatation artérielle (résistances diminuées)\nVeinodilatation (précharge diminuée)\nBaisse du tonus sympathique et de la contractilité\nBaroréflexe émoussé\nVentilation en pression positive (retour veineux diminué)
-Comment interpréter les valeurs du BIS ? :: 100-80 : éveillé\n80-60 : sédation\n60-40 : anesthésie générale (cible)\n40-20 : hypnose profonde\n< 20 : bouffées-suppressions, anesthésie trop profonde
-Quelles sont les limites du BIS ? :: Activité musculaire, kétamine, sujet âgé faussent l'indice\nToujours le confronter à la clinique et aux doses administrées
-Que mesure l'ANI ? :: La variabilité de la fréquence cardiaque liée à la respiration (tonus vagal), de 0 à 100\n50-70 : analgésie adaptée\n< 50 : nociception mal contrôlée
+Quel vasopresseur choisir devant une hypotension à l'induction ? :: Avec bradycardie : éphédrine ou atropine\nFréquence conservée : phényléphrine (α1)\nPersistante : noradrénaline et chercher la cause (saignement, anaphylaxie…)
+//= Comment interpréter les valeurs du BIS ?
+Comment interpréter le BIS, et qu'est-ce qui le fausse ? :: 100-80 : éveillé ; 80-60 : sédation ; 60-40 : anesthésie générale ; < 20 : bouffées-suppressions, trop profond\nFaussé par : activité musculaire, kétamine, protoxyde d'azote, âges extrêmes\nÀ confronter à la clinique et aux doses
+//= Que mesure l'ANI ?
+Que mesurent l'ANI, le NOL et la pupillométrie ? :: ANI : variabilité cardiaque liée à la respiration ; 50-70 adapté, < 50 insuffisant\nNOL : plusieurs signaux ; > 25 = réponse à la nociception\nPupille : elle se dilate si la stimulation « passe »\nAucun ne remplace la clinique
 Dans quel ordre les fonctions reviennent-elles au réveil ? :: Ventilation spontanée (bulbe)\nRéflexes de protection : déglutition, toux (tronc)\nÉveil : ouvre les yeux à l'appel\nConscience : répond aux ordres simples\nOrientation et mémoire, en dernier
 Quelles causes rechercher devant un réveil retardé ? :: Médicaments : hypnotiques, morphiniques, curares (TOF), benzodiazépines\nMétabolisme : glycémie, température, capnie, natrémie\nCause cérébrale : pupilles, déficit d'un côté, convulsions → AVC, hématome, HTIC
 En SSPI, quelle cause évoquer en premier devant un patient difficile à réveiller, bradypnéique, en myosis serré ? :: Un surdosage en morphinique\nConduite : stimuler, libérer les voies aériennes, oxygéner, appeler le médecin, naloxone titrée\nUne curarisation résiduelle ne donne pas de myosis
@@ -31,9 +41,13 @@ En SSPI, quelle cause évoquer en premier devant un patient difficile à réveil
 // ---------- Vascularisation et débit cérébral ----------
 Quel est le débit sanguin cérébral normal et à partir de quel seuil apparaît la souffrance neuronale ? :: Normal : environ 50 mL/100 g/min\n< 20 : silence électrique\n< 10 : mort neuronale
 Qu'est-ce que le polygone de Willis ? :: Le cercle artériel qui relie les systèmes carotidien et vertébro-basilaire par les communicantes antérieure et postérieures\nIl permet des suppléances entre territoires
-Comment calcule-t-on la pression de perfusion cérébrale (PPC) ? :: PPC = PAM − PIC\nValeur normale : environ 80 mmHg
-Quelles sont les valeurs normales et pathologiques de la pression intracrânienne ? :: Normale : 5 à 15 mmHg chez l'adulte couché\nHTIC : au-delà de 20-22 mmHg
-Qu'est-ce que l'autorégulation cérébrale ? :: Les artérioles se dilatent quand la PA baisse et se contractent quand elle monte, pour garder un débit stable\nPlateau classique : PAM d'environ 60 à 150 mmHg
+Quel déficit donne l'occlusion de chaque artère cérébrale ? :: Antérieure : jambe, comportement\nMoyenne superficielle : face et bras ; aphasie à gauche\nMoyenne profonde : face, bras et jambe à égalité\nPostérieure : moitié du champ visuel\nTronc basilaire : éveil, pupilles, nerfs crâniens
+Que faire devant un déficit nouveau au réveil en SSPI ? :: Comparer à l'état de départ, noter l'heure\nGlycémie, PA, SpO2, température\nAlerter : filière AVC (thrombolyse ≤ 4 h 30, thrombectomie jusqu'à 24 h selon l'imagerie)\nÀ jeun, pas de glucosé, ne pas faire baisser la PA
+Pourquoi une chute de pression est-elle grave pendant une thrombectomie ? :: La pénombre, encore vivante, a perdu son autorégulation : son débit suit la pression\nVasopresseur prêt avant l'induction : PAS 140-180 mmHg\nNormocapnie : l'hypocapnie contracte les collatérales
+//= Comment calcule-t-on la pression de perfusion cérébrale (PPC) ?
+Comment calcule-t-on la pression de perfusion cérébrale, et quelles sont les valeurs normales ? :: PPC = PAM − PIC, environ 80 mmHg chez le sujet sain\nPIC normale : 5 à 15 mmHg chez l'adulte couché\nHTIC : au-delà de 20-22 mmHg
+//= Qu'est-ce que l'autorégulation cérébrale ?
+Qu'est-ce que l'autorégulation cérébrale, et pourquoi ne protège-t-elle pas d'une chute brutale de pression ? :: Les artérioles se dilatent quand la PA baisse et se contractent quand elle monte\nElle est lente (5 à 10 secondes), étroite et propre à chacun\nInduction, lâcher de garrot : le cerveau est touché avant l'adaptation
 Pourquoi une PAM de 65 mmHg peut-elle être trop basse pour le cerveau d'un hypertendu chronique ? :: Sa courbe d'autorégulation est décalée vers la droite : 65 mmHg peut être sous sa limite inférieure\n→ se référer à la PA habituelle du patient
 Quel est l'effet de la PaCO2 sur le débit sanguin cérébral ? :: Relation linéaire : environ 2 à 4 % de débit par mmHg de PaCO2\nHypercapnie → vasodilatation → débit et PIC augmentés\nHypocapnie → vasoconstriction → PIC diminuée mais risque d'ischémie
 Quelle capnie viser chez un patient cérébrolésé, et pourquoi ? :: La normocapnie\nHyperventiler fait baisser la PIC, mais au prix d'une baisse de perfusion (ischémie)
@@ -41,20 +55,28 @@ Quelle capnie viser chez un patient cérébrolésé, et pourquoi ? :: La normoca
 // ---------- Hypertension intracrânienne ----------
 Que dit la loi de Monro-Kellie ? :: Le crâne est une boîte fermée : parenchyme environ 80 %, LCR environ 10 %, sang environ 10 %\nUn volume ajouté (hématome, œdème) doit être compensé par le départ de LCR et de sang veineux
 Qu'est-ce que le cercle vicieux de l'HTIC ? :: PPC basse → vasodilatation → volume sanguin cérébral augmenté → PIC augmentée → PPC encore plus basse
+Quand on monte la pression d'un cérébrolésé, que révèle la réponse de la PIC ? :: PIC qui baisse : vaisseaux réactifs, autorégulation conservée\nPIC qui monte : cerveau passif, autorégulation altérée
 Que sont les ACSOS ? :: Les agressions cérébrales secondaires d'origine systémique\nHypotension, hypoxémie\nHypercapnie, hypocapnie profonde\nHyperthermie, convulsions\nAnémie, hypo- ou hyperglycémie, hyponatrémie
-Qu'est-ce qu'un engagement cérébral ? :: Le déplacement de structures cérébrales sous l'effet d'une masse, avec compression
-Quels signes évoquent un engagement temporal ? :: Mydriase unilatérale\nTroubles de la vigilance
+//= Qu'est-ce qu'un engagement cérébral ?
+Quels signes évoquent les différents engagements cérébraux ? :: Temporal : mydriase d'un côté, vigilance qui baisse\nCentral : vigilance qui baisse, respiration de Cheyne-Stokes\nAmygdalien : torticolis, troubles du rythme et de la ventilation\nSous la faux : souvent peu de signes
 Quels objectifs viser pour l'anesthésie d'un traumatisé crânien grave ? :: PAS > 110 mmHg\nSpO2 > 90 %\nEtCO2 30-35 mmHg (normocapnie)\nGlycémie 1,4-1,8 g/L\nNormothermie\nTête à 30°, cou dans l'axe
+Comment choisir l'induction d'un traumatisé crânien grave ? :: Estomac plein : séquence rapide ; rachis cervical à protéger\nHypnotique selon la pression : étomidate ou kétamine si instable\nEntretien : propofol ou halogéné < 1 MAC, pas de N2O\nEngagement : aucun retard au bloc, mannitol ou salé hypertonique
+Pourquoi la PAM au bras surestime-t-elle celle du cerveau en position assise ? :: La tête est plus haute : 1 cm = 0,77 mmHg de moins\n25 cm plus haut : environ 19 mmHg de moins\nZéro du capteur au tragus ; brassard au bras, pas à la jambe\nChute brutale de l'EtCO2 en neurochirurgie : embolie gazeuse
 
 // ---------- Moelle et rachianesthésie ----------
 Quels sont les risques respiratoires d'une lésion médullaire cervicale selon le niveau ? :: Au-dessus de C3 : apnée\nC3-C5 (nerf phrénique) : ventilation souvent nécessaire\nC5-C8 : capacité vitale très réduite, toux inefficace
 Qu'est-ce que le choc neurogène du traumatisé médullaire ? :: Hypotension + bradycardie après une lésion au-dessus de T6\nChercher aussi une hémorragie associée
 Jusqu'à quand peut-on utiliser la succinylcholine chez un traumatisé médullaire ? :: Seulement dans les 48 premières heures\nAu-delà : risque d'hyperkaliémie grave
+Pourquoi faut-il anesthésier un paraplégique qui ne sent rien ? :: Lésion à T6 ou au-dessus : une stimulation sous la lésion peut déclencher une hyperréflexie autonome\nHTA brutale et bradycardie\nAprès la phase aiguë, et à vie
+Où croisent les voies de la motricité, de la proprioception et de la douleur ? :: Motricité et proprioception : dans le bulbe\nDouleur et température : dans la moelle, dès l'entrée\nMoitié de moelle lésée : paralysie et perte de proprioception du même côté, perte de la douleur de l'autre
+Comment distinguer une atteinte de l'hémisphère, du tronc et de la moelle ? :: Hémisphère : un côté du corps, opposé à la lésion\nTronc : nerf crânien du côté de la lésion, corps du côté opposé\nMoelle : face épargnée, signes sous un niveau, troubles urinaires
+Comment distinguer une paralysie faciale centrale d'une périphérique au réveil ? :: Fermer les yeux, plisser le front, montrer les dents\nCentrale : bas du visage, front épargné\nPériphérique : tout le côté, l'œil ne ferme pas
 Où ponctionne-t-on pour une rachianesthésie chez l'adulte, et pourquoi ? :: En L3-L4 ou L4-L5\nSous le cône médullaire, qui se termine en L1-L2\nRepère : la ligne de Tuffier (crêtes iliaques) passe environ en L4
 À quels repères cutanés correspondent les niveaux T4, T6 et T10 d'un bloc ? :: T4 : mamelons (niveau visé pour une césarienne)\nT6 : appendice xiphoïde\nT10 : ombilic
-Quels signes apparaissent quand une rachianesthésie monte au niveau T1-T4 ? :: Atteinte des fibres cardio-accélératrices : bradycardie et hypotension marquée
-Quels signes apparaissent quand une rachianesthésie monte au niveau cervical ? :: C6-C8 : fourmillements et faiblesse des mains, dyspnée\nC3-C5 (nerf phrénique) : hypoventilation, désaturation, apnée\nTronc : perte de conscience, collapsus (rachianesthésie totale)
+//= Quels signes apparaissent quand une rachianesthésie monte au niveau cervical ?
+Quels signes apparaissent quand une rachianesthésie monte trop haut ? :: T1-T4 : bradycardie, hypotension marquée\nC6-C8 : fourmillements et faiblesse des mains, dyspnée, mais parle encore\nC3-C5 (nerf phrénique) : désaturation, apnée\nTronc : perte de conscience, collapsus
 Quelle est la conduite à tenir devant une rachianesthésie trop haute ? :: Appeler à l'aide, O2, rester à la tête du patient\nVasopresseur, atropine si bradycardie, adrénaline si collapsus, remplissage\nAssister la ventilation, intuber si besoin\nParalysé ne veut pas dire endormi, endormir avant d'intuber
 
 // ---------- Pupilles ----------
 Que suspecter devant un myosis et un ptosis d'un seul côté au réveil d'un bloc interscalénique ? :: Un syndrome de Claude Bernard-Horner : l'anesthésique local a diffusé vers la chaîne sympathique cervicale\nBénin, il régresse avec le bloc
+Quelles voies resserrent et dilatent la pupille ? :: Resserre : parasympathique, par le nerf III\nDilate : sympathique, par le ganglion cervical supérieur\nComa + mydriase d'un côté : nerf III comprimé, engagement\nMyosis des deux côtés + bradypnée : morphinique

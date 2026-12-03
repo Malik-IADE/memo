@@ -1,70 +1,93 @@
 // Cours 2.2 – Physiologie cardiovasculaire
-// Pas de paquet Anki sur ce cours : questions rédigées dans le style Anki à partir du support de cours.
-// Le diagnostic sur tracé ECG est traité par les cartes à image du paquet ECG.
+// Pas de paquet Anki sur ce cours : questions rédigées dans le style Anki à partir du support de cours. Relues et complétées le 3 décembre 2026.
+// Le diagnostic sur tracé ECG est traité par le paquet ECG, le cœur greffé par « Patient transplanté », la NYHA par « Scores », le SRAA par « Physiologie rénale ».
 // Format Mémo : « question :: réponse » ; \n = puce ; \n- = sous-puce ; « Titre : texte » en gras.
 
 # IADE – Physiologie – Cardiaque
 
 // ---------- Anatomie fonctionnelle ----------
-À quel moment du cycle cardiaque la perfusion coronaire est-elle maximale ? :: En diastole\nEn systole, la contraction comprime les vaisseaux de la paroi
+À quel moment du cycle cardiaque la perfusion coronaire est-elle maximale ? :: En diastole, surtout au début\nEn systole, la contraction comprime les vaisseaux de la paroi
 Quels facteurs menacent la perfusion coronaire ? :: Tachycardie (diastole raccourcie)\nHypotension diastolique\nPression de remplissage élevée\nL'endocarde est la zone la plus vulnérable
+Quels territoires dépendent des principales artères coronaires ? :: Coronaire gauche (tronc commun) : se divise en IVA et circonflexe\nIVA : paroi antérieure et septum\nCirconflexe : contourne le cœur vers l'arrière\nCoronaire droite : territoire droit\nUne sténose du tronc commun menace l'IVA et la circonflexe
+Qu'est-ce qui ouvre et ferme les valves cardiaques ? :: La différence de pression entre leurs deux côtés : le mouvement est passif\nMitrale : s'ouvre quand la pression du ventricule gauche passe sous celle de l'oreillette\nAortique : s'ouvre quand elle dépasse celle de l'aorte
 
 // ---------- Commande du cœur ----------
-Quel est l'effet du parasympathique sur le cœur ? :: Par le nerf vague (acétylcholine) : un frein permanent\nBradycardie, baisse de l'excitabilité et de la conduction
-Quel est l'effet du sympathique sur le cœur ? :: Par les catécholamines : un accélérateur\nTachycardie, augmentation de la contractilité et de la conduction
+Quel est l'effet du parasympathique sur le cœur ? :: Par le nerf vague (acétylcholine) : un frein permanent\nBaisse de la fréquence, de la contractilité, de l'excitabilité et de la conduction\nSans ce frein (cœur greffé) : environ 100/min au repos
+Quel est l'effet du sympathique sur le cœur ? :: Par les catécholamines : un accélérateur\nHausse de la fréquence, de la contractilité, de l'excitabilité et de la conduction
 Que signifient les termes inotrope, chronotrope, dromotrope, bathmotrope et lusitrope ? :: Inotrope : force de contraction\nChronotrope : fréquence cardiaque\nDromotrope : vitesse de conduction\nBathmotrope : excitabilité\nLusitrope : relaxation
-Quelle est la différence entre les cellules nodales et les cellules myocardiques ? :: Cellules nodales (nœud sinusal, nœud auriculo-ventriculaire) : automatisme, modulé par le système nerveux autonome\nCellules myocardiques : contraction
+Quelle est la différence entre les cellules nodales et les cellules myocardiques ? :: Cellules nodales (nœud sinusal, nœud auriculo-ventriculaire) : automatisme, modulé par le système nerveux autonome\nCellules myocardiques : contraction\nLeur période réfractaire empêche le cœur de rester contracté (non tétanisable)
 Quel est le trajet de la conduction électrique dans le cœur ? :: Nœud sinusal → oreillettes → nœud auriculo-ventriculaire → faisceau de His → branches droite et gauche → réseau de Purkinje
 À quoi correspondent l'onde P, l'espace PR, le QRS et l'onde T ? :: Onde P : dépolarisation des oreillettes\nPR : conduction auriculo-ventriculaire\nQRS : dépolarisation des ventricules\nOnde T : repolarisation des ventricules
 
 // ---------- Potentiel d'action et ions ----------
-Pourquoi une anomalie du potassium ou du calcium favorise-t-elle les troubles du rythme ? :: Ces ions déterminent les phases du potentiel d'action : leur anomalie perturbe la dépolarisation et la repolarisation
-Quel est le piège de tout antiarythmique ? :: Il peut lui-même provoquer des troubles du rythme
+//= Pourquoi une anomalie du potassium ou du calcium favorise-t-elle les troubles du rythme ?
+Quels ions font le potentiel d'action du cœur, et pourquoi surveiller le potassium et le calcium ? :: Phase 0 : entrée de sodium (dépolarisation)\nPhase 2 : entrée de calcium (plateau)\nPhases 1 et 3 : sortie de potassium (repolarisation)\nPhase 4 : repos (environ −90 mV)\nUne anomalie du potassium ou du calcium peut donc donner un trouble du rythme
+//= Quel est le piège de tout antiarythmique ?
+Quelles sont les quatre classes d'antiarythmiques, et quel risque partagent-elles ? :: I : canaux sodiques (lidocaïne)\nII : bêtabloquants\nIII : canaux potassiques (amiodarone)\nIV : inhibiteurs calciques\nRisque commun : provoquer soi-même un trouble du rythme
 
 // ---------- Ischémie et hyperkaliémie ----------
 Que faire si le scope montre un sus-décalage du segment ST pendant l'intervention ? :: Ne pas conclure sur le scope seul (une seule dérivation, filtrage)\nFaire un ECG 12 dérivations\nAlerter le médecin
+Que traduit un QRS élargi au scope ? :: Un retard d'activation d'une partie des ventricules : bloc de branche\nHyperkaliémie à rechercher, surtout si les ondes T sont amples\nFaire un ECG complet
 À partir de quand une hyperkaliémie est-elle une urgence ? :: K⁺ > 6 mmol/L ou signes ECG\nRisque d'arrêt cardiaque
-Quels signes ECG évoquent une hyperkaliémie ? :: Ondes T géantes (amples)\nBradycardie\nOnde P diminuée et élargie\nBlocs auriculo-ventriculaires et intraventriculaires\nRalentissement de l'automatisme et de la conduction, risque d'arrêt cardiaque
+Quels signes ECG évoquent une hyperkaliémie ? :: Ondes T géantes\nOnde P aplatie et élargie\nBradycardie, blocs auriculo-ventriculaires\nQRS de plus en plus larges : arrêt cardiaque proche
 Quel est le rôle du gluconate de calcium dans l'hyperkaliémie menaçante ? :: Il stabilise la membrane cardiaque et agit sur les troubles ECG\nIl ne fait pas baisser la kaliémie
-Pourquoi associe-t-on insuline et glucose dans le traitement de l'hyperkaliémie ? :: L'insuline fait rentrer le potassium dans les cellules\nLe glucose évite l'hypoglycémie
+//= Pourquoi associe-t-on insuline et glucose dans le traitement de l'hyperkaliémie ?
+Quels traitements font entrer le potassium dans les cellules en cas d'hyperkaliémie ? :: Insuline, associée au glucose pour éviter l'hypoglycémie\nβ2-mimétique\nBicarbonate, surtout si acidose\nEnsuite : réanimation, dialyse si besoin
 
 // ---------- Débit cardiaque et cycle ----------
-Comment calcule-t-on le débit cardiaque ? :: Débit cardiaque = fréquence cardiaque × volume d'éjection systolique (VES)\nEnviron 5 à 6 L/min au repos, 15 à 20 L/min à l'effort
-Qu'est-ce que l'index cardiaque ? :: Le débit cardiaque rapporté à la surface corporelle\nNormal : plus de 3 L/min/m²
-Pourquoi la tachycardie diminue-t-elle le remplissage ventriculaire ? :: Elle raccourcit surtout la diastole, période du remplissage
+//= Comment calcule-t-on le débit cardiaque ?
+Comment calcule-t-on le débit cardiaque et l'index cardiaque ? :: Débit cardiaque = fréquence cardiaque × VES\nVES = volume télédiastolique − volume télésystolique\nDébit : 5 à 6 L/min au repos, 15 à 20 L/min à l'effort\nIndex cardiaque = débit / surface corporelle ; plus de 3 L/min/m²
+Comment le débit cardiaque se répartit-il à l'effort ? :: Muscles : multiplié par dix environ\nCerveau : stable\nReins, foie et intestin : diminué\nD'où le risque rénal d'un AINS pris pendant un effort prolongé
+Quelles sont les quatre grandes phases du cycle du ventricule gauche ? :: Contraction isovolumique : valves fermées, la pression monte\nÉjection : valve aortique ouverte\nRelaxation isovolumique : valves fermées, la pression chute\nRemplissage : rapide, lent (diastasis), puis systole auriculaire
+//= Pourquoi la tachycardie diminue-t-elle le remplissage ventriculaire ?
+Pourquoi une tachycardie est-elle mal tolérée par un cœur fragile ? :: Elle raccourcit surtout la diastole\nMoins de temps pour remplir le ventricule\nMoins de temps pour perfuser les coronaires\nPlus de besoins en oxygène
 Qu'apporte la systole auriculaire au remplissage ventriculaire ? :: Elle complète le remplissage en fin de diastole\nElle est perdue en cas de fibrillation atriale
 Qu'est-ce que la précharge ? :: L'étirement des fibres ventriculaires avant la contraction, lié au remplissage (volume télédiastolique)
 Qu'est-ce que la postcharge ? :: La force qui s'oppose à l'éjection ventriculaire\nPour le ventricule gauche, elle correspond à peu près à la pression aortique
+Que fait une hausse de postcharge au ventricule gauche ? :: Il doit produire plus de pression pour éjecter\nLe volume télésystolique augmente, le VES diminue (boucle pression-volume plus étroite)\nÀ la longue (rétrécissement aortique) : hypertrophie, puis dilatation et défaillance
 Que dit la loi de Frank-Starling ? :: Le cœur adapte son débit au retour veineux : plus il est rempli, plus il éjecte, jusqu'à un plateau
-Que signifie être « précharge-dépendant » ? :: Être sur la partie ascendante de la courbe de Frank-Starling : remplir augmente le volume d'éjection systolique
-Que risque-t-on à remplir un patient situé sur le plateau de la courbe de Frank-Starling ? :: Le débit n'augmente plus : surcharge, œdème pulmonaire
-Quels tests permettent de prédire la réponse au remplissage vasculaire ? :: Lever de jambes passif (remplissage transitoire et réversible)\nPetite épreuve de remplissage\nVariation respiratoire de la pression pulsée (delta-PP) sous ventilation\nMesurer le VES ou le débit avant et après
-Qu'est-ce que le delta-PP ? :: La variation respiratoire de la pression pulsée sous ventilation mécanique\nUne variation importante évoque une précharge-dépendance
-Que faut-il éviter au bloc chez un patient porteur d'un rétrécissement aortique ? :: L'hypotension et la tachycardie, qui menacent la perfusion coronaire
+Que devient la courbe de Frank-Starling quand la contractilité change ? :: Contractilité en baisse (insuffisance cardiaque) : courbe plus basse, moins de débit à précharge égale\nContractilité en hausse (inotrope) : courbe plus haute\nRemplir déplace le patient sur sa courbe, sans changer la contractilité
+//= Que signifie être « précharge-dépendant » ?
+Que signifie être « précharge-dépendant », et que risque-t-on à remplir sur le plateau ? :: Précharge-dépendant : partie ascendante de la courbe de Frank-Starling, remplir augmente le VES\nSur le plateau : le débit n'augmente plus, risque de surcharge et d'œdème pulmonaire
+Quels tests permettent de prédire la réponse au remplissage vasculaire ? :: Lever de jambes passif (transitoire et réversible)\nPetite épreuve de remplissage\nDelta-PP sous ventilation : variation respiratoire de la pression pulsée, importante si précharge-dépendance\nMesurer le VES ou le débit avant et après
+Que faut-il éviter au bloc chez un patient porteur d'un rétrécissement aortique ? :: Hypotension : moins de perfusion coronaire\nTachycardie et perte du rythme sinusal : moins de remplissage\nRemplissage trop large ou insuffisant : la marge est étroite
 
 // ---------- Mesures et monitorage ----------
-Que reflète la saturation veineuse centrale en O2 (ScvO2) ? :: L'équilibre entre l'apport et la consommation d'O2
-Que peut traduire une ScvO2 basse ? :: Un apport d'O2 insuffisant par rapport à la consommation, par exemple un faible débit cardiaque
+//= Que reflète la saturation veineuse centrale en O2 (ScvO2) ?
+Que reflète la ScvO2, et que traduit une valeur basse ou haute ? :: L'équilibre entre apport et consommation d'oxygène (prélèvement cave supérieur, pas fémoral)\nBasse : apport insuffisant, par exemple un bas débit\nHaute dans le choc septique : défaut d'extraction possible
+Que reflète la PAPO mesurée au Swan-Ganz ? :: La pression de l'oreillette gauche : précharge du ventricule gauche\nÉlevée : risque d'œdème pulmonaire\nBasse : ne prouve pas que le patient répondra au remplissage
+Comment l'échographie mesure-t-elle le débit cardiaque ? :: ITV (flux sous-aortique) × surface aortique = VES\nVES × fréquence cardiaque = débit\nIntérêt : comparer avant et après une épreuve de remplissage
 
 // ---------- Pression artérielle ----------
 Qu'est-ce que l'effet Windkessel ? :: Les grosses artères élastiques stockent l'énergie en systole et la restituent en diastole\n→ l'écoulement du sang reste continu entre deux systoles
 Que reflète la pression artérielle moyenne (PAM) ? :: La pression de perfusion des organes : c'est la cible thérapeutique\nPAM ≈ débit cardiaque × résistances
-Que reflète la pression artérielle diastolique (PAD) ? :: Le tonus vasculaire et la durée de la diastole\nUne PAD basse évoque une vasoplégie
-À PAM égale, que suggère une pression pulsée large (ex. 108/35 mmHg) ? :: Une PAD très basse : vasoplégie (sepsis, anesthésie), bradycardie, artères rigides, insuffisance aortique\n→ vasopresseur
+Que reflète la pression artérielle diastolique (PAD) ? :: Le tonus vasculaire : une PAD basse évoque une vasoplégie\nLa durée de la diastole : la bradycardie l'abaisse, la tachycardie peut l'élever\nLa compliance des artères
+De quoi dépendent la PAS et la pression pulsée ? :: PAS : VES, vitesse d'éjection, rigidité des artères\nPression pulsée = PAS − PAD : augmente avec le VES et la rigidité\nPression pulsée pincée : évoquer un VES bas
+Que change le site de mesure de la pression artérielle ? :: En s'éloignant de l'aorte : PAS plus haute, PAD plus basse, surtout chez le jeune\nLa PAM change peu (un écart de 10 mmHg radiale-fémorale reste possible)\nBrassard automatisé : reflète surtout la PAM
+À PAM égale, que suggère une pression pulsée large (ex. 108/35 mmHg) ? :: Une PAD très basse\nVasoplégie (sepsis, anesthésie) : vasopresseur\nAutres causes : bradycardie, artères rigides, insuffisance aortique
 À PAM égale, que suggère une pression pulsée pincée (ex. 75/45 mmHg) ? :: Un VES bas : hypovolémie ou choc cardiogénique\n→ remplissage ou inotrope selon la cause
 
 // ---------- Régulation de la pression artérielle ----------
 Comment fonctionne le baroréflexe ? :: Barorécepteurs carotidiens et aortiques → centre vasomoteur du tronc cérébral\nPA haute → bradycardie, baisse de contractilité, vasodilatation\nPA basse → tachycardie, vasoconstriction
 Pourquoi la PA chute-t-elle davantage à l'induction au propofol ? :: Le propofol et l'anesthésie inhibent le baroréflexe : la compensation est moins efficace
+À quoi réagissent les chémorécepteurs carotidiens et aortiques ? :: À l'oxygène, au CO2 et au pH, surtout à l'hypoxie\nUne chute de PA les active en réduisant leur apport en oxygène\nRéponse nerveuse rapide : vasoconstriction, hausse du débit
 Pourquoi les IEC et les ARA2 exposent-ils à l'hypotension sous anesthésie ? :: Ils bloquent le système rénine-angiotensine, un des mécanismes qui remontent la PA
 
 // ---------- Récepteurs et catécholamines ----------
-Quel est l'effet de la stimulation des récepteurs β1 ? :: Sur le cœur : augmentation de la contractilité, de la fréquence, de la conduction et de l'excitabilité
+//= Quel est l'effet de la stimulation des récepteurs β1 ?
+Quels sont les effets des récepteurs α1, β1 et β2 ? :: α1 : vasoconstriction\nβ1 : cœur (force, fréquence, conduction, excitabilité)\nβ2 : vasodilatation et bronchodilatation
 Quel est le profil de l'adrénaline ? :: Agoniste α et β, effet selon la dose : β à faible dose, α à forte dose\nIndications : anaphylaxie, arrêt cardiaque\nRisques : troubles du rythme, consommation d'O2 du myocarde augmentée
 Quel est le profil de la noradrénaline ? :: Surtout α1 (un peu β1) : vasoconstriction\nIndication : hypotension par vasoplégie (anesthésie, sepsis)\nElle remonte la PA, pas forcément le débit
+Quel est le profil de la dobutamine ? :: β1 : augmente la force de contraction et le débit\nβ2 : vasodilatation, qui peut aggraver une hypotension à forte dose\nSi l'effet manque : réévaluer (échographie) plutôt qu'augmenter sans fin
+Quand utilise-t-on l'isoprénaline ? :: Pour accélérer le cœur : agoniste β, effet chronotrope\nExemple : BAV du troisième degré\nPas un vasopresseur
 Comment agit l'éphédrine et pourquoi son effet s'épuise-t-il ? :: Action directe modérée + indirecte : elle libère les stocks de noradrénaline\nQuand les stocks sont vidés, l'effet diminue (tachyphylaxie)
 Quel est le profil de la phényléphrine ? :: Agoniste α1 pur : vasoconstriction\nLa PA monte, mais le débit peut baisser (bradycardie réflexe)
+Que vérifier devant une hypotension sous anesthésie avant d'augmenter le vasopresseur ? :: Dose d'hypnotique excessive ?\nManque de volume ?\nProfil de la PA : PAD basse (vasoplégie) ou pression pulsée pincée (VES bas) ?\nUn excès de remplissage est aussi délétère qu'un excès de vasopresseur
 
 // ---------- Interactions cœur-poumon et insuffisance cardiaque ----------
 Pourquoi la mise sous ventilation peut-elle provoquer un collapsus ? :: La pression positive réduit le retour veineux\nRisque majeur en cas d'hypovolémie ou de défaillance du ventricule droit
+Quels sont les effets de la pression positive sur les deux ventricules ? :: Ventricule droit, pénalisé : précharge en baisse, postcharge en hausse\nVentricule gauche, aidé : postcharge en baisse\nBénéfique dans l'OAP, dangereuse dans l'embolie pulmonaire et l'hypovolémie
+Que suggère une PA qui remonte quand on baisse la PEP ? :: Une part de précharge-dépendance : la PEP freinait le retour veineux\n→ rechercher une hypovolémie
 Quelle est la différence entre insuffisance cardiaque et choc cardiogénique ? :: Insuffisance cardiaque : le cœur ne s'adapte plus à l'effort (dyspnée, fatigue)\nChoc cardiogénique : bas débit avec hypoperfusion des organes même au repos (défaillances d'organes, lactates)
+Quels signes opposent insuffisance cardiaque gauche et droite ? :: Gauche : congestion pulmonaire, œdème pulmonaire\nDroite : pression veineuse élevée, œdèmes périphériques
+Dans quel ordre soutenir un choc cardiogénique très hypotendu, et pourquoi ? :: Noradrénaline d'abord : remonter la pression, donc la perfusion coronaire\nDobutamine ensuite : renforcer la contraction (sa vasodilatation aggraverait l'hypotension)\nAdrénaline : plus de troubles du rythme
