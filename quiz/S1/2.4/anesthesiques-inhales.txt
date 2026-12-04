@@ -1,5 +1,5 @@
 // Quiz – Anesthésiques inhalés (UE 2.4), réécrit le 18 novembre 2026 d'après le support de cours « Anesthésique inhalés avec notes ».
-// Questions type examen sur les notions générales : propriétés physiques, circuit filtre, pharmacocinétique, MAC, effets respiratoires, toxicité, réveil, N₂O. Pas de chiffres d'études.
+// Questions type examen sur les notions générales : propriétés physiques, circuit filtre, pharmacocinétique, MAC, effets respiratoires, toxicité, réveil, N₂O, empreinte climatique. Les quiz du cours sont repris et reformulés. Relu et complété le 4 décembre 2026.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Pharmacologie – Anesthésiques inhalés
@@ -60,7 +60,7 @@ Un évaporateur de sévoflurane est rempli par erreur avec de l'isoflurane, malg
 + Plus d'anesthésique que prévu :: La vapeur saturante de l'isoflurane (environ 31 %) dépasse celle du sévoflurane (environ 21 %). Avec la même répartition des flux, la sortie est plus concentrée. L'isoflurane est en outre plus puissant.
 - Exactement 2 % d'isoflurane :: L'évaporateur est calibré pour la vapeur saturante du sévoflurane : le chiffre affiché ne vaut que pour cet agent.
 - Rien, car l'évaporateur se bloque :: L'évaporateur n'identifie pas le liquide : il continue de délivrer de la vapeur.
-- Du sévoflurane résiduel uniquement :: La chambre se sature avec le liquide présent, donc avec l'isoflurane.
+- Le sévoflurane resté dans la chambre, sans isoflurane :: La chambre se sature avec le liquide présent, donc avec l'isoflurane.
 > L'évaporateur règle la part de gaz frais qui traverse une chambre saturée. Si l'agent est plus volatil que prévu, la sortie est plus concentrée : le patient est surdosé. C'est le rôle du détrompeur et du code couleur. Devant un doute sur le contenu, il faut se fier à l'analyseur de gaz (FI, FE), qui identifie l'agent et sa concentration.
 @ p. 16, 18 et 19
 
@@ -107,7 +107,7 @@ Concernant les fractions d'halogéné surveillées au bloc, quelles propositions
 QCU · Constante de temps du circuit
 Lors d'un entretien en circuit filtre à très bas débit de gaz frais (0,5 L/min), vous augmentez brutalement le réglage de l'évaporateur pour approfondir l'anesthésie. Quelle proposition décrit le mieux le comportement du circuit ?
 - La concentration inspirée rejoint la nouvelle cible en moins d'une minute grâce à l'évaporateur. :: À bas débit, l'inertie du circuit est élevée (τ = V / DGF) : le renouvellement du volume circuit + poumons prend plusieurs dizaines de minutes.
-- Une seule constante de temps suffit à atteindre 95 % de la nouvelle concentration cible. :: Une constante de temps τ réalise environ 63 % du changement ; il faut environ 3 τ pour atteindre 95 %.
+- Une constante de temps suffit à atteindre 95 % de la nouvelle concentration cible. :: Une constante de temps τ réalise environ 63 % du changement ; il faut environ 3 τ pour atteindre 95 %.
 + Le renouvellement du circuit est très lent ; pour approfondir rapidement, il faut augmenter le débit de gaz frais. :: La constante de temps τ = V / DGF diminue quand on monte le DGF, ce qui accélère le changement de concentration.
 - Le volume interne du circuit filtre n'influence pas le délai d'atteinte de la nouvelle concentration. :: Plus le volume circuit + poumons est grand, plus la constante de temps est longue.
 - La constante de temps du circuit est identique à celle du tissu musculaire. :: Le circuit se renouvelle en quelques minutes à fort DGF, alors que la constante de temps du muscle se compte en heures.
@@ -117,7 +117,7 @@ Lors d'un entretien en circuit filtre à très bas débit de gaz frais (0,5 L/mi
 QCM · Bas débit
 Concernant l'entretien d'une anesthésie à bas débit de gaz frais, quelles propositions sont exactes ?
 + Il réduit la consommation d'halogéné. :: Passer de 6 à 1 L/min divise environ par 5 la quantité consommée.
-+ Il limite les rejets de gaz à effet de serre. :: Moins de gaz frais en excès, donc moins de gaz évacué vers l'atmosphère.
+- Il supprime le risque de formation de composé A avec le sévoflurane. :: Il le favorise au contraire : le gaz recircule davantage dans l'absorbant.
 + Les gaz inspirés sont plus chauds et plus humides. :: Le gaz recyclé conserve la chaleur et l'humidité de l'expiration, ce qui protège l'épithélium respiratoire.
 + Les changements de concentration sont plus lents. :: La constante de temps du circuit augmente quand le DGF diminue.
 + Il impose un monitorage continu de la FiO₂, des fractions d'halogéné et de l'EtCO₂. :: Le mélange respiré peut s'éloigner du réglage : seul l'analyseur le décrit.
@@ -127,10 +127,10 @@ Concernant l'entretien d'une anesthésie à bas débit de gaz frais, quelles pro
 QCU · Pression partielle
 Concernant la pression partielle d'un agent anesthésique inhalé (loi de Dalton), quelle proposition est exacte ?
 - Elle correspond à la quantité totale de molécules d'halogéné stockées dans l'organisme. :: La pression partielle reflète la tension du gaz (fraction × pression totale), non la quantité totale stockée.
-- Elle reste identique quelle que soit la pression atmosphérique pour une même fraction inspirée. :: Selon la loi de Dalton (P = F × P totale), la pression partielle dépend de la pression totale.
-+ C'est le gradient de pression partielle qui commande le passage de l'agent de l'alvéole au sang puis au cerveau. :: La fraction expirée (FE) lue au monitorage est le reflet de cette pression partielle alvéolaire.
-- Le cerveau est à l'équilibre lorsqu'il contient exactement le même nombre de molécules par litre que le sang. :: L'équilibre est atteint lorsque les pressions partielles s'égalisent, même si les concentrations en molécules diffèrent selon la solubilité.
-- Un halogéné de forte solubilité sanguine atteint sa pression partielle d'équilibre cérébrale plus vite qu'un agent peu soluble. :: Une forte solubilité sanguine retient davantage d'agent dans le sang et ralentit la montée de la pression partielle alvéolaire et cérébrale.
+- Pour une même fraction, elle ne varie pas avec la pression atmosphérique. :: Selon la loi de Dalton (P = F × P totale), la pression partielle dépend de la pression totale.
++ Le gradient de pression partielle commande le passage alvéole → sang → cerveau. :: La fraction expirée (FE) lue au monitorage est le reflet de cette pression partielle alvéolaire.
+- Le cerveau est à l'équilibre quand il contient autant de molécules par litre que le sang. :: L'équilibre est atteint lorsque les pressions partielles s'égalisent, même si les concentrations en molécules diffèrent selon la solubilité.
+- Un halogéné très soluble dans le sang atteint plus vite l'équilibre cérébral. :: Une forte solubilité sanguine retient davantage d'agent dans le sang et ralentit la montée de la pression partielle alvéolaire et cérébrale.
 > La pression partielle d'un gaz est sa fraction multipliée par la pression totale (loi de Dalton). C'est elle, et non la quantité de molécules, qui fait passer l'agent de l'alvéole au sang puis au cerveau. La FE, lue au monitorage, est le reflet de cette pression alvéolaire.
 @ p. 29
 
@@ -157,9 +157,9 @@ Concernant le coefficient de partage sang/gaz (λ sang/gaz), quelles proposition
 QCU · Chaîne gaz → sang → cerveau
 Concernant les coefficients de partage (λ) le long de la chaîne gaz alvéolaire → sang → cerveau à l'équilibre, quelle proposition est exacte ?
 - Le coefficient cerveau/gaz s'obtient en additionnant les coefficients sang/gaz et cerveau/sang. :: Les coefficients de partage se multiplient le long de la chaîne : λ tissu/gaz = λ tissu/sang × λ sang/gaz.
-- Le coefficient cerveau/gaz dépend uniquement de la solubilité sang/gaz de l'agent. :: Il dépend à la fois de λ sang/gaz et de λ cerveau/sang.
-+ À même pression partielle à l'équilibre, un tissu plus soluble contient davantage de molécules d'halogéné que le gaz alvéolaire. :: Les pressions partielles sont égales à l'équilibre, mais les concentrations diffèrent selon les coefficients de partage.
-- Le passage de l'agent du sang vers le cerveau s'arrête dès que leurs concentrations molaires sont égales. :: Le transfert s'arrête lorsque leurs pressions partielles s'égalisent, pas lorsque leurs concentrations sont égales.
+- Le coefficient cerveau/gaz ne dépend que de la solubilité sang/gaz de l'agent. :: Il dépend à la fois de λ sang/gaz et de λ cerveau/sang.
++ À l'équilibre, un tissu plus soluble contient plus de molécules que le gaz alvéolaire. :: Les pressions partielles sont égales à l'équilibre, mais les concentrations diffèrent selon les coefficients de partage.
+- Le passage du sang vers le cerveau s'arrête quand leurs concentrations molaires sont égales. :: Le transfert s'arrête lorsque leurs pressions partielles s'égalisent, pas lorsque leurs concentrations sont égales.
 - Un coefficient de partage sang/gaz élevé accélère l'induction et le réveil. :: C'est l'inverse : un faible λ sang/gaz (desflurane, sévoflurane) assure une induction et un réveil rapides.
 > Les coefficients de partage se multiplient : λ tissu/gaz = λ tissu/sang × λ sang/gaz. À l'équilibre, les pressions partielles sont égales dans l'alvéole, le sang et le cerveau, mais les quantités dissoutes varient selon la solubilité de chaque compartiment.
 @ p. 31
@@ -216,10 +216,10 @@ Concernant la concentration alvéolaire minimale (MAC ou CAM), quelles propositi
 
 QCU · Addition des MAC et protoxyde d'azote
 Concernant l'association d'un halogéné avec le protoxyde d'azote (N₂O) au bloc opératoire, quelle proposition est exacte ?
-- Le N₂O possède une MAC inférieure à 50 % et permet donc d'assurer seul une anesthésie chirurgicale complète. :: Sa MAC est d'environ 104 % (au-delà de 100 %) : il ne peut pas assurer seul 1 MAC à pression atmosphérique.
+- Le N₂O a une MAC inférieure à 50 % et suffit à une anesthésie chirurgicale complète. :: Sa MAC est d'environ 104 % (au-delà de 100 %) : il ne peut pas assurer seul 1 MAC à pression atmosphérique.
 - Les pourcentages expirés d'halogéné et de N₂O s'additionnent directement pour obtenir la MAC totale. :: Ce sont les fractions de MAC qui s'additionnent, pas les pourcentages bruts.
 + Les fractions de MAC s'additionnent, ce qui permet au N₂O de réduire la concentration nécessaire d'halogéné. :: Le N₂O agit comme adjuvant et le moniteur affiche la MAC totale cumulée.
-- L'ajout de N₂O diminue uniquement l'effet amnésiant sans modifier la concentration d'halogéné requise pour l'immobilité. :: Il contribue à la MAC totale d'immobilité en s'additionnant à l'halogéné.
+- Le N₂O renforce l'amnésie sans réduire l'halogéné nécessaire à l'immobilité. :: Il contribue à la MAC totale d'immobilité en s'additionnant à l'halogéné.
 - L'association de N₂O à un halogéné empêche le moniteur de gaz de calculer la MAC affichée. :: Le moniteur additionne automatiquement les fractions de MAC des agents détectés ; il faut savoir ce qu'il cumule.
 > Les fractions de MAC des agents inhalés s'additionnent. Le N₂O seul ne peut pas atteindre 1 MAC (104 %, au-delà de 100 %) : c'est un adjuvant qui permet de réduire la dose d'halogéné. Au bloc, le moniteur affiche souvent cette MAC totale ; il faut savoir ce qu'il additionne.
 @ p. 41 et 42
@@ -277,9 +277,9 @@ Concernant les effets des halogénés sur les bronches et l'épithélium respira
 QCU · Commande respiratoire
 Un patient en ventilation spontanée sous sévoflurane passe d'une fréquence de 14/min et d'un volume courant de 500 mL à une fréquence de 28/min et un volume courant de 200 mL. Quelle interprétation est exacte ?
 - Sa ventilation minute augmente : l'hypnose stimule la respiration. :: Elle passe de 7 L/min (14 × 0,5) à 5,6 L/min (28 × 0,2) : elle diminue.
-+ C'est une polypnée superficielle, avec baisse de la ventilation minute et hausse de la PaCO₂. :: Les halogénés dépriment la ventilation de façon dose-dépendante ; la hausse de PaCO₂ stimule la fréquence.
-- La hausse de fréquence prouve une ventilation efficace. :: La ventilation minute dépend aussi du volume courant, qui chute ici fortement.
-- La PaCO₂ baisse car la fréquence a doublé. :: L'élimination du CO₂ dépend de la ventilation minute et alvéolaire, qui diminuent.
++ C'est une polypnée superficielle avec hypoventilation et hausse de la PaCO₂. :: Les halogénés dépriment la ventilation de façon dose-dépendante ; la hausse de PaCO₂ stimule la fréquence.
+- La hausse de fréquence prouve que la ventilation reste efficace. :: La ventilation minute dépend aussi du volume courant, qui chute ici fortement.
+- La PaCO₂ baisse, puisque la fréquence respiratoire a doublé. :: L'élimination du CO₂ dépend de la ventilation minute et alvéolaire, qui diminuent.
 - Ce profil traduit un bronchospasme lié au sévoflurane. :: Le sévoflurane est bronchodilatateur. Il s'agit d'une dépression de la commande respiratoire.
 > Les halogénés entraînent une polypnée superficielle : la fréquence augmente, le volume courant baisse, la ventilation minute diminue et la PaCO₂ monte. Ils diminuent aussi la réponse à l'hypoxie, même à faible concentration. En ventilation spontanée et en SSPI, il faut surveiller l'EtCO₂ et la fréquence, sans se fier à une fréquence élevée.
 @ p. 55
@@ -307,10 +307,10 @@ Concernant le métabolisme des halogénés, quelles propositions sont exactes ?
 QCM · Composé A
 Concernant le composé A, quelles propositions sont exactes ?
 + Il provient de la dégradation du sévoflurane au contact de certains absorbants. :: Les absorbants contenant de la potasse (KOH) ou de la soude (NaOH) sont en cause.
-- Il se forme surtout à haut débit de gaz frais. :: C'est le bas débit ou le circuit fermé qui le favorise : le gaz recircule davantage dans l'absorbant.
+- Il se forme surtout à haut débit de gaz frais, en circuit ouvert. :: C'est le bas débit ou le circuit fermé qui le favorise : le gaz recircule davantage dans l'absorbant.
 + Une température élevée de l'absorbant favorise sa formation. :: Tout comme un absorbant neuf ou une concentration élevée de sévoflurane.
-- Sa toxicité rénale est démontrée chez l'homme. :: Il est néphrotoxique chez le rat, sans toxicité rénale démontrée chez l'homme.
-- Il provoque une intoxication au monoxyde de carbone. :: Le CO provient d'un autre mécanisme : un absorbant desséché avec certains halogénés.
+- Sa toxicité rénale est démontrée chez l'homme comme chez le rat. :: Il est néphrotoxique chez le rat, sans toxicité rénale démontrée chez l'homme.
+- Il est responsable des intoxications au monoxyde de carbone du bloc. :: Le CO provient d'un autre mécanisme : un absorbant desséché avec certains halogénés.
 > Le composé A naît de la réaction du sévoflurane avec un absorbant contenant KOH ou NaOH, favorisée par le bas débit, la chaleur et les fortes concentrations. Le fabricant recommande de ne pas dépasser 2 MAC-heures à un DGF de 1 à 2 L/min. En pratique, il faut connaître la composition de l'absorbant utilisé : les absorbants modernes sans KOH ni NaOH permettent des débits plus bas.
 @ p. 58 et 60
 
@@ -330,7 +330,7 @@ Concernant l'induction et l'entretien d'une anesthésie aux halogénés, quelles
 + Cette stratégie délivre 2 à 4 fois moins d'agent. :: Moins de gaz est rejeté par la valve d'échappement.
 + La fonction pause du ventilateur évite de vider le circuit lors d'une déconnexion brève. :: Sans pause, le ventilateur continue de pousser et vide le ballon chargé en agent dans la salle.
 - Il vaut mieux attendre la fin de l'intubation pour démarrer l'halogéné. :: Démarrer tôt évite de devoir ouvrir largement le DGF pour rattraper le retard.
-- Un très bas DGF convient à l'entretien quelle que soit la durée de l'intervention. :: Lors d'une intervention très longue, le risque de composé A conduit à reconsidérer le débit.
+- Un très bas DGF convient sans réserve aux interventions très longues. :: Lors d'une intervention très longue, le risque de composé A conduit à reconsidérer le débit.
 > On peut induire à bas débit en ouvrant davantage l'évaporateur : la vitesse est comparable et la consommation bien plus faible. L'entretien se fait à très bas DGF, en surveillant la FE. En fin d'intervention, on vise environ 0,8 MAC, puis on ferme l'évaporateur pour le réveil.
 @ p. 64 et 65
 
@@ -348,7 +348,7 @@ QCM · Décroissance contextuelle
 Concernant le réveil après une anesthésie aux halogénés, quelles propositions sont exactes ?
 + Après une longue anesthésie, le muscle et la graisse chargés relarguent l'agent dans le sang. :: Après 4 h, le muscle est à environ 88 % de son équilibre, contre 23 % après 30 min.
 + L'allongement du réveil avec la durée est plus marqué pour les agents solubles. :: Isoflurane : MAC-awake atteinte en 9 min après 30 min d'anesthésie, en plus de 20 min après 4 h.
-+ Ce sont les dernières étapes de la décroissance (70 à 90 %) qui s'allongent avec la durée. :: Les 50 premiers % restent rapides pour tous les agents, en moins de 5 minutes.
+- Les 50 premiers % de la décroissance s'allongent nettement avec la durée. :: Ils restent rapides (moins de 5 min) ; ce sont les étapes suivantes, de 70 à 90 %, qui s'allongent.
 + Une hypoventilation en SSPI peut entraîner un rendormissement. :: L'agent relargué par les tissus n'est plus éliminé : la pression cérébrale repasse au-dessus du seuil d'éveil.
 + Le réveil sous desflurane est peu allongé par la durée d'anesthésie. :: Peu soluble, il atteint la MAC-awake en 5,2 min après 30 min, en 6,3 min après 4 h.
 > La décroissance contextuelle décrit la dépendance du réveil à la durée d'administration : plus les tissus ont été chargés, plus leur relargage prolonge la fin de l'élimination. Elle est plus marquée avec les agents solubles. En SSPI, opioïdes et curarisation résiduelle peuvent provoquer une hypoventilation et un rendormissement : ventilation efficace et surveillance rapprochée.
@@ -360,7 +360,7 @@ Concernant le protoxyde d'azote et les cavités gazeuses, quelles propositions s
 + Dans une cavité compliante, comme un pneumothorax, c'est le volume qui augmente. :: Le volume double à 50 % de N₂O et quadruple à 75 %.
 + Dans une cavité peu compliante, comme l'oreille moyenne, c'est la pression qui augmente. :: Le gaz ne peut pas se dilater : la pression monte.
 + La pression du ballonnet de la sonde d'intubation doit être surveillée. :: Le N₂O diffuse dans le ballonnet et fait monter sa pression.
-- Le N₂O seul permet d'obtenir 1 MAC à pression atmosphérique. :: Sa MAC est de 104 % : il ne peut être qu'un adjuvant.
+- Sans autre agent, le N₂O permet d'obtenir 1 MAC à pression atmosphérique. :: Sa MAC est de 104 % : il ne peut être qu'un adjuvant.
 > Le N₂O diffuse rapidement dans tout espace gazeux, alors que l'azote en sort lentement : le volume ou la pression de la cavité augmente. Il faut s'en méfier devant un pneumothorax, une occlusion, une embolie gazeuse, un pneumencéphale ou une bulle intraoculaire. Au bloc : ophtalmologie, urgence, neurochirurgie et chirurgie digestive.
 @ p. 42, 71 et 75
 
@@ -369,7 +369,7 @@ Chez quel patient le protoxyde d'azote est-il contre-indiqué ?
 - Patient opéré d'une cataracte, sans gaz intraoculaire :: Sans bulle de gaz dans l'œil, le mécanisme d'expansion ne s'applique pas.
 + Patient ayant eu une vitrectomie avec bulle de SF₆ il y a 10 jours :: La bulle persiste environ 2 semaines : le N₂O ferait monter la pression intraoculaire jusqu'à l'ischémie rétinienne.
 - Patient opéré d'une appendicectomie, sans occlusion :: Il n'y a pas de cavité gazeuse piégée dans cet énoncé.
-- Patient asthmatique bien équilibré :: L'asthme n'est pas une contre-indication au N₂O.
+- Patient asthmatique bien équilibré sous traitement de fond :: L'asthme n'est pas une contre-indication au N₂O.
 - Patient de 80 ans opéré d'une prothèse de hanche :: L'âge diminue la MAC, mais ne contre-indique pas le N₂O.
 > Le N₂O est contre-indiqué tant qu'une bulle de gaz persiste dans l'œil : environ 2 semaines pour le SF₆, 6 à 8 semaines pour le C₃F₈. L'expansion de la bulle fait monter la pression au-delà de la pression veineuse puis artérielle, avec un risque d'ischémie rétinienne. À la consultation, il faut rechercher un antécédent récent de chirurgie rétinienne avec gaz.
 @ p. 72 et 73
@@ -383,3 +383,23 @@ Concernant l'effet concentration et l'effet second gaz du protoxyde d'azote, que
 - L'effet second gaz diminue la fraction alvéolaire de l'halogéné associé. :: Il l'augmente, ce qui accélère l'induction.
 > La captation importante du N₂O réduit le volume alvéolaire. Sa propre fraction baisse moins que prévu (effet concentration) et l'halogéné associé se concentre (effet second gaz). Ces deux effets accélèrent l'induction quand le N₂O est associé à un halogéné.
 @ p. 35 et 74
+
+QCU · Valeurs de MAC
+Concernant les valeurs de MAC des agents inhalés chez l'adulte d'environ 40 ans, quelle proposition est exacte ?
+- La MAC du sévoflurane est d'environ 6 %. :: C'est celle du desflurane (6,6 %) ; celle du sévoflurane est de 1,8 %, arrondie à 2 % en pratique.
++ La MAC du sévoflurane est de 1,8 %, soit environ 2 %. :: Isoflurane 1,17 %, desflurane 6,6 %.
+- L'halothane est le moins puissant des halogénés usuels. :: Sa MAC de 0,74 % en fait le plus puissant ; le desflurane est le moins puissant.
+- Le xénon a une MAC encore plus élevée que celle du N₂O. :: Xénon 63 à 71 %, N₂O 104 %.
+- Le desflurane est plus puissant que l'isoflurane. :: Sa MAC est environ 6 fois plus élevée : il est moins puissant.
+> Puissance = 1 / MAC. Halothane 0,74 %, isoflurane 1,17 %, sévoflurane 1,8 % (≈ 2 %), desflurane 6,6 %, xénon 63 à 71 %, N₂O 104 %. Avec 1 MAC de sévoflurane ≈ 2 %, 1,3 MAC ≈ 2,6 %.
+@ p. 16 et 42
+
+QCU · Empreinte climatique
+Concernant l'empreinte climatique des agents inhalés, quelle proposition est exacte ?
+- Le sévoflurane a l'empreinte climatique la plus élevée des agents courants. :: C'est celle du desflurane, de loin la plus élevée ; le sévoflurane a la plus faible.
++ Le desflurane est interdit dans l'UE depuis 2026, sauf nécessité médicale. :: Son empreinte climatique est la plus élevée des agents inhalés.
+- L'empreinte climatique d'un agent ne dépend pas du débit de gaz frais. :: Elle augmente avec le DGF : à 6 L/min, elle est environ 6 fois celle d'1 L/min.
+- Le N₂O n'a pas d'effet notable sur le climat, faute de fluor. :: Il contribue à l'effet de serre ; son empreinte dépasse celle de l'isoflurane et du sévoflurane.
+- Le gaz frais en excès est recyclé par la valve d'échappement. :: Il est évacué, puis rejeté dans l'atmosphère.
+> Empreinte d'1 MAC-heure à 1 L/min, en équivalent kilomètres en voiture : desflurane 306 km, N₂O 79 km, isoflurane 13 km, sévoflurane 6 km, à multiplier par le DGF. Le bas débit et le choix de l'agent limitent les rejets.
+@ p. 7, 24 et 28

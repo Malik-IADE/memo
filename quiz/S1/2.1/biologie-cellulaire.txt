@@ -1,5 +1,5 @@
-// Quiz – Biologie cellulaire (UE 2.1), réécrit le 18 novembre 2026 d'après le support « Biologie cellulaire avec notes ».
-// Questions type examen sur les notions générales : génome, transcription, épissage, traduction, structure des protéines, mutations, modes de transmission. Pas de chiffres ni de noms de maladies rares.
+// Quiz – Biologie cellulaire (UE 2.1), relu et complété le 4 décembre 2026 d'après le support « Biologie - Cellulaire - UE 2.1 - avec notes ».
+// Questions type examen sur les notions générales : génome, organisation cellulaire, chromatine, transcription, épissage, traduction, structure des protéines, contrôle de qualité, mutations, hérédité, techniques d'étude du génome. Les fréquences des maladies et le détail des arbres généalogiques ne sont pas repris.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Biologie – Cellulaire
@@ -7,112 +7,132 @@
 QCU · Génome
 Concernant le génome humain, quelle proposition est exacte ?
 + Il est présent en totalité dans chaque cellule nucléée. :: C'est la définition du génome : l'ensemble de l'information héréditaire, présent dans chaque cellule.
-- La majeure partie de sa séquence code des protéines. :: Moins de 2 % du génome code des protéines.
+- Environ 40 % de sa séquence code des protéines. :: 40 % du génome est transcrit, mais moins de 2 % code des protéines.
 - Il diffère d'un tissu à l'autre chez un même individu. :: Le génome est le même ; c'est son utilisation qui diffère.
-- Il est entièrement transcrit en permanence. :: Une partie seulement est transcrite, et chaque gène à un moment donné.
-- Il provient en majorité de la mère, par l'ovocyte. :: Le génome nucléaire associe à parts égales une contribution du père et de la mère ; seul l'ADN mitochondrial est maternel.
-> Le génome est l'ensemble de l'information héréditaire, présent en totalité dans chaque cellule. Une faible part est codante : toute la séquence d'un gène n'est pas traduite.
+- Un gène humain est formé presque entièrement de séquence codante. :: Un gène mesure en moyenne 27 kb, dont 1,3 kb codants.
+- Il provient en majorité de la mère, par l'ovocyte. :: Le génome nucléaire associe une contribution du père et une de la mère ; l'ADN mitochondrial est transmis par la mère.
+> Le génome est l'ensemble de l'information héréditaire, présent en totalité dans chaque cellule : 3,2 milliards de bases, dont 40 % sont transcrits et moins de 2 % codent des protéines. Toute la séquence d'un gène n'est pas codante.
 @ p. 2 et 8
 
 QCM · Flux de l'information
 Concernant le passage de l'information génétique à une fonction cellulaire, quelles propositions sont exactes ?
 + La transcription produit un ARN messager à partir de l'ADN. :: L'ADN conserve l'information, l'ARN messager permet son utilisation.
-+ La traduction lit l'ARN messager pour fabriquer une chaîne d'acides aminés. :: Elle change de « langage » : des nucléotides aux acides aminés.
-+ L'ARN messager est un intermédiaire transitoire. :: Il transporte l'information d'un gène vers la fabrication de la protéine.
-- La traduction remonte de la protéine vers l'ARN messager pour corriger l'ADN. :: Le flux de l'information ne remonte pas : une protéine ne sert pas de matrice pour synthétiser un ARN ou de l'ADN.
+- L'ARN messager d'un gène reste stable plusieurs semaines dans la cellule. :: Il est instable : présent quelques minutes ou quelques heures selon le besoin, puis dégradé.
 + Le génotype correspond à l'information encodée, le phénotype à la fonction décodée. :: C'est le sens du schéma ADN → ARN → protéine.
-> ADN → ARN messager (transcription, dans le noyau) → protéine (traduction, par les ribosomes). L'information encodée (génotype) devient une fonction (phénotype).
+- Une protéine peut servir de matrice pour fabriquer l'ARN messager de son gène. :: L'information ne revient pas de la protéine vers l'ARN ou l'ADN.
+- La transcription recopie en une fois l'ensemble du génome de la cellule. :: Le messager porte l'information d'un gène donné, dans une cellule donnée, à un moment donné.
+> ADN → ARN messager (transcription, dans le noyau) → protéine (traduction, par les ribosomes). Le messager est un intermédiaire transitoire ; l'information ne remonte pas de la protéine vers l'ARN ou l'ADN.
 @ p. 3 à 5 et 11
 
 QCM · ADN et ARN
 Concernant la structure de l'ADN et de l'ARN, quelles propositions sont exactes ?
 + Dans l'ADN, A s'apparie avec T et G avec C. :: Les deux brins de la double hélice sont complémentaires.
-- L'ARN utilise la thymine, comme l'ADN. :: Dans l'ARN, l'uracile remplace la thymine.
-+ Chaque brin d'ADN peut servir de modèle à la synthèse d'un brin complémentaire. :: C'est ce qui permet la réplication et la transmission du patrimoine génétique.
-- Le nucléotide est l'unité de base des protéines. :: Les nucléotides forment les acides nucléiques ; les protéines sont faites d'acides aminés.
-- L'ARN messager est formé de deux brins appariés, comme l'ADN. :: L'ARN messager est simple brin.
-> L'ADN est une double hélice de deux brins complémentaires (A–T, G–C). Les « lettres » du message (nucléotides) ne sont pas les « briques » des protéines (acides aminés).
-@ p. 5, 21 et 29
+- L'ARN utilise la thymine, comme l'ADN. :: Dans l'ARN, l'uracile (U) remplace la thymine (T).
++ Chaque brin d'ADN peut servir de modèle à la synthèse d'un brin complémentaire. :: C'est ce qui permet la réplication et la transmission du patrimoine aux cellules filles.
+- Les bases puriques de l'ADN sont la cytosine et la thymine. :: Les purines sont A et G ; C et T sont des pyrimidines.
++ L'ADN mitochondrial est transmis par la mère. :: Il se distingue de l'ADN nucléaire, qui associe une contribution de chaque parent.
+> L'ADN est une double hélice de deux brins complémentaires (A–T, G–C) ; chacun peut servir de modèle à la réplication. Dans l'ARN, l'uracile remplace la thymine. Purines : A et G ; pyrimidines : C et T.
+@ p. 5, 8 et 40
+
+QCM · Organisation cellulaire
+Concernant l'organisation de la cellule eucaryote, quelles propositions sont exactes ?
++ La transcription a lieu dans le noyau, à distance de la traduction. :: Le messager est fabriqué dans le noyau puis en sort : les deux étapes sont séparées dans le temps et l'espace.
++ Des ribosomes sont fixés à la surface du réticulum endoplasmique. :: Ce sont les petits points du réticulum ; ils réalisent la traduction.
++ La membrane plasmique, bicouche de phospholipides, porte des transporteurs. :: Elle sépare les milieux intra- et extracellulaires et permet des échanges.
++ Les mitochondries produisent l'ATP et possèdent leur propre ADN. :: Elles sont nombreuses dans les cellules à forts besoins énergétiques, comme la cellule musculaire.
+- La cellule procaryote possède un noyau entouré d'une enveloppe. :: C'est la cellule eucaryote ; l'ADN bactérien n'a pas d'enveloppe nucléaire.
+> Eucaryote : noyau entouré d'une enveloppe (transcription), ribosomes notamment sur le réticulum (traduction), mitochondries productrices d'ATP avec leur propre ADN, membrane en bicouche de phospholipides. Procaryote : pas de noyau.
+@ p. 7
 
 QCM · Chromatine
 Concernant l'organisation de l'ADN dans le noyau, quelles propositions sont exactes ?
-+ L'ADN s'enroule autour de protéines appelées histones. :: L'ADN associé aux histones forme la chromatine.
-+ Le nucléosome est l'unité d'empaquetage de la chromatine. :: C'est la « perle » du collier, reliée aux autres par l'ADN.
-+ L'hétérochromatine, fermée, est associée à la répression des gènes. :: Elle est peu accessible aux systèmes de transcription.
-+ L'euchromatine, ouverte, permet l'activation de la transcription. :: Les gènes y sont accessibles.
-+ La condensation de l'ADN est maximale pendant la division cellulaire. :: Le chromosome en X correspond à une forme dupliquée et très condensée.
-> Chromatine = ADN + histones, organisée en nucléosomes. Son état de condensation règle l'accès aux gènes : ouvert (euchromatine) = transcrit, fermé (hétérochromatine) = réprimé.
++ L'ADN s'enroule autour de protéines appelées histones. :: L'ADN associé aux histones forme la chromatine ; l'unité d'empaquetage est le nucléosome.
+- L'hétérochromatine est la forme ouverte, accessible à la transcription. :: C'est l'euchromatine ; l'hétérochromatine, fermée, est associée à la répression.
++ L'ouverture de la chromatine est locale et varie selon les besoins de la cellule. :: Une région devient transitoirement accessible quand le gène doit être lu, puis se referme.
+- L'épigénétique désigne une modification de la séquence des bases de l'ADN. :: Elle règle l'expression des gènes par l'organisation de la chromatine, sans changer les lettres du code.
++ Pendant la mitose, l'ADN très condensé n'est plus accessible à la transcription. :: Le chromosome en X correspond à une forme dupliquée et très condensée.
+> Chromatine = ADN + histones, organisée en nucléosomes. Euchromatine (ouverte) : gènes transcrits. Hétérochromatine (fermée) : gènes réprimés. Cette régulation épigénétique est dynamique et ne change pas la séquence ; ses dérèglements interviennent dans des cancers.
 @ p. 8 à 10
+
+QCU · Mitose
+Concernant la division cellulaire (mitose), quelle proposition est exacte ?
+- Les chromosomes se décondensent pendant la prophase. :: C'est l'inverse : la prophase est l'étape de condensation, avec mise en place du fuseau de division.
++ En métaphase, les chromosomes doubles s'alignent sur le plan équatorial. :: Les centromères sont sur ce plan, une chromatide de chaque côté.
+- En anaphase, les chromatides se regroupent en deux noyaux à chaque pôle. :: L'anaphase sépare et fait migrer les chromatides ; le regroupement à chaque pôle est la télophase.
+- La cytodiérèse donne deux cellules filles de n chromosomes simples. :: Chaque cellule fille contient 2n chromosomes simples.
+- Le chromosome en X est la forme habituelle de l'ADN dans le noyau. :: Il ne représente qu'un état bref : l'ADN dupliqué et condensé de la division.
+> Prophase : condensation, fuseau de division. Métaphase : alignement sur le plan équatorial. Anaphase : séparation et migration des chromatides. Télophase : regroupement à chaque pôle. Cytodiérèse : deux cellules filles à 2n chromosomes simples.
+@ p. 8
 
 QCM · Facteurs de transcription
 Concernant les facteurs de transcription, quelles propositions sont exactes ?
-+ Ils se fixent sur des séquences régulatrices de l'ADN. :: Ce sont les « éléments cis » du promoteur.
-- Ils synthétisent l'ARN à partir de la matrice d'ADN. :: C'est le rôle de l'ARN polymérase.
-- Ils relient les acides aminés de la future protéine. :: C'est le rôle du ribosome.
-- Un facteur de transcription isolé suffit à sélectionner les gènes exprimés par une cellule. :: C'est la combinaison de plusieurs facteurs, propre à chaque cellule, qui sélectionne les gènes exprimés.
-- Ils retirent les introns de l'ARN messager. :: C'est l'épissage, réalisé par une autre machinerie.
-> Les facteurs de transcription (activateurs ou répresseurs) se fixent sur l'ADN et règlent quand et combien un gène est transcrit. L'ARN polymérase fabrique l'ARN.
-@ p. 12 à 14 et 60
++ Ils se fixent sur des séquences régulatrices de l'ADN du promoteur. :: Ce sont les « éléments cis » ; les facteurs eux-mêmes sont les « facteurs trans ».
+- Ils synthétisent l'ARN à partir de la matrice d'ADN. :: C'est le rôle de l'ARN polymérase, qu'ils aident à recruter.
+- Ils activent la transcription mais ne peuvent pas la réprimer. :: Il existe des facteurs activateurs et des facteurs répresseurs.
+- Un facteur isolé suffit à sélectionner les gènes exprimés par une cellule. :: C'est la combinaison de plusieurs facteurs, propre à chaque gène, qui permet la production de l'ARN.
+- Leur assemblage sur le promoteur persiste après la disparition du signal. :: Il est temporaire et se défait quand le signal disparaît : l'ARN est produit quelques minutes ou quelques heures.
+> Les facteurs de transcription, activateurs ou répresseurs, se fixent sur des séquences régulatrices (éléments cis) et recrutent l'ARN polymérase. Leur combinaison, temporaire, sélectionne le bon gène, dans la bonne cellule, au bon moment.
+@ p. 12 à 14
 
 QCM · Signalisation
 Une hormone se fixe sur le récepteur d'une cellule cible. Concernant la réponse de cette cellule, quelles propositions sont exactes ?
-+ Le signal est relayé par une voie de signalisation intracellulaire jusqu'aux facteurs de transcription. :: Signal → récepteur → relais intracellulaires → facteurs → gènes cibles.
-+ La réponse est limitée dans le temps et diminue quand le signal disparaît. :: L'activation des gènes suit la présence du signal.
-- La réponse à l'hormone est identique d'un type cellulaire à l'autre. :: La réponse dépend du récepteur et des facteurs présents dans chaque cellule.
-+ Un récepteur activé en permanence peut entretenir une prolifération anormale. :: C'est un des mécanismes de certaines tumeurs.
++ Le signal est relayé par une voie intracellulaire jusqu'aux facteurs de transcription. :: Signal → récepteur → relais intracellulaires → facteurs → gènes cibles.
++ Lors du jeûne, le glucagon oriente l'hépatocyte vers la production de glucose. :: L'insuline, à l'inverse, oriente le métabolisme du glucose : même circuit, réponses adaptées.
 - L'hormone modifie la séquence d'ADN des gènes cibles. :: Elle module leur expression, pas leur séquence.
-> La cellule intègre les signaux extérieurs par une cascade intracellulaire qui active des facteurs de transcription. La réponse est spécifique, régulée et transitoire.
-@ p. 14 et 15
++ Un récepteur activé de façon autonome peut entretenir une prolifération tumorale. :: Une réponse normalement transitoire devient durable et inadaptée.
+- Un signal physique ou métabolique ne peut pas modifier la transcription. :: Le signal initial peut aussi être métabolique, physique ou chimique.
+> La cellule transforme un signal extérieur (hormonal, métabolique, physique ou chimique) en réponse génétique par une cascade intracellulaire qui active des facteurs de transcription. La réponse est spécifique, régulée et limitée dans le temps.
+@ p. 15
 
 QCM · Spécialisation cellulaire
 Un neurone et une cellule bêta du pancréas d'un même individu ont des fonctions différentes. Quelles propositions l'expliquent ?
 + Un gène peut être présent dans une cellule sans y être exprimé. :: Le gène de l'insuline est présent dans le neurone, mais seule la cellule bêta l'exprime.
-- Leurs génomes sont différents. :: Toutes les cellules nucléées d'un individu ont le même génome.
+- Leurs génomes nucléaires sont différents. :: Toutes les cellules nucléées d'un individu ont le même génome.
 + Chaque cellule n'exprime qu'une partie de ses gènes. :: La transcription est sélective et adaptée aux besoins de la cellule.
-+ Les protéines produites déterminent la fonction de la cellule. :: Ce sont elles qui portent la fonction.
-- Le neurone a perdu par mutation les gènes qu'il n'utilise pas. :: Les gènes non utilisés sont présents mais non transcrits.
-> Le génome est le même catalogue dans toutes les cellules ; ce qui change, ce sont les gènes utilisés.
-@ p. 2, 7 et 11 à 15
+- La cellule bêta transcrit le gène de l'insuline indépendamment de la glycémie. :: Elle mobilise ce gène quand le glucose circulant signale un besoin.
+- Le neurone a perdu les gènes qu'il n'utilise pas au cours de sa différenciation. :: Les gènes non utilisés restent présents mais ne sont pas transcrits.
+> Le génome est le même catalogue dans toutes les cellules ; chaque type cellulaire en utilise des pages différentes, selon ses besoins et les signaux reçus.
+@ p. 2, 3 et 10 à 15
 
 QCM · Épissage
 Concernant l'épissage du pré-ARN messager, quelles propositions sont exactes ?
-+ Il retire les introns. :: Ce sont les portions éliminées.
-+ Il raccorde les exons retenus. :: L'ensemble forme l'ARN messager mature.
-+ Il a lieu avant la traduction. :: Seul l'ARN messager mature est traduit.
-+ Un même gène peut produire plusieurs ARN messagers différents. :: C'est l'épissage alternatif.
++ Il retire les introns et raccorde les exons retenus. :: L'ensemble forme l'ARN messager mature.
+- Il est réalisé par l'ARN polymérase, au fur et à mesure de la synthèse. :: L'ARN polymérase fabrique l'ARN ; le spliceosome coupe et raccorde les segments.
++ Il précède la traduction. :: Seul l'ARN messager mature est traduit.
+- Les sites de coupure sont choisis au hasard sur le pré-ARN messager. :: La machinerie reconnaît des séquences précises, comparables à de petits codes-barres.
 + Les exons retenus peuvent différer selon le tissu. :: La tropomyosine n'a pas la même forme dans le muscle strié et le muscle lisse.
-> ADN → pré-ARN messager → épissage (retrait des introns, raccord des exons) → ARN messager mature → traduction. L'épissage alternatif crée des isoformes selon le tissu, le moment ou le signal.
-@ p. 16 à 20
+> ADN → pré-ARN messager → épissage par le spliceosome (retrait des introns, raccord des exons) → ARN messager mature → traduction.
+@ p. 16 à 19
 
 QCM · Épissage alternatif
 Concernant l'épissage alternatif, quelles propositions sont exactes ?
-+ Il explique que l'organisme compte beaucoup plus de protéines que de gènes codants. :: Un gène donne en moyenne plusieurs transcrits.
-- Le choix des exons conservés nécessite une mutation de l'ADN. :: Le choix se fait sur l'ARN, sans changer la séquence d'ADN.
-- La machinerie d'épissage retire indifféremment des introns ou des exons sans signal spécifique sur l'ARN. :: Elle reconnaît des séquences précises de sites d'épissage sur le pré-ARN messager.
-+ Une mutation qui masque un site d'épissage peut modifier le messager final. :: La machinerie poursuit jusqu'à un autre site : une portion plus grande est retirée, ou un segment est conservé à tort.
-- Il produit des isoformes de propriétés biologiques identiques. :: Les isoformes peuvent différer par leurs interactions, leur localisation ou leur activité.
-> L'épissage alternatif multiplie la diversité des protéines. Il repose sur la reconnaissance de sites précis : une mutation de ces sites peut altérer le messager.
++ Il explique qu'il existe bien plus de protéines que de gènes codants. :: 20 000 à 25 000 gènes codants pour au moins 100 000 protéines.
+- Il ne concerne qu'une faible minorité des gènes codants humains. :: 90 % des gènes ont un épissage alternatif ; un gène donne en moyenne 6 à 8 transcrits.
+- Le choix des exons conservés nécessite une mutation préalable de l'ADN. :: Le choix se fait sur l'ARN, sans changer la séquence d'ADN.
++ Une mutation qui masque un site d'épissage peut modifier le messager final. :: Une portion plus grande est retirée, ou un segment est conservé à tort.
++ Ses isoformes peuvent différer par leur localisation dans la cellule. :: Elles diffèrent aussi par leurs interactions avec d'autres protéines et leur activité catalytique.
+> L'épissage alternatif multiplie la diversité des protéines selon le tissu, le développement ou le signal reçu. Il repose sur la reconnaissance de sites précis : une mutation de ces sites peut altérer le messager.
 @ p. 17 à 20
 
 QCM · Code génétique
 Concernant le code génétique, quelles propositions sont exactes ?
-+ Un codon est un triplet de nucléotides. :: Le ribosome lit l'ARN messager trois bases par trois bases.
 + Quatre bases prises trois par trois donnent 64 codons possibles. :: 4 × 4 × 4 = 64.
-+ Le codon AUG initie la traduction. :: Il code la méthionine, premier acide aminé recruté.
-- Un codon stop ajoute un dernier acide aminé à la chaîne. :: Il ne code aucun acide aminé : il met fin à la traduction.
-+ Plusieurs codons peuvent coder le même acide aminé. :: Le code est redondant.
-> Lecture par codons de trois bases, du codon AUG jusqu'à un codon stop (UAA, UAG, UGA). Le code est redondant : un acide aminé peut avoir plusieurs codons.
++ Le codon AUG initie la traduction et code la méthionine. :: Cette première méthionine peut être retirée lors de la maturation.
+- Un codon stop ajoute un dernier acide aminé à la chaîne. :: Il ne code aucun acide aminé : le dernier est celui codé juste avant le stop.
++ Parmi les 64 codons, 61 correspondent à des acides aminés. :: Les trois autres (UAA, UAG, UGA) sont des codons stop.
++ Le tryptophane est codé par un codon unique. :: C'est une exception : la plupart des acides aminés ont plusieurs codons.
+> Lecture par codons de trois bases, du codon AUG (méthionine) jusqu'à un codon stop (UAA, UAG, UGA). Le code est redondant : un acide aminé peut avoir plusieurs codons, mais un codon ne désigne qu'un acide aminé.
 @ p. 6 et 22
 
 QCM · Traduction
 Concernant la traduction de l'ARN messager, quelles propositions sont exactes ?
-+ Chaque ARN de transfert porte un acide aminé et un triplet complémentaire du codon lu. :: C'est ce qui fait correspondre codon et acide aminé.
-- L'ARN polymérase apporte les acides aminés au ribosome. :: Ce sont les ARN de transfert ; l'ARN polymérase sert à la transcription.
-- Le ribosome relie entre elles les bases de l'ARN messager. :: Il relie les acides aminés par des liaisons peptidiques.
-- La traduction a lieu dans le noyau, avant l'épissage. :: Elle est réalisée par les ribosomes, après l'épissage.
++ Un ARN de transfert porte un acide aminé et un triplet complémentaire du codon. :: C'est ce qui fait correspondre codon et acide aminé.
+- L'ARN polymérase apporte au ribosome les acides aminés à assembler. :: Ce sont les ARN de transfert ; l'ARN polymérase sert à la transcription.
++ Plusieurs ribosomes peuvent lire en même temps un même ARN messager. :: Leurs chaînes n'ont pas la même longueur, selon leur point de lecture.
+- La traduction a lieu dans le noyau, avant l'épissage du pré-ARN messager. :: Elle est réalisée par les ribosomes, après l'épissage.
 - La traduction s'achève lorsque le ribosome rencontre un codon AUG. :: AUG est le codon d'initiation ; la terminaison se fait sur un codon stop.
-> Initiation (AUG) → élongation (un acide aminé par codon, apporté par un ARN de transfert, relié par une liaison peptidique) → terminaison (codon stop).
-@ p. 7 et 23 à 24
+> Initiation (AUG, méthionine) → élongation (un acide aminé par codon, apporté par un ARN de transfert et relié par une liaison peptidique) → terminaison (codon stop : la chaîne est libérée, le ribosome se désassemble).
+@ p. 7 et 22 à 24
 
 QCM · Niveaux de structure
 Concernant les niveaux de structure d'une protéine, quelles propositions sont exactes ?
@@ -120,69 +140,119 @@ Concernant les niveaux de structure d'une protéine, quelles propositions sont e
 - La structure tertiaire correspond au nombre d'acides aminés de la chaîne. :: C'est l'organisation en trois dimensions de la protéine.
 + L'hélice alpha et le feuillet bêta sont des structures secondaires. :: Ce sont des organisations locales de la chaîne.
 - Le repliement de la chaîne remplace certains acides aminés par d'autres. :: Ce sont les mêmes acides aminés : seule leur organisation dans l'espace change.
-- Une structure quaternaire comporte quatre chaînes polypeptidiques. :: « Quaternaire » désigne l'assemblage de plusieurs chaînes, quel qu'en soit le nombre.
-> Primaire : séquence. Secondaire : hélice alpha, feuillet bêta. Tertiaire : forme 3D, organisée en domaines. Quaternaire : assemblage de plusieurs chaînes. La séquence prépare la structure, la structure permet la fonction.
-@ p. 25 à 36
+- Un domaine et une sous-unité désignent le même niveau d'organisation. :: La pyruvate kinase compte trois domaines et associe quatre sous-unités pour fonctionner.
+> Primaire : séquence. Secondaire : hélice alpha, feuillet bêta. Puis motifs, et structure tertiaire en trois dimensions, organisée en domaines ; plusieurs sous-unités peuvent s'associer. La séquence prépare la structure, la structure permet la fonction.
+@ p. 27 à 36
 
 QCM · Acides aminés
 Concernant les acides aminés et la liaison peptidique, quelles propositions sont exactes ?
-+ Chaque acide aminé possède une fonction acide et une fonction amine. :: Elles permettent de former la liaison peptidique.
-+ La chaîne latérale distingue les acides aminés entre eux. :: Elle détermine leur taille, leur charge et leur caractère hydrophile ou hydrophobe.
-+ La liaison peptidique relie deux acides aminés successifs. :: Ce sont les liens du « collier de perles ».
-- La chaîne latérale forme la liaison peptidique avec l'acide aminé suivant. :: La liaison peptidique relie la fonction acide d'un acide aminé à la fonction amine du suivant ; la chaîne latérale n'y participe pas.
-+ L'ordre des acides aminés dépend de l'ordre des codons de l'ARN messager. :: C'est le principe de la traduction.
-> Un acide aminé = fonction acide + fonction amine + chaîne latérale. Les acides aminés sont reliés par des liaisons peptidiques, dans l'ordre des codons.
-@ p. 25, 29 et 30
++ Chaque acide aminé possède une fonction acide et une fonction amine. :: S'y ajoute une chaîne latérale, propre à chaque acide aminé.
++ La chaîne latérale contribue à la charge et au caractère hydrophile ou hydrophobe. :: Elle contribue aussi à la taille de l'acide aminé.
+- La chaîne latérale forme la liaison peptidique avec l'acide aminé suivant. :: La liaison relie la fonction acide d'un acide aminé à la fonction amine du suivant.
++ La formation d'une liaison peptidique libère une molécule d'eau. :: Glycine + alanine → glycylalanine + eau.
+- Les peptidases forment les liaisons peptidiques pendant la traduction. :: Elles coupent ces liaisons, par exemple lors de la digestion.
+> Un acide aminé = fonction acide + fonction amine + chaîne latérale. La liaison peptidique les relie en libérant de l'eau ; les peptidases la coupent. Dans la pancréatite aiguë, des enzymes digestives libérées de façon inadaptée participent aux lésions.
+@ p. 29
+
+QCM · Classification des protéines
+Concernant la classification des protéines, quelles propositions sont exactes ?
+- Les protéines fibreuses sont sphériques et solubles. :: Elles sont allongées, rigides et insolubles (kératine, collagène, élastine).
++ Les enzymes, l'hémoglobine et les anticorps sont des protéines globulaires. :: Forme sphérique, solubles, dynamiques.
++ L'hémoglobine est une protéine conjuguée, liée à un groupement hème. :: Une protéine conjuguée porte un groupe non protéique, dit prosthétique.
+- L'albumine est une protéine conjuguée, liée à un groupement lipidique. :: C'est une protéine simple ; elle transporte des acides gras dans des poches hydrophobes.
+- « Globulaire » et « de transport » relèvent du même critère de classification. :: Globulaire décrit une forme, transport une fonction : une protéine se décrit sous plusieurs angles.
+> Trois critères : forme (fibreuse, globulaire, membranaire), fonction (enzyme, transport, structure, contraction, défense, régulation, réserve) et composition (simple, ou conjuguée à un groupe prosthétique).
+@ p. 26 et 35
+
+QCU · Ponts disulfure
+Concernant les ponts disulfure (S-S) d'une protéine, quelle proposition est exacte ?
++ Ils relient certaines cystéines, au sein d'une chaîne ou entre deux chaînes. :: Dans l'exemple à deux chaînes A et B, un pont est interne à A et deux relient A et B.
+- Ils relient chaque acide aminé à l'acide aminé suivant de la chaîne. :: C'est le rôle de la liaison peptidique.
+- Leur réarrangement modifie l'ordre des acides aminés de la chaîne. :: L'ordre reste identique ; seules les connexions changent (protéine disulfure isomérase).
+- Ils se forment entre deux résidus de méthionine. :: Ils relient des cystéines.
+- Ils constituent la structure primaire de la protéine. :: La structure primaire est la succession des acides aminés ; les ponts s'y ajoutent.
+> Les ponts S-S relient des cystéines et s'ajoutent à la succession des acides aminés. Leur bonne organisation participe à la maturation ; la protéine disulfure isomérase peut les réarranger sans changer la séquence.
+@ p. 25, 30 et 31
 
 QCM · Structure et fonction
 Concernant le lien entre structure et fonction des protéines, quelles propositions sont exactes ?
 + Un site de fixation du calcium exige à la fois une forme et des charges adaptées. :: La cavité ne suffit pas : des acides aminés chargés stabilisent l'ion.
-+ Un domaine est une région de la structure tertiaire qui porte une fonction. :: Par exemple la liaison d'un ligand dans un récepteur.
++ Un domaine est une région de la structure tertiaire qui porte une fonction. :: Par exemple la liaison d'un ligand, la transmission du signal ou la régulation dans un récepteur.
 - Une protéine dont la séquence est intacte garde sa fonction. :: Une protéine mal repliée perd sa fonction sans que sa séquence change.
-+ Une protéine mal repliée peut être dégradée ou s'agréger. :: L'accumulation d'agrégats peut être toxique, notamment dans des maladies neurodégénératives.
-- Les protéines fibreuses sont sphériques et solubles. :: Elles sont allongées, rigides et insolubles (kératine, collagène) ; les globulaires sont sphériques et solubles.
-> La fonction d'une protéine dépend de sa forme. Des contrôles de qualité éliminent les protéines mal repliées ; leur accumulation peut devenir toxique.
-@ p. 26, 33 à 36 et 59
++ Un facteur de transcription contacte l'ADN grâce à un motif de forme adaptée. :: Ses hélices viennent se placer dans les creux de la double hélice.
+- Le motif EF-hand fixe le calcium grâce à deux feuillets bêta. :: Il associe deux hélices reliées par une boucle d'environ 12 acides aminés.
+> La fonction d'une protéine dépend de sa forme et des propriétés de ses acides aminés : motif de liaison à l'ADN, motif EF-hand fixant le calcium, poches hydrophobes de l'albumine, domaines d'un récepteur.
+@ p. 33 à 36
+
+QCM · Contrôle de qualité
+Concernant le contrôle de qualité des ARN et des protéines, quelles propositions sont exactes ?
++ Un ARN messager portant un stop prématuré peut être éliminé avant d'être traduit. :: Une mutation non-sens ne conduit donc pas forcément à une protéine tronquée.
++ L'ubiquitine marque une protéine défectueuse pour l'orienter vers le protéasome. :: C'est l'étiquette « à jeter ».
+- Le protéasome expulse les protéines défectueuses hors de la cellule. :: Il les fragmente ; leurs acides aminés sont recyclés.
++ L'autophagie englobe des amas protéiques dans une vésicule qui rejoint un lysosome. :: Le lysosome, acide et riche en enzymes, dégrade ce matériel.
+- L'accumulation d'agrégats de protéines mal repliées est sans effet sur la cellule. :: Elle peut être toxique, notamment dans des maladies neurodégénératives comme Alzheimer.
+> Surveillance à plusieurs niveaux : élimination des ARN anormaux, dégradation des protéines mal repliées (ubiquitine → protéasome ; autophagie → lysosome), recyclage des acides aminés. Les agrégats non éliminés sont toxiques.
+@ p. 36, 39 et 59
 
 QCM · Mutations ponctuelles
 Concernant les mutations ponctuelles, quelles propositions sont exactes ?
 + Une mutation synonyme ne change pas l'acide aminé codé. :: Grâce à la redondance du code.
-+ Une mutation faux-sens remplace un acide aminé par un autre. :: Ses conséquences dépendent de l'acide aminé touché.
-+ Une mutation non-sens fait apparaître un codon stop prématuré. :: La protéine serait tronquée ; l'ARN anormal est souvent éliminé avant d'être traduit.
-- Une mutation faux-sens raccourcit la protéine. :: Elle garde la même longueur ; c'est la non-sens qui la raccourcit.
-+ Les conséquences d'une substitution dépendent de l'endroit touché. :: Changer un résidu clé d'un site actif peut abolir la fonction.
+- Une mutation faux-sens raccourcit la protéine. :: Elle garde la même longueur ; c'est la non-sens qui fait apparaître un stop prématuré.
++ Une mutation non-sens fait apparaître un codon stop prématuré. :: L'effet varie avec la position du stop ; l'ARN anormal peut être éliminé.
+- L'effet d'un faux-sens ne dépend pas de la position du résidu remplacé. :: Changer un résidu crucial d'un site fixant le calcium peut empêcher la liaison.
+- Une mutation synonyme est due à la perte d'un nucléotide. :: C'est une substitution d'une base ; la perte d'un nucléotide décale le cadre de lecture.
 > Même acide aminé : synonyme. Autre acide aminé : faux-sens. Stop prématuré : non-sens. L'effet dépend de la nature du changement et de sa localisation.
-@ p. 37, 39 et 59
+@ p. 39, 41 et 59
+
+QCM · Substitutions
+Concernant les substitutions nucléotidiques, quelles propositions sont exactes ?
++ Une transition remplace une base par une autre de la même famille. :: A ↔ G (purines) ou C ↔ T (pyrimidines).
+- Le remplacement d'une adénine par une guanine est une transversion. :: C'est une transition ; la transversion remplace une purine par une pyrimidine, ou l'inverse.
++ Les transitions sont plus fréquentes que les transversions. :: Ce sont les substitutions les plus fréquentes.
++ Elles peuvent venir d'erreurs de réplication non corrigées par la réparation. :: Les agents mutagènes (substances chimiques, rayonnements) et le métabolisme endogène en sont aussi la cause.
+- Elles représentent une faible part de l'ensemble des mutations. :: Environ 70 % des mutations sont des substitutions.
+> Substitution = remplacement d'une base. Transition (même famille, la plus fréquente) ou transversion (purine ↔ pyrimidine). Causes : agents mutagènes, métabolisme endogène, erreurs de réplication échappant à la réparation.
+@ p. 40
+
+QCU · Mutations et cancer
+Concernant les conséquences d'une altération de l'ADN sur la cellule, quelle proposition est exacte ?
+- Une mutation acquise au cours de la vie ne peut pas modifier une protéine. :: Héritée ou acquise, elle peut rendre la protéine dysfonctionnelle.
++ Une cellule dont l'ADN est trop endommagé peut être éliminée par apoptose. :: C'est une mort programmée, quand les dégâts dépassent les capacités de réparation.
+- Une anomalie non détectée de l'ADN disparaît à la division suivante. :: Elle peut être transmise aux cellules filles.
+- Le risque de cancer augmente quand les signaux de mort cellulaire augmentent. :: C'est leur diminution, avec une prolifération qui continue, qui expose au cancer.
+- Les lésions de l'ADN dues aux UV ne peuvent pas être réparées. :: Elles peuvent l'être ; l'apoptose intervient si les dégâts sont trop importants.
+> Les erreurs de réplication et les lésions dues aux UV peuvent être réparées ; si les dégâts sont trop importants, l'apoptose élimine la cellule. Une protéine défaillante qui réduit la mort cellulaire et laisse proliférer la cellule expose au cancer.
+@ p. 4
 
 QCM · Cadre de lecture
 Dans la partie codante d'un gène, deux nucléotides sont supprimés. Quelles propositions sont exactes ?
 + Les codons situés après la délétion sont décalés. :: Deux nucléotides ne forment pas un triplet : le découpage change.
 - La protéine perd simplement deux acides aminés. :: On retire des nucléotides, pas des acides aminés : c'est toute la lecture qui change.
-- La redondance du code permet d'obtenir une protéine identique. :: La redondance compense une substitution, pas un décalage du cadre.
+- La redondance du code permet d'obtenir une protéine identique. :: La redondance compense certaines substitutions, pas un décalage du cadre.
 - La modification se limite au codon touché par la délétion. :: Toute la suite de la séquence est lue différemment.
-- Une délétion de trois nucléotides aurait décalé la lecture de la même façon. :: Un triplet complet retiré enlève un acide aminé sans décaler la suite.
-> Le cadre de lecture découpe la séquence en triplets. Une délétion qui n'est pas un multiple de 3 décale tous les codons suivants et fait souvent apparaître un codon stop prématuré.
+- Une délétion de trois nucléotides aurait décalé la lecture de la même façon. :: Un triplet complet retiré enlève un codon sans décaler la suite.
+> Le cadre de lecture découpe la séquence en triplets. Une délétion qui n'est pas un multiple de trois décale tous les codons suivants et peut faire apparaître un codon stop prématuré.
 @ p. 41
 
 QCU · Remaniements chromosomiques
 Un segment d'un chromosome se retrouve fixé sur un autre chromosome. De quelle anomalie s'agit-il ?
 - Une délétion :: Une délétion retire un segment.
 + Une translocation :: Un segment change de chromosome ; dans la forme réciproque, deux chromosomes échangent des fragments.
-- Une expansion de triplets :: C'est la répétition d'un même groupe de trois nucléotides.
-- Une mutation faux-sens :: Elle touche une seule base.
+- Une inversion :: Le segment est retourné sur le même chromosome.
+- Une duplication :: Le segment est copié une fois de plus, sur le même chromosome.
 - Un mosaïsme :: C'est la coexistence de cellules génétiquement différentes chez un même individu.
-> Délétion : perte d'un segment. Translocation : déplacement d'un segment vers un autre chromosome. Ces remaniements touchent beaucoup d'information à la fois.
+> Délétion : perte d'un segment. Duplication : copie supplémentaire. Inversion : retournement. Translocation : déplacement vers un autre chromosome, qui peut dérégler un signal de croissance (leucémie myéloïde chronique) sans perte d'information.
 @ p. 42, 43 et 47
 
 QCU · Expansion de triplets
 Concernant l'expansion de triplets, quelle proposition est exacte ?
 - Elle correspond à la perte d'un segment entier de chromosome. :: C'est une délétion.
-- Elle correspond à la substitution d'une base isolée. :: C'est la répétition d'un groupe de trois nucléotides, souvent de nombreuses fois.
+- Dans la chorée de Huntington, elle raccourcit la région polyglutamine. :: Les répétitions CAG allongent la région polyglutamine de la protéine (gain de fonction).
 + Le nombre de répétitions peut augmenter au fil des générations. :: Une anomalie peu visible peut alors finir par donner une maladie.
 - Elle ne modifie pas la protéine produite. :: Elle peut répéter un même acide aminé et modifier la protéine.
 - Elle correspond à l'échange de fragments entre deux chromosomes. :: C'est une translocation réciproque.
-> L'expansion de triplets augmente le nombre de répétitions d'un même motif de trois nucléotides. Ce nombre peut s'accroître d'une génération à l'autre.
-@ p. 44
+> L'expansion de triplets augmente le nombre de répétitions d'un même motif de trois nucléotides. Ce nombre peut s'accroître d'une génération à l'autre (Huntington, Steinert, X fragile).
+@ p. 44, 46 et 53
 
 QCU · Hérédité autosomique récessive
 Deux parents non atteints ont trois enfants : une fille et un garçon atteints, un garçon non atteint. Quel mode de transmission est le plus évocateur ?
@@ -200,9 +270,39 @@ Un garçon est atteint d'une maladie héréditaire ; son oncle maternel l'est au
 - Autosomique récessif :: Il atteindrait les deux sexes, sans cette transmission par des femmes non atteintes.
 + Récessif lié à l'X :: Les hommes sont atteints ; les femmes non atteintes transmettent la maladie (hémophilie, myopathie de Duchenne).
 - Dominant lié à l'X :: Les femmes porteuses seraient atteintes.
-- Mitochondrial :: L'ADN mitochondrial est transmis par la mère à tous ses enfants.
+- Mitochondrial :: L'ADN mitochondrial est transmis par la mère à ses enfants des deux sexes.
 > Récessif lié à l'X : hommes atteints, reliés par des femmes non atteintes qui portent l'allèle. Un symbole blanc ne garantit pas l'absence de l'allèle.
 @ p. 50 et 51
+
+QCU · Hérédité dominante liée à l'X
+Un père atteint d'une maladie héréditaire a deux filles atteintes et trois fils non atteints ; la mère n'est pas atteinte. Quel mode de transmission est le plus évocateur ?
+- Autosomique récessif :: Les parents d'enfants atteints sont alors habituellement non atteints.
+- Récessif lié à l'X :: Les sujets atteints sont surtout des hommes, reliés par des femmes non atteintes.
++ Dominant lié à l'X :: Un père atteint transmet le caractère à ses filles, alors que ses fils sont non atteints.
+- Mitochondrial :: L'ADN mitochondrial est transmis par la mère, pas par le père.
+- Mosaïsme :: C'est la coexistence de cellules différentes chez un individu, pas un mode de transmission.
+> Dominant lié à l'X : un père atteint a des filles atteintes et des fils non atteints ; une mère atteinte a des enfants atteints et non atteints des deux sexes. Exemples : syndrome de l'X fragile, syndrome de Rett.
+@ p. 52 et 53
+
+QCM · Maladies héréditaires
+Concernant les maladies héréditaires et l'anomalie en cause, quelles propositions sont exactes ?
++ La mucoviscidose est liée à une anomalie de CFTR, transporteur du chlore. :: Transmission autosomique récessive.
+- L'hémophilie A est liée à une anomalie du facteur IX de la coagulation. :: Hémophilie A : facteur VIII ; hémophilie B : facteur IX.
++ La maladie de Willebrand de type I est une anomalie quantitative du facteur vWF. :: Transmission autosomique dominante.
+- La drépanocytose est due à une expansion de triplets du gène de la globine. :: C'est une mutation ponctuelle de la globine (chromosome 11).
++ La myopathie de Duchenne se transmet sur le mode récessif lié à l'X. :: C'est une dystrophie musculaire des garçons.
+> Autosomique dominant : hypercholestérolémie familiale (récepteur aux LDL), Willebrand de type I, Huntington, Steinert, achondroplasie. Autosomique récessif : mucoviscidose (CFTR), thalassémies, drépanocytose. Récessif lié à l'X : hémophilies A (VIII) et B (IX), Duchenne. Dominant lié à l'X : X fragile, Rett.
+@ p. 46, 49, 51 et 53
+
+QCM · Techniques d'étude du génome
+Concernant les techniques d'étude du génome, quelles propositions sont exactes ?
++ Le séquençage Sanger repose sur une terminaison de chaîne par des ddNTP. :: Les fragments s'arrêtent à différentes positions et ont donc différentes longueurs.
+- Dans la méthode Sanger, les fragments sont séparés par centrifugation. :: Ils sont séparés par électrophorèse capillaire, puis lus par leur fluorescence.
+- Une sonde TaqMan devient fluorescente quand le quencher se rapproche du fluorophore. :: Le signal apparaît quand le clivage de la sonde sépare le fluorophore du quencher.
+- Le NGS lit l'ADN sans préparation de bibliothèque ni amplification. :: Il enchaîne bibliothèque de fragments avec adaptateurs, amplification, séquençage et analyse.
+- Le NGS s'applique à l'ADN mais pas aux ARN. :: Il s'applique aussi aux ARN : ARN messager, ARN non codant, microARN.
+> Sanger : ddNTP fluorescents, terminaison de chaîne, électrophorèse capillaire, chromatogramme. TaqMan : sonde clivée pendant l'amplification, fluorescence (discrimination allélique). NGS : bibliothèque, amplification, séquençage, analyse ; applications à l'ADN et à l'ARN.
+@ p. 55 à 58
 
 QCU · Mutation synonyme
 Évaluez les deux affirmations et leur lien.
@@ -227,3 +327,15 @@ QCU · Expression sélective
 - Les deux affirmations sont fausses. :: La seconde est vraie : la transcription est régulée selon la cellule et ses besoins.
 > La première est fausse : un même génome est utilisé différemment selon la cellule. La seconde est vraie, et c'est elle qui explique cette différence.
 @ p. 2 et 11 à 15
+
+QCU · Délétion d'un triplet
+Évaluez les deux affirmations et leur lien.
+1. La perte de trois nucléotides consécutifs décale la lecture de tous les codons suivants.
+2. Un codon est formé de trois nucléotides.
+- Les deux affirmations sont vraies et la seconde explique la première. :: La première est fausse : un triplet complet retiré enlève un codon sans décaler la suite.
+- Les deux affirmations sont vraies, sans lien entre elles. :: La première est fausse.
+- La première est vraie, la seconde est fausse. :: C'est l'inverse : la première est fausse, la seconde est vraie.
++ La première est fausse, la seconde est vraie. :: Comme un codon compte trois nucléotides, en perdre trois retire un codon et laisse le cadre intact ; en perdre un ou deux le décale.
+- Les deux affirmations sont fausses. :: La seconde est vraie : le codon est un triplet.
+> La première est fausse : la perte d'un triplet complet enlève un codon sans décaler la lecture. La seconde est vraie. Seule une perte d'un ou deux nucléotides décale le cadre de lecture.
+@ p. 22 et 41

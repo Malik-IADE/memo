@@ -1,5 +1,5 @@
-// Quiz – Pharmacologie générale (UE 2.3), réécrit le 18 novembre 2026 d'après le support « pharmaco générale avec notes ».
-// Questions type examen sur les notions générales : pharmacocinétique (ADME, biodisponibilité, liaison protéique, distribution, clairance, demi-vie, accumulation), pharmacodynamie (récepteurs, dose-effet, puissance, titration), modèles et AIVOC, calculs de dilution, sécurité médicamenteuse. Les constantes des modèles ne sont pas reprises.
+// Quiz – Pharmacologie générale (UE 2.3), relu et complété le 4 décembre 2026 d'après le support « Pharmacologie - Générale - UE 2.3 - avec notes ».
+// Questions type examen sur les notions générales : pharmacocinétique (voies, ADME, biodisponibilité, liaison protéique, distribution, clairance, demi-vie, accumulation), pharmacodynamie (récepteurs, dose-effet, puissance, titration), modèles et AIVOC, anesthésiques locaux, sécurité médicamenteuse et étiquetage. Les constantes des modèles et les calculs ne sont pas repris.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Pharmacologie – Générale
@@ -17,22 +17,32 @@ Concernant la pharmacocinétique et la pharmacodynamie, quelles propositions son
 QCU · Absorption
 Concernant l'absorption d'un médicament, quelle proposition est exacte ?
 - Elle correspond au passage du médicament du plasma vers les tissus. :: C'est la distribution.
-+ La voie intraveineuse sert de référence, toute la dose atteignant la circulation générale. :: Il n'y a pas d'étape d'absorption.
-- Elle est identique à jeun et après un repas. :: Le repas modifie les profils de concentration.
-- Elle ne dépend pas du débit sanguin local. :: Le produit doit être emporté depuis son site d'administration.
-- Elle ne concerne que la voie orale. :: Toutes les voies extravasculaires comportent une absorption.
-> Absorption : passage du site d'administration à la circulation générale. Elle dépend de la voie, de la formulation, du repas, de l'ionisation, du passage des membranes et du débit sanguin local. L'IV est la référence.
++ La voie IV sert de référence : la dose entière atteint la circulation. :: Il n'y a pas d'étape d'absorption.
+- Elle se déroule de la même façon à jeun et après un repas. :: Le repas modifie les profils de concentration, comme le montre l'éthanol.
+- Elle ne dépend pas du débit sanguin au site d'administration. :: Le produit doit être emporté depuis son site d'administration.
+- Elle concerne la voie orale, mais pas les voies sous-cutanée ou IM. :: Toutes les voies extravasculaires comportent une absorption.
+> Absorption : passage du site d'administration à la circulation générale. Elle dépend de la voie, de la dose, de la formulation, du repas, de l'ionisation, du passage des membranes, de la liaison protéique et du débit sanguin local. L'IV est la référence.
 @ p. 12, 14, 15 et 20
+
+QCM · Voies d'administration
+Concernant les voies d'administration et leur trajet, quelles propositions sont exactes ?
++ La voie sublinguale rejoint la veine cave sans passer d'abord par le foie. :: Elle échappe au premier passage hépatique.
++ La trinitrine s'administre notamment par voie sublinguale. :: Comme le phloroglucinol.
+- La bupivacaïne et le sufentanil ne s'utilisent pas par voie intrathécale. :: Ce sont justement les exemples de la voie intrathécale.
++ Un patch passe moins bien chez un patient hypotherme et vasoconstricté. :: L'absorption transdermique dépend de la température cutanée et de la vascularisation.
+- La voie inhalée ne comporte pas d'absorption, comme la voie IV. :: Le produit passe des poumons, grande surface d'échange, vers le sang.
+> IV : référence, sans absorption. Orale : intestin, veine porte, foie. Sublinguale : veine cave directement. Exemples : trinitrine sublinguale, HBPM sous-cutanée, kétamine IM, bupivacaïne et sufentanil intrathécaux, oxygène et salbutamol inhalés.
+@ p. 13, 14, 19 et 29
 
 QCM · Voie orale et premier passage
 Concernant un médicament administré par voie orale, quelles propositions sont exactes ?
-+ Après absorption digestive, il passe par le système porte et le foie avant la circulation générale. :: C'est le trajet du sang issu de l'intestin.
-+ L'effet de premier passage hépatique peut réduire la quantité de produit initial disponible. :: Une partie est transformée avant d'atteindre l'organisme.
-- La voie sublinguale emprunte le même trajet que la voie orale avalée. :: Elle évite le passage initial par le foie.
-+ Une dose orale peut devoir être plus élevée que la dose IV pour une même concentration. :: Selon l'importance du premier passage, propre à chaque molécule.
-+ Un grêle court peut réduire son absorption. :: La surface d'absorption disponible est diminuée.
-> Voie orale : intestin → système porte → foie → circulation générale. Le premier passage hépatique transforme une part du produit, d'où une biodisponibilité parfois faible et des doses orales plus élevées.
-@ p. 17 à 19, 23 à 27
++ Il passe par le système porte et le foie avant la circulation générale. :: C'est le trajet du sang issu de l'intestin.
++ Le premier passage hépatique peut réduire la quantité de produit initial. :: Une partie est transformée avant d'atteindre l'organisme.
+- Un transit digestif accéléré est sans effet sur son absorption. :: Un transit accéléré ou une surface réduite (grêle court) modifient l'absorption.
++ Pour une même concentration, la dose orale peut dépasser la dose IV. :: Selon l'importance du premier passage, propre à chaque molécule.
+- Le premier passage hépatique varie peu d'un patient à l'autre. :: C'est une source importante de variabilité inter- et intra-individuelle.
+> Voie orale : intestin → système porte → foie → circulation générale. Le premier passage hépatique transforme une part du produit, de façon variable selon le patient, d'où une biodisponibilité parfois faible et des doses orales plus élevées.
+@ p. 17, 18 et 23 à 27
 
 QCM · Biodisponibilité et paramètres de la courbe
 Concernant la courbe des concentrations en fonction du temps, quelles propositions sont exactes ?
@@ -48,27 +58,37 @@ QCM · Facteurs modifiant la distribution
 Concernant les facteurs qui modifient la distribution d'un médicament, quelles propositions sont exactes ?
 + La baisse de l'albuminémie augmente la fraction libre des médicaments liés à l'albumine. :: Moins de protéines disponibles pour les fixer.
 + La déshydratation et l'âge modifient les volumes liquidiens disponibles. :: Le volume de répartition du produit change.
-+ L'obésité favorise le stockage des produits liposolubles dans le tissu adipeux. :: Il faut l'anticiper pour le réveil.
-+ L'état de choc modifie le transport du médicament vers sa cible. :: L'hémodynamique fait partie du raisonnement.
-+ La grossesse, la cirrhose et la dénutrition peuvent abaisser l'albuminémie. :: L'équilibre entre forme liée et forme libre est alors déplacé.
+- L'obésité réduit le volume de répartition d'un produit liposoluble. :: Elle l'augmente : le produit se stocke dans le tissu adipeux, à anticiper pour le réveil.
++ L'état de choc modifie le transport du médicament vers sa cible. :: L'hémodynamique fait partie du raisonnement, comme l'insuffisance cardiaque.
+- La distribution d'un médicament ne varie pas avec l'état clinique. :: Volumes liquidiens, masse grasse, hémodynamique et protéines changent avec l'âge et la maladie.
 > La distribution dépend des volumes liquidiens, du rapport masse maigre/tissu adipeux, de l'hémodynamique et de la liaison protéique. Ces facteurs varient avec l'âge et l'état clinique du patient.
 @ p. 33, 34 et 39
 
 QCM · Liaison protéique
 Concernant la liaison des médicaments aux protéines plasmatiques, quelles propositions sont exactes ?
 + Elle est réversible et obéit à la loi d'action de masse. :: Formes libre et liée s'équilibrent en permanence.
-+ Seule la forme libre peut interagir avec le récepteur. :: C'est la clé capable d'entrer dans la serrure.
-+ L'albumine et la glycoprotéine acide font partie des protéines de transport. :: Les lipoprotéines aussi.
++ La forme libre est celle qui interagit avec le récepteur. :: C'est la clé capable d'entrer dans la serrure ; elle diffuse et elle est filtrée.
++ L'albumine et l'α1-glycoprotéine acide font partie des protéines de transport. :: Les lipoprotéines aussi.
 - Une hypoalbuminémie diminue la fraction libre d'un médicament très lié. :: Elle l'augmente : moins de complexes liés, plus de forme libre.
-+ Chez le cirrhotique, une même dose de thiopental peut avoir un effet plus marqué. :: La fraction libre augmente quand l'albuminémie baisse : il faut titrer.
-> Le médicament circule lié (transport) et libre (actif, filtrable). Toute baisse des protéines (cirrhose, grossesse, dénutrition) augmente la fraction libre et donc l'effet : d'où la titration.
++ Chez le cirrhotique, une même dose de thiopental peut avoir un effet plus marqué. :: Sa fraction libre augmente quand l'albuminémie baisse : il faut titrer.
+> Le médicament circule lié (transport) et libre (actif, filtrable). Toute baisse des protéines (cirrhose, grossesse, dénutrition, brûlés, syndrome néphrotique) augmente la fraction libre et donc l'effet : d'où la titration.
 @ p. 31 à 35 et 96
+
+QCU · Glycoprotéine acide
+Concernant l'α1-glycoprotéine acide, quelle proposition est exacte ?
+- Elle augmente pendant la grossesse. :: Elle diminue pendant la grossesse, sous contraception orale, chez le nouveau-né et dans la cirrhose.
++ Elle augmente en cas d'inflammation ou de sepsis. :: Ainsi que dans les maladies rhumatologiques.
+- Elle ne fixe pas les médicaments, contrairement à l'albumine. :: C'est une protéine de transport, avec l'albumine et les lipoprotéines.
+- Elle est plus élevée chez le nouveau-né que chez l'adulte. :: Elle est basse chez le nouveau-né.
+- Sa baisse diminue la fraction libre des médicaments qu'elle fixe. :: Sa baisse augmente la fraction libre.
+> L'α1-glycoprotéine acide transporte des médicaments. Elle baisse avec la grossesse, la contraception orale, le jeune âge et la cirrhose ; elle augmente avec l'inflammation, les maladies rhumatologiques et le sepsis.
+@ p. 32 et 33
 
 QCM · Passage des membranes
 Concernant le passage des membranes par les médicaments, quelles propositions sont exactes ?
-+ La diffusion passive se fait selon le gradient de concentration. :: Le produit va du compartiment le plus concentré vers le moins concentré.
++ La diffusion passive se fait selon le gradient de concentration. :: Loi de Fick : du compartiment le plus concentré vers le moins concentré.
 - La diffusion passive consomme de l'énergie sous forme d'ATP. :: Elle ne nécessite pas d'énergie.
-- Le transport actif ne peut se faire que dans le sens du gradient. :: Il peut aller contre le gradient.
+- Le transport actif ne peut se faire que dans le sens du gradient. :: Il peut aller contre le gradient ; il est saturable et soumis à compétition.
 + Le transport actif utilise des systèmes membranaires et nécessite de l'énergie. :: Il explique des concentrations très différentes de part et d'autre d'une membrane.
 - La charge électrique d'une molécule est sans effet sur son passage. :: L'ionisation influence le passage des membranes.
 > Diffusion passive : selon le gradient, sans énergie, jusqu'à l'équilibre. Transport actif : par transporteurs, avec énergie, éventuellement contre le gradient (exemple du potassium intracellulaire).
@@ -77,19 +97,19 @@ Concernant le passage des membranes par les médicaments, quelles propositions s
 QCU · Volume de distribution
 Concernant le volume de distribution d'un médicament, quelle proposition est exacte ?
 - Il correspond au volume sanguin du patient. :: Il n'est pas forcément égal au seul volume vasculaire.
-- Il se mesure directement à partir de l'hématocrite et du poids du patient. :: C'est un volume théorique calculé (Q / C), qui peut largement dépasser le volume sanguin.
-+ C'est un volume fictif dans lequel le médicament serait réparti à la concentration plasmatique. :: Il relie quantité et concentration : Q = Vd × C.
+- Il ne peut pas être inférieur à l'eau totale de l'organisme. :: Le plus petit volume de distribution est le volume plasmatique, environ 3 L (0,04 L/kg).
++ C'est un volume fictif où le médicament serait à la concentration plasmatique. :: Il relie quantité et concentration : Q = Vd × C.
 - Plus il est grand, plus la concentration plasmatique est élevée pour une même dose. :: C = Q / Vd : un grand Vd donne une concentration plus basse.
 - Il est propre à la molécule et ne varie pas selon le patient. :: Il varie avec l'âge, l'obésité, l'hydratation ou une insuffisance hépatique.
-> Vd : volume théorique de répartition à la concentration plasmatique. Q = Vd × C, donc C = Q / Vd. Il traduit l'étendue de la distribution, pas un volume anatomique.
+> Vd : volume théorique de répartition à la concentration plasmatique. Q = Vd × C, donc C = Q / Vd. Il traduit l'étendue de la distribution, pas un volume anatomique ; son minimum est le volume plasmatique.
 @ p. 21, 38 et 95
 
 QCM · Métabolisme
 Concernant le métabolisme des médicaments, quelles propositions sont exactes ?
-+ Il peut produire des métabolites actifs, voire plus actifs que la molécule mère. :: C'est le cas d'un métabolite de la morphine.
-- Il a pour seul effet d'inactiver le médicament avant son élimination. :: Les métabolites peuvent être inactifs, actifs, voire plus actifs que la molécule mère (promédicaments, morphine).
++ Le cytochrome P450 hépatique est un système majeur de biotransformation. :: Le métabolisme est possible dans tous les organes, surtout le foie, souvent par plusieurs voies.
+- Les métabolites obtenus sont par définition inactifs et sans effet propre. :: Ils peuvent être actifs, voire plus actifs que la molécule mère (6-glucuronide de la morphine).
 + Certaines molécules doivent être transformées pour devenir actives. :: La transformation ne signifie pas seulement disparition.
-- La succinylcholine est dégradée par le foie. :: Elle est dégradée par la butyrylcholinestérase plasmatique.
+- La succinylcholine est dégradée principalement par le cytochrome P450 hépatique. :: Elle est dégradée par la butyrylcholinestérase plasmatique.
 + Un déficit en butyrylcholinestérase prolonge la curarisation par la succinylcholine. :: Le patient reste paralysé : ventiler et maintenir l'hypnose.
 > Le métabolisme, surtout hépatique mais aussi enzymatique plasmatique, transforme le médicament en métabolites actifs ou inactifs. Un déficit enzymatique, congénital ou acquis, prolonge l'effet : un patient immobile peut être conscient.
 @ p. 5, 23, 40 et 62
@@ -98,19 +118,19 @@ QCM · Variabilité enzymatique
 Concernant la variabilité de l'activité enzymatique, quelles propositions sont exactes ?
 - Une induction enzymatique ralentit le métabolisme des autres médicaments. :: Elle l'accélère : les produits sont dégradés plus vite.
 + La dotation génétique distingue des métaboliseurs lents, rapides et ultrarapides. :: Une même dose donne alors des réponses différentes.
-- L'activité enzymatique est identique d'un individu à l'autre. :: Elle varie avec la génétique, l'âge, la grossesse, la dénutrition et le foie.
++ Une forte affinité pour les enzymes hépatiques réduit la biodisponibilité orale. :: Par effet de premier passage hépatique.
 - Les traitements habituels du patient sont sans influence sur les produits de l'anesthésie. :: Ils peuvent induire ou modifier le métabolisme.
 - Un foie fonctionnant moins bien accélère la transformation du produit. :: La transformation est ralentie.
 > Le métabolisme varie entre individus (génétique, foie, âge, grossesse, dénutrition) et sous l'effet d'autres substances (induction enzymatique). D'où l'interrogatoire sur les traitements et la titration.
-@ p. 25, 40 et 41
+@ p. 9, 25, 40 et 41
 
 QCM · Élimination rénale
 Concernant l'élimination rénale des médicaments, quelles propositions sont exactes ?
 + Elle associe filtration glomérulaire, sécrétion tubulaire et réabsorption tubulaire. :: Clairance rénale = filtration + sécrétion − réabsorption.
 + La forme libre du médicament est celle qui est filtrée. :: La forme liée à une grosse protéine comme l'albumine ne passe pas.
 + L'insuffisance cardiaque peut la diminuer en réduisant la perfusion rénale. :: Le débit sanguin rénal conditionne l'élimination.
-- La fonction rénale augmente avec l'âge. :: Elle diminue avec l'âge.
-+ Le pH urinaire peut modifier l'élimination de certaines molécules. :: Il change leur ionisation et leur réabsorption.
+- Les molécules de poids moléculaire supérieur à 50 000 sont librement filtrées. :: Filtration libre sous 5 000, partielle entre 5 000 et 50 000.
++ Le pH urinaire peut modifier l'élimination de certaines molécules. :: Il change leur ionisation ; la forme non ionisée est réabsorbée.
 > Le rein élimine le médicament inchangé et ses métabolites par filtration, sécrétion et réabsorption. Âge, perfusion, fraction libre et pH la modifient ; la fonction rénale estimée guide l'administration.
 @ p. 43 et 45 à 48
 
@@ -120,39 +140,59 @@ Concernant les voies d'élimination autres que le rein, quelles propositions son
 + Les anesthésiques inhalés sont éliminés par les poumons. :: Le CO2 insufflé en cœlioscopie l'est aussi.
 - Le passage dans le lait maternel est sans conséquence pour l'enfant allaité. :: Les produits reçus par la mère peuvent passer à l'enfant.
 + La clairance totale est la somme des clairances des organes qui éliminent le médicament. :: Rénale, hépatique, intestinale, pulmonaire…
-- La salive est une voie d'élimination quantitativement majeure. :: Elle est limitée, mais utile pour détecter certaines substances.
+- La salive est une voie d'élimination quantitativement majeure. :: Elle est en général négligeable, mais utile pour détecter certaines substances.
 > Le médicament peut aussi être éliminé par la bile (avec un possible cycle entérohépatique), les poumons, la salive et le lait. La clairance totale additionne les clairances de chaque organe.
 @ p. 26, 42, 44 et 46
 
 QCU · Clairance
 Concernant la clairance d'un médicament, quelle proposition est exacte ?
-- Elle s'exprime en milligrammes éliminés par heure de perfusion. :: C'est un débit volumique (mL/min ou L/h), pas une masse par unité de temps.
+- Elle s'exprime en milligrammes éliminés par heure de perfusion. :: C'est un débit volumique, en mL/min, pas une masse par unité de temps.
 - Une clairance élevée traduit une élimination lente et un risque d'accumulation. :: Une clairance élevée traduit au contraire une élimination rapide.
-- Elle reflète exclusivement la filtration glomérulaire rénale. :: Elle réunit biotransformation et excrétion, par l'ensemble des organes d'élimination.
+- Elle se résume à la filtration glomérulaire rénale. :: Elle réunit biotransformation et excrétion, par l'ensemble des organes d'élimination.
 + C'est le volume de plasma totalement épuré du médicament par unité de temps. :: Elle mesure la capacité globale de l'organisme à éliminer la substance.
-- Elle est indépendante de la demi-vie d'élimination de la molécule. :: À volume de distribution constant, une baisse de clairance allonge la demi-vie et la durée d'action.
+- Une insuffisance rénale est sans effet sur la clairance d'un médicament éliminé par le rein. :: Une fonction rénale altérée peut rendre l'élimination plus lente.
 > Clairance : volume de plasma totalement épuré par unité de temps (débit). Elle regroupe métabolisme et excrétion de tous les organes ; sa baisse ralentit l'élimination.
 @ p. 45, 46 et 71
 
 QCM · Demi-vie d'élimination
 Concernant la demi-vie d'élimination, quelles propositions sont exactes ?
 - Elle correspond au délai d'apparition de l'effet. :: Elle décrit la décroissance des concentrations.
-+ C'est le temps nécessaire pour que la concentration plasmatique diminue de moitié. :: Après un bolus, la décroissance est exponentielle.
++ C'est le temps nécessaire pour que la concentration plasmatique diminue de moitié. :: Chaque demi-vie supplémentaire divise à nouveau la concentration par deux.
 - Après deux demi-vies, le médicament est éliminé. :: Il reste un quart de la concentration initiale.
 - Elle se lit sur la phase initiale, rapide, de la courbe à deux compartiments. :: Elle se lit sur la phase lente ; la phase rapide est la distribution.
-- Elle reste la même quelle que soit la durée de la perfusion. :: La demi-vie contextuelle dépend de la durée d'administration.
-> Demi-vie : temps de division par deux de la concentration. Chaque demi-vie supplémentaire divise à nouveau par deux. Dans un modèle à deux compartiments, elle se calcule sur la phase lente d'élimination.
-@ p. 21, 64, 75 et 76
++ Un médicament est considéré comme éliminé au bout de 5 à 7 demi-vies. :: Après l'arrêt de l'administration.
+> Demi-vie : temps de division par deux de la concentration, la décroissance après un bolus étant exponentielle. Élimination en 5 à 7 demi-vies. Dans un modèle à deux compartiments, elle se calcule sur la phase lente d'élimination.
+@ p. 21, 64, 71, 75 et 76
 
 QCM · Administrations répétées
 Concernant les administrations répétées d'un médicament, quelles propositions sont exactes ?
-+ Chaque nouvelle dose s'ajoute à ce qui reste de la précédente. :: La concentration ne repart pas de zéro.
+- La concentration revient à zéro avant chaque nouvelle dose. :: Chaque dose s'ajoute à ce qui reste de la précédente.
 + Un état stationnaire est atteint après environ cinq demi-vies. :: Les concentrations oscillent alors entre deux valeurs stables.
 + Si la demi-vie s'allonge sans adaptation des doses, le médicament s'accumule. :: L'effet augmente, jusqu'à la toxicité.
 + Chez l'insuffisant rénal, la morphine expose à un surdosage. :: Ses dérivés, dont un métabolite actif, sont éliminés par le rein.
-+ Espacer les administrations peut limiter l'accumulation. :: C'est l'enjeu des réglages de PCA chez l'insuffisant rénal.
+- Rapprocher les bolus de PCA limite l'accumulation chez l'insuffisant rénal. :: C'est l'inverse : espacer les administrations limite l'accumulation.
 > Lors d'injections répétées, les doses s'additionnent jusqu'à un état stationnaire (environ cinq demi-vies). Si l'élimination ralentit, il faut adapter dose ou intervalle pour éviter l'accumulation.
-@ p. 62, 65 à 68
+@ p. 62 et 65 à 68
+
+QCM · Morphine orale
+Concernant le devenir et les effets de la morphine orale à libération immédiate, quelles propositions sont exactes ?
++ Son effet de premier passage hépatique dépasse 50 %. :: Sa biodisponibilité orale est de 30 % par rapport à l'IV, 50 % par rapport à la voie sous-cutanée.
+- Elle est liée à environ 90 % aux protéines plasmatiques. :: Elle est liée à 30 %.
++ Son dérivé 6-glucuronide est environ 50 fois plus actif que la morphine. :: D'où le risque d'accumulation chez l'insuffisant rénal.
++ Ses dérivés glucuronoconjugués subissent un cycle entérohépatique. :: Puis sont éliminés surtout par voie urinaire ; l'élimination fécale est faible.
+- Ses effets dépresseurs respiratoires augmentent lors d'un traitement chronique. :: Ils s'atténuent en cas d'administration chronique.
+> Morphine orale : premier passage > 50 %, biodisponibilité 30 % par rapport à l'IV, liaison protéique 30 %, glucuronoconjugaison (6-glucuronide actif, cycle entérohépatique), normorphine, élimination urinaire. Effets : analgésie dose-dépendante, sédation, dépression respiratoire, vomissements, myosis.
+@ p. 60 à 63
+
+QCU · Morphine et muscle lisse
+Concernant l'action de la morphine sur le muscle lisse, quelle proposition est exacte ?
++ Elle peut provoquer un spasme du sphincter d'Oddi. :: Mais aussi du pylore, de la valvule iléo-cæcale, du sphincter anal et du sphincter vésical.
+- Elle accélère le transit en stimulant les fibres longitudinales. :: Elle diminue le tonus et le péristaltisme des fibres longitudinales : constipation.
+- Elle relâche le sphincter vésical et facilite la miction. :: Elle peut le contracter : rétention urinaire.
+- Elle diminue le tonus des fibres circulaires du tube digestif. :: Elle l'augmente.
+- Elle relâche le pylore et accélère la vidange gastrique. :: Elle peut provoquer un spasme du pylore.
+> Sur le muscle lisse, la morphine diminue le tonus et le péristaltisme des fibres longitudinales et augmente le tonus des fibres circulaires : constipation, spasme des sphincters (Oddi, pylore, vessie).
+@ p. 63
 
 QCM · Récepteurs
 Concernant l'interaction du médicament avec son récepteur, quelles propositions sont exactes ?
@@ -161,17 +201,17 @@ Concernant l'interaction du médicament avec son récepteur, quelles proposition
 + L'effet dépend du taux d'occupation des récepteurs. :: Il faut une occupation suffisante pour l'effet recherché.
 - Un antagoniste reproduit l'effet de l'agoniste. :: Il s'oppose à l'effet de l'agoniste.
 + La naloxone et le flumazénil sont des antagonistes. :: Des morphiniques et des benzodiazépines.
-> Le récepteur est la serrure, le médicament la clé : interaction spécifique et saturable, dont l'effet suit le taux d'occupation. Les antagonistes (naloxone, flumazénil) s'opposent à l'agoniste.
+> Le récepteur est la serrure, le médicament la clé : interaction spécifique et saturable, selon la loi d'action de masse, dont l'effet suit le taux d'occupation. Les antagonistes (naloxone, flumazénil) s'opposent à l'agoniste.
 @ p. 55
 
 QCM · Courbe dose-effet
 Concernant la courbe dose-effet, quelles propositions sont exactes ?
-+ La DE50 est la dose qui produit 50 % de l'effet maximal. :: Elle sert à comparer et à déterminer des doses.
++ La DE50 est la dose qui produit 50 % de l'effet maximal. :: Elle correspond à la CE50 sur l'axe des concentrations.
 - Augmenter la dose augmente l'effet sans limite. :: La courbe atteint un plateau, l'Emax.
 + La fenêtre thérapeutique se situe entre la concentration minimale efficace et la concentration toxique. :: L'objectif est d'y rester.
-- La fenêtre thérapeutique ne dépend pas du patient. :: La réponse varie d'un patient à l'autre.
-+ Les doses d'induction des curares s'appuient sur un multiple de la DE95. :: Pour obtenir un effet quasi maximal.
-> La courbe dose-effet monte puis atteint un plateau (Emax). DE50 et DE95 caractérisent le médicament ; la fenêtre thérapeutique sépare efficacité et toxicité.
+- La partie de la courbe où l'effet est proportionnel à la dose est le plateau. :: Le plateau correspond à l'effet maximal ; la partie proportionnelle est la zone intermédiaire.
+- La courbe dose-effet ne sert pas à déterminer les doses d'induction. :: Elle y sert : pour les curares, on utilise un multiple de la DE95.
+> La courbe dose-effet comporte un pied, une partie où l'effet est proportionnel à la dose, puis un plateau (Emax). DE50 et DE95 caractérisent le médicament ; la fenêtre thérapeutique sépare efficacité et toxicité.
 @ p. 30, 56 et 57
 
 QCU · Puissance
@@ -181,18 +221,28 @@ Deux curares produisent le même effet maximal. Le curare A atteint 50 % de l'ef
 - A a une efficacité maximale plus grande. :: Leur effet maximal est identique dans l'énoncé.
 - A a une durée d'action plus longue. :: La puissance ne renseigne pas sur la durée d'action.
 - Les deux ont la même puissance, puisque l'effet maximal est le même. :: La puissance se lit sur l'axe des concentrations, pas sur le plateau.
-> Puissance : plus la concentration nécessaire pour un même effet est faible, plus le médicament est puissant. Elle se compare à effet identique (par exemple 50 %), sur l'axe horizontal.
+> Puissance : plus la concentration nécessaire pour un même effet est faible, plus le médicament est puissant. Elle se compare à effet identique (par exemple 50 %), sur l'axe horizontal ; l'efficacité correspond au plateau (Emax).
 @ p. 58 et 59
 
 QCM · Titration
 Concernant la titration d'un médicament, quelles propositions sont exactes ?
-- Elle consiste à administrer d'emblée la dose théorique maximale puis à réduire secondairement. :: On administre au contraire par paliers progressifs en observant l'effet clinique.
+- Elle consiste à donner d'abord la dose théorique maximale puis à la réduire. :: On administre au contraire par paliers progressifs en observant l'effet clinique.
 - Elle est inutile si la dose est calculée en mg/kg. :: Une même dose en mg/kg peut donner des concentrations et des effets différents.
-+ Elle consiste à administrer progressivement en réévaluant la réponse après chaque apport. :: Jusqu'à l'effet recherché.
++ Elle administre par étapes, en réévaluant la réponse après chaque apport. :: Jusqu'à l'effet recherché.
 - Elle permet de réinjecter dès la fin de l'injection précédente. :: Il faut respecter le délai d'action avant de réinjecter.
 - Elle augmente en général la quantité totale de médicament administrée. :: Elle vise au contraire à en donner moins et à limiter les effets indésirables.
 > La titration répond à la variabilité entre patients : administrer, attendre le délai d'action, observer, puis ajuster. Elle limite les doses et les effets indésirables.
 @ p. 25, 69, 80 et 101
+
+QCM · Suivi de l'effet
+Concernant le suivi de l'effet des agents d'anesthésie, quelles propositions sont exactes ?
++ Le BIS est un index issu de l'EEG qui suit le degré d'hypnose. :: Il aide à titrer notamment le propofol.
+- Sommeil physiologique et anesthésie générale sont des états identiques. :: Ils diffèrent, même si le patient ne mémorise pas la procédure.
++ La fraction expirée d'halogéné guide l'entretien de l'anesthésie inhalée. :: Elle se lit sur l'analyseur de gaz du respirateur.
++ Une boucle fermée peut ajuster l'halogéné selon la fraction expirée mesurée. :: La machine compare consigne et mesure, puis adapte l'apport.
+- Le BIS a d'abord été conçu pour mesurer l'analgésie peropératoire. :: Son but initial était de limiter la mémorisation peropératoire.
+> Objectif : rester entre seuil d'efficacité et seuil de toxicité. Suivi de l'effet : BIS (EEG) pour l'hypnose, fraction expirée d'halogéné ; des boucles fermées adaptent l'administration (BIS avec propofol et rémifentanil, halogénés).
+@ p. 57 et 97
 
 QCM · Demi-vie contextuelle
 Concernant la demi-vie contextuelle, quelles propositions sont exactes ?
@@ -201,16 +251,16 @@ Concernant la demi-vie contextuelle, quelles propositions sont exactes ?
 - Celle du fentanyl reste stable lors d'une perfusion prolongée. :: Elle s'allonge nettement, comme celle du thiopental.
 + Celle du rémifentanil varie très peu, même après une longue perfusion. :: Il s'accumule peu : le réveil reste rapide.
 - Elle est sans intérêt pour choisir un produit de sédation prolongée. :: Elle aide à choisir selon la durée prévue et le réveil souhaité.
-> La demi-vie contextuelle tient compte de la durée de perfusion. Fentanyl et thiopental s'accumulent ; propofol un peu ; rémifentanil très peu.
+> La demi-vie contextuelle tient compte de la durée de perfusion. Fentanyl et thiopental s'accumulent ; propofol et alfentanil un peu ; rémifentanil très peu.
 @ p. 76, 77 et 92
 
 QCM · Modèles compartimentaux
 Concernant les modèles pharmacocinétiques compartimentaux, quelles propositions sont exactes ?
-+ Dans les modèles compartimentaux usuels, le médicament est injecté dans le compartiment central V1 et éliminé depuis lui. :: C'est une convention de calcul.
-+ Le compartiment à distribution rapide correspond aux organes richement vascularisés. :: Cerveau, cœur, reins, foie.
-- La graisse appartient au compartiment à distribution rapide. :: Elle est peu perfusée : distribution lente.
-+ Après l'arrêt, le médicament stocké en périphérie peut retourner vers le compartiment central. :: Cela retarde la baisse de concentration et le réveil.
-+ Le compartiment effet représente le décalage entre concentration plasmatique et effet. :: L'effet n'apparaît pas au même moment que la concentration plasmatique.
++ Le médicament est injecté dans V1 et éliminé depuis V1. :: C'est une convention de calcul : V1 est le compartiment central.
++ V2, à distribution rapide, regroupe les organes richement vascularisés. :: Poumons, cœur, cerveau, foie, reins : environ 75 % du débit cardiaque.
+- La graisse appartient au compartiment à distribution rapide. :: Elle est peu perfusée (environ 5 % du débit cardiaque) : distribution lente.
++ Après l'arrêt, le produit stocké en périphérie peut revenir vers V1. :: Cela retarde la baisse de concentration et le réveil.
++ Le compartiment effet traduit le décalage entre concentration et effet. :: Le site d'action n'est pas dans le sang : l'effet est décalé dans le temps.
 > Modèle à trois compartiments : V1 central (entrée, élimination), V2 rapide (organes très perfusés), V3 lent (graisse, os). Le compartiment effet, virtuel, rend compte du délai d'action.
 @ p. 73, 74 et 78 à 81
 
@@ -219,20 +269,50 @@ Concernant l'anesthésie intraveineuse à objectif de concentration, quelles pro
 + L'utilisateur choisit une concentration cible, plasmatique ou au site effet. :: La pompe calcule ensuite les débits.
 - Les concentrations affichées par la pompe sont mesurées dans le sang du patient. :: Ce sont des concentrations calculées par le modèle.
 + La pompe fait varier le débit au cours du temps pour atteindre puis maintenir la cible. :: Elle ne garde pas un débit fixe.
-- Un seul modèle sert à l'ensemble des molécules. :: Schnider ou Eleveld pour le propofol, Minto pour le rémifentanil.
-+ La surveillance clinique reste nécessaire pour adapter la cible. :: Le modèle prédit ; le monitorage montre la réponse réelle.
+- Un même modèle sert pour l'ensemble des molécules. :: Schnider ou Eleveld pour le propofol, Minto pour le rémifentanil.
++ La surveillance clinique reste nécessaire pour adapter la cible. :: Le modèle prédit ; le monitorage, dont l'EEG, montre la réponse réelle.
 > En AIVOC, la pompe applique un modèle propre à chaque molécule pour calculer les débits menant à la cible choisie. Les concentrations affichées sont calculées : la cible s'adapte à la stimulation et à la réponse.
 @ p. 82 à 87 et 91
+
+QCU · Dexmédétomidine
+Concernant la dexmédétomidine, quelle proposition est exacte ?
++ C'est un agoniste alpha2 utilisé pour la sédation. :: Avec un intérêt dans l'épargne opioïde, comme la clonidine.
+- Son principal risque lors d'un bolus important est la tachycardie. :: C'est la bradycardie, extrême, voire l'asystolie.
+- C'est un antagoniste des récepteurs opioïdes. :: C'est un agoniste alpha2.
+- Elle augmente la consommation d'opioïdes. :: Elle permet au contraire une épargne opioïde.
+- Elle ne se prête pas à une administration guidée par un modèle. :: Des modèles facilitent son administration selon le patient et une cible.
+> Dexmédétomidine : agoniste alpha2 (comme la clonidine), sédation et épargne opioïde. Risque : bradycardie importante, voire asystolie, en cas de bolus trop important.
+@ p. 90
+
+QCM · Rocuronium et insuffisance hépatique
+Concernant le rocuronium chez le patient en insuffisance hépatocellulaire, quelles propositions sont exactes ?
++ Son volume de distribution est augmenté. :: Les volumes des compartiments sont plus grands que chez le sujet sain.
++ Sa durée d'action est allongée. :: La récupération de 25 à 75 % prend environ 35 min, contre 17 min.
+- Sa clairance est divisée par deux. :: Elle est comparable dans l'étude présentée.
+- Il est éliminé par le rein, sans voie biliaire. :: Son élimination est biliaire et urinaire.
++ La dose étudiée, 0,6 mg/kg, correspond à 2 DE95. :: Les doses d'induction des curares s'appuient sur un multiple de la DE95.
+> Insuffisance hépatocellulaire : volume de distribution augmenté et durée d'action du rocuronium allongée, à clairance comparable. D'où le monitorage de la curarisation et la titration.
+@ p. 94 et 95
+
+QCM · Anesthésiques locaux
+Concernant la toxicité systémique des anesthésiques locaux, quelles propositions sont exactes ?
++ Injectés près d'un nerf, ils peuvent passer dans le sang. :: Toxicité neurologique (convulsions) et cardiaque, jusqu'à l'arrêt cardiaque.
++ Pour la ropivacaïne, le seuil de toxicité retenu est de 3,4 mg/L. :: En concentration totale ; le seuil de la forme libre est de 0,15 µg/mL.
+- Une dose en mg/kg de poids réel garantit une concentration sous le seuil toxique. :: Des patients dépassent le seuil malgré un bolus inférieur à 3 mg/kg de poids réel.
+- Les bolus répétés et la perfusion n'élèvent pas les concentrations. :: Les apports s'ajoutent : la toxicité peut être retardée.
++ Chez un patient cachectique, la posologie doit être baissée. :: Chez l'athlète très musclé, elle peut être augmentée : penser masse maigre et poids idéal.
+> Les anesthésiques locaux peuvent atteindre le sang : convulsions, troubles cardiaques. La dose en mg/kg dépend du poids de référence (réel, idéal, masse maigre) ; les apports répétés s'accumulent et la toxicité peut être retardée.
+@ p. 30 et 98 à 105
 
 QCU · Concentrations en pourcentage
 Concernant l'interprétation d'une solution exprimée en pourcentage (comme du NaCl 20 % ou du G5 %), quelle proposition est exacte ?
 - Une solution à x % contient x milligrammes de principe actif par millilitre. :: x % correspond à x grammes pour 100 mL (soit 10 × x mg/mL), pas x mg/mL.
-- Une solution à x % contient x grammes de principe actif dans toute ampoule ou poche, quel que soit son volume. :: La concentration en pourcentage se rapporte à 100 mL : la quantité totale dépend toujours du volume du contenant.
-+ Une solution à x % correspond à x grammes de principe actif pour 100 mL de solution. :: Il faut donc toujours rapporter le pourcentage au volume réel de l'ampoule ou de la poche avant de préparer.
+- Une solution à x % contient x grammes par ampoule, sans tenir compte de son volume. :: Le pourcentage se rapporte à 100 mL : la quantité totale dépend du volume du contenant.
++ Une solution à x % correspond à x grammes de principe actif pour 100 mL de solution. :: Il faut donc rapporter le pourcentage au volume réel de l'ampoule ou de la poche avant de préparer.
 - Une solution à x % exprime la masse de soluté contenue dans un litre de solution. :: C'est pour 100 mL (et non pour 1 000 mL), erreur classique d'un facteur 10.
-- Une concentration en pourcentage ne s'utilise pas pour les anesthésiques locaux ni pour le glucose. :: Elle est d'usage courant pour le glucose (G5 %, G30 %), les électrolytes (NaCl 20 %) et les anesthésiques locaux (lidocaïne 1 % ou 2 %).
+- Une concentration en pourcentage ne s'emploie pas pour les solutés glucosés ni salés. :: Elle est d'usage courant : G5, NaCl à 20 %.
 > x % = x g pour 100 mL. Toujours rapporter la concentration au volume réel du flacon ou de l'ampoule et vérifier les unités pour prévenir les erreurs de facteur 10.
-@ p. 114 et 115
+@ p. 114 à 117
 
 QCU · Règle de dilution
 Lors de la préparation d'une seringue de catécholamine à partir d'une ampoule concentrée (règle C1 × V1 = C2 × V2), quel est le piège de préparation le plus fréquent ?
@@ -242,24 +322,54 @@ Lors de la préparation d'une seringue de catécholamine à partir d'une ampoule
 - Prélever d'abord la totalité de l'ampoule concentrée avant de compléter avec le diluant. :: C'est une pratique courante, à condition de s'arrêter au volume total V2.
 - Étiqueter la seringue avec la concentration finale en µg/mL ou mg/mL. :: L'étiquetage normalisé avec la concentration finale est une règle de sécurité indispensable.
 > C1 × V1 = C2 × V2 avec des unités identiques. V2 est le volume final total : le volume de diluant à ajouter est égal à V2 − V1.
-@ p. 124 et 127 à 128
+@ p. 124 à 128
 
 QCM · Unités en anesthésie
 Concernant les unités et notations utilisées en anesthésie, quelles propositions sont exactes ?
-+ Un gamma correspond à un microgramme (µg). :: Notation ancienne encore rencontrée dans les prescriptions (1 gamma = 1 µg).
++ Un gamma correspond à un microgramme (µg). :: Notation encore rencontrée dans les prescriptions (1 gamma = 1 µg = 10⁻⁶ g).
 + L'abréviation « mcg » désigne le microgramme (µg). :: Certains dispositifs ou écrans n'affichent pas le symbole µ.
-+ Un centimètre cube (1 cm³) correspond exactement à un millilitre (1 mL). :: Les deux notations désignent le même volume.
++ Un centimètre cube (1 cm³) correspond à un millilitre (1 mL). :: Les deux notations désignent le même volume.
 - Un milligramme (1 mg) correspond à cent microgrammes (100 µg). :: 1 mg = 1 000 µg (facteur 1 000, et non 100).
 - Une concentration en pourcentage se lit directement en milligrammes par millilitre sans conversion. :: 1 % correspond à 1 g/100 mL, soit 10 mg/mL (facteur 10).
 > Repères d'unités : 1 gamma = 1 µg = 1 mcg ; 1 mg = 1 000 µg ; 1 cm³ = 1 mL ; 1 % = 1 g/100 mL = 10 mg/mL.
 @ p. 112 et 116 à 120
 
+QCM · Erreurs sur les injectables
+Concernant les erreurs liées aux médicaments injectables, quelles propositions sont exactes ?
++ Les erreurs de débit représentent une grande part des erreurs sur injectables. :: Jusqu'à 73 % ; l'utilisation des pompes augmente ce risque.
+- L'utilisation d'une pompe supprime le risque d'erreur de débit. :: Elle augmente ce risque : le réglage doit être vérifié.
++ Des voies multiples mal étiquetées augmentent le risque d'erreur de voie. :: Des erreurs fatales entre voie entérale et voie parentérale sont décrites.
+- Une erreur médicamenteuse sur injectable reste exceptionnelle. :: Une perfusion sur dix présente un risque ; les erreurs de dose pèsent lourd dans les EIG.
++ Le respect des règles d'hygiène fait partie de la sécurité de l'administration. :: Leurs déviances exposent à des infections nosocomiales.
+> Bonne dose, bon débit, bonne voie, bon produit, bonnes règles d'hygiène. Les erreurs de dose et de débit sont fréquentes ; les pompes et les voies multiples mal étiquetées augmentent le risque.
+@ p. 106 à 108
+
 QCM · Sécurité médicamenteuse
 Concernant la sécurité de la préparation et de l'administration, quelles propositions sont exactes ?
-+ Les protocoles de dilution communs au service sont des garde-fous. :: Tout le monde prépare les mêmes concentrations.
-+ La communication en boucle fait répéter puis confirmer le produit, la dose et la voie. :: Elle évite les confusions de noms proches.
-+ L'étiquette doit être lue même pour une seringue préremplie. :: Un même produit existe sous plusieurs concentrations.
-+ Les couleurs d'étiquetage sont normalisées par classe : opioïdes en bleu, curares en rouge, hypnotiques en jaune. :: Les antagonistes portent des bandes diagonales.
-+ La préparation des médicaments doit être protégée des interruptions. :: Une sollicitation peut faire perdre le fil du calcul.
-> Sécurité : protocoles et étiquetage standardisés, lecture systématique des étiquettes (ampoules ressemblantes, changements de fournisseur), communication en boucle, aides cognitives et préparation sans interruption.
-@ p. 106 à 110 et 131 à 138
++ Les protocoles de dilution communs au service sont des garde-fous. :: Tout le monde prépare les mêmes concentrations, avec un étiquetage standardisé.
++ La communication en boucle fait répéter puis confirmer le produit, la dose et la voie. :: L'émetteur formule, le récepteur accuse réception, l'émetteur ferme la boucle.
++ L'étiquette doit être lue même pour une seringue préremplie. :: Un même produit existe sous plusieurs concentrations, comme l'atropine à 0,1 et 0,2 mg/mL.
+- Les couleurs d'étiquetage dispensent de lire le nom du produit. :: Elles organisent les seringues ; lire le nom et la concentration reste indispensable.
+- Les aides cognitives sont réservées aux équipes peu expérimentées. :: Elles rappellent les étapes d'une situation critique même quand la conduite est connue.
+> Sécurité : protocoles et étiquetage standardisés, lecture des étiquettes (seringues préremplies, ampoules ressemblantes), communication en boucle, aides cognitives (arrêt cardiaque, toxicité des anesthésiques locaux), préparation sans interruption.
+@ p. 106 à 110 et 131 à 135
+
+QCU · Ampoules ressemblantes
+Des ampoules de clonidine, de succinylcholine, d'isoprénaline et d'atracurium se ressemblent. Quelle conduite limite le risque de confusion ?
++ Lire le nom et la concentration sur chaque ampoule avant de préparer. :: L'apparence ne suffit pas, et les présentations changent avec les fournisseurs.
+- Reconnaître l'ampoule à sa forme et à la couleur de son capuchon. :: Des produits de classes différentes peuvent avoir des présentations proches.
+- Se fier au rangement habituel du chariot d'anesthésie. :: Un changement de fournisseur ou une rupture peut modifier les présentations.
+- Préparer les seringues entre deux autres tâches pour gagner du temps. :: La préparation doit être protégée des interruptions.
+- Se fier à la couleur de l'étiquette posée sur la seringue préparée. :: La couleur classe la seringue mais ne remplace pas la lecture du nom.
+> Des ampoules de classes différentes peuvent se ressembler et changer avec les fournisseurs : lire nom et concentration, préparer sans interruption, étiqueter selon les couleurs normalisées.
+@ p. 136 à 138
+
+QCU · Couleurs d'étiquetage
+Concernant les couleurs normalisées des étiquettes de seringues, quelle proposition est exacte ?
+- Les benzodiazépines sont étiquetées en jaune, comme les hypnotiques. :: Elles sont en orange ; les hypnotiques en jaune.
+- Les sympathomimétiques comme l'éphédrine sont étiquetés en vert. :: Ils sont en violet ; le vert est pour les anticholinergiques (atropine).
++ La naloxone a l'étiquette bleue des opioïdes, avec des bandes diagonales. :: Les antagonistes reprennent la couleur de leur classe, avec une trame.
+- Les anesthésiques locaux sont étiquetés en rouge. :: Ils sont en gris ; le rouge est pour les curares.
+- La kétamine a une étiquette bleue, comme les morphiniques. :: Elle est classée parmi les hypnotiques, en jaune.
+> Hypnotiques jaune, benzodiazépines orange, curares rouge, opioïdes bleu, sympathomimétiques violet, anesthésiques locaux gris, anticholinergiques vert, antiémétiques et neuroleptiques saumon. Antagonistes : couleur de la classe avec bandes diagonales.
+@ p. 137

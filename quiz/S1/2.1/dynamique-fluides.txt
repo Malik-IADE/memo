@@ -1,5 +1,5 @@
-// Quiz – Dynamique des fluides (UE 2.1), réécrit le 18 novembre 2026 d'après le support « Dynamique fluides avec notes ».
-// Questions type examen sur les notions générales : lois des gaz, oxygénation, réseau de gaz médicaux, secours, circuit d'anesthésie, vaporisateurs, cinétique des halogénés.
+// Quiz – Dynamique des fluides (UE 2.1), relu et complété le 4 décembre 2026 d'après le support « Biophysique - Dynamique des fluides - UE 2.1 - avec notes ».
+// Questions type examen sur les notions générales : lois des gaz, oxygénation, réseau de gaz médicaux, secours en O2 et électrique, aides cognitives, circuit d'anesthésie, vaporisateurs, cinétique des halogénés, MEOPA. Les questions des « petits quiz » du cours sont reprises et reformulées ; pas de calcul.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Biophysique – Dynamique des fluides
@@ -8,28 +8,28 @@ QCM · Fraction et pression partielle
 Concernant la fraction et la pression partielle d'un gaz, quelles propositions sont exactes ?
 + Une fraction s'exprime sans unité. :: C'est une proportion : 0,21 = 21 %.
 + La pression partielle est égale à la fraction multipliée par la pression totale. :: Pour l'O2 de l'air sec : 0,21 × 760 ≈ 160 mmHg.
-- À FiO2 identique, la PiO2 est la même en altitude et au niveau de la mer. :: En altitude, la pression totale baisse : la PiO2 baisse aussi.
-- Ajouter de l'oxygène à l'air laisse la fraction d'O2 inchangée et n'augmente que la pression. :: La fraction d'O2 augmente, par exemple de 0,21 à 0,30.
+- À 760 mmHg, la pression partielle d'O2 de l'air sec est d'environ 100 mmHg. :: 0,21 × 760 ≈ 160 mmHg ; 100 à 110 mmHg est l'ordre de la PAO2.
+- Ajouter de l'oxygène à l'air laisse la fraction d'O2 inchangée. :: La fraction d'O2 augmente, par exemple de 0,21 à 0,30.
 - La fraction d'un gaz s'exprime en mmHg. :: C'est la pression partielle qui a une unité de pression.
-> Fraction = proportion sans unité ; pression partielle = fraction × pression totale. On manque d'oxygène en altitude alors que l'air en contient toujours 21 %.
-@ p. 3 et 4
+> Fraction = proportion sans unité ; pression partielle = fraction × pression totale. Une valeur ne s'interprète qu'avec sa grandeur et son unité.
+@ p. 3
 
 QCM · Lois des gaz
 Pour une quantité fixe de gaz, concernant la relation PV/T = constante, quelles propositions sont exactes ?
-+ À température constante, diminuer le volume augmente la pression. :: P et V varient en sens inverse.
-+ À volume constant, augmenter la température augmente la pression. :: Une bouteille chauffée voit sa pression monter.
-+ À pression constante, augmenter la température augmente le volume. :: V suit T.
-- La température peut s'y exprimer en degrés Celsius. :: Il faut la température absolue, en kelvins.
-+ 1 bar correspond environ à 760 mmHg. :: 1 bar ≈ 760 mmHg ≈ 100 000 Pa ; l'unité officielle est le pascal.
-> PV/T = constante (T en kelvins). Une conversion de pression doit préciser l'unité : 1 bar ≈ 760 mmHg ≈ 1 000 cmH2O.
-@ p. 4
++ À température constante, diminuer le volume augmente la pression. :: P et V varient en sens inverse (loi de Boyle).
++ À volume constant, augmenter la température augmente la pression. :: C'est la relation pression-température (loi de Gay-Lussac).
+- L'unité officielle de pression est le millimètre de mercure. :: C'est le pascal ; bar, mmHg et cmH2O restent utilisés.
++ 1 bar correspond à environ 760 mmHg. :: 1 bar ≈ 760 mmHg ≈ 100 000 Pa ; 1 000 cmH2O ≈ 760 mmHg.
++ La détente d'un gaz comprimé s'accompagne d'une variation de température. :: D'où l'ouverture progressive du détendeur d'une bouteille.
+> PV/T = constante. Boyle : P et V varient en sens inverse ; Charles : V suit T ; Gay-Lussac : P suit T. Toujours préciser l'unité : 1 bar ≈ 760 mmHg ≈ 100 000 Pa ≈ 1 000 cmH2O.
+@ p. 4 et 27
 
 QCU · Gaz et vapeur
 Concernant la distinction entre gaz et vapeur, quelle proposition est exacte ?
-- L'oxygène est une vapeur à température ambiante. :: L'O2, le N2, le N2O et le xénon sont des gaz.
-+ Une vapeur est la forme gazeuse d'une substance principalement liquide à température ambiante. :: C'est le cas des halogénés, liquides en flacon.
-- Un halogéné se présente sous forme gazeuse dans son flacon. :: Il est liquide : le vaporisateur le transforme en vapeur.
-- Le protoxyde d'azote est une vapeur. :: C'est un gaz à température ambiante.
+- L'oxygène est une vapeur à température ambiante et pression atmosphérique. :: L'O2, le N2, le N2O et le xénon sont des gaz.
++ Une vapeur est la forme gazeuse d'une substance surtout liquide à l'ambiante. :: C'est le cas des halogénés, liquides en flacon.
+- Un halogéné se trouve déjà sous forme gazeuse dans son flacon. :: Il est liquide : le vaporisateur le transforme en vapeur.
+- Les « gaz halogénés » sont des gaz au sens physique du terme. :: Ce sont des vapeurs : leur administration repose sur la vaporisation d'un liquide.
 - La distinction entre gaz et vapeur ne dépend pas de la température. :: Elle dépend de la température critique de la substance.
 > Gaz : seulement sous forme gazeuse à la température considérée (O2, N2O). Vapeur : équilibre entre forme liquide et gazeuse (halogénés).
 @ p. 5, 6 et 42
@@ -38,21 +38,21 @@ QCM · Loi de Henry
 Concernant la dissolution d'un gaz dans un liquide, quelles propositions sont exactes ?
 + À température constante, la quantité dissoute est proportionnelle à la pression partielle du gaz. :: C'est la loi de Henry.
 + À l'équilibre, la pression partielle du gaz dans le liquide est égale à celle du gaz au contact. :: C'est l'énoncé de la loi de Henry en enceinte close.
-+ La quantité dissoute dépend du coefficient de solubilité du gaz. :: Deux gaz à la même pression partielle ne se dissolvent pas autant.
++ La quantité dissoute dépend du coefficient de solubilité du gaz. :: Deux gaz à la même pression partielle ne se dissolvent pas autant ; l'O2 et le CO2 diffèrent.
 + L'oxygène dissous dans le plasma reste faible, même sous oxygène pur. :: Le plasma ne contient que quelques dizaines de mL d'O2 sous FiO2 1.
-- Deux gaz à la même pression partielle se dissolvent en même quantité dans le plasma. :: La quantité dissoute dépend aussi du coefficient de solubilité propre à chaque gaz.
-> Loi de Henry : quantité dissoute = solubilité × pression partielle. À l'équilibre, les pressions partielles du gaz et du liquide sont égales.
+- La solubilité d'un gaz est la même dans l'eau et dans l'huile. :: Eau et huile ne se comportent pas de la même manière : les halogénés se stockent dans la graisse.
+> Loi de Henry : quantité dissoute proportionnelle à la pression partielle, selon la solubilité du gaz dans le liquide. À l'équilibre, les pressions partielles du gaz et du liquide sont égales.
 @ p. 7 et 9
 
 QCM · Cascade de l'oxygène
 Entre l'air ambiant et l'alvéole, quels éléments abaissent la pression partielle d'O2 ?
 + L'humidification du gaz inspiré. :: La vapeur d'eau occupe une partie de la pression totale : la PiO2 trachéale descend vers 150 mmHg.
 + La présence de CO2 dans l'alvéole. :: PAO2 = PiO2 − PaCO2/R.
-- La fixation de l'oxygène sur l'hémoglobine dans les bronches. :: L'oxygène ne se fixe sur l'hémoglobine qu'au niveau des capillaires alvéolaires.
-+ Une baisse de la pression atmosphérique. :: En altitude, toute la cascade est décalée vers le bas.
+- Le passage de l'O2 de l'alvéole vers le sang artériel. :: Il concerne la PaO2, après l'alvéole : ne pas confondre PAO2 et PaO2.
++ Une baisse de la pression atmosphérique. :: La PiO2 = FiO2 × pression totale baisse avec elle.
 + Une hypoventilation. :: La PaCO2 monte et la PAO2 baisse.
-> De l'air sec (≈ 160 mmHg) à la trachée (≈ 150 mmHg), puis à l'alvéole (≈ 100 mmHg) : l'humidification puis le CO2 alvéolaire abaissent la PO2.
-@ p. 8 et 10
+> De l'air sec (≈ 160 mmHg) à la trachée (≈ 150 mmHg), puis à l'alvéole (≈ 110 mmHg) : l'humidification puis le CO2 alvéolaire abaissent la PO2. La PaO2 dépend ensuite des échanges pulmonaires.
+@ p. 8, 10 et 11
 
 QCM · Réserves d'oxygène
 Concernant les réserves d'oxygène et la préoxygénation, quelles propositions sont exactes ?
@@ -61,28 +61,38 @@ Concernant les réserves d'oxygène et la préoxygénation, quelles propositions
 - La réserve mobilisable à l'air permet une quinzaine de minutes d'apnée. :: Environ 1,4 L de réserve pour 300 mL/min consommés : quelques minutes seulement.
 + La consommation d'O2 d'un adulte au repos est d'environ 300 mL/min. :: Elle se poursuit pendant l'apnée.
 - La durée d'apnée tolérée après préoxygénation est la même chez chaque patient. :: Elle dépend de la réserve et de la consommation, propres à chaque situation.
-> La préoxygénation remplace l'azote pulmonaire par de l'oxygène : c'est ce stock qui retarde la désaturation pendant l'apnée, à l'induction et avant l'extubation.
+> Réserves mobilisables : environ 1,4 L à l'air, 3,7 L sous O2 pur, surtout dans le poumon. C'est ce stock qui retarde la désaturation pendant l'apnée, à l'induction et avant l'extubation.
 @ p. 9 et 11
 
 QCM · Oxygénation et ventilation
 Un patient en SSPI reçoit de l'oxygène aux lunettes. Sa SpO2 est à 99 %. Quelles propositions sont exactes ?
 + Une hypoventilation importante reste possible. :: L'oxygène maintient la PAO2 malgré l'accumulation de CO2.
 - Une SpO2 normale exclut une hypercapnie. :: La SpO2 renseigne sur l'oxygénation, pas sur l'élimination du CO2.
-+ La fréquence respiratoire et la vigilance doivent être surveillées. :: Elles renseignent sur la ventilation.
++ À FiO2 0,30, la PAO2 théorique reste vers 127 mmHg avec une PaCO2 à 80 mmHg. :: Contre 154 mmHg avec une PaCO2 à 40 mmHg.
+- À l'air, une PaCO2 passant de 40 à 80 mmHg laisse la PAO2 inchangée. :: La PAO2 théorique chute de 100 à 62 mmHg.
 + Oxygénation et ventilation sont deux fonctions distinctes. :: L'oxygène corrige l'hypoxémie, pas l'hypercapnie.
-+ La capnographie aide à détecter l'hypoventilation. :: Elle mesure le CO2 expiré.
-> Sous O2, une hypoventilation sévère n'entraîne pas forcément de désaturation. Une bonne SpO2 ne rassure pas sur la ventilation.
+> Sous O2, une hypoventilation sévère n'entraîne pas forcément de désaturation : à FiO2 0,30, la PAO2 reste élevée malgré une PaCO2 doublée. Une bonne SpO2 ne rassure pas sur la ventilation.
 @ p. 10
 
 QCM · Réseau de gaz médicaux
 Concernant la distribution des gaz médicaux jusqu'à la prise murale, quelles propositions sont exactes ?
-- Une pression normale à la prise prouve que le gaz distribué est de l'oxygène. :: Un autre gaz peut circuler à la même pression.
+- Une pression normale à la prise prouve que le gaz distribué est de l'oxygène. :: Un autre gaz peut circuler à la même pression (rétropollution).
 + La pression peut chuter en cas de fuite. :: C'est l'une des trois défaillances possibles.
++ Le réseau primaire est vers 8 bar, le réseau secondaire vers 3 bar. :: Une deuxième détente abaisse la pression à l'entrée des secteurs.
 - Un contrôle de pression vérifie à la fois la disponibilité, la qualité et l'identité du gaz. :: Ce sont trois questions différentes.
-- Le contrôle du réseau relève des services techniques, sans intervention des soignants. :: Il associe services techniques, pharmacien et anesthésistes, chacun à son niveau.
-- Après des travaux sur le réseau, la mesure de la pression suffit avant la reprise. :: La nature du gaz doit aussi être contrôlée.
-> Trois défaillances différentes : pression qui chute (fuite), débit nul (vanne coupée), composition altérée (rétropollution). L'analyseur de gaz de la machine d'anesthésie reste le dernier contrôle.
-@ p. 13 à 16
+- Une fuite sur un flexible du bras ne peut pas vider la réserve de gaz. :: Une fuite importante peut consommer rapidement la réserve, même la nuit : on double les prises et le réseau.
+> Trois défaillances différentes : pression qui chute (fuite), débit nul (vanne coupée), composition altérée (rétropollution). Primaire vers 8 bar, secondaire vers 3 bar ; les prises d'O2, d'air et de vide sont doublées.
+@ p. 15, 16 et 18
+
+QCM · Organisation des gaz médicaux
+Concernant l'organisation de la sécurité des gaz médicaux dans un établissement, quelles propositions sont exactes ?
++ Les gaz médicaux sont des médicaments gérés par les pharmaciens. :: Les services techniques, avec le fournisseur, ont la charge des installations.
++ La commission des gaz réunit direction, services techniques, pharmacien et anesthésiste. :: Elle est réglementaire et organise travaux, réceptions et contrôles.
+- Le réseau primaire est sous la responsabilité des cliniciens. :: Il relève des services techniques ; les cliniciens interviennent au niveau des appareils.
+- La nature du gaz se contrôle chaque jour sur l'ensemble des prises. :: Ce serait ingérable et inefficace : on cible les sites sensibles et la surveillance continue.
++ Après des travaux, pression, débit et nature du gaz sont vérifiés avant la reprise. :: Des erreurs de raccordement et des oublis de remise en service sont décrits.
+> Responsabilités partagées : services techniques (réseau primaire, installations), pharmacien (nature du gaz ; réseau secondaire et prises avec les services techniques), cliniciens (appareils). La qualité de l'O2 et du N2O relève du fournisseur ; l'air comprimé est analysé sur site.
+@ p. 12 à 14
 
 QCM · Vanne fermée
 On ferme une vanne d'oxygène ; la canalisation en aval contient encore du gaz. Quelles propositions sont exactes ?
@@ -97,12 +107,22 @@ On ferme une vanne d'oxygène ; la canalisation en aval contient encore du gaz. 
 QCU · Débitmètres muraux
 Les prises murales d'air et d'oxygène sont détrompées. Quel risque persiste malgré ce détrompage ?
 - Brancher un débitmètre d'oxygène sur la prise d'air. :: C'est justement ce que le détrompage empêche.
-+ Ouvrir le débitmètre d'air en croyant ouvrir celui d'oxygène. :: Les deux débitmètres branchés peuvent se ressembler.
++ Ouvrir le débitmètre d'air en croyant ouvrir celui d'oxygène. :: Les deux débitmètres branchés se ressemblent : on ne laisse pas inutilement branché celui d'air.
 - Une rétropollution du réseau par le débitmètre. :: Elle relève d'un défaut de valve antiretour, pas du débitmètre mural.
 - Une baisse de pression du réseau secondaire. :: Le détrompage n'a pas d'effet sur la pression.
-- Une inversion interne de pression dans le débitmètre liée au détrompage. :: Le détrompage empêche l'erreur de branchement mais ne modifie pas les pressions internes.
+- Un débit d'oxygène supérieur à la valeur affichée. :: Le détrompage ne modifie pas le débit délivré.
 > Le détrompage sécurise le branchement, pas l'usage : il faut lire l'étiquette du débitmètre avant de l'ouvrir.
 @ p. 17
+
+QCU · Mélangeur de gaz
+Concernant le mélangeur de gaz d'une machine d'anesthésie, quelle proposition est exacte ?
+- Avec un mélangeur manuel, l'air n'apporte pas d'oxygène au mélange. :: L'air contient 21 % d'O2, à prendre en compte dans la fraction obtenue.
++ Le mélangeur électronique permet de régler directement une fraction d'O2 et un débit. :: C'est une aide pour réduire les erreurs de réglage.
+- Les valves antiretour servent à régler la fraction d'O2 du mélange. :: Elles empêchent un gaz de remonter vers un autre réseau.
+- Un mélangeur inutilisé laissé branché ne peut pas contaminer le réseau. :: Une valve défaillante peut laisser remonter un gaz : on débranche les mélangeurs inutilisés.
+- Normalement, l'O2 arrive au mélangeur à une pression plus basse que le N2O. :: O2 4,1 bar, air 3,7 bar, N2O 3,3 bar.
+> Manuel : les débits s'additionnent en comptant les 21 % d'O2 de l'air. Électronique : fraction d'O2 et débit réglés directement. Pressions normales : O2 4,1 bar, air 3,7 bar, N2O 3,3 bar ; les valves antiretour protègent les réseaux.
+@ p. 19 et 20
 
 QCM · Rétropollution
 Concernant la rétropollution d'un réseau de gaz, quelles propositions sont exactes ?
@@ -110,28 +130,48 @@ Concernant la rétropollution d'un réseau de gaz, quelles propositions sont exa
 + Elle suppose une valve antiretour défaillante. :: Une valve fonctionnelle empêche le retour du gaz.
 - Le réseau contaminé perd sa pression, ce qui déclenche l'alarme. :: Il reste sous pression : le manomètre ne détecte rien.
 + L'analyseur de gaz de la machine d'anesthésie peut la révéler. :: Il affiche une FiO2 anormale.
-+ Du protoxyde d'azote peut ainsi contaminer le réseau d'oxygène. :: C'est l'exemple type.
-> Rétropollution = un gaz remonte dans un autre réseau par un gradient de pression et une valve antiretour défectueuse. Elle est invisible au manomètre.
++ Du protoxyde d'azote peut ainsi contaminer le réseau d'oxygène. :: Si le N2O est à 4,1 bar et l'O2 à 3,5 bar : toute l'unité est concernée.
+> Rétropollution = un gaz remonte dans un autre réseau par un gradient de pression et une valve antiretour défectueuse. Elle est invisible au manomètre ; une prise étiquetée O2 peut délivrer un autre mélange.
 @ p. 19 à 21
 
 QCM · Secours en oxygène
 Concernant le secours en oxygène au bloc opératoire, quelles propositions sont exactes ?
-+ Un secours raccordé en amont sur le même réseau peut se vider rapidement par une fuite située en aval. :: Son emplacement par rapport à la fuite conditionne son efficacité.
-+ La bouteille d'oxygène dédiée en salle, à commutation manuelle sur alarme de pression, isole de la fuite du réseau. :: Elle doit être remplie, équipée et réservée au secours.
-- Une réserve centrale à commutation automatique rend inutile la présence d'une bouteille d'oxygène en salle. :: Si la fuite se situe sur le réseau aval, la réserve centrale se vide par la même fuite.
-- L'enclenchement du secours central du réseau est manuel et attend une décision médicale. :: La réglementation impose un enclenchement automatique du secours central du réseau.
-- Le recours aux aides cognitives est réservé à la formation et ralentit la réaction lors d'une panne réelle. :: Les aides cognitives structurent la procédure commune et la répartition des tâches sous stress.
-> Le secours central du réseau s'enclenche automatiquement (obligation réglementaire), mais une fuite en aval peut le vider. La bouteille d'O2 dédiée en salle, à commutation manuelle sur alarme de pression, est la solution la plus sûre. Les aides cognitives organisent la réponse sous stress.
++ Un secours raccordé sur le même réseau peut se vider rapidement par une fuite située en aval. :: Son emplacement par rapport à la fuite conditionne son efficacité.
++ Une bouteille d'O2 dédiée en salle, à commutation manuelle sur alarme, isole de la fuite. :: Elle doit être remplie, équipée et réservée au secours.
+- Une réserve centrale à commutation automatique rend inutile une bouteille d'O2 en salle. :: Si la fuite se situe sur le réseau aval, la réserve centrale se vide par la même fuite.
+- L'enclenchement du secours central du réseau est manuel et attend une décision médicale. :: La réglementation impose un enclenchement automatique, ou immédiatement réalisable depuis la zone opératoire.
+- Les aides cognitives sont réservées à la formation et ralentissent la réaction en cas de panne. :: Elles structurent la procédure commune et la répartition des tâches sous stress.
+> Le secours central s'enclenche automatiquement (obligation réglementaire), mais une fuite en aval peut le vider. La bouteille d'O2 dédiée en salle, à commutation manuelle sur alarme de pression, est la solution la plus sûre. Les aides cognitives organisent la réponse sous stress.
 @ p. 12 et 22 à 25
+
+QCM · Sécurité de la salle
+Concernant la sécurité de l'alimentation d'une salle d'opération, quelles propositions sont exactes ?
++ Une bouteille d'O2 de secours doit être présente dans chaque salle. :: Réservée au secours, remplie et prête à être raccordée.
++ La pression des gaz se vérifie lors de l'ouverture de la salle. :: Avec les boîtiers d'alarme du réseau ; une pression résiduelle peut masquer une vanne fermée.
++ Une source de vide de secours est nécessaire. :: L'aspiration est indispensable au bloc ; le secours en gaz ne couvre pas tous les besoins.
+- Le pharmacien assure la sécurité de la distribution sans les services techniques. :: Il répond de la composition du gaz ; services techniques et fournisseur gèrent les installations.
+- La bouteille de secours peut servir aux transports courants entre deux pannes. :: Elle risquerait d'être vide le jour de la panne.
+> Bouteille d'O2 de secours en salle, contrôle des pressions et des alarmes à l'ouverture, vide de secours. La responsabilité est partagée entre pharmacien, services techniques, fournisseur et cliniciens.
+@ p. 21, 23 et 30
+
+QCM · Panne d'oxygène
+Pendant une intervention, le respirateur déclenche une alarme de baisse de pression d'O2 ; le panneau mural confirme la chute. Quelles actions sont adaptées ?
++ Brancher un BAVU ou le respirateur sur la bouteille d'O2 de secours. :: C'est la première des trois actions à mener simultanément.
++ En cas de fuite, fermer la vanne d'alimentation de la salle. :: Pour éviter que la fuite ne vide le secours.
++ Vérifier si la panne concerne une ou plusieurs salles. :: Puis appeler une personne dédiée à la gestion de la crise.
+- Augmenter le débit de gaz frais pour compenser la baisse de pression. :: En cas de doute sur la réserve, on n'administre que l'O2 consommé : le circuit fermé économise l'O2.
+- Poursuivre le programme opératoire une fois le patient en cours sécurisé. :: On poursuit les soins en cours et on arrête le programme opératoire.
+> Trois actions simultanées : passer sur la bouteille de secours, fermer la vanne en cas de fuite, vérifier l'étendue de la panne. Appel à l'aide. En salle : vérifier l'autonomie de la bouteille et économiser l'O2. Poursuivre les soins en cours, arrêter le programme.
+@ p. 22 à 25
 
 QCM · Bouteilles d'oxygène
 Concernant la manipulation d'une bouteille d'oxygène, quelles propositions sont exactes ?
 + L'étiquette est le moyen d'identifier le gaz. :: La couleur de la bouteille ne doit pas servir seule.
-+ La vanne haute pression s'ouvre avant le débitmètre. :: C'est l'ordre recommandé.
-+ Une bouteille difficile à ouvrir est remplacée et signalée. :: Elle ne doit pas être forcée.
++ La vanne haute pression s'ouvre avant le débitmètre. :: C'est l'ordre recommandé, avec une ouverture progressive.
++ Une bouteille difficile à ouvrir est remplacée et signalée. :: Elle ne doit pas être forcée ; le détendeur ne se monte pas de façon improvisée.
 - Une bouteille peut être stockée couchée si elle est protégée des chocs. :: Le stockage couché fait partie des causes d'explosion.
-+ Laisser le débitmètre ouvert alors que le robinet est fermé est une situation à risque. :: C'est une cause d'explosion décrite.
-> Identifier le gaz par l'étiquette, protéger la bouteille des chocs, la garder debout, ouvrir progressivement la vanne haute pression puis le débitmètre.
++ Laisser le débitmètre ouvert alors que le robinet est fermé est une situation à risque. :: C'est une cause d'explosion décrite, comme un patient qui fume dans sa chambre.
+> Identifier le gaz par l'étiquette, protéger la bouteille des chocs, la garder debout, ouvrir progressivement la vanne haute pression puis le débitmètre, avec des mains propres.
 @ p. 26 à 28
 
 QCM · Autonomie d'une bouteille
@@ -141,18 +181,48 @@ Concernant l'autonomie d'une bouteille d'oxygène, quelles propositions sont exa
 - À pression égale, une petite et une grande bouteille contiennent la même réserve. :: La réserve dépend aussi de la capacité de la bouteille.
 - On la calcule sur la durée théorique du transport, sans marge. :: Il faut prévoir les imprévus (attente, panne d'ascenseur).
 + Doubler le débit divise l'autonomie par deux. :: Elle est inversement proportionnelle au débit.
-> Autonomie = volume disponible ÷ débit. Le volume dépend de la pression restante et de la capacité de la bouteille. On garde toujours une marge.
+> Autonomie = volume disponible ÷ débit. Le volume dépend de la pression restante et de la capacité de la bouteille (abaques). On garde une marge.
 @ p. 29
+
+QCU · Coupure électrique
+Concernant la tolérance des appareils à une coupure électrique brève, quelle proposition est exacte ?
+- Le respirateur supporte une coupure de 15 secondes. :: Avec la machine d'anesthésie et les pousse-seringues, il ne supporte pas une coupure de moins de 15 s.
++ Les moniteurs peuvent supporter une coupure de 15 secondes. :: Comme le système d'information ; un réseau ondulé se discute si le redémarrage est long.
+- Les pousse-seringues peuvent rester sur le réseau non secouru. :: Ils ne supportent pas une coupure brève : réseau secouru et batterie fonctionnelle.
+- Les moyens de réchauffement doivent être branchés sur l'onduleur. :: Ils peuvent ne pas être secourus.
+- La présence d'une batterie suffit à garantir la continuité d'un appareil. :: Encore faut-il qu'elle soit fonctionnelle.
+> Ne tolèrent pas une coupure < 15 s : respirateur, machine d'anesthésie, pousse-seringues (batterie réglementaire). Tolèrent 15 s : moniteurs, système d'information. Peuvent ne pas être secourus : moyens de réchauffement.
+@ p. 31
 
 QCM · Secours électrique
 Concernant le secours électrique au bloc opératoire, quelles propositions sont exactes ?
-+ L'onduleur prend le relais immédiatement. :: Il évite toute coupure.
++ L'onduleur prend le relais immédiatement. :: Il évite toute interruption des appareils qui y sont branchés.
 - L'onduleur peut alimenter l'ensemble des appareils de la salle pendant plusieurs heures. :: Sa puissance et sa durée sont limitées : on n'y branche que le nécessaire.
-- Le groupe électrogène prend le relais dès la première seconde de coupure. :: Il démarre en quelques secondes : l'onduleur couvre cette transition.
-- Les pousse-seringues peuvent supporter une coupure de quelques secondes. :: Avec le respirateur, ils ne tolèrent pas une coupure brève.
+- Le groupe électrogène prend le relais dès la première seconde de coupure. :: Il démarre en 7 à 15 s au mieux : l'onduleur couvre cette transition.
 - Les prises secourues sont détrompées. :: Elles sont identifiées mais pas détrompées : il faut savoir lesquelles sont secourues.
-> Onduleur : relais immédiat mais limité. Groupe électrogène : démarrage différé, longue durée. Les deux se complètent. Le respirateur et les pousse-seringues doivent être sur le réseau secouru et avoir une batterie fonctionnelle.
-@ p. 31 à 34
+- Les essais du secours électrique se font hors activité clinique, sans test en charge. :: Après des premiers essais hors activité, les suivants se font en charge, habituellement chaque mois.
+> Onduleur : relais immédiat, puissance et durée limitées. Groupe électrogène : démarrage en 7 à 15 s, longue durée. On couple les deux. Les tests du secours sont obligatoires : d'abord hors activité clinique, puis en charge.
+@ p. 32 à 34
+
+QCM · Panne électrique
+En cours d'anesthésie, le panneau mural et le respirateur signalent une panne électrique. Quelles actions sont adaptées ?
++ Vérifier la batterie du respirateur et le relais de l'onduleur ou du groupe électrogène. :: C'est la suppléance électrique, au respirateur et à la salle.
+- Brancher sur le réseau ondulé les appareils fortement consommateurs d'énergie. :: On vérifie au contraire qu'ils n'y sont pas branchés : la puissance de l'onduleur est limitée.
++ Se tenir prêt à ventiler à la main si le secours électrique n'est pas actif. :: Après avoir vérifié l'autonomie de la batterie du respirateur.
++ Informer l'équipe chirurgicale du risque de défaillance. :: La communication fait partie des actions en salle.
+- Reprendre le programme opératoire dès le retour du courant, sans concertation. :: La reprise se décide en concertation ; un débriefing est fait à distance.
+> Trois actions simultanées : vérifier la suppléance (batterie, onduleur, groupe), l'étendue de la panne et les appareils branchés sur le réseau ondulé. Appel à l'aide (bloc, services techniques). Poursuivre les soins en cours, arrêter le programme.
+@ p. 31 à 35
+
+QCU · Analyse de risque
+Concernant l'analyse de risque d'une panne d'alimentation au bloc, quelle proposition est exacte ?
+- Les mesures correctrices reviennent aux cliniciens présents en salle. :: Elles reviennent aux services techniques ; les cliniciens assurent les mesures palliatives.
++ Les mesures palliatives poursuivent les soins avec les moyens disponibles. :: Elles relèvent des cliniciens, pendant que les services techniques suppriment la cause.
+- La procédure se définit au moment de la panne, selon la situation. :: Elle se prépare avant : défaillance, détection, alerte, procédure, formation.
+- Une panne rare au bloc ne justifie pas de rédiger une procédure écrite. :: La rareté n'enlève pas la nécessité d'un secours et d'une procédure connus.
+- La formation des équipes et l'affichage relèvent du fournisseur de gaz. :: Ils s'organisent entre cliniciens, services techniques et pharmaciens.
+> Prévoir avant l'accident : comment la fonction peut défaillir, qui détecte, qui est concerné, comment l'alerter, quelle procédure (palliative par les cliniciens, correctrice par les services techniques), qui forme et affiche.
+@ p. 12 et 24
 
 QCM · Pression des voies aériennes
 À volume courant et débit inspiratoire identiques, concernant la pression des voies aériennes en ventilation mécanique, quelles propositions sont exactes ?
@@ -161,13 +231,13 @@ QCM · Pression des voies aériennes
 - La PEP n'intervient pas dans la pression des voies aériennes. :: Elle est la pression de départ, à laquelle s'ajoutent les autres composantes.
 + L'installation du patient modifie la compliance. :: Comme le degré de relâchement musculaire.
 - Un laryngospasme diminue la résistance des voies aériennes. :: Il l'augmente, comme le bronchospasme.
-> Pression = PEP + volume/compliance + débit × résistance. Compliance : installation, curarisation. Résistance : bronchospasme, laryngospasme.
+> Pression = PEP + volume/compliance + débit × résistance. Compliance : installation, curarisation. Résistance : bronchospasme, laryngospasme. Les gaz comprimés dans les tuyaux ne participent pas aux échanges.
 @ p. 36 et 37
 
 QCU · Circuit filtre
 Concernant le circuit filtre d'anesthésie, quelle proposition est exacte ?
 + Il réutilise les gaz expirés après absorption du CO2. :: C'est le principe de la réinhalation.
-- Le débit de gaz frais doit être égal à la ventilation minute du patient. :: Grâce à la réinhalation, il peut être bien inférieur.
+- Le débit de gaz frais doit être égal à la ventilation minute du patient. :: Grâce à la réinhalation, il peut être bien inférieur (0,5 L/min pour 6 L/min, par exemple).
 - Les valves unidirectionnelles ramènent le gaz expiré vers le patient sans passer par la chaux. :: Elles orientent le gaz pour qu'il traverse l'absorbeur.
 - Le gaz excédentaire est rejeté dans la salle. :: Il est évacué par le SEGA.
 - Le débit de gaz frais n'a pas à couvrir la consommation d'oxygène. :: Il doit au moins apporter l'oxygène consommé.
@@ -181,18 +251,38 @@ En cours d'anesthésie, quel signe révèle directement un épuisement de la cha
 + Une fraction inspirée de CO2 supérieure à zéro :: Le patient réinhale du CO2 que la chaux ne retient plus.
 - Une baisse de la fraction expirée d'halogéné :: Elle ne renseigne pas sur l'absorption du CO2.
 - Une hausse de la FiO2 :: Elle n'a pas de lien avec la chaux.
-> La FiCO2, lue sur le capnogramme, doit rester à zéro. Si elle monte, la chaux est épuisée.
+> La FiCO2, lue sur le capnogramme, doit rester à zéro. Si elle monte, la chaux est épuisée ; le changement de couleur de l'absorbant est moins fiable.
 @ p. 40
+
+QCM · SEGA
+Concernant le système d'évacuation des gaz anesthésiques (SEGA), quelles propositions sont exactes ?
++ Il évacue hors de la salle les gaz excédentaires rejetés par la machine. :: Plutôt que de les laisser dans l'air de la salle.
+- Une prise SEGA connectée prouve que l'évacuation fonctionne. :: Certains dispositifs ont un témoin de fonctionnement qu'il faut regarder.
++ Une aspiration excessive peut perturber le circuit et le respirateur. :: Une aspiration insuffisante, elle, rejette les gaz dans la salle.
+- Son contrôle est secondaire en pédiatrie, où les débits sont faibles. :: La pédiatrie fait au contraire l'objet d'une attention particulière.
+- Il aspire à forte pression pour vider rapidement le circuit. :: C'est une aspiration de faible pression, par système Venturi.
+> Le SEGA évacue l'excédent de gaz hors de la salle par une aspiration de faible pression. Vérifier connexion et fonctionnement (témoin) : trop peu d'aspiration pollue la salle, trop d'aspiration gêne le respirateur, surtout en pédiatrie.
+@ p. 38, 39 et 58
 
 QCM · Vaporisateur
 Concernant le vaporisateur à dérivation, quelles propositions sont exactes ?
-- La totalité du gaz vecteur traverse la chambre de vaporisation. :: La majorité la contourne ; une partie seulement se charge en vapeur, puis les deux flux se mélangent.
-+ Le bypass d'oxygène ne passe pas par le vaporisateur. :: Il dilue l'halogéné du circuit.
-+ Les machines modernes empêchent l'activation simultanée de deux vaporisateurs. :: Le verrouillage évite d'associer deux halogénés.
-+ Le desflurane nécessite un vaporisateur chauffé. :: Son point d'ébullition est proche de la température ambiante.
-+ Le vaporisateur transforme un hypnotique liquide en vapeur. :: Pour permettre son administration par inhalation.
-> Le vaporisateur transforme l'halogéné liquide en vapeur. Une partie du gaz vecteur traverse la chambre, le reste la contourne. Le desflurane a un vaporisateur spécial, chauffé.
-@ p. 42 à 47
+- La totalité du gaz vecteur traverse la chambre de vaporisation. :: La majorité la contourne ; une partie seulement se charge en vapeur.
++ Le gaz qui sort de la chambre est saturé en vapeur d'halogéné. :: Environ 20 % pour le sévoflurane à 20 °C, puis dilué par la dérivation.
++ Le bypass d'oxygène ne traverse pas le vaporisateur. :: Environ 35 L/min : il dilue l'halogéné présent dans le circuit.
++ Les machines modernes empêchent l'activation simultanée de deux vaporisateurs. :: Le gaz vecteur n'entre que dans le vaporisateur actif.
+- La concentration délivrée dépend du volume de liquide restant dans la chambre. :: Elle dépend de la répartition des débits entre chambre et dérivation, réglée par la molette.
+> Le vaporisateur transforme l'halogéné liquide en vapeur. Une partie du gaz vecteur traverse la chambre et se sature, le reste la contourne ; la molette règle cette répartition. Un seul vaporisateur actif, verrouillé sur le circuit.
+@ p. 42 à 44 et 47
+
+QCU · Point d'ébullition
+Concernant le point d'ébullition des halogénés, quelle proposition est exacte ?
+- Le sévoflurane bout vers 22,8 °C. :: C'est le desflurane ; le sévoflurane bout à 58,5 °C.
++ Le point d'ébullition du desflurane est proche de la température ambiante. :: 22,8 °C : il nécessite un vaporisateur spécial, chauffé à 39 °C.
+- L'isoflurane a le point d'ébullition le plus élevé des trois. :: 48,5 °C, contre 58,5 °C pour le sévoflurane.
+- Le desflurane peut utiliser le vaporisateur à dérivation du sévoflurane. :: Il lui faut un vaporisateur spécial, chauffé.
+- Un point d'ébullition bas impose de refroidir le vaporisateur. :: Le vaporisateur du desflurane est au contraire chauffé, à 39 °C.
+> Points d'ébullition : desflurane 22,8 °C, isoflurane 48,5 °C, sévoflurane 58,5 °C. Le desflurane, proche de l'ambiante, demande un vaporisateur spécial chauffé.
+@ p. 45 et 46
 
 QCM · Incidents de vaporisateur
 Concernant les incidents liés aux vaporisateurs, quelles propositions sont exactes ?
@@ -206,22 +296,32 @@ Concernant les incidents liés aux vaporisateurs, quelles propositions sont exac
 
 QCM · Fractions d'halogéné
 Concernant les fractions d'halogéné mesurées en cours d'anesthésie, quelles propositions sont exactes ?
-+ L'écart entre fraction des gaz frais et fraction inspirée augmente quand le débit de gaz frais diminue. :: Le gaz frais se dilue dans un circuit peu renouvelé.
-+ À bas débit, la fraction inspirée change lentement après un nouveau réglage. :: Le circuit se renouvelle lentement.
-- Une même fraction expirée d'halogéné correspond à la même profondeur d'anesthésie d'un patient à l'autre. :: Les besoins varient selon le patient : il faut titrer.
++ L'écart entre fraction des gaz frais et fraction inspirée augmente quand le DGF diminue. :: Le gaz frais se dilue dans un circuit peu renouvelé.
+- Chez un même patient, la Fe d'halogéné ne renseigne pas sur son exposition. :: Elle reflète l'exposition réelle, comme un dosage continu de l'hypnotique.
+- Une même Fe d'halogéné correspond à la même profondeur d'un patient à l'autre. :: Un sujet jeune et un sujet âgé ont des besoins différents : il faut titrer.
 + La consommation d'halogéné et les rejets diminuent à bas débit. :: L'agent est recyclé.
-- La fraction alvéolaire est atteinte dès que le vaporisateur est réglé. :: Les compartiments se remplissent progressivement : circuit, alvéole, cerveau, tissu adipeux.
-> Fgf (gaz frais) ≠ Fi (inspirée) ≠ Fe (expirée). À bas débit, l'anesthésie est économique mais réagit lentement aux changements de réglage.
-@ p. 51 à 58
++ PA = FA × Patm désigne une pression alvéolaire, distincte de la Pa artérielle. :: Préciser le compartiment évite de confondre inspiré, alvéolaire et artériel.
+> Fgf (gaz frais) ≠ Fi (inspirée) ≠ Fe (expirée) ≠ FA (alvéolaire). La Fe suit l'exposition d'un patient donné ; la profondeur se titre. Le bas débit est économique mais lent à réagir.
+@ p. 51 à 55 et 58
+
+QCM · Cinétique des halogénés
+Concernant la montée des fractions d'halogéné après le réglage du vaporisateur, quelles propositions sont exactes ?
++ La fraction monte dans le circuit avant de monter dans l'alvéole et le cerveau. :: Les compartiments se remplissent successivement.
++ Le cerveau, richement vascularisé, se charge plus vite que la graisse. :: La graisse, peu perfusée, se charge lentement malgré sa forte capacité de stockage.
+- À fraction réglée identique, les courbes montent aussi vite à 1 et à 10 L/min. :: À 10 L/min, le circuit se renouvelle plus vite : les fractions montent plus vite.
+- Un changement de molette a un effet cérébral immédiat. :: Il y a toujours un temps de latence.
++ L'écart de délai de réveil entre agents grandit avec la durée de l'anesthésie. :: Desflurane et sévoflurane raccourcissent l'extubation par rapport à l'isoflurane, surtout après une longue anesthésie.
+> Gaz frais → circuit → alvéole → cerveau → muscles → graisse : chaque compartiment se remplit avec retard. Un DGF élevé accélère la montée ; les agents peu solubles réveillent plus vite, surtout après une longue anesthésie.
+@ p. 54 à 57
 
 QCM · Solubilité des halogénés
 Concernant le coefficient de partage sang/gaz d'un halogéné, quelles propositions sont exactes ?
 + Un coefficient élevé signifie que l'agent se dissout beaucoup dans le sang. :: Le sang en prélève davantage.
 - Un agent très soluble dans le sang endort plus vite. :: La fraction alvéolaire monte moins vite : l'induction est plus lente.
 + Un coefficient bas permet une induction et un réveil rapides. :: La fraction alvéolaire rejoint vite la fraction inspirée.
-- Le sévoflurane est moins soluble dans le sang que le desflurane. :: C'est l'inverse : environ 0,69 pour le sévoflurane, 0,42 pour le desflurane.
-- Le coefficient de partage sang/gaz mesure la puissance d'un halogéné. :: Il mesure la solubilité, donc la rapidité ; la puissance relève de la CAM.
-> Plus un halogéné est soluble dans le sang, plus la FA/Fi monte lentement, plus l'induction et le réveil sont lents.
+- Le sévoflurane est moins soluble dans le sang que le desflurane. :: C'est l'inverse : 0,69 pour le sévoflurane, 0,42 pour le desflurane.
+- L'isoflurane est moins soluble dans le sang que le sévoflurane. :: Isoflurane 1,4, sévoflurane 0,69 : l'isoflurane est plus soluble.
+> Plus un halogéné est soluble dans le sang, plus FA/Fi monte lentement, plus l'induction et le réveil sont lents. Coefficients : halothane 2,5 ; enflurane 1,8 ; isoflurane 1,4 ; sévoflurane 0,69 ; desflurane 0,42.
 @ p. 53
 
 QCU · Prescription d'une perfusion
@@ -229,17 +329,27 @@ Concernant la prescription d'une perfusion continue, quelle proposition est exac
 - Un débit en mL/h suffit à connaître la dose administrée. :: Il manque la concentration, donc la masse contenue dans le volume.
 + Elle doit préciser la masse, le volume et la durée, avec leurs unités. :: Ce sont les trois dimensions d'une perfusion.
 - La concentration peut être déduite de la durée de perfusion. :: La durée ne renseigne pas sur la masse de produit.
-- Elle peut omettre les unités si le service a des habitudes communes. :: Les unités doivent être explicites.
+- Elle peut omettre les unités si le service a des habitudes communes. :: Les unités doivent être explicites : une confusion entre mg et µg change fortement la dose.
 - Le volume suffit à connaître le débit. :: Il faut aussi la durée.
-> Une perfusion se prescrit avec trois dimensions : masse, volume et durée. Un débit volumique seul ne dit pas quelle dose reçoit le patient.
+> Une perfusion se prescrit avec trois dimensions : masse, volume et durée. Un débit volumique seul ne dit pas quelle dose reçoit le patient. Prescription, logiciel et pousse-seringue doivent concorder.
 @ p. 50
 
 QCU · MEOPA
 Concernant le MEOPA, quelle proposition est exacte ?
 - C'est un mélange de 21 % d'oxygène et de 79 % de protoxyde d'azote. :: C'est un mélange équimolaire : 50 % O2, 50 % N2O.
 - Il peut être stocké couché à basse température. :: Il craint le gel et se stocke debout au moins 48 heures avant l'utilisation.
-+ Son exposition répétée est potentiellement toxique pour le personnel. :: D'où l'aération de la pièce et la collecte des gaz expirés.
++ Son exposition répétée est potentiellement toxique pour le personnel. :: Des dommages de l'ADN sont décrits : aérer la pièce et collecter les gaz expirés.
 - Son absence d'odeur garantit l'absence de pollution de la pièce. :: L'exposition se limite par l'aération et la collecte des gaz, pas par l'odorat.
 - Il est réservé à l'anesthésie générale. :: Il est utilisé pour l'analgésie (dentaire, pédiatrie, obstétrique).
 > MEOPA : mélange équimolaire O2/N2O, pour l'analgésie. Stockage debout, à l'abri du gel. Aération et collecte des gaz expirés pour protéger les soignants.
 @ p. 59 et 60
+
+QCM · Gaz anesthésiques et environnement
+Concernant l'impact environnemental du protoxyde d'azote et des halogénés, quelles propositions sont exactes ?
++ Le protoxyde d'azote contribue à l'effet de serre. :: Dans la troposphère, près de la surface.
++ Le protoxyde d'azote participe à la destruction de la couche d'ozone. :: Par des réactions chimiques dans la stratosphère.
+- Les gaz rejetés par le bloc n'ont pas de devenir atmosphérique notable. :: Les rejets ont un devenir dans l'atmosphère : effet de serre, ozone.
++ Les gaz anesthésiques diffèrent par leur durée de vie dans l'atmosphère. :: Et par leur potentiel de réchauffement.
+- Un potentiel de réchauffement se compare sans préciser l'horizon de temps. :: Une valeur à 20 ans ne se compare pas à une valeur à 100 ou 500 ans.
+> Le N2O est un gaz à effet de serre et détruit l'ozone ; les gaz anesthésiques diffèrent par leur durée de vie et leur potentiel de réchauffement. Réduire les rejets : bas débit, SEGA, aération.
+@ p. 61 et 62

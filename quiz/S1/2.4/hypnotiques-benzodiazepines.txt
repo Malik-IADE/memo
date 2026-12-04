@@ -1,4 +1,4 @@
-// Quiz – Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4), réécrit le 18 novembre 2026 d'après le support de cours « Hypnotique Benzo avec notes ».
+// Quiz – Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4), relu le 4 décembre 2026 d'après le support de cours « Hypnotique Benzo avec notes ».
 // Questions type examen sur les notions générales : récepteurs, pharmacocinétique, profils comparés des hypnotiques, benzodiazépines, neuroleptiques, sujet âgé, prémédication.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
@@ -9,10 +9,10 @@ Concernant les récepteurs sur lesquels agissent les hypnotiques, quelles propos
 + Le récepteur GABA-A est un canal chlore dont l'ouverture hyperpolarise le neurone. :: L'entrée de Cl⁻ rend la cellule moins excitable : c'est le frein principal du système nerveux central.
 + Le récepteur NMDA est un récepteur excitateur au glutamate. :: Son canal laisse entrer sodium et calcium, ce qui renforce le potentiel d'action.
 + La kétamine agit en bloquant le récepteur NMDA. :: Elle coupe l'accélérateur, là où les autres hypnotiques renforcent le frein.
-+ Le récepteur GABA-B est un récepteur au potassium, cible du baclofène. :: Il se distingue du GABA-A, canal chlore visé par les hypnotiques.
-+ Le GABA est le principal neurotransmetteur inhibiteur du système nerveux central. :: Le glutamate en est le principal neurotransmetteur excitateur.
+- Le protoxyde d'azote renforce l'inhibition GABA-A, comme le propofol. :: Il agit sur le récepteur NMDA, avec la kétamine et le xénon.
+- Le récepteur GABA-B est un canal chlore, cible du propofol. :: C'est un récepteur au potassium, cible du baclofène, distinct du GABA-A.
 > Deux stratégies pour endormir : renforcer l'inhibition sur le récepteur GABA-A (propofol, étomidate, thiopental, benzodiazépines, halogénés) ou bloquer l'excitation sur le récepteur NMDA (kétamine, protoxyde d'azote, xénon). Cette opposition explique pourquoi la kétamine a un profil clinique si différent des autres hypnotiques.
-@ p. 14, 15 et 19
+@ p. 14, 15, 19 et 21
 
 QCM · Moduler ou ouvrir le canal
 Concernant la différence entre les benzodiazépines et le propofol au niveau du récepteur GABA-A, quelles propositions sont exactes ?
@@ -24,21 +24,31 @@ Concernant la différence entre les benzodiazépines et le propofol au niveau du
 > Les benzodiazépines modulent, le propofol et les barbituriques ouvrent. Cette différence explique l'effet plafond d'une benzodiazépine seule et le danger des associations : une petite dose de chaque produit ne donne pas un petit effet global. La dépression respiratoire naît le plus souvent de ces associations.
 @ p. 16 et 78
 
-QCM · Effets des benzodiazépines
-Parmi les effets suivants, lesquels font partie des cinq effets classiques des benzodiazépines ?
-+ Anxiolytique :: C'est l'effet recherché des benzodiazépines dites anxiolytiques (diazépam, alprazolam, oxazépam).
-+ Anticonvulsivant :: Il justifie leur place dans la crise convulsive et l'état de mal.
-- Curarisant :: Les benzodiazépines sont myorelaxantes, ce qui n'est pas un bloc neuromusculaire.
-+ Amnésiant antérograde :: Le patient mémorise mal ce qui suit la prise, ce qui pose problème pour les consignes en ambulatoire.
-- Analgésique :: Les benzodiazépines ne sont pas antalgiques. L'analgésie repose sur d'autres classes.
-> Les cinq effets classiques sont : anxiolytique, hypnotique, anticonvulsivant, myorelaxant et amnésiant antérograde. On y ajoute un sixième effet, la tolérance : l'usage chronique augmente les besoins et expose à un syndrome de sevrage à l'arrêt brutal. Aucun de ces effets n'est antalgique.
-@ p. 76 et 94
+QCM · Sous-unités du récepteur GABA-A
+Concernant les sous-unités du récepteur GABA-A et les effets qui leur sont associés, quelles propositions sont exactes ?
++ La sous-unité α1, corticale et thalamique, porte la sédation et l'amnésie. :: L'effet anticonvulsivant lui est également rattaché.
++ Les sous-unités α2 et α3 sont associées à l'anxiolyse et à la myorelaxation. :: Elles prédominent dans le système limbique et la moelle.
++ La sous-unité α5, hippocampique, intervient dans la mémoire et l'apprentissage. :: Cette localisation éclaire l'amnésie antérograde des benzodiazépines.
+- Les benzodiazépines se fixent entre deux sous-unités β du récepteur. :: Leur site se situe entre les sous-unités α et γ, distinct du site du GABA.
+- Le récepteur existe sous une forme unique, d'où des effets superposables. :: Sa composition en sous-unités varie et oriente l'effet dominant obtenu.
+> Le récepteur GABA-A est un pentamère dont la composition varie selon les régions du cerveau : α1 pour la sédation, l'amnésie et l'effet anticonvulsivant, α2 et α3 pour l'anxiolyse et la myorelaxation, α5 pour la mémoire. Les benzodiazépines se fixent sur un site propre, entre les sous-unités α et γ. Les anesthésiques dépriment le cortex avant le thalamus, à l'inverse du sommeil physiologique.
+@ p. 17 et 78
+
+QCM · Délai d'action et barrière hémato-encéphalique
+Concernant ce qui détermine le délai d'action d'un hypnotique injecté par voie intraveineuse, quelles propositions sont exactes ?
++ Plus la molécule est liposoluble, plus elle franchit vite la barrière hémato-encéphalique. :: Le propofol et le thiopental en sont les exemples, avec un délai très court.
++ La fraction liée à l'albumine ne diffuse pas vers le cerveau. :: Seule la part libre traverse : la liaison protéique conditionne l'effet obtenu.
++ Une hypoalbuminémie majore l'effet d'une molécule fortement liée. :: Dénutrition et réanimation augmentent la fraction libre, donc l'effet d'une même dose.
+- L'ionisation de la molécule au pH sanguin favorise son passage cérébral. :: C'est la forme non ionisée qui traverse ; l'ionisation freine le passage.
+- Par voie intraveineuse, l'absorption reste une étape à prendre en compte. :: Elle disparaît : tout se joue sur la distribution et l'élimination.
+> Trois paramètres commandent le délai d'action : la liposolubilité, la fraction libre et l'ionisation. Une molécule liposoluble, peu liée aux protéines et non ionisée au pH sanguin a un délai d'action court. L'hypoalbuminémie augmente la part libre et donc l'effet, ce qui justifie de réduire les doses en réanimation et chez le patient dénutri.
+@ p. 11 et 25
 
 QCU · Volume de distribution apparent
 Concernant le volume de distribution apparent (Vd) d'un hypnotique, quelle proposition est exacte ?
 - Il ne peut pas dépasser le volume d'eau totale de l'organisme du patient. :: C'est un volume théorique : une molécule très lipophile stockée dans les tissus peut avoir un Vd très supérieur au volume corporel.
 - Il diminue lorsque la liposolubilité de la molécule augmente. :: La liposolubilité favorise le passage dans les tissus, abaisse la concentration plasmatique et augmente donc le Vd.
-+ Il traduit l'étendue de la diffusion tissulaire : plus il est grand, plus la molécule quitte le plasma pour se distribuer dans les tissus. :: Vd = quantité / concentration plasmatique ; il augmente avec la liposolubilité et diminue avec la liaison aux protéines plasmatiques.
++ Il traduit l'étendue de la diffusion tissulaire : plus il est grand, plus la molécule quitte le plasma. :: Vd = quantité dans l'organisme / concentration plasmatique.
 - Une forte liaison aux protéines plasmatiques augmente le volume de distribution apparent. :: Retenir la molécule dans le compartiment vasculaire maintient une concentration plasmatique plus haute, donc un Vd plus faible.
 - Il correspond au volume sanguin circulant mesuré chez le patient avant l'induction. :: Il ne correspond pas à un volume anatomique réel, mais à un repère pharmacocinétique théorique.
 > Le volume de distribution apparent est le volume théorique dans lequel le médicament serait dilué si le corps était homogène. Il augmente avec la liposolubilité et diminue avec la fixation aux protéines plasmatiques. Un Vd élevé signale une molécule qui quitte le sang pour se stocker dans les tissus.
@@ -47,9 +57,9 @@ Concernant le volume de distribution apparent (Vd) d'un hypnotique, quelle propo
 QCM · Redistribution
 Concernant la fin de l'effet d'un bolus d'hypnotique, quelles propositions sont exactes ?
 + Le réveil après un bolus unique dépend surtout de la redistribution. :: Le produit quitte le compartiment central très vascularisé pour le muscle puis la graisse.
-+ La concentration au site d'action peut repasser sous le seuil hypnotique alors que le produit est encore présent dans l'organisme. :: Durée d'action et demi-vie d'élimination ne se confondent pas.
-- Un médicament qui n'a plus d'effet a été éliminé. :: Il peut rester présent dans les tissus, d'où la prudence avant toute réinjection.
-- La durée d'action d'un bolus est égale à sa demi-vie d'élimination. :: La durée d'action est le temps passé au-dessus de la concentration efficace, un paramètre différent.
++ La concentration au site d'action peut repasser sous le seuil hypnotique avant l'élimination. :: Durée d'action et demi-vie d'élimination ne se confondent pas.
+- Un médicament qui n'a plus d'effet clinique a été éliminé de l'organisme. :: Il peut rester présent dans les tissus, d'où la prudence avant toute réinjection.
+- La durée d'action d'un bolus correspond à sa demi-vie d'élimination plasmatique. :: La durée d'action est le temps passé au-dessus de la concentration efficace, un paramètre différent.
 + Une molécule éliminée lentement peut avoir une durée d'action brève. :: Si elle est très liposoluble et a un grand volume de distribution, la redistribution met fin à l'effet bien avant l'élimination.
 > Le compartiment central reçoit le bolus, le cerveau est exposé rapidement, puis le produit diffuse vers le muscle et la graisse. C'est cette redistribution, et non l'élimination, qui met fin à l'effet d'un bolus. En pratique : un patient qui se réveille n'est pas un patient qui a tout éliminé, et réinjecter sans attendre expose à une dépression retardée.
 @ p. 24, 27 et 28
@@ -64,14 +74,24 @@ Concernant la demi-vie contextuelle, quelles propositions sont exactes ?
 > La demi-vie contextuelle décrit la décroissance après l'arrêt d'une perfusion, en fonction de sa durée. Les molécules liposolubles se chargent dans la graisse et voient cette demi-vie exploser : thiopental, diazépam, midazolam. Le propofol et l'étomidate restent stables. C'est elle qui permet d'anticiper le délai de réveil après plusieurs heures d'administration.
 @ p. 29
 
+QCM · Métabolisme hépatique et élimination
+Concernant le devenir hépatique des hypnotiques et des benzodiazépines, quelles propositions sont exactes ?
++ La phase I correspond à une oxydation par les cytochromes P450. :: Le CYP3A4 prend en charge la majorité des benzodiazépines.
++ La phase II est une conjugaison qui rend la molécule hydrosoluble. :: La glucuronoconjugaison permet ensuite l'élimination urinaire ou biliaire.
++ Par voie orale, le premier passage hépatique réduit la dose atteignant la circulation. :: La biodisponibilité orale est donc inférieure à celle de la voie intraveineuse.
+- Un bas débit cardiaque accélère la dégradation hépatique. :: Il la ralentit : la perfusion du foie baisse et les effets se prolongent.
+- La phase I rend la molécule inactive dans la quasi-totalité des cas. :: Elle laisse souvent un métabolite actif, comme l'α-hydroxymidazolam.
+> Le foie transforme en deux temps : oxydation par les cytochromes P450, puis conjugaison qui rend la molécule hydrosoluble et éliminable. Cette chaîne est ralentie par l'âge, l'insuffisance hépatique, un bas débit cardiaque et les inhibiteurs enzymatiques. La phase I laisse parfois un métabolite actif, qui prolonge l'effet au-delà de la molécule mère.
+@ p. 26, 30 et 37
+
 QCM · Terrains à risque d'accumulation
 Parmi les terrains suivants, lesquels exposent à une accumulation des hypnotiques ?
 + Sujet âgé :: Masse grasse augmentée, masse maigre et clairance diminuées, cerveau plus sensible.
 + Obésité :: Grand volume de distribution et stockage dans le tissu adipeux pour les molécules liposolubles.
-+ Insuffisance hépatique :: Le métabolisme diminue et l'albuminémie baisse, ce qui augmente la fraction libre.
 + Insuffisance rénale :: Les métabolites actifs ne sont plus éliminés, comme l'α-hydroxymidazolam.
-+ Prise d'un inhibiteur du cytochrome P450 :: La dégradation est ralentie, donc l'exposition augmente.
-> Âge, obésité, insuffisances hépatique et rénale, interactions sur le CYP450, nouveau-né et perfusions prolongées en réanimation exposent tous à l'accumulation. Sur ces terrains, la conduite est toujours la même : réduire les doses, injecter lentement, titrer et surveiller plus longtemps.
++ Perfusion prolongée en réanimation :: La demi-vie du midazolam peut être multipliée par six.
+- Traitement par rifampicine :: Inducteur enzymatique, elle accélère la dégradation et réduit l'efficacité.
+> Âge, obésité, insuffisances hépatique et rénale, inhibiteurs du CYP450, nouveau-né et perfusions prolongées exposent tous à l'accumulation ; un bas débit cardiaque retarde en plus l'effet et le prolonge. Les inducteurs enzymatiques font l'inverse : moindre efficacité. Sur un terrain à risque, la conduite est constante : réduire les doses, injecter lentement, titrer, surveiller plus longtemps.
 @ p. 30 et 82
 
 QCM · Propofol, profil général
@@ -84,12 +104,22 @@ Concernant le propofol, quelles propositions sont exactes ?
 > Le propofol est l'hypnotique de référence, pour l'induction comme pour l'entretien. Il est anticonvulsivant, bronchodilatateur, peu émétisant et déprime les réflexes laryngés. Il n'est pas analgésique. Sa présentation en émulsion impose une asepsie stricte.
 @ p. 35, 38, 39 et 41
 
+QCM · Vitesse d'injection du propofol
+Concernant la vitesse d'injection du propofol à l'induction, quelles propositions sont exactes ?
++ Injecter lentement diminue la dose nécessaire pour endormir le patient. :: Le délai s'allonge, mais la quantité totale administrée baisse nettement.
++ Une injection rapide creuse davantage la chute de pression artérielle. :: La vasodilatation suit la concentration atteinte dans le compartiment central.
++ Une injection rapide multiplie les apnées de plus de 30 secondes. :: La dépression respiratoire centrale est elle aussi liée au pic obtenu.
+- Injecter lentement raccourcit le délai d'endormissement. :: C'est l'inverse : le délai s'allonge, pour une bien meilleure tolérance.
+- La dose d'induction de l'adulte est de 5 à 7 mg/kg. :: C'est le repère du thiopental ; le propofol s'injecte à 2 à 3 mg/kg.
+> Laisser le temps d'agir change le résultat : injecté lentement, le propofol endort avec moins de produit, moins d'hypotension et moins d'apnées. Les repères de dose sont 2 à 3 mg/kg chez l'adulte, 3 à 4 mg/kg chez l'enfant, environ 1 mg/kg ou moins chez le sujet âgé ou fragile ; l'entretien se fait à 4 à 12 mg/kg/h ou en AIVOC.
+@ p. 36
+
 QCM · Propofol et hémodynamique
 Concernant les effets cardiovasculaires du propofol, quelles propositions sont exactes ?
 + Il entraîne une vasodilatation à la fois artérielle et veineuse. :: La baisse de précharge et de postcharge explique l'hypotension.
 + Son effet sympatholytique limite la tachycardie réflexe. :: Le baroréflexe est modifié : la fréquence ne monte pas pour compenser la chute de pression.
 + L'absence de tachycardie après l'injection ne permet pas d'écarter une hypovolémie. :: Le médicament freine précisément la compensation attendue.
-- Une injection plus rapide diminue la dose totale nécessaire. :: C'est l'inverse : injecter lentement réduit la dose, la chute tensionnelle et la fréquence des apnées.
+- Son effet inotrope négatif est la cause principale de l'hypotension. :: L'inotropisme est discuté et sans conséquence clinique aux doses usuelles : la vasodilatation prime.
 - Le patient porteur d'un rétrécissement aortique serré compense bien cette baisse par vasoconstriction réflexe. :: Il la tolère au contraire très mal (postcharge fixe et dépendance à la PAD), comme l'hypovolémique et le sujet âgé.
 > Le propofol fait chuter la pression artérielle par vasodilatation, sans tachycardie réflexe. Chez l'hypovolémique, le sujet âgé ou le patient porteur d'un rétrécissement aortique serré, il faut réduire la dose, injecter lentement et préparer un vasopresseur. Titrer protège autant que choisir la bonne molécule.
 @ p. 36 et 40
@@ -107,12 +137,22 @@ Quel ensemble de conditions correspond au syndrome de perfusion du propofol ?
 QCM · Étomidate
 Concernant l'étomidate, quelles propositions sont exactes ?
 + Ses effets hémodynamiques sont minimes, même sur un cœur pathologique. :: Il est très peu sympatholytique et préserve la balance apport-demande en oxygène du myocarde.
++ Il est hydrolysé par les estérases, sans métabolite actif ni accumulation. :: Sa cinétique est linéaire, mais la décroissance rapide n'autorise pas l'entretien.
 - Il bloque la réponse sympathique à l'intubation. :: Il n'a aucun effet analgésique : un morphinique est associé pour éviter le pic hypertensif.
 - Il stimule la synthèse surrénalienne de cortisol. :: Il l'inhibe, par blocage de la 11β-hydroxylase, dès une dose unique et jusqu'à 24 heures.
-- Il peut être utilisé en entretien si la dose horaire reste faible. :: L'entretien et la sédation prolongée sont exclus, du fait de l'effet surrénalien.
 - Les myoclonies observées après l'injection témoignent d'un réveil du patient. :: Elles sont fréquentes chez le sujet jeune non prémédiqué et ne signifient ni réveil ni crise convulsive.
-> L'étomidate est l'hypnotique d'induction du patient à haut risque hémodynamique : choc, hypovolémie, coronaropathie, rétrécissement aortique serré. Sa limite majeure est l'inhibition de la synthèse du cortisol, qui interdit l'entretien. Ses effets indésirables sont la douleur à l'injection, les myoclonies et les nausées-vomissements.
+> L'étomidate est l'hypnotique d'induction du patient à haut risque hémodynamique : choc, hypovolémie, coronaropathie, rétrécissement aortique serré. La dose est de 0,2 à 0,3 mg/kg. Sa limite majeure est l'inhibition de la synthèse du cortisol, qui interdit l'entretien et la sédation prolongée. Ses effets indésirables sont la douleur à l'injection, les myoclonies et les nausées-vomissements.
 @ p. 46 à 50
+
+QCM · Étomidate ou kétamine chez le patient grave
+Concernant le choix entre étomidate et kétamine pour l'intubation d'un patient grave, quelles propositions sont exactes ?
++ L'étomidate expose à moins de collapsus au moment de l'intubation. :: Ses effets hémodynamiques restent minimes, même sur un cœur pathologique.
++ Le risque d'insuffisance surrénalienne relative ne concerne que l'étomidate. :: Il est présent dès une dose unique, et maximal vers la 4e heure.
++ La mortalité est comparable avec l'une ou l'autre de ces molécules. :: Le choix se fait donc sur le terrain et sur la tolérance immédiate.
+- L'étomidate peut ensuite prendre le relais en sédation prolongée. :: L'inhibition surrénalienne interdit l'entretien comme la sédation en réanimation.
+- La kétamine est écartée chez le patient en état de choc. :: Elle y garde sa place à dose réduite ; la prudence vise le coronarien instable.
+> Chez le patient grave, étomidate et kétamine sont les deux options d'induction en séquence rapide, à doses réduites. L'étomidate donne moins de collapsus à l'intubation ; la kétamine n'a pas d'effet surrénalien, mais exige la prudence chez le coronarien. Aucune des deux ne s'est montrée supérieure sur la mortalité : le terrain tranche.
+@ p. 48 et 51
 
 QCM · Kétamine, effets centraux et respiratoires
 Concernant les effets centraux et respiratoires de la kétamine, quelles propositions sont exactes ?
@@ -128,20 +168,40 @@ QCM · Kétamine, hémodynamique et anti-hyperalgésie
 Concernant les effets circulatoires et anti-hyperalgésiques de la kétamine, quelles propositions sont exactes ?
 + Elle est sympathomimétique : la pression artérielle, la fréquence cardiaque et le débit cardiaque augmentent. :: Elle provoque une libération de noradrénaline.
 + Cette stimulation augmente le travail et la consommation d'oxygène du myocarde. :: D'où la prudence chez le coronarien instable.
-- Elle met à l'abri d'un collapsus quelle que soit la profondeur du choc. :: Si les réserves en catécholamines sont épuisées, l'effet inotrope négatif direct est démasqué.
+- Elle met à l'abri d'un collapsus même quand les réserves en catécholamines sont épuisées. :: Dans ce cas, son effet inotrope négatif direct est démasqué.
 + À faible dose, elle limite l'hyperalgésie induite par les morphiniques. :: Elle bloque la sensibilisation centrale médiée par les récepteurs NMDA, en particulier après le rémifentanil.
-- Elle reste formellement contre-indiquée en cas d'hypertension intracrânienne. :: Cette contre-indication est aujourd'hui discutée : les données sous ventilation contrôlée sont rassurantes.
+- L'hypertension intracrânienne demeure une contre-indication absolue. :: Cette contre-indication est aujourd'hui discutée : les données sous ventilation contrôlée sont rassurantes.
 > La kétamine élève la pression artérielle par stimulation sympathique, ce qui la rend intéressante dans le choc, mais exige la prudence chez le coronarien. À faible dose, associée aux morphiniques, elle est analgésique et anti-hyperalgésique. Ses contre-indications relatives sont la coronaropathie instable, la psychose et le globe oculaire ouvert.
 @ p. 58 à 61
 
+QCM · Kétamine, doses selon l'objectif
+Concernant les posologies de la kétamine racémique, quelles propositions sont exactes ?
++ L'induction intraveineuse se fait à 1 à 2 mg/kg. :: Le délai est de 30 à 60 secondes, avec ventilation spontanée préservée.
++ La voie intramusculaire utilise 5 à 10 mg/kg. :: Elle dépanne chez le patient agité, sans voie veineuse disponible.
++ Le bolus à visée anti-hyperalgésique ne dépasse pas 0,5 mg/kg. :: En pratique 0,15 à 0,3 mg/kg, en association avec les morphiniques.
++ Les doses de S-kétamine sont divisées par deux. :: Cet énantiomère est environ deux fois plus puissant que le mélange racémique.
+- L'entretien anti-hyperalgésique se fait à 1 mg/kg/h. :: Le débit est de 0,125 à 0,25 mg/kg/h, loin des doses hypnotiques.
+> Une même molécule, trois usages et trois ordres de grandeur : 1 à 2 mg/kg pour endormir, 5 à 10 mg/kg par voie intramusculaire faute de voie veineuse, et des doses dix fois plus faibles à visée analgésique et anti-hyperalgésique (bolus de 0,15 à 0,3 mg/kg, entretien de 0,125 à 0,25 mg/kg/h). Avec la S-kétamine, les doses sont divisées par deux.
+@ p. 55 et 59
+
+QCM · Thiopental, présentation et reconstitution
+Concernant la présentation et la reconstitution du thiopental, quelles propositions sont exactes ?
++ Il se présente en poudre, à dissoudre juste avant l'emploi. :: Dans l'eau ou le NaCl 0,9 %, et non dans le Ringer lactate.
++ La dilution habituelle de l'adulte est de 500 mg dans 20 mL, soit 2,5 %. :: Soit 25 mg/mL : lire la concentration avant de prélever.
++ Sa solution est très alcaline, avec un pH supérieur à 10. :: D'où la nécrose tissulaire en cas d'extravasation.
++ Il précipite au contact des solutions acides. :: Le rocuronium en est l'exemple : rincer la ligne entre les deux produits.
+- Une fois reconstituée, la solution se conserve une semaine. :: Elle se conserve 24 heures au réfrigérateur après reconstitution.
+> Le thiopental est un barbiturique en poudre, reconstitué de façon extemporanée : 500 mg dans 20 mL donnent une solution à 2,5 %, soit 25 mg/mL ; la solution pédiatrique est à 1 %. Sa forte alcalinité explique la nécrose en cas d'extravasation et la précipitation avec les solutions acides. La dose d'induction est de 5 à 7 mg/kg, sans dépasser 500 mg.
+@ p. 66
+
 QCM · Thiopental
 Concernant le thiopental, quelles propositions sont exactes ?
-+ Son délai d'action est le plus court de tous les hypnotiques intraveineux. :: Il est peu ionisé et très liposoluble, ce qui accélère le passage cérébral.
++ Son délai d'action est le plus court des hypnotiques intraveineux. :: Il est peu ionisé et très liposoluble, ce qui accélère le passage cérébral.
 - Sa demi-vie d'élimination est aussi brève que l'effet d'un bolus. :: Elle est de 6 à 11 heures : c'est la redistribution qui met fin à l'effet, d'où l'accumulation.
-- Sa solution acide est bien tolérée en cas d'extravasation. :: Elle est très alcaline et provoque une nécrose ; elle précipite au contact de solutions acides.
++ Il entraîne une veinodilatation avec tachycardie réflexe. :: Elle limite la chute de pression artérielle, sauf chez l'hypovolémique.
 + Il est contre-indiqué en cas de porphyrie aiguë. :: Les barbituriques induisent la synthèse des porphyrines.
-- Il déprime les réflexes laryngés, ce qui permet d'intuber sans curare. :: Les réflexes laryngés sont conservés : l'intubation sans curare n'est pas possible avec lui.
-> Le thiopental a le délai le plus court mais la pire accumulation : il n'est pas utilisable en entretien. Il fait chuter la pression artérielle par veinodilatation, avec une tachycardie réflexe partiellement compensatrice, et il est inotrope négatif. Ses indications résiduelles sont l'état de mal épileptique et l'hypertension intracrânienne réfractaires.
+- Il autorise l'intubation sans curare, à la manière du propofol. :: Les réflexes laryngés restent conservés sous thiopental : cette option n'est pas possible.
+> Le thiopental a le délai le plus court mais la pire accumulation : il n'est pas utilisable en entretien. Il fait chuter la pression artérielle par veinodilatation, avec une tachycardie réflexe partiellement compensatrice, et il est inotrope négatif dose-dépendant. Il reste anticonvulsivant puissant : ses indications résiduelles sont l'état de mal épileptique et l'hypertension intracrânienne réfractaires.
 @ p. 66 à 72
 
 QCU · Choix de l'hypnotique selon le terrain
@@ -154,6 +214,26 @@ Un patient hypovolémique en état de choc doit être intubé en séquence rapid
 > En choc ou en hypovolémie, les premiers choix sont l'étomidate et la kétamine, à doses réduites. Chez le coronarien instable ou en cas de rétrécissement aortique, l'étomidate est privilégié. Dans l'asthme, on retient le propofol ou la kétamine ; en ambulatoire, le propofol ; dans la porphyrie, tout sauf le thiopental. Choisir la molécule ne dispense jamais de titrer.
 @ p. 73
 
+QCM · Effets des benzodiazépines
+Parmi les effets suivants, lesquels font partie des cinq effets classiques des benzodiazépines ?
++ Anxiolytique :: C'est l'effet recherché des benzodiazépines dites anxiolytiques (diazépam, alprazolam, oxazépam).
++ Anticonvulsivant :: Il justifie leur place dans la crise convulsive et l'état de mal.
++ Myorelaxant :: Il s'agit d'une action centrale, sans bloc neuromusculaire.
++ Amnésiant antérograde :: Le patient mémorise mal ce qui suit la prise, ce qui pose problème pour les consignes en ambulatoire.
+- Amnésie des faits précédant l'injection :: L'amnésie est antérograde : elle porte sur ce qui suit la prise, pas sur ce qui précède.
+> Les cinq effets classiques sont : anxiolytique, hypnotique, anticonvulsivant, myorelaxant et amnésiant antérograde. On y ajoute un sixième effet, la tolérance : l'usage chronique augmente les besoins et expose à un syndrome de sevrage à l'arrêt brutal. Aucun de ces effets n'est antalgique ; les effets indésirables sont la dépression respiratoire, l'hypotension, les troubles cognitifs, les chutes et le passage placentaire.
+@ p. 76 et 94
+
+QCM · Classification des benzodiazépines
+Concernant la classification des benzodiazépines selon leur effet dominant, quelles propositions sont exactes ?
++ Le midazolam est classé parmi les benzodiazépines à dominante hypnotique. :: C'est celle de l'anesthésie et de la sédation, avec le rémimazolam.
++ Le diazépam, l'alprazolam et l'oxazépam sont à dominante anxiolytique. :: Ils sont employés dans l'anxiété et le sevrage alcoolique.
++ Le clonazépam est classé parmi les anticonvulsivants. :: Le diazépam et le midazolam ont aussi leur place dans la crise et l'état de mal.
++ Le zolpidem et la zopiclone agissent sur le même récepteur que les benzodiazépines. :: Ces hypnotiques « en Z » n'en sont pas, mais le flumazénil les antagonise.
+- Une molécule donnée ne possède qu'un des cinq effets. :: La classification retient l'effet dominant ; les autres effets persistent.
+> La classification se fait sur l'effet dominant, non sur une action exclusive : midazolam et rémimazolam pour l'hypnose, diazépam, bromazépam, alprazolam, lorazépam et oxazépam pour l'anxiolyse, clonazépam, diazépam et midazolam pour l'épilepsie. Les hypnotiques « en Z » ne sont pas des benzodiazépines mais partagent leur récepteur, et restent antagonisables par le flumazénil.
+@ p. 77
+
 QCM · Métabolisme des benzodiazépines
 Concernant le métabolisme des benzodiazépines, quelles propositions sont exactes ?
 + La plupart subissent une oxydation hépatique par le CYP3A4 avant d'être conjuguées. :: C'est le cas du midazolam, du diazépam et de l'alprazolam, souvent avec des métabolites actifs.
@@ -164,10 +244,20 @@ Concernant le métabolisme des benzodiazépines, quelles propositions sont exact
 > Deux voies de métabolisme, deux profils. L'oxydation par le CYP3A4 est sensible à l'âge, à l'insuffisance hépatique et aux interactions, et laisse souvent des métabolites actifs. La glucuronoconjugaison directe du lorazépam, de l'oxazépam et du témazépam est plus prévisible. Les inhibiteurs du CYP3A4 (azolés, macrolides, antiprotéases, pamplemousse) font accumuler ; les inducteurs (rifampicine, antiépileptiques, millepertuis) diminuent l'effet.
 @ p. 81 et 84
 
+QCM · Interactions pharmacodynamiques des benzodiazépines
+Parmi les associations suivantes, lesquelles majorent la sédation et la dépression respiratoire par un mécanisme pharmacodynamique ?
++ Un morphinique, par exemple le sufentanil :: La synergie porte sur la sédation et sur la commande ventilatoire.
++ L'alcool, chez un patient qui en consomme :: Il agit sur le même récepteur et supprime l'effet plafond de la benzodiazépine.
++ Un antihistaminique H1 sédatif, comme l'hydroxyzine :: Les effets sédatifs s'additionnent, avec en plus un effet anticholinergique.
++ Un agoniste α2, clonidine ou dexmédétomidine :: La sédation et l'hypotension se renforcent mutuellement.
+- La rifampicine, prise depuis plusieurs jours :: Elle agit par induction enzymatique : l'interaction est pharmacocinétique et diminue l'effet.
+> Deux familles d'interactions se superposent. Les interactions pharmacodynamiques additionnent les effets : morphiniques, alcool, autres hypnotiques, neuroleptiques sédatifs, antihistaminiques H1, agonistes α2 et gabapentinoïdes, avec pour conséquence sédation, dépression respiratoire et hypotension. Les interactions pharmacocinétiques passent par le CYP3A4 : les inhibiteurs font accumuler, les inducteurs diminuent l'efficacité.
+@ p. 83 et 84
+
 QCM · Effet paradoxal
 Concernant l'effet paradoxal des benzodiazépines, quelles propositions sont exactes ?
 + Il se manifeste par une agitation ou une désinhibition au lieu de la sédation attendue. :: On observe logorrhée, euphorie, agressivité ou affabulations.
-- Il survient surtout aux doses les plus fortes. :: Il apparaît volontiers à doses modérées, par inhibition des centres inhibiteurs.
+- Il survient surtout après les doses les plus fortes, chez l'adulte jeune. :: Il apparaît volontiers à doses modérées, par inhibition des centres inhibiteurs.
 + L'enfant, le sujet âgé et le patient alcoolique y sont particulièrement exposés. :: Ce sont les terrains les plus exposés.
 - Il faut augmenter les doses jusqu'à obtenir la sédation. :: Empiler les doses expose à une dépression respiratoire : il faut d'abord sécuriser et rassurer.
 - Il traduit un surdosage, et impose donc de réduire la dose suivante de moitié. :: Il survient volontiers à dose modérée : ce n'est pas une question de surdosage.
@@ -179,18 +269,28 @@ Concernant le midazolam, quelles propositions sont exactes ?
 + Son effet maximal n'est atteint qu'environ cinq minutes après l'injection intraveineuse. :: Le pic plasmatique survient à 2–3 minutes : réévaluer trop tôt conduit à une dose cumulée excessive.
 + Il n'est pas retenu comme agent d'induction anesthésique. :: C'est la plus rapide des benzodiazépines, mais elle reste plus lente que le propofol ou le thiopental.
 + Il diminue le tonus pharyngé et peut provoquer une apnée obstructive. :: Ce risque persiste 60 à 120 minutes et est majoré par les morphiniques, l'âge, la BPCO et le syndrome d'apnées du sommeil.
-- Sa biodisponibilité orale est équivalente à la voie intraveineuse. :: Elle est d'environ 40 %, du fait du premier passage hépatique : les doses ne se transposent pas.
-+ L'insuffisance rénale prolonge ses effets à elle seule. :: Le métabolite actif, l'α-hydroxymidazolam, n'est plus éliminé.
+- Ses effets hémodynamiques sont majeurs, avec une tachycardie marquée. :: Ils sont modérés et dose-dépendants, et la fréquence cardiaque change peu.
++ L'insuffisance rénale prolonge ses effets par accumulation d'un métabolite actif. :: L'α-hydroxymidazolam n'est plus éliminé et entretient la sédation.
 > Le midazolam est la benzodiazépine de l'anesthésie : sédation procédurale, sédation en réanimation, état de mal. Son effet maximal est retardé, ce qui impose d'attendre avant toute réinjection. Sa demi-vie est multipliée par 2 à 4 chez le sujet âgé et jusqu'à 6 en perfusion prolongée. La surveillance porte sur la ventilation et la perméabilité des voies aériennes, pas seulement sur la saturation.
 @ p. 86 à 89
+
+QCM · Voies d'administration du midazolam
+Concernant les voies d'administration du midazolam, quelles propositions sont exactes ?
++ Sa biodisponibilité orale est d'environ 40 %. :: Le premier passage hépatique réduit la part qui atteint la circulation.
++ Par voie intramusculaire, la biodisponibilité dépasse 90 %. :: L'absorption est complète, avec un pic vers 30 minutes.
++ Les voies buccale et intranasale donnent un pic en 10 à 15 minutes. :: Elles servent au traitement de la crise convulsive, hors milieu hospitalier.
+- Les doses orale et intraveineuse sont interchangeables. :: Les biodisponibilités diffèrent : transposer une dose expose au surdosage.
+- La voie rectale n'a pas d'intérêt en pédiatrie. :: Avec environ 50 % de biodisponibilité et un pic à 30 minutes, elle y garde sa place.
+> La voie choisie change la dose et le délai : 100 % par voie intraveineuse avec un pic à 2–3 minutes, plus de 90 % par voie intramusculaire, environ 50 % par voie rectale, environ 40 % par voie orale du fait du premier passage hépatique, 50 à 75 % par voie buccale ou intranasale avec un pic rapide. Le midazolam passe le placenta et dans le lait : prudence en maternité.
+@ p. 88
 
 QCU · Titration en sédation procédurale
 Chez une patiente âgée et fragile qui doit recevoir du midazolam en sédation procédurale, associé à un morphinique, quelle conduite est adaptée ?
 - Un bolus initial de 5 mg, puis réévaluation à 15 minutes :: Cette dose est très supérieure aux repères pour ce terrain et expose à une dépression respiratoire.
-+ Un bolus initial de 0,5 à 1 mg, puis des fractions de 0,5 mg en attendant l'effet maximal :: La dose totale reste souvent inférieure à 3,5 mg sur ce terrain.
++ Un bolus initial de 0,5 à 1 mg, puis des fractions de 0,5 mg espacées :: La dose totale reste souvent inférieure à 3,5 mg sur ce terrain.
 - Un bolus initial de 2,5 mg, renouvelé chaque minute jusqu'à la sédation :: C'est la dose de l'adulte sans fragilité, et réinjecter avant l'effet maximal superpose les doses.
 - Une dose unique calculée sur le poids, sans réévaluation :: La titration prime sur toute dose standardisée chez le sujet fragile.
-- Aucune surveillance particulière si la dose initiale est faible :: Une dose faible n'élimine pas le risque d'apnée.
+- Une dose initiale faible, qui dispense de surveiller la ventilation :: Une petite dose n'élimine pas le risque d'apnée obstructive.
 > Chez l'adulte : 1 à 2,5 mg en bolus initial, puis 1 mg toutes les 3 à 5 minutes. Chez le sujet âgé, fragile ou recevant un morphinique : 0,5 à 1 mg, puis des fractions de 0,5 mg, en attendant l'effet maximal entre chaque. Dans tous les cas, oxygène, aspiration, ballon-masque et antagoniste doivent être à portée de main, avec surveillance de la sédation, de la fréquence respiratoire et de la SpO₂.
 @ p. 90
 
@@ -218,10 +318,10 @@ QCM · Flumazénil
 Concernant le flumazénil, quelles propositions sont exactes ?
 + C'est un antagoniste compétitif du site benzodiazépine du récepteur GABA-A. :: Il s'y fixe sans activer le récepteur, et antagonise aussi les hypnotiques « en Z » et le rémimazolam.
 + Sa demi-vie est plus courte que celle de la plupart des benzodiazépines. :: D'où le risque de resédation lorsqu'il s'élimine alors que la benzodiazépine agit encore.
-- Il s'administre en dose unique calculée sur le poids. :: Il se titre, en visant une ventilation et une vigilance suffisantes, pas un éveil complet.
+- Sa dose se calcule en fonction du poids, avant l'injection. :: Il se titre, en visant une ventilation et une vigilance suffisantes, pas un éveil complet.
 - Il renforce l'effet anticonvulsivant de la benzodiazépine. :: Il le lève au contraire, et il est pro-convulsivant : prudence chez l'épileptique traité.
 - Un réveil obtenu après son administration autorise à arrêter la surveillance. :: Le réveil initial ne marque pas la fin de la prise en charge : la surveillance doit être prolongée.
-> Le flumazénil est le seul antagoniste des benzodiazépines. Il se titre : 0,2 mg sur 15 secondes, puis 0,1 mg toutes les 60 secondes, jusqu'à une ventilation et une vigilance suffisantes. Comme il s'élimine avant la benzodiazépine, une resédation est possible : la surveillance se prolonge, avec des réinjections ou un relais en perfusion si nécessaire.
+> Le flumazénil est le seul antagoniste des benzodiazépines. Il se titre : 0,2 mg sur 15 secondes, puis 0,1 mg toutes les 60 secondes, jusqu'à une ventilation et une vigilance suffisantes ; la dose habituelle est de 0,3 à 0,6 mg, le plafond de 1 mg en anesthésie et de 2 mg en réanimation. Comme il s'élimine avant la benzodiazépine, une resédation est possible : la surveillance se prolonge, avec un relais en perfusion de 0,1 à 0,4 mg/h si nécessaire.
 @ p. 96 à 99
 
 QCM · Précautions avec le flumazénil
@@ -231,7 +331,7 @@ Dans quelles situations faut-il une prudence particulière avant d'administrer d
 + Patient dépendant aux benzodiazépines au long cours :: L'antagonisation brutale peut provoquer un sevrage aigu.
 - Sédation procédurale trop profonde chez un patient sans antécédent :: C'est au contraire une indication.
 - Patient de plus de 65 ans :: L'âge n'est pas en soi une précaution citée ; c'est au contraire un terrain fréquent de surdosage à traiter.
-> Le flumazénil n'est pas un test anodin devant tout trouble de la conscience. Il est pro-convulsivant : prudence chez l'épileptique traité, en cas de co-ingestion de tricycliques ou d'autres pro-convulsivants, et chez le patient dépendant, chez qui il peut déclencher un sevrage brutal.
+> Le flumazénil n'est pas un test anodin devant tout trouble de la conscience. Il est pro-convulsivant : prudence chez l'épileptique traité, en cas de co-ingestion de tricycliques ou d'autres pro-convulsivants, et chez le patient dépendant, chez qui il peut déclencher un sevrage brutal. Dans une intoxication volontaire polymédicamenteuse, il s'utilise avec la même réserve.
 @ p. 96, 98 et 99
 
 QCM · Neuroleptiques
@@ -241,18 +341,28 @@ Concernant les neuroleptiques, quelles propositions sont exactes ?
 + Le blocage de la voie nigro-striée explique le syndrome extrapyramidal. :: Rigidité, tremblement et ralentissement psychomoteur, ou dyskinésies aiguës dès les premières doses.
 - Les neuroleptiques atypiques donnent davantage de syndrome extrapyramidal. :: Ils en donnent moins, car ils associent un antagonisme dopaminergique et sérotoninergique.
 + Ils sont contre-indiqués dans la maladie de Parkinson. :: On préfère l'ondansétron pour les nausées et vomissements sur ce terrain.
-> Les neuroleptiques sont des antagonistes D2. Le même blocage produit l'effet antiémétique recherché et les effets moteurs indésirables. Leurs autres actions (adrénolytique α1, anticholinergique, anti-H1) expliquent sédation, hypotension, bouche sèche et confusion. Le terrain parkinsonien les écarte.
+> Les neuroleptiques sont des antagonistes D2. Le même blocage produit l'effet antiémétique recherché et les effets moteurs indésirables. Leurs autres actions (adrénolytique α1, anticholinergique, anti-H1) expliquent sédation, hypotension, bouche sèche, rétention urinaire et confusion. Le terrain parkinsonien les écarte, sauf clozapine et quétiapine à faible dose.
 @ p. 101 à 105
+
+QCM · Familles de neuroleptiques
+Concernant les familles de neuroleptiques et leur place en périopératoire, quelles propositions sont exactes ?
++ Le dropéridol et l'halopéridol appartiennent aux butyrophénones. :: Le premier est utilisé dans les NVPO, le second dans le délire.
++ Le métoclopramide fait partie des benzamides. :: C'est à ce titre un antagoniste dopaminergique, comme le tiapride.
++ Un traitement chronique par neuroleptique atypique se poursuit en périopératoire. :: Olanzapine, rispéridone, quétiapine et aripiprazole sont dans ce cas.
++ La chlorpromazine, phénothiazine, est utilisée dans la sédation et l'agitation. :: La cyamémazine et la lévomépromazine partagent cette indication.
+- L'efficacité du métoclopramide sur les NVPO est supérieure à celle du dropéridol. :: Elle est modeste : il passe peu la barrière hémato-encéphalique.
+> Quatre familles pour un même mécanisme : phénothiazines (chlorpromazine, cyamémazine, lévomépromazine) pour la sédation et l'agitation, butyrophénones (dropéridol, halopéridol) pour les NVPO et le délire, benzamides (tiapride, métoclopramide, amisulpride) pour l'agitation du sujet âgé et les NVPO, atypiques pris au long cours et poursuivis. Le métoclopramide passe peu la barrière hémato-encéphalique : son efficacité antiémétique reste modeste.
+@ p. 102 et 104
 
 QCM · Toxicité cardiaque des neuroleptiques
 Concernant le risque cardiaque des neuroleptiques, quelles propositions sont exactes ?
 + Ils allongent l'intervalle QT et exposent aux torsades de pointes. :: Des troubles de la conduction et une bradycardie sont également décrits.
 + Une hypokaliémie ou une hypomagnésémie majorent ce risque. :: Ces troubles ioniques doivent être corrigés avant l'administration.
-- Seule l'association à un autre neuroleptique allonge davantage le QT. :: Antiarythmiques de classe I et III, antipaludéens, certains macrolides et l'ondansétron à forte dose y contribuent aussi.
+- Le risque d'allongement du QT ne concerne que l'association à un autre neuroleptique. :: Antiarythmiques de classe I et III, antipaludéens, certains macrolides et l'ondansétron à forte dose y contribuent aussi.
 - Leur efficacité antiémétique permet de se dispenser d'un ECG. :: En présence d'un facteur de risque, un ECG récent doit être vérifié.
 - Un QT long congénital n'est pas une contre-indication si la dose reste faible. :: C'est une contre-indication, acquise ou congénitale.
-> La toxicité cardiaque est le risque commun de la famille : allongement du QT et torsades de pointes. Avant de prescrire un antiémétique de cette classe, il faut vérifier l'ECG en cas de facteur de risque, corriger la kaliémie et la magnésémie, et éviter les associations qui allongent le QT.
-@ p. 106
+> La toxicité cardiaque est le risque commun de la famille : allongement du QT et torsades de pointes. Avant de prescrire un antiémétique de cette classe, il faut vérifier l'ECG en cas de facteur de risque, corriger la kaliémie et la magnésémie, et éviter les associations qui allongent le QT. La dose de dropéridol en prévention des NVPO est de 0,625 à 1,25 mg en fin d'intervention.
+@ p. 104 et 106
 
 QCU · Syndrome malin des neuroleptiques
 Quelle triade caractérise le syndrome malin des neuroleptiques ?
@@ -269,20 +379,40 @@ Concernant l'administration des hypnotiques chez le sujet âgé, quelles proposi
 + La sensibilité cérébrale augmente : l'effet est obtenu à une concentration plus faible. :: Les courbes dose-effet sont déplacées vers la gauche avec l'âge.
 - La composition corporelle change peu avec l'âge. :: La masse grasse augmente et la masse maigre diminue : pic initial plus élevé et stockage tissulaire.
 - La rigidité artérielle protège le sujet âgé de l'hypotension à l'induction. :: Le système sympathique est moins efficace : l'hypotension est plus fréquente et plus profonde après 70 ans.
-+ Les benzodiazépines favorisent confusion, delirium, chutes et dysfonction cognitive postopératoire. :: Mieux vaut les éviter en prémédication sur ce terrain.
++ Les benzodiazépines favorisent confusion, delirium et chutes. :: Mieux vaut les éviter en prémédication sur ce terrain, du fait aussi de la dysfonction cognitive postopératoire.
 - Les doses de l'adulte jeune rapportées au poids restent valables après 80 ans. :: Le repère est d'environ 1 mg/kg de propofol après 65 ans et 0,3 à 0,5 mg/kg après 80 ans.
 > Chez le sujet âgé, le même médicament rencontre un autre patient : cerveau plus sensible, composition corporelle modifiée, compensation hémodynamique limitée. Il faut réduire les doses, injecter lentement, attendre l'effet et préparer un vasopresseur avant l'induction. Une très petite dose peut suffire à provoquer une apnée.
 @ p. 110 à 114
 
+QCM · Objectifs de la prémédication
+Parmi les objectifs suivants, lesquels sont ceux de la prémédication aujourd'hui ?
++ Réduire l'anxiété périopératoire :: C'est la question centrale avec les agents anesthésiques actuels.
++ Prévenir la douleur postopératoire :: Elle figure parmi les objectifs actuels, avec la prévention des frissons.
++ Prévenir les nausées et vomissements postopératoires :: La prévention est décidée avant l'intervention, selon le risque du patient.
++ Diminuer les besoins peropératoires en hypnotiques :: Cet objectif rejoint celui d'une sortie et d'une réhabilitation précoces.
+- Assécher les sécrétions salivaires avant l'intubation :: Cet objectif visait les anciens anesthésiques, qui augmentaient les sécrétions.
+> La prémédication visait autrefois à corriger les défauts des anesthésiques anciens : hypersécrétion, bradycardie, vomissements. Ces effets ont disparu avec les agents actuels, et les objectifs se sont déplacés : anxiété, douleur postopératoire, nausées et vomissements, frissons, besoins en hypnotiques, risque thromboembolique, au service d'une sortie et d'une réhabilitation précoces.
+@ p. 116 et 117
+
 QCM · Prémédication
 Concernant la prémédication avant une intervention programmée, quelles propositions sont exactes ?
-+ La prémédication médicamenteuse systématique n'est plus recommandée. :: L'essai de référence ne montre pas de bénéfice sur la satisfaction du patient.
++ La prescription d'une benzodiazépine en routine n'est plus recommandée. :: Elle n'améliore pas le vécu rapporté par le patient au lendemain de l'intervention.
 - Une benzodiazépine accélère l'extubation et la récupération cognitive. :: Elle les retarde, sans bénéfice retrouvé sur le vécu du patient.
 - L'effet amnésiant est sans conséquence en ambulatoire. :: Le patient peut oublier les consignes de sortie, ce qui est un inconvénient pratique important.
 + L'hydroxyzine n'est pas dépourvue de risque. :: Elle allonge le QT et a des effets anticholinergiques, source de confusion chez le sujet âgé.
 - Devant une femme enceinte très anxieuse avant une césarienne programmée, une benzodiazépine est le premier choix. :: Le passage placentaire expose le nouveau-né à une détresse respiratoire et à une hypotonie : on privilégie les mesures non médicamenteuses.
 > La prémédication médicamenteuse n'apporte pas le bénéfice attendu et ajoute des inconvénients : amnésie des consignes, confusion chez le sujet âgé, passage placentaire. On privilégie la prémédication comportementale : informer, établir le contact, choisir des mots neutres ou positifs, proposer de la musique, faire entrer un proche.
 @ p. 118 à 122 et 130
+
+QCU · Choisir ses mots avant une ponction
+Avant l'anesthésie locale qui précède la pose d'une péridurale, quelle formulation est la plus adaptée ?
+- « Attention, je vous pique ; surtout, ne bougez pas. » :: Centrer l'annonce sur la piqûre augmente les réactions de douleur.
+- « Vous allez sentir une grosse piqûre ; c'est le moment le plus douloureux. » :: Cette formulation nocebo augmente nettement la douleur ressentie.
++ « Je vais endormir la peau avant de poser la péridurale. » :: Elle informe sur le geste sans focaliser l'attention sur la douleur.
+- Ne rien dire et réaliser le geste sans commentaire :: Le silence prive la patiente d'information et ne diminue pas son anxiété.
+- Proposer d'abord une benzodiazépine à la patiente :: La réponse est ici la communication, et le passage placentaire s'y oppose.
+> Les mots font partie du geste. Annoncer la piqûre ou la décrire comme le moment le plus douloureux augmente la douleur ressentie, par effet nocebo. Décrire simplement l'action et son but informe sans focaliser l'attention sur la menace. C'est le principe de la prémédication comportementale : informer, établir le contact, choisir un langage neutre ou positif, détourner l'attention.
+@ p. 121, 126 et 128
 
 QCM · Dépression respiratoire en sédation
 Une patiente de 84 ans et 52 kg, en insuffisance rénale chronique modérée et traitée depuis trois jours par clarithromycine, reçoit 3 mg de midazolam en bolus unique puis un morphinique. À cinq minutes, elle est aréactive, avec une fréquence respiratoire à 6/min. Quels facteurs expliquent la dépression respiratoire à ce moment précis ?
@@ -297,9 +427,9 @@ Une patiente de 84 ans et 52 kg, en insuffisance rénale chronique modérée et 
 QCU · Conduite devant cette dépression respiratoire
 Devant cette patiente aréactive avec une fréquence respiratoire à 6/min, quelle est la priorité immédiate ?
 + Stimuler, libérer les voies aériennes, oxygéner et ventiler au masque si besoin :: L'antagoniste vient en complément de cette prise en charge, une fois la ventilation assurée.
-- Administrer d'emblée la dose maximale d'antagoniste :: L'antagonisation se fait en titration, et ne remplace pas la prise en charge ventilatoire.
+- Injecter en une fois 1 mg de flumazénil :: L'antagonisation se titre, et ne remplace pas la prise en charge ventilatoire.
 - Attendre quelques minutes que la hausse de PaCO₂ stimule spontanément la reprise ventilatoire :: Laisser la patiente en hypoventilation sévère expose à l'hypoxie et à l'acidose respiratoire.
 - Poursuivre simplement l'oxygénothérapie au masque tant que la SpO₂ reste supérieure à 90 % :: Sous oxygène, la saturation peut rester correcte malgré une hypoventilation majeure et une hypercapnie.
 - Organiser le retour en service d'hospitalisation dès que le flumazénil a levé la somnolence :: Le flumazénil s'élimine avant la benzodiazépine : la surveillance prolongée en SSPI est indispensable contre la resédation.
-> Ventiler d'abord, antagoniser ensuite, surveiller longtemps. On stimule, on libère les voies aériennes, on oxygène et on ventile au masque si nécessaire, en appelant le médecin anesthésiste. L'antagoniste est ensuite titré. Comme il s'élimine avant la benzodiazépine, dont la demi-vie est ici allongée par l'âge et la clarithromycine, la patiente ne peut pas regagner le service : la surveillance se poursuit en SSPI.
+> Ventiler d'abord, antagoniser ensuite, surveiller longtemps. On stimule, on libère les voies aériennes, on oxygène et on ventile au masque si nécessaire, en appelant le médecin anesthésiste. L'antagoniste est ensuite titré. Comme il s'élimine avant la benzodiazépine, dont la demi-vie est ici allongée par l'âge et la clarithromycine, la patiente ne peut pas regagner le service : la surveillance se poursuit en SSPI, avec un repère d'au moins deux heures après la dernière dose de flumazénil.
 @ p. 133

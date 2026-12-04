@@ -1,5 +1,5 @@
 // Quiz – Morphiniques et antagonistes (UE 2.4), réécrit le 18 novembre 2026 d'après le support de cours « Morphinique avec notes ».
-// Questions type examen sur les notions générales : nociception, récepteurs opioïdes, pharmacocinétique comparée, conduite peropératoire, effets indésirables, antagonistes, terrains particuliers. Partie historique non reprise.
+// Questions type examen sur les notions générales : nociception, récepteurs opioïdes, pharmacocinétique comparée, conduite peropératoire, effets indésirables, antagonistes, terrains particuliers, présentations. Relu et complété le 4 décembre 2026 ; de la partie historique, seules les leçons pharmacologiques sont reprises, sans dates ni chiffres.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
 # Pharmacologie – Morphiniques
@@ -18,7 +18,7 @@ QCM · Message nociceptif
 Concernant le trajet du message nociceptif, quelles propositions sont exactes ?
 + Les fibres Aδ conduisent une douleur rapide, immédiate et vive. :: Les fibres C, plus lentes, portent une douleur secondaire, diffuse et persistante.
 + La corne dorsale de la moelle est un carrefour de régulation du message. :: Les interneurones inhibiteurs y limitent la quantité d'information transmise au cerveau.
-- Seules les voies descendantes venues du cerveau assurent cette inhibition. :: Les grosses fibres tactiles Aβ y participent aussi, par la théorie du Gate Control.
+- L'inhibition médullaire dépend des voies descendantes, sans autre acteur. :: Les grosses fibres tactiles Aβ y participent aussi, par la théorie du Gate Control.
 - Les opioïdes endogènes n'interviennent pas à l'étage médullaire. :: Enképhalines, endorphines et dynorphines participent à cette modulation, avec les voies descendantes.
 - Sans cette régulation, la perception douloureuse resterait simplement identique. :: Elle serait amplifiée, avec un risque d'allodynie et de sensibilisation centrale.
 > Transduction, conduction périphérique par les fibres Aδ et C, puis entrée dans la corne dorsale. Ce relais n'est pas un simple passage : interneurones inhibiteurs, grosses fibres tactiles, voies descendantes et opioïdes endogènes y filtrent le message. C'est aussi la zone d'action principale des morphiniques, qui reproduisent pharmacologiquement cette inhibition.
@@ -30,7 +30,7 @@ Concernant les récepteurs opioïdes, quelles propositions sont exactes ?
 + Les morphiniques utilisés en anesthésie sont des agonistes du récepteur µ. :: Leur action est à la fois spinale, dans la corne dorsale, et supraspinale.
 - Le mécanisme cellulaire diffère entre un opioïde endogène et un morphinique administré. :: Il est identique : ce sont la localisation, l'intensité et la durée de l'activation qui changent.
 - La libération des opioïdes endogènes est continue et diffuse. :: Elle est brève, localisée et limitée, en réponse à une situation donnée, puis les médiateurs sont dégradés.
-- Les récepteurs opioïdes sont confinés à la corne dorsale de la moelle. :: Ils sont répartis du cortex au tube digestif, ce qui explique la diversité des effets.
++ Les endorphines agissent surtout sur µ, les enképhalines sur δ, les dynorphines sur κ. :: Le récepteur µ est la cible principale au bloc opératoire.
 > L'activation des récepteurs opioïdes diminue la transmission synaptique du message nociceptif. Les morphiniques se fixent sur les mêmes récepteurs que les opioïdes produits par l'organisme, mais de façon plus intense, plus prolongée et plus diffuse. Ils sont efficaces parce qu'ils activent un système physiologique réel, et gênants parce qu'ils l'activent de façon moins physiologique.
 @ p. 40 à 42 et 47
 
@@ -38,9 +38,9 @@ QCM · Localisation des récepteurs et effets
 Concernant le lien entre la localisation des récepteurs opioïdes et les effets observés, quelles associations sont exactes ?
 + Bulbe respiratoire : dépression respiratoire :: C'est l'effet indésirable majeur au bloc et au réveil.
 + Area postrema : nausées et vomissements :: Les nausées-vomissements postopératoires sont un effet de classe.
-+ Système limbique : euphorie et dépendance :: Les circuits de la récompense sont impliqués.
+- Tube digestif : accélération du transit :: C'est une constipation, voire un iléus.
 + Sphincter d'Oddi : spasme biliaire :: La vessie est également concernée, avec un risque de rétention urinaire.
-+ Œil : myosis :: C'est un signe classique d'imprégnation opioïde.
+- Hypothalamus-hypophyse : analgésie descendante :: Il porte des troubles endocriniens chroniques ; l'analgésie descendante relève de la substance grise périaqueducale et du raphé.
 > La large distribution anatomique des récepteurs opioïdes explique la diversité des effets. Cortex, voies descendantes et corne dorsale portent l'analgésie recherchée ; le bulbe, l'area postrema, le tube digestif, la vessie, le sphincter d'Oddi, l'œil et le système limbique portent les effets subis. On ne peut pas isoler parfaitement l'effet antalgique des autres.
 @ p. 43, 44 et 51
 
@@ -87,7 +87,7 @@ Pour une réduction de fracture des os du nez chez un patient ambulatoire, quel 
 QCM · Rémifentanil
 Concernant le rémifentanil, quelles propositions sont exactes ?
 + Il est métabolisé par des estérases plasmatiques et tissulaires non spécifiques. :: Son élimination est donc indépendante des fonctions hépatique et rénale.
-+ Sa demi-vie contextuelle reste quasiment identique quelle que soit la durée de perfusion. :: Il permet une titration fine, même sur les interventions longues.
++ Sa demi-vie contextuelle reste quasi stable, même après une perfusion prolongée. :: Il permet une titration fine, même sur les interventions longues.
 - Il laisse un effet analgésique résiduel de plusieurs dizaines de minutes. :: Son effet disparaît en 3 à 5 minutes après l'arrêt : aucun relais résiduel.
 + Il est associé de façon documentée à une hyperalgésie et à une tolérance aiguë postopératoires. :: Le risque augmente avec les doses cumulées et les pics élevés.
 - Sa maniabilité peropératoire dispense d'organiser l'analgésie postopératoire. :: C'est l'inverse : l'analgésie postopératoire s'anticipe, elle ne se rattrape pas après coup.
@@ -96,11 +96,11 @@ Concernant le rémifentanil, quelles propositions sont exactes ?
 
 QCU · Choix selon la cinétique
 Pour une chirurgie orthopédique réglée de longue durée chez un patient stable, quelle stratégie est adaptée ?
-- Réinjections horaires de morphine :: La morphine n'est pas un agent d'entretien peropératoire : son délai et son pic sont trop longs.
+- Réinjections horaires de morphine IV pendant la chirurgie :: La morphine n'est pas un agent d'entretien peropératoire : son délai et son pic sont trop longs.
 - Réinjections d'alfentanil répétées pendant trois heures :: L'alfentanil est destiné aux gestes brefs, pas à une chirurgie longue.
-+ Sufentanil en réinjections ou en objectif de concentration, avec analgésie multimodale :: C'est le protocole retenu pour les chirurgies réglées de durée moyenne à longue.
-- Fentanyl en perfusion continue pendant toute l'intervention :: Son accumulation en perfusion prolongée rend le réveil difficile à anticiper.
-- Un hypnotique seul, sans morphinique, à concentration élevée :: L'hypnose ne supprime pas la nociception ni ses réponses réflexes.
++ Sufentanil en réinjections ou en AIVOC, avec analgésie multimodale :: C'est le protocole retenu pour les chirurgies réglées de durée moyenne à longue.
+- Fentanyl en perfusion continue pendant les trois heures de l'intervention :: Son accumulation en perfusion prolongée rend le réveil difficile à anticiper.
+- Un hypnotique à concentration élevée, sans morphinique :: L'hypnose ne supprime pas la nociception ni ses réponses réflexes.
 > Trois questions guident le choix : quelle durée prévisible, quel projet analgésique, et quel devenir immédiat après l'intervention. Geste court et stimulant : alfentanil. Chirurgie réglée de durée moyenne ou longue chez un patient stable : sufentanil. Chirurgie longue avec instabilité hémodynamique attendue : rémifentanil, avec un relais antalgique installé avant l'arrêt.
 @ p. 67, 103 à 105 et 112
 
@@ -166,10 +166,10 @@ Concernant l'analgésie multimodale, quelles propositions sont exactes ?
 
 QCM · Naloxone
 Concernant la naloxone, quelles propositions sont exactes ?
-+ C'est un antagoniste compétitif pur, de forte affinité pour les récepteurs opioïdes, surtout µ. :: Son indication de référence est la dépression respiratoire sévère induite par un morphinique.
-+ Sa demi-vie est plus courte que celle de la plupart des opioïdes qu'elle antagonise. :: D'où un risque de renarcotisation et la nécessité d'une surveillance prolongée.
-+ Elle s'administre en titration, en visant la restauration d'une ventilation suffisante. :: L'objectif est de préserver autant que possible l'analgésie résiduelle.
-+ Un réveil brutal en analgésie nulle expose à une douleur intense et à une poussée hypertensive. :: Une tachycardie, voire un œdème aigu du poumon, sont décrits.
++ C'est un antagoniste compétitif pur, surtout du récepteur µ. :: Son indication de référence est la dépression respiratoire sévère induite par un morphinique.
++ Sa demi-vie est plus courte que celle de la plupart des opioïdes. :: D'où un risque de renarcotisation et la nécessité d'une surveillance prolongée.
++ Elle se titre par bolus de 40 à 100 µg, répétés à 2 ou 3 minutes d'intervalle. :: Sur la ventilation, en préservant autant que possible l'analgésie résiduelle.
++ Un réveil brutal sans analgésie expose à une poussée hypertensive. :: Une tachycardie, voire un œdème aigu du poumon, sont décrits.
 - C'est un moyen commode d'accélérer un réveil de routine. :: C'est un traitement d'urgence : l'utiliser ainsi expose à la renarcotisation et supprime l'analgésie au pire moment.
 > La naloxone traite une dépression respiratoire sévère, elle n'accélère pas un réveil. Elle se titre sur la ventilation, en particulier la fréquence respiratoire. Comme elle s'élimine avant les opioïdes antagonisés, une amélioration initiale ne met pas fin à la surveillance : réinjections ou relais en perfusion peuvent être nécessaires. Chez le patient dépendant, elle peut déclencher un sevrage aigu.
 @ p. 85
@@ -188,7 +188,7 @@ QCM · Insuffisance rénale et hépatique
 Concernant le choix d'un morphinique selon la fonction rénale ou hépatique, quelles propositions sont exactes ?
 + La morphine est à éviter ou fortement réduire en insuffisance rénale. :: Son métabolite actif M6G s'accumule, avec un risque de dépression respiratoire retardée.
 + Le rémifentanil garde un avantage net en insuffisance hépatique sévère. :: Son métabolisme par les estérases est indépendant du foie.
-- Chez l'insuffisant rénal, aucune alternative à la morphine n'est proposée. :: Fentanyl, sufentanil et rémifentanil lui sont préférables, leur métabolisme n'étant pas rénal-dépendant.
+- Chez l'insuffisant rénal, la morphine reste le morphinique de premier choix. :: Fentanyl, sufentanil et rémifentanil lui sont préférables, leur métabolisme n'étant pas rénal-dépendant.
 - En cirrhose évoluée, la clairance des morphiniques reste prévisible. :: Elle devient imprévisible, avec un risque d'accumulation.
 - L'oxycodone peut être prescrite sans adaptation en insuffisance rénale. :: Elle s'accumule en insuffisance rénale ou hépatique : les doses doivent être réduites.
 > En insuffisance rénale, la morphine est la molécule problématique, du fait de l'accumulation du M6G. Fentanyl, sufentanil et rémifentanil lui sont préférables. En insuffisance hépatique sévère, toutes les molécules à métabolisme hépatique demandent de la prudence, et le rémifentanil conserve l'avantage grâce aux estérases.
@@ -196,17 +196,17 @@ Concernant le choix d'un morphinique selon la fonction rénale ou hépatique, qu
 
 QCM · Sujet âgé et obésité
 Concernant l'adaptation des morphiniques au terrain, quelles propositions sont exactes ?
-+ Chez le sujet âgé, les doses sont réduites et l'injection est systématiquement lente. :: La titration prime sur toute dose standardisée au poids.
++ Chez le sujet âgé, les doses sont réduites de 30 à 50 % et l'injection est lente. :: La titration prime sur toute dose standardisée au poids.
 - Le sujet âgé est moins sensible à la dépression respiratoire que l'adulte jeune. :: Sa sensibilité est accrue : la surveillance doit en tenir compte.
 + Chez l'obèse, un dosage sur le poids total surestime les besoins. :: C'est particulièrement vrai pour le fentanyl et le sufentanil.
-- Les modèles fondés sur la masse maigre restent fiables quel que soit l'indice de masse corporelle. :: Leur fiabilité baisse dans l'obésité importante, par sous-estimation de la masse maigre.
+- Les modèles fondés sur la masse maigre restent fiables même dans l'obésité majeure. :: Leur fiabilité baisse dans l'obésité importante, par sous-estimation de la masse maigre.
 - Une concentration affichée par une pompe est une mesure directe chez le patient. :: C'est une estimation issue d'un modèle, dont la fiabilité baisse aux extrêmes de gabarit et en choc.
 > Le terrain modifie autant la stratégie que la chirurgie. Chez le sujet âgé : doses réduites, injection lente, titration. Chez l'obèse : discuter le poids utilisé, privilégier un modèle intégrant la masse maigre, viser un réveil rapidement efficace sur le plan ventilatoire, avec une surveillance prolongée en position demi-assise.
 @ p. 64, 65, 94 et 96
 
 QCM · Grossesse et pédiatrie
 Concernant l'utilisation des morphiniques en obstétrique et en pédiatrie, quelles propositions sont exactes ?
-+ Tous les morphiniques intraveineux franchissent la barrière placentaire. :: Le fentanyl et le rémifentanil la franchissent rapidement.
++ Les morphiniques intraveineux franchissent la barrière placentaire. :: Le fentanyl et le rémifentanil la franchissent rapidement.
 + En césarienne en urgence sous anesthésie générale, on attend idéalement le clampage du cordon. :: C'est le moment d'administration qui limite l'exposition du nouveau-né.
 - En pédiatrie, une dose fixe par tranche d'âge est retenue. :: Les doses sont calculées au poids, en particulier chez le nourrisson.
 + Le nourrisson est plus sensible à la dépression respiratoire. :: Le sufentanil et le rémifentanil ont le profil le plus prévisible dans cette population.
@@ -228,7 +228,7 @@ QCM · Patient dépendant ou substitué
 Concernant le patient dépendant aux opioïdes ou sous traitement de substitution, quelles propositions sont exactes ?
 + La tolérance croisée impose le plus souvent des doses peropératoires supérieures aux standards. :: Les doses de sufentanil 1,5 à 2 fois supérieures sont habituelles.
 + Le traitement de substitution doit être maintenu en périopératoire. :: Le jeûne ne doit pas conduire à supprimer la prise du matin.
-+ Un arrêt brutal expose à un sevrage avant même la chirurgie. :: Le jeûne ne justifie pas de suspendre la prise du matin.
++ La méthadone allonge le QT de façon dose-dépendante. :: Surveillance ECG et vigilance avec les autres médicaments torsadogènes.
 + La nalbuphine est à proscrire dans ce contexte. :: Son action antagoniste peut contrarier les opioïdes et déclencher un sevrage.
 - Un patient sous antagoniste chronique répond normalement aux morphiniques en cas de douleur aiguë. :: Il peut y être résistant : l'arrêt doit être anticipé en consultation avec le prescripteur.
 > Chez le patient dépendant ou substitué : maintenir le traitement de fond, majorer les doses peropératoires du fait de la tolérance croisée, renforcer l'analgésie multimodale dès l'induction et éviter la nalbuphine. Un traitement antagoniste chronique doit être repéré avant la chirurgie, car il peut rendre les morphiniques inefficaces : les alternatives se préparent en amont.
@@ -249,7 +249,7 @@ Concernant la conduite peropératoire des morphiniques, quelles propositions son
 + Il faut chercher à faire coïncider le pic d'effet avec le stimulus attendu. :: Plutôt que de traiter tardivement sa conséquence hémodynamique.
 + Laryngoscopie, incision, pneumopéritoine et tractions viscérales sont des stimuli prévisibles. :: Les manipulations osseuses ou périostées et la pose d'un garrot en font également partie.
 + Avant chaque bolus, il faut estimer l'opioïde déjà actif et le temps opératoire restant. :: Sans quoi les effets s'additionnent de façon retardée, avec un surdosage relatif.
-+ Il faut attendre le délai d'action avant toute nouvelle administration. :: Répéter un bolus avant son plein effet est une erreur fréquente.
++ Il faut attendre le délai d'action avant de réinjecter. :: Répéter un bolus avant son plein effet est une erreur fréquente.
 - Un bolus en fin d'intervention est sans conséquence si la dose est faible. :: L'effet résiduel doit être intégré : cet opioïde sera-t-il encore utile lorsque son effet maximal surviendra ?
 > La conduite tient en six temps : anticiper le stimulus, adapter l'opioïde à sa cinétique, administrer la dose nécessaire, attendre le délai d'action, analyser la réponse, puis anticiper le postopératoire. Le bon niveau dépend de l'intensité nociceptive, de l'opioïde déjà actif et du temps opératoire restant, jamais d'une dose fixe.
 @ p. 100, 113 et 114
@@ -257,8 +257,8 @@ Concernant la conduite peropératoire des morphiniques, quelles propositions son
 QCU · Tachycardie peropératoire
 Un patient présente une tachycardie et une poussée hypertensive en cours d'intervention. Quelle conduite adopter ?
 - Administrer immédiatement un bolus de morphinique :: Tachycardie et hypertension ne signifient pas automatiquement un manque de morphinique.
-+ Rechercher d'abord un stimulus chirurgical et les autres causes possibles avant de titrer :: Profondeur hypnotique, ventilation, volémie, curarisation, température, vessie pleine ou infiltration d'adrénaline doivent être examinées.
-- Approfondir uniquement l'hypnose, la nociception étant alors couverte :: L'hypnose ne couvre pas la nociception : ce sont deux piliers distincts.
++ Rechercher le stimulus et les autres causes avant de titrer :: Profondeur hypnotique, ventilation, volémie, curarisation, température, vessie pleine ou infiltration d'adrénaline doivent être examinées.
+- Approfondir l'hypnose, qui suffit alors à couvrir la nociception :: L'hypnose ne couvre pas la nociception : ce sont deux piliers distincts.
 - Conclure à une hyperalgésie et administrer un antagoniste NMDA :: L'hyperalgésie se discute devant une douleur postopératoire rebelle à l'escalade, pas devant une réponse peropératoire isolée.
 - Ne rien faire, une stabilité hémodynamique n'étant pas un objectif :: Une réponse autonome non contrôlée peut être délétère selon le terrain.
 > Une tachycardie ou une hypertension ne signifient pas automatiquement un manque de morphinique. Il faut vérifier la présence d'un stimulus, la profondeur hypnotique, la ventilation, la volémie, la curarisation, la température, la vessie et les médicaments administrés. À l'inverse, une stabilité hémodynamique ne garantit pas une antinociception suffisante, notamment sous bêtabloquant, chez le sujet âgé ou sous anesthésie profonde.
@@ -278,9 +278,9 @@ QCM · Titration en salle de réveil
 Concernant la titration morphinique en salle de surveillance postinterventionnelle, quelles propositions sont exactes ?
 + Elle se construit par bolus successifs, selon la réponse du patient. :: 2 à 3 mg toutes les 5 à 10 minutes jusqu'à l'objectif d'évaluation de la douleur.
 + La fréquence respiratoire et le niveau de sédation sont évalués à chaque palier. :: Ce sont les premiers indices d'imprégnation.
-- La saturation seule suffit à écarter un surdosage. :: Sous oxygène, l'hypoventilation précède nettement la désaturation.
-- La dose totale est fixée d'emblée, en fonction du poids. :: Contrairement au peropératoire, la posologie se construit à la demande, en temps réel.
-- Les réinjections s'enchaînent sur la seule plainte douloureuse. :: Elles se raisonnent avec le délai d'action et la réponse observée.
+- Une saturation normale suffit à écarter un surdosage. :: Sous oxygène, l'hypoventilation précède nettement la désaturation.
+- La dose totale est fixée dès le départ, en fonction du poids. :: Contrairement au peropératoire, la posologie se construit à la demande, en temps réel.
+- Les réinjections s'enchaînent dès que le patient se plaint. :: Elles se raisonnent avec le délai d'action et la réponse observée.
 > La titration construit la posologie progressivement, par paliers, en visant un score de douleur cible. À chaque palier, on réévalue la douleur, la fréquence respiratoire et la sédation. C'est l'inverse d'une dose calculée d'emblée : on administre, on attend le délai d'action, on observe, puis on adapte.
 @ p. 70
 
@@ -317,7 +317,7 @@ Après un bolus intraveineux unique, quelle molécule atteint son pic de concent
 QCU · Relais après le rémifentanil
 Une chirurgie longue a été conduite sous rémifentanil. Que faut-il avoir fait avant d'arrêter la perfusion ?
 - Rien de particulier : son effet résiduel couvre les premières heures postopératoires :: Il ne laisse aucun relais analgésique : l'effet disparaît en quelques minutes.
-+ Avoir installé l'analgésie non opioïde et, si nécessaire, l'opioïde postopératoire, en leur laissant le temps d'agir :: L'analgésie postopératoire s'anticipe, elle ne se rattrape pas après coup.
++ Avoir installé le relais antalgique en lui laissant le temps d'agir :: L'analgésie postopératoire s'anticipe, elle ne se rattrape pas après coup.
 - Avoir augmenté la cible dans les dernières minutes :: Cela retarde le réveil sans assurer l'analgésie après l'arrêt.
 - Avoir prévu une antagonisation au réveil :: Antagoniser supprime l'analgésie résiduelle au moment où elle est le plus nécessaire.
 - Avoir arrêté tout autre antalgique pour évaluer la douleur réelle :: C'est l'inverse de la stratégie multimodale, qui se met en place dès l'induction.
@@ -328,8 +328,108 @@ QCU · Prurit après rachianalgésie
 Une patiente présente un prurit après une rachianalgésie morphinique. Quelle explication est exacte ?
 - Il s'agit d'une histaminolibération, à traiter par un antihistaminique :: Le prurit périmédullaire relève d'un mécanisme central, non histaminique.
 + Il s'agit d'un mécanisme central, que l'on traite par un antagoniste à très faible dose :: La dose utilisée ne supprime pas l'analgésie.
-- Il s'agit d'une réaction allergique, imposant l'arrêt de toute analgésie morphinique :: Ce n'est ni une allergie ni une indication d'arrêt de l'analgésie.
+- Il s'agit d'une réaction allergique, imposant l'arrêt de l'analgésie morphinique :: Ce n'est ni une allergie ni une indication d'arrêt de l'analgésie.
 - Il s'agit d'un signe précoce de surdosage, imposant une antagonisation complète :: Le prurit n'est pas un critère d'antagonisation complète.
 - Il s'agit d'un effet sans rapport avec la morphine administrée :: Le prurit est un effet connu de la voie périmédullaire.
 > Le prurit induit par voie périmédullaire n'est pas histaminique : c'est un mécanisme central. Les antihistaminiques ne correspondent donc pas à ce mécanisme ; on utilise un antagoniste à très faible dose, ou la nalbuphine, qui soulage le prurit sans annuler l'analgésie. Il ne faut pas le confondre avec l'histaminolibération de la morphine intraveineuse.
 @ p. 76, 87 et 88
+
+QCM · Leçons de l'histoire des opiacés
+Concernant les enseignements pharmacologiques de l'histoire des opiacés, quelles propositions sont exactes ?
++ La morphine est le principal alcaloïde antalgique de l'opium. :: La codéine est un antalgique faible et antitussif.
+- Les alcaloïdes de l'opium ont chacun une activité opioïde. :: La papavérine, spasmolytique, en est dépourvue.
++ Une voie rapide d'accès au cerveau accroît le potentiel addictif. :: L'injection, plus rapide que la voie orale, a fait apparaître la morphinomanie.
+- Une forte liposolubilité garantit une meilleure sécurité. :: L'héroïne, très liposoluble, entraîne dépendance rapide, tolérance et sevrage sévère.
+- Une forme à libération prolongée met à l'abri du mésusage. :: Écrasés, les comprimés libèrent toute la dose d'un coup.
+> L'opium contient plusieurs alcaloïdes aux effets différents. Purifier la morphine la rend plus dosable sans supprimer sa toxicité. Le potentiel addictif dépend de la molécule et de la vitesse d'accès au cerveau ; une molécule présentée comme plus sûre doit être évaluée avec la même rigueur.
+@ p. 6, 7, 14, 15, 17, 18 et 21
+
+QCU · Voies ascendantes
+Concernant les faisceaux ascendants du message nociceptif, quelle association est exacte ?
+- Spinothalamique : peur et mémorisation émotionnelle de la douleur :: C'est le faisceau spinoparabrachial.
++ Spinoréticulaire : éveil cortical, vigilance et réactions végétatives :: Tachycardie, hausse de la pression artérielle, sueurs.
+- Spinomésencéphalique : localisation et intensité de la douleur :: C'est le faisceau spinothalamique ; le spinomésencéphalique régule le message (contrôle descendant).
+- Spinoparabrachial : composante sensori-discriminative :: C'est le faisceau spinothalamique.
+- Spinoréticulaire : contrôle descendant inhibiteur :: C'est le rôle du faisceau spinomésencéphalique.
+> Spinothalamique : localisation, intensité, durée, qualité. Spinoréticulaire : éveil, vigilance, réactions végétatives. Spinomésencéphalique : régulation, contrôle descendant. Spinoparabrachial : peur, aversion, mémorisation émotionnelle.
+@ p. 34
+
+QCM · Conséquences d'une douleur non contrôlée
+Concernant les conséquences physiologiques d'une douleur aiguë non contrôlée, quelles propositions sont exactes ?
++ Elle augmente fréquence cardiaque, contractilité et résistances vasculaires. :: Par libération de catécholamines et réponse neuroendocrinienne.
++ Elle augmente la consommation myocardique en oxygène. :: Risque d'ischémie et de troubles du rythme chez le patient à risque cardiovasculaire.
+- Elle ne peut pas provoquer de bradycardie ni d'hypotension. :: Une réponse vagale peut plus rarement prédominer : bradycardie et hypotension.
++ Elle favorise une respiration superficielle et des atélectasies. :: Avec un risque d'infection pulmonaire.
+- Elle est sans effet sur la cicatrisation et le risque infectieux. :: Elle libère des cytokines pro-inflammatoires, favorise les infections et retarde la cicatrisation.
+> La douleur active le système sympathique et l'axe du stress : tachycardie, hypertension, hausse de la consommation myocardique en O2, hypoventilation, ralentissement du transit, troubles immunitaires. Le retentissement dépend du terrain : argument fort pour une analgésie efficace chez le coronarien.
+@ p. 36 à 38
+
+QCU · Effet placebo
+Un patient soulagé par une injection sans principe actif redevient douloureux après une injection de naloxone. Quelle explication est exacte ?
+- La naloxone antagonise directement le liquide injecté au patient. :: Le liquide n'a pas d'action propre à antagoniser.
++ La naloxone bloque les opioïdes endogènes libérés par le patient. :: Une partie de l'effet placebo passe par le système opioïde endogène.
+- L'effet placebo ne relève que de l'imagination du patient. :: Il peut être réel et mesurable, par une modulation physiologique.
+- La naloxone a un effet algogène direct, sans lien avec les récepteurs. :: Elle bloque les récepteurs ; elle ne crée pas la douleur.
+- Le patient a développé une tolérance aiguë au placebo. :: La tolérance concerne un opioïde administré, pas un placebo.
+> L'effet placebo est une réponse bénéfique liée à l'attente et au contexte de soin. Dans la douleur, une partie passe par la libération d'opioïdes endogènes, d'où son blocage partiel par la naloxone : un argument pour la relation soignant-patient et pour la rigueur des essais.
+@ p. 46
+
+QCM · Oxycodone
+Concernant l'oxycodone, quelles propositions sont exactes ?
++ Sa biodisponibilité orale est élevée et prévisible. :: 60 à 87 %, environ deux fois celle de la morphine.
+- Elle produit un métabolite actif comparable au M6G de la morphine. :: Elle n'a pas de métabolite actif significatif.
++ Elle s'accumule en insuffisance rénale ou hépatique. :: Les doses doivent être réduites.
++ Son principal piège est l'interaction avec les inhibiteurs du CYP3A4. :: Azolés, clarithromycine, ritonavir.
+- Sa forme à libération prolongée est le relais postopératoire de choix. :: Le relais oral postopératoire se fait en libération immédiate, sur une durée courte.
+> L'oxycodone est l'opioïde du relais oral postopératoire : délai d'environ 15 à 30 minutes per os, libération immédiate de 4 à 6 heures, puissance environ double de la morphine orale. Vigilance : accumulation en insuffisance rénale ou hépatique, interactions par le CYP3A4.
+@ p. 55
+
+QCU · AIVOC et overshoot
+Lors du lancement d'une cible en AIVOC, la concentration plasmatique calculée dépasse transitoirement la cible. Quelle explication est exacte ?
++ La pompe crée un excès plasmatique pour accélérer l'équilibration au site effet. :: Elle réduit ensuite le débit selon les prévisions du modèle.
+- La pompe est mal programmée et doit être arrêtée. :: C'est le fonctionnement normal du modèle.
+- La concentration au site effet dépasse elle aussi la cible au même moment. :: Elle monte plus progressivement vers la cible.
+- La valeur affichée est une mesure directe du sang du patient. :: C'est une estimation du modèle.
+- Le phénomène signe un surdosage chez un patient obèse. :: C'est le principe de l'AIVOC, quel que soit le gabarit.
+> En AIVOC, le soignant choisit la cible au site effet ; la pompe, à partir d'un modèle et des données du patient (âge, poids, taille, sexe, masse maigre pour Minto), délivre un overshoot plasmatique puis module le débit. Les valeurs affichées sont estimées et moins fiables aux extrêmes de gabarit, en choc ou aux âges extrêmes.
+@ p. 64 et 65
+
+QCM · Contre-indications et précautions
+Concernant les contre-indications et précautions d'usage des morphiniques en routine, quelles propositions sont exactes ?
++ Le traumatisme crânien avec hypertension intracrânienne non ventilé est une contre-indication. :: Hypoventilation, hausse de la capnie, puis aggravation de la pression intracrânienne.
++ L'association aux IMAO non sélectifs pris dans les 15 jours est contre-indiquée. :: Risque de syndrome sérotoninergique sévère.
+- L'enfant et le sujet âgé sont des contre-indications formelles. :: Pas de contre-indication formelle, mais une adaptation posologique impérative.
++ L'insuffisance respiratoire décompensée non assistée en fait partie. :: Comme l'insuffisance hépatocellulaire sévère.
+- Ces contre-indications s'appliquent de la même façon en situation d'urgence vitale. :: Elles concernent l'usage de routine.
+> Contre-indications usuelles (variables selon la molécule et la voie) : hypersensibilité, insuffisance hépatocellulaire sévère, insuffisance respiratoire décompensée non assistée, IMAO non sélectifs, traumatisme crânien avec HTIC non ventilé, allaitement. Chez un patient ventilé, la capnie est contrôlée : la situation diffère.
+@ p. 71 et 83
+
+QCM · Présentations
+Concernant les présentations usuelles des morphiniques et de leurs antagonistes, quelles propositions sont exactes ?
++ Le rémifentanil se présente en poudre à reconstituer puis à diluer. :: Par exemple 2 mg dans 100 mL, soit 20 µg/mL.
+- Le sufentanil pour l'anesthésie générale est présenté à 50 µg/mL. :: La solution prête à l'emploi est à 5 µg/mL.
++ Pour la titration, la naloxone est diluée à 40 µg/mL. :: 0,4 mg (1 mL) complétés à 10 mL.
+- La nalbuphine pour le nourrisson s'utilise à 1 mg/mL. :: Elle est rediluée à 0,1 mg/mL ; confondre les deux concentrations décuple la dose.
++ La morphine de titration est préparée à 1 mg/mL. :: À partir d'ampoules de 10 mg/1 mL.
+> Rémifentanil : poudre de 1, 2 ou 5 mg à reconstituer et diluer (20 ou 50 µg/mL). Sufentanil AG : 5 µg/mL. Naloxone : 40 µg/mL pour la titration. Nalbuphine : 1 mg/mL, 0,1 mg/mL chez le nourrisson. Morphine : 1 mg/mL. Vérifier mg, µg et volume final.
+@ p. 91
+
+QCM · Repères posologiques
+Concernant les repères posologiques des morphiniques chez l'adulte, quelles propositions sont exactes ?
++ Sufentanil à l'induction : 0,1 à 0,5 µg/kg. :: Puis réinjections de 0,1 à 0,2 µg/kg selon la stimulation.
+- Alfentanil à l'induction : 2 à 4 µg/kg. :: La dose est de 20 à 40 µg/kg, avec des réinjections de 5 à 20 µg/kg.
++ Rémifentanil en AIVOC : cible d'entretien de 2 à 8 ng/mL selon la stimulation. :: En perfusion simple : 0,05 à 0,5 µg/kg/min.
+- Les cibles d'AIVOC du sufentanil s'expriment en µg/mL. :: Elles s'expriment en ng/mL : 0,3 à 0,5 à l'induction, 0,1 à 0,5 en entretien.
+- Morphine en titration : bolus de 10 mg répétés à 5 minutes d'intervalle. :: Les bolus sont de 2 à 3 mg toutes les 5 à 10 minutes.
+> Bolus en µg/kg, perfusion en µg/kg/min, AIVOC en ng/mL. Ces repères sont des points de départ, à adapter à l'âge, au poids, au terrain et à l'intensité de la chirurgie.
+@ p. 63, 70 et 103 à 106
+
+QCU · Neurochirurgie éveillée
+Pour une craniotomie avec réveil peropératoire et tests neurologiques, quel morphinique est le plus adapté ?
+- Morphine en bolus répétés pendant l'intervention :: Son délai et son pic tardifs empêchent un réveil rapide et prévisible.
++ Rémifentanil en AIVOC, avec une cible réduite pendant les tests :: Environ 1 à 2 ng/mL en phase de coopération, puis remontée pour la fermeture.
+- Sufentanil en réinjections rapprochées jusqu'aux tests :: Son effet résiduel gêne la coopération du patient.
+- Fentanyl en perfusion continue pendant la craniotomie :: Il s'accumule et retarde le réveil.
+- Nalbuphine en bolus à l'induction puis à la demande :: Agoniste-antagoniste à effet plafond, elle ne permet pas ce pilotage.
+> Le rémifentanil en AIVOC permet de passer rapidement de l'anesthésie à la coopération pour les tests, puis de remonter la cible pour la fermeture, en anticipant le relais antalgique.
+@ p. 108 et 112
