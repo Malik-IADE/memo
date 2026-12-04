@@ -1,86 +1,118 @@
 // Cours 2.4 – Hypnotiques, benzodiazépines et neuroleptiques
-// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées).
+// Relu le 4 décembre 2026 d'après le support « Hypnotique Benzo avec notes » (seules les notions présentes dans le cours sont gardées).
 // Format Mémo : « question :: réponse » ; \n = puce ; \n- = sous-puce ; « Titre : texte » en gras.
+// « //= ancienne question » : carte reformulée ou fusionnée, la progression est conservée.
 
 # IADE – Pharmacologie – Hypnotiques et benzodiazépines
 
 // ---------- Récepteurs ----------
-Quelle est la différence clé entre une benzodiazépine et le propofol sur le récepteur GABA-A ? :: Benzodiazépine : modulateur, elle renforce l'effet du GABA mais n'agit pas sans lui → effet plafond seule\nPropofol, barbituriques : peuvent ouvrir le canal eux-mêmes à forte dose → pas de plafond
+Quelles sont les deux façons d'endormir, au niveau des récepteurs ? :: Renforcer le frein GABA-A : propofol, thiopental, étomidate, benzodiazépines, halogénés\nBloquer l'accélérateur NMDA : kétamine, protoxyde d'azote, xénon\nGABA-A : canal chlore ; son ouverture hyperpolarise le neurone\nRésultat commun : perte de conscience, amnésie, immobilité
+Quelle est la différence clé entre une benzodiazépine et le propofol sur le récepteur GABA-A ? :: Benzodiazépine : modulateur, elle renforce l'effet du GABA mais n'agit pas sans lui → effet plafond seule\nPropofol, barbituriques : peuvent ouvrir le canal eux-mêmes à forte dose → pas de plafond\nLe plafond disparaît avec l'alcool, les morphiniques ou un autre hypnotique
 
 // ---------- Pharmacocinétique générale ----------
-Pourquoi un patient se réveille-t-il après un bolus d'hypnotique alors que le produit n'est pas encore éliminé ? :: Par redistribution : le produit quitte le cerveau vers le muscle puis la graisse\nLa durée d'action n'est pas la demi-vie d'élimination
-Quels hypnotiques ont une demi-vie contextuelle faible et lesquels l'ont très augmentée ? :: Faible et stable : propofol, étomidate\nTrès augmentée : thiopental, midazolam, diazépam
-Quels terrains majorent l'effet ou l'accumulation des hypnotiques ? :: Sujet âgé\nObésité (stockage des produits liposolubles)\nHypoalbuminémie : plus de forme libre\nInsuffisance hépatique ou rénale\nBas débit cardiaque : effet retardé, risque de réinjecter trop tôt
+De quoi dépend le délai d'action d'un hypnotique injecté par voie intraveineuse ? :: Liposolubilité : plus elle est forte, plus le passage cérébral est rapide\nFraction libre : la part liée à l'albumine ne traverse pas\n- Hypoalbuminémie (dénutrition, réanimation) : effet majoré\nIonisation : la forme non ionisée au pH sanguin traverse
+Pourquoi un patient se réveille-t-il après un bolus d'hypnotique alors que le produit n'est pas encore éliminé ? :: Par redistribution : le produit quitte le cerveau vers le muscle puis la graisse\nLa durée d'action n'est pas la demi-vie d'élimination\nPrudence avant de réinjecter : le produit est toujours là
+Quels hypnotiques ont une demi-vie contextuelle faible et lesquels l'ont très augmentée ? :: Faible et stable : propofol, étomidate\nTrès augmentée : thiopental, midazolam, diazépam\nPlus la perfusion est longue, plus la demi-vie contextuelle s'allonge
+Quels terrains majorent l'effet ou l'accumulation des hypnotiques ? :: Sujet âgé, nouveau-né (immaturité enzymatique)\nObésité : stockage des produits liposolubles\nInsuffisance hépatique : moins de métabolisme, albumine basse\nInsuffisance rénale : métabolites actifs non éliminés\nInhibiteur du CYP450, bas débit cardiaque, perfusion prolongée
 
 // ---------- Propofol ----------
-Quelle est la dose d'induction du propofol chez l'adulte ? :: 2 à 3 mg/kg IV
-Quelle dose de propofol chez le sujet âgé ? :: Environ 1 mg/kg après 65 ans\n0,3 à 0,5 mg/kg après 80 ans\n20 mg peuvent suffire à provoquer une apnée
-Quelles sont les concentrations du propofol, et quel piège en découle ? :: 1 % = 10 mg/mL\n2 % = 20 mg/mL\n→ toujours lire la concentration avant de prélever
-Quelles règles d'asepsie respecter avec le propofol ? :: Préparation extemporanée, matériel à usage unique\nSeringue jetée au bout de 6 h\nTubulure changée toutes les 12 h
-Quels sont les effets cardiovasculaires du propofol ? :: Vasodilatation artérielle et veineuse → hypotension\nPas de tachycardie réflexe (effet sympatholytique)\nPrudence en cas d'hypovolémie ou de rétrécissement aortique
-Quels sont les effets respiratoires du propofol ? :: Apnée fréquente après le bolus\nForte dépression des réflexes laryngés : intubation sans curare possible\nBronchodilatation
-Comment limiter la douleur à l'injection du propofol ? :: Grosse veine\nLidocaïne ou morphinique avant l'injection
-L'allergie à l'œuf contre-indique-t-elle le propofol ? :: Non : l'émulsion contient de la lécithine purifiée, pas les protéines allergisantes de l'œuf
-Qu'est-ce que le syndrome de perfusion du propofol (PRIS) ? :: Une complication des perfusions prolongées à forte dose\nAcidose lactique, rhabdomyolyse, hyperkaliémie\nTroubles du rythme, défaillance cardiaque\nUrines vertes possibles
-Quels sont les facteurs de risque du syndrome de perfusion du propofol ? :: Perfusion à plus de 4 mg/kg/h pendant plus de 48 h\nEnfant\nCatécholamines, corticoïdes
+//= Quelle est la dose d'induction du propofol chez l'adulte ?
+//= Quelle dose de propofol chez le sujet âgé ?
+Quelles sont les doses de propofol selon le terrain ? :: Adulte : 2 à 3 mg/kg IV ; enfant : 3 à 4 mg/kg\nAprès 65 ans : environ 1 mg/kg\nAprès 80 ans : 0,3 à 0,5 mg/kg (20 mg peuvent suffire à provoquer une apnée)\nEntretien : 4 à 12 mg/kg/h ou AIVOC
+Pourquoi injecter le propofol lentement ? :: Moins de produit nécessaire pour endormir\nMoins d'hypotension\nMoins d'apnées de plus de 30 secondes\nLe délai est plus long : laisser le temps d'agir avant de réinjecter
+//= Quelles sont les concentrations du propofol, et quel piège en découle ?
+//= Quelles règles d'asepsie respecter avec le propofol ?
+Que retenir de la présentation du propofol ? :: 1 % = 10 mg/mL, 2 % = 20 mg/mL : lire la concentration avant de prélever\nÉmulsion lipidique sans conservateur : bon milieu de culture\nPréparation extemporanée, matériel à usage unique\nSeringue jetée au bout de 6 h, tubulure changée toutes les 12 h
+Quels sont les effets cardiovasculaires du propofol ? :: Vasodilatation artérielle et veineuse → hypotension\nPas de tachycardie réflexe (effet sympatholytique)\nInotropisme : effet discuté, sans conséquence aux doses usuelles\nPrudence en cas d'hypovolémie, chez le sujet âgé ou en cas de rétrécissement aortique
+Quels sont les effets respiratoires du propofol ? :: Apnée fréquente après le bolus\nForte dépression des réflexes laryngés : intubation sans curare possible\nBronchodilatation\nPas d'effet analgésique : un morphinique reste nécessaire
+//= Comment limiter la douleur à l'injection du propofol ?
+//= L'allergie à l'œuf contre-indique-t-elle le propofol ?
+Comment limiter la douleur à l'injection du propofol, et que penser de l'allergie à l'œuf ? :: Grosse veine, lidocaïne ou morphinique avant l'injection\nFormulations à triglycérides à chaîne moyenne ou longue : moins douloureuses\nAllergie à l'œuf : pas une contre-indication (lécithine purifiée, pas les protéines allergisantes)
+//= Quels sont les facteurs de risque du syndrome de perfusion du propofol ?
+//= Qu'est-ce que le syndrome de perfusion du propofol (PRIS) ?
+Qu'est-ce que le syndrome de perfusion du propofol (PRIS), et chez qui ? :: Perfusion de plus de 4 mg/kg/h pendant plus de 48 h ; enfant, catécholamines, corticoïdes, jeûne glucidique\nAcidose lactique, rhabdomyolyse, hyperkaliémie\nBradycardie, troubles du rythme, défaillance cardiaque\nUrines vertes possibles\nConduite : arrêt immédiat de la perfusion
 
 // ---------- Étomidate ----------
-Quelle est la dose d'induction de l'étomidate ? :: 0,2 à 0,3 mg/kg IV
-Pour quels patients choisir l'étomidate à l'induction ? :: Patients à risque hémodynamique : choc, hypovolémie, coronarien, rétrécissement aortique\nSes effets hémodynamiques sont minimes
-Pourquoi l'étomidate ne s'utilise-t-il jamais en entretien ni en sédation ? :: Il inhibe la synthèse du cortisol (11β-hydroxylase surrénalienne), dès une dose unique et jusqu'à 24 h
-Quels sont les effets indésirables de l'étomidate ? :: Inhibition du cortisol\nDouleur à l'injection\nMyoclonies\nNausées et vomissements postopératoires
+//= Quelle est la dose d'induction de l'étomidate ?
+//= Pour quels patients choisir l'étomidate à l'induction ?
+Quelle dose d'étomidate, et pour quels patients ? :: 0,2 à 0,3 mg/kg IV, en induction uniquement\nPatients à risque hémodynamique : choc, hypovolémie, coronarien, rétrécissement aortique\nEffets hémodynamiques minimes, même sur un cœur pathologique\nPas d'effet analgésique : associer un morphinique pour l'intubation
+//= Pourquoi l'étomidate ne s'utilise-t-il jamais en entretien ni en sédation ?
+//= Quels sont les effets indésirables de l'étomidate ?
+Quelles sont les limites de l'étomidate ? :: Inhibition de la synthèse du cortisol (11β-hydroxylase), dès une dose unique et jusqu'à 24 h → pas d'entretien ni de sédation prolongée\nDouleur à l'injection +++\nMyoclonies : fréquentes chez le sujet jeune non prémédiqué, ni réveil ni crise\nNausées et vomissements
+Étomidate ou kétamine chez le patient grave ? :: Mortalité comparable avec l'une ou l'autre\nÉtomidate : moins de collapsus à l'intubation\nKétamine : pas d'effet sur la surrénale, mais prudence chez le coronarien\nDans les deux cas : doses réduites
 
 // ---------- Kétamine ----------
-Quel est le mécanisme d'action de la kétamine ? :: Antagoniste du récepteur NMDA\nElle produit une anesthésie dissociative
-Quelle est la dose d'induction IV de la kétamine ? :: 1 à 2 mg/kg
-Quelle dose de kétamine utilise-t-on en IM ? :: 5 à 10 mg/kg, chez un patient agité sans voie veineuse
-Quels sont les effets cardiovasculaires de la kétamine ? :: Effet sympathomimétique : PA, fréquence et débit cardiaques augmentés\nConsommation d'O2 du myocarde augmentée : prudence chez le coronarien
-Pourquoi la kétamine peut-elle provoquer un collapsus chez un patient en choc ? :: Ses réserves en catécholamines sont épuisées : l'effet inotrope négatif de la kétamine est démasqué
-Quels sont les effets respiratoires de la kétamine ? :: Ventilation spontanée préservée\nExcellent bronchodilatateur\nHypersalivation\nRéflexes laryngés conservés mais pas forcément protecteurs
-Quels sont les effets neurologiques de la kétamine ? :: Débit sanguin cérébral augmenté\nPas d'effet anticonvulsivant\nEffets psychodysleptiques : hallucinations, dysphorie
-Dans quelles situations la kétamine est-elle un hypnotique de choix ? :: Patient en choc (doses réduites)\nAsthmatique\nUrgence : voie IM possible, ventilation spontanée préservée
-Dans quelles situations éviter la kétamine ? :: Coronarien instable\nPatient psychotique\nGlobe oculaire ouvert
+//= Quels sont les effets neurologiques de la kétamine ?
+//= Quel est le mécanisme d'action de la kétamine ?
+Quel est le mécanisme d'action de la kétamine, et ses effets sur le cerveau ? :: Antagoniste non compétitif du récepteur NMDA\nAnesthésie dissociative : yeux ouverts, nystagmus, réflexes conservés\nDéréalisation, hallucinations, rêves, surtout au réveil\nCMRO2 et débit sanguin cérébral augmentés\nAnalgésique dès les faibles doses
+//= Quelle est la dose d'induction IV de la kétamine ?
+//= Quelle dose de kétamine utilise-t-on en IM ?
+Quelles doses de kétamine selon l'objectif ? :: Induction IV : 1 à 2 mg/kg (délai 30 à 60 s)\nInduction IM : 5 à 10 mg/kg, patient agité sans voie veineuse\nAntalgie : bolus ≤ 0,5 mg/kg, souvent 0,15 à 0,3 mg/kg\nEntretien anti-hyperalgésique : 0,125 à 0,25 mg/kg/h\nS-kétamine : doses divisées par deux
+//= Pourquoi la kétamine peut-elle provoquer un collapsus chez un patient en choc ?
+Quels sont les effets cardiovasculaires de la kétamine ? :: Effet sympathomimétique : PA, fréquence et débit cardiaques augmentés\nTravail et consommation d'O2 du myocarde augmentés : prudence chez le coronarien\nSi les réserves en catécholamines sont épuisées : l'effet inotrope négatif direct est démasqué → collapsus
+Quels sont les effets respiratoires de la kétamine ? :: Ventilation spontanée préservée (baisse transitoire après un bolus rapide)\nBronchodilatateur : utile dans l'asthme aigu grave\nHypersalivation et hypersécrétion bronchique\nRéflexes laryngés conservés mais pas protecteurs
+Quel est l'intérêt de la kétamine à faible dose avec les morphiniques ? :: Elle bloque la sensibilisation centrale (récepteurs NMDA)\nElle limite la tolérance aiguë et l'hyperalgésie aux morphiniques, surtout après rémifentanil à forte dose\nElle réduit la consommation de morphine et la douleur postopératoire
+//= Dans quelles situations éviter la kétamine ?
+//= Dans quelles situations la kétamine est-elle un hypnotique de choix ?
+Dans quelles situations la kétamine est-elle un hypnotique de choix, et quand l'éviter ? :: De choix : patient en choc (doses réduites), asthmatique, urgence sans voie veineuse\nÀ éviter : coronarien instable, patient psychotique, globe oculaire ouvert\nHTIC : contre-indication discutée, données rassurantes en ventilation contrôlée
 
 // ---------- Thiopental ----------
-Pourquoi le thiopental est-il dangereux en cas d'extravasation ? :: Sa solution est très alcaline (pH > 10) : risque de nécrose\nL'injection intra-artérielle provoque spasme et ischémie
-Quelle est la dose d'induction du thiopental ? :: 5 à 7 mg/kg, sans dépasser 500 mg
-Dans quelles situations le thiopental est-il encore utilisé ? :: État de mal épileptique réfractaire : anticonvulsivant puissant\nHTIC réfractaire : baisse du métabolisme cérébral, du débit sanguin cérébral et de la PIC
+//= Pourquoi le thiopental est-il dangereux en cas d'extravasation ?
+//= Quelle est la dose d'induction du thiopental ?
+Comment se présente le thiopental, et à quelle dose ? :: Barbiturique en poudre, à dissoudre juste avant l'emploi (eau ou NaCl 0,9 %)\n500 mg dans 20 mL = 25 mg/mL = 2,5 % (1 % chez l'enfant)\nSolution très alcaline (pH > 10) : nécrose si extravasation, spasme et ischémie si injection intra-artérielle\nPrécipite avec les solutions acides (rocuronium)\nDose : 5 à 7 mg/kg, sans dépasser 500 mg
+Quelle est la cinétique du thiopental ? :: Délai le plus court des hypnotiques IV : 20 à 40 s\nDurée d'un bolus : 5 à 15 min, par redistribution\nDemi-vie d'élimination : 6 à 11 h → accumulation massive en réinjections ou en perfusion\nInutilisable en entretien
+Dans quelles situations le thiopental est-il encore utilisé ? :: État de mal épileptique réfractaire : anticonvulsivant puissant\nHTIC réfractaire : baisse du métabolisme cérébral, du débit sanguin cérébral et de la PIC\nMal toléré chez l'hypovolémique, l'insuffisant cardiaque et le coronarien instable (veinodilatation, inotrope négatif)
 Quel hypnotique est contre-indiqué en cas de porphyrie aiguë, et pourquoi ? :: Le thiopental (barbiturique)\nIl induit la synthèse des porphyrines : risque de crise aiguë\nAlternative : propofol
 
 // ---------- Choisir l'hypnotique ----------
-Quel hypnotique choisir chez un patient en choc ou hypovolémique ? :: Étomidate, ou kétamine à dose réduite\nÉviter le propofol et le thiopental
-Quel hypnotique choisir chez un coronarien instable ? :: L'étomidate\nÉviter la kétamine (tachycardie)
-Quel hypnotique choisir chez un asthmatique ou un BPCO ? :: Le propofol ou la kétamine (la kétamine est le meilleur bronchodilatateur)\nÉviter le thiopental
-Quel hypnotique permet d'intuber sans curare ? :: Le propofol, associé à un morphinique
+//= Quel hypnotique choisir chez un coronarien instable ?
+Quel hypnotique choisir chez un patient en choc ou hypovolémique ? :: Étomidate, ou kétamine à dose réduite\nÉviter le propofol et le thiopental\nCoronarien instable ou rétrécissement aortique serré : étomidate (éviter la kétamine, tachycardie)
+//= Quel hypnotique permet d'intuber sans curare ?
+//= Quel hypnotique choisir chez un asthmatique ou un BPCO ?
+Quel hypnotique choisir chez un asthmatique, en ambulatoire ou pour intuber sans curare ? :: Asthme, BPCO, bronchospasme : propofol ou kétamine (éviter le thiopental)\nAmbulatoire : propofol\nIntubation sans curare : propofol + morphinique\nHTIC ou état de mal : propofol, thiopental
 
 // ---------- Benzodiazépines ----------
-Quels sont les effets des benzodiazépines ? :: Anxiolytique\nHypnotique et sédatif\nAmnésiant (amnésie antérograde)\nAnticonvulsivant\nMyorelaxant
-Quels sont les effets indésirables importants des benzodiazépines ? :: Dépression respiratoire, surtout associées à d'autres dépresseurs\nHypotension\nTolérance et sevrage en traitement chronique
-Qu'est-ce que l'effet paradoxal des benzodiazépines ? :: Une désinhibition au lieu d'une sédation : agitation, agressivité, logorrhée, euphorie
-Que faire devant un effet paradoxal des benzodiazépines ? :: Ne pas augmenter les doses (risque de dépression respiratoire)\nSécuriser, rassurer\nFlumazénil titré à discuter
-Quels sont les risques des benzodiazépines chez le sujet âgé ? :: Confusion, delirium, chutes\nDysfonction cognitive postopératoire\nÀ éviter en prémédication
+//= Quels sont les effets indésirables importants des benzodiazépines ?
+//= Quels sont les effets des benzodiazépines ?
+Quels sont les effets des benzodiazépines, et leurs revers ? :: Cinq effets : anxiolytique, hypnotique, anticonvulsivant, myorelaxant, amnésiant antérograde\nSixième effet : tolérance → besoins accrus, sevrage à l'arrêt brutal\nRevers : dépression respiratoire (surtout en association), hypotension, troubles cognitifs, chutes, passage placentaire
+Comment classe-t-on les benzodiazépines ? :: Selon l'effet dominant, les autres effets persistant\nHypnotique : midazolam, rémimazolam\nAnxiolytique : diazépam, bromazépam, alprazolam, lorazépam, oxazépam\nAnticonvulsivant : clonazépam, diazépam, midazolam\nZolpidem et zopiclone : pas des benzodiazépines, mais même récepteur
+Comment les benzodiazépines sont-elles métabolisées ? :: Deux voies hépatiques :\n- Oxydation par le CYP3A4 puis conjugaison : midazolam, diazépam, alprazolam → métabolites souvent actifs\n- Glucuronoconjugaison directe : lorazépam, oxazépam, témazépam → pas de métabolite actif, voie préservée chez le sujet âgé et l'insuffisant hépatique\nÉlimination rénale seulement après métabolisme
+Quelles interactions majorent l'effet d'une benzodiazépine ? :: Pharmacodynamiques (sédation, dépression respiratoire, hypotension) : morphiniques, alcool, autres hypnotiques, neuroleptiques sédatifs, antihistaminiques H1, agonistes α2, gabapentinoïdes\nPharmacocinétiques : inhibiteurs du CYP3A4 (azolés, macrolides, antiprotéases, pamplemousse) → accumulation\nInducteurs (rifampicine, antiépileptiques, millepertuis) → efficacité moindre
+//= Que faire devant un effet paradoxal des benzodiazépines ?
+//= Qu'est-ce que l'effet paradoxal des benzodiazépines ?
+Qu'est-ce que l'effet paradoxal des benzodiazépines, et que faire ? :: Désinhibition au lieu d'une sédation : agitation, agressivité, logorrhée, euphorie\nSurtout chez l'enfant, le sujet âgé, le patient alcoolique, à dose modérée\nNe pas augmenter les doses (risque de dépression respiratoire)\nSécuriser, rassurer ; flumazénil titré à discuter
+Quels pièges guettent au bloc un patient traité par benzodiazépine au long cours ? :: Tolérance : anxiété à l'arrivée, besoins accrus en propofol\nRisque de sevrage si on arrête brutalement : agitation, tremblements, convulsions, confusion\nPoursuivre le traitement jusqu'au matin de l'intervention\nSevrage parfois retardé de plusieurs jours (diazépam)
 
 // ---------- Midazolam ----------
-Quel est le profil du midazolam ? :: Benzodiazépine à dominante sédative et amnésiante\nHydrosoluble dans l'ampoule (injection non douloureuse), liposoluble dans le sang (passage cérébral rapide)
-Quel est le délai de l'effet maximal du midazolam par voie IV ? :: Environ 5 min (pic plasmatique en 2 à 3 min)\nAttendre l'effet maximal avant de réinjecter
-Comment titrer le midazolam pour une sédation procédurale chez l'adulte ? :: 1 à 2,5 mg IV lent\nPuis 1 mg toutes les 3 à 5 min selon l'effet
-Comment titrer le midazolam chez un sujet âgé ou associé à un morphinique ? :: 0,5 à 1 mg au départ, réinjections de 0,5 mg\nDose totale souvent inférieure à 3,5 mg
-Quels pièges guettent au bloc un patient traité par benzodiazépine au long cours ? :: Tolérance : anxiété à l'arrivée, besoins accrus en propofol\nRisque de sevrage si on arrête brutalement : agitation, tremblements, convulsions, confusion
+//= Quel est le profil du midazolam ?
+Quel est le profil du midazolam, et par quelles voies l'administrer ? :: Benzodiazépine à dominante sédative et amnésiante, hydrosoluble dans l'ampoule, liposoluble dans le sang\nIV : biodisponibilité 100 %, pic en 2 à 3 min\nIM : plus de 90 %, pic vers 30 min\nOrale : environ 40 % (premier passage hépatique) ; rectale : environ 50 %\nBuccale ou intranasale : 50 à 75 %, pic en 10 à 15 min (crise convulsive)
+Quel est le délai de l'effet maximal du midazolam par voie IV ? :: Environ 5 min (pic plasmatique en 2 à 3 min)\nAttendre l'effet maximal avant de réinjecter\nSinon les doses se superposent : dépression respiratoire retardée
+//= Comment titrer le midazolam chez un sujet âgé ou associé à un morphinique ?
+Comment titrer le midazolam pour une sédation procédurale chez l'adulte ? :: 1 à 2,5 mg IV lent, puis 1 mg toutes les 3 à 5 min selon l'effet\nSujet âgé, fragile ou associé à un morphinique : 0,5 à 1 mg au départ, réinjections de 0,5 mg, total souvent < 3,5 mg\nToujours : SpO2, O2, ballon-masque, aspiration et flumazénil à portée de main
+Chez qui le midazolam s'accumule-t-il ? :: Sujet âgé : demi-vie × 2 à 4, confusion et chutes\nRéanimation, perfusion prolongée : demi-vie jusqu'à × 6\nCirrhose, bas débit : métabolisme hépatique diminué\nInsuffisance rénale : α-hydroxymidazolam (métabolite actif) non éliminé\nInhibiteur du CYP3A4 : effet nettement prolongé
+Qu'est-ce que le rémimazolam ? :: Une benzodiazépine porteuse d'une liaison ester, comme le rémifentanil\nHydrolysée par les carboxylestérases en métabolite inactif : pas d'accumulation\nMoins d'hypotension et d'apnées que le propofol, pas de douleur à l'injection\nAntagonisable par le flumazénil\nEn France : sédation procédurale de l'adulte
 
 // ---------- Flumazénil ----------
-Quelles sont les indications du flumazénil ? :: Surdosage en benzodiazépine (coma calme, dépression respiratoire, sédation trop profonde)\nRéveil prolongé après sédation au midazolam
-Quelle est la posologie du flumazénil chez l'adulte ? :: 0,2 mg IV, puis 0,1 mg toutes les 60 s selon la réponse\nMaximum : 1 mg en anesthésie, 2 mg en réanimation\nSi resédation : perfusion de 0,1 à 0,4 mg/h
-Pourquoi faut-il surveiller longtemps un patient après du flumazénil ? :: Risque de resédation : son action est plus courte que celle de la benzodiazépine\nSurveillance prolongée, réinjections ou perfusion
-Pourquoi le flumazénil peut-il provoquer des convulsions ? :: Il lève brutalement un frein inhibiteur (GABA)\nRisque surtout chez l'épileptique traité par benzodiazépine, en cas d'intoxication aux tricycliques ou chez le patient sous benzodiazépine au long cours
+//= Quelle est la posologie du flumazénil chez l'adulte ?
+//= Quelles sont les indications du flumazénil ?
+Quelles sont les indications et la posologie du flumazénil ? :: Surdosage en benzodiazépine, sédation procédurale trop profonde, réveil prolongé après midazolam\n0,2 mg IV en 15 s, puis 0,1 mg toutes les 60 s\nDose habituelle 0,3 à 0,6 mg ; maximum 1 mg en anesthésie, 2 mg en réanimation\nSi resédation : perfusion de 0,1 à 0,4 mg/h\nObjectif : ventilation et vigilance suffisantes, pas un éveil complet
+Pourquoi faut-il surveiller longtemps un patient après du flumazénil ? :: Risque de resédation : demi-vie de 40 à 80 min, plus courte que celle de la benzodiazépine\nSurveillance prolongée en SSPI, repère d'au moins 2 h après la dernière dose\nRéinjections ou relais en perfusion si besoin
+Pourquoi le flumazénil peut-il provoquer des convulsions ? :: Il lève brutalement un frein inhibiteur (GABA)\nRisque surtout chez l'épileptique traité par benzodiazépine, en cas d'intoxication aux tricycliques ou chez le patient sous benzodiazépine au long cours (sevrage aigu)
 
 // ---------- Neuroleptiques ----------
-À quoi servent le dropéridol et l'halopéridol en anesthésie ? :: Dropéridol : prévention des nausées et vomissements postopératoires\nHalopéridol : délire, agitation
-Quel est le principal risque cardiaque des neuroleptiques ? :: L'allongement du QT → torsades de pointes\nBradycardie possible
-Que vérifier avant d'administrer du dropéridol ? :: ECG récent si facteur de risque\nKaliémie et magnésémie corrigées\nPas d'association avec d'autres médicaments qui allongent le QT
-Qu'est-ce qu'un syndrome extrapyramidal sous neuroleptique ? :: Dyskinésies aiguës dès les premières doses : torticolis, crise oculogyre, trismus\nOu syndrome parkinsonien : rigidité, tremblement\nTraitement : anticholinergique
-Qu'est-ce que le syndrome malin des neuroleptiques ? :: Rigidité, hyperthermie, troubles de conscience, dysautonomie, CPK très élevées\nIl s'installe en quelques jours après l'introduction ou l'augmentation du neuroleptique
-Que faire devant un syndrome malin des neuroleptiques ? :: Arrêt immédiat du neuroleptique\nRefroidissement, réanimation\nDantrolène discuté
+À quoi servent le dropéridol et l'halopéridol en anesthésie ? :: Butyrophénones, antagonistes dopaminergiques D2\nDropéridol : prévention des NVPO, 0,625 à 1,25 mg IV en fin d'intervention\nHalopéridol : délire, agitation\nMétoclopramide (benzamide) : passe peu la barrière hémato-encéphalique, efficacité modeste sur les NVPO
+//= Que vérifier avant d'administrer du dropéridol ?
+//= Quel est le principal risque cardiaque des neuroleptiques ?
+Quel est le principal risque cardiaque des neuroleptiques, et que vérifier ? :: Allongement du QT → torsades de pointes ; bradycardie possible\nECG récent si facteur de risque\nCorriger kaliémie et magnésémie\nÉviter les associations qui allongent le QT (antiarythmiques I et III, antipaludéens, macrolides, ondansétron à forte dose)\nContre-indication : QT long congénital ou acquis
+Qu'est-ce qu'un syndrome extrapyramidal sous neuroleptique ? :: Dyskinésies aiguës dès les premières doses : torticolis, crise oculogyre, trismus, protrusion de la langue\nOu syndrome parkinsonien : rigidité, tremblement, ralentissement\nTraitement : anticholinergique (tropatépine)\nMaladie de Parkinson : neuroleptiques contre-indiqués, préférer l'ondansétron
+//= Que faire devant un syndrome malin des neuroleptiques ?
+//= Qu'est-ce que le syndrome malin des neuroleptiques ?
+Qu'est-ce que le syndrome malin des neuroleptiques, et que faire ? :: Rigidité, hyperthermie, troubles de la conscience\nDysautonomie, sueurs, CPK très élevées, rhabdomyolyse\nInstallation en quelques jours après l'introduction ou l'augmentation des doses\nArrêt immédiat du neuroleptique, refroidissement, réanimation (dantrolène discuté)
+
+// ---------- Sujet âgé ----------
+//= Quels sont les risques des benzodiazépines chez le sujet âgé ?
+Qu'est-ce qui change chez le sujet âgé face aux hypnotiques ? :: Cerveau plus sensible : effet obtenu à concentration plus faible\nMasse grasse ↑, masse maigre et eau ↓ : pic initial plus élevé, stockage\nSympathique moins efficace, artères rigides : hypotension majorée après 70 ans\nBenzodiazépines : demi-vie × 2 à 4, confusion, chutes → à éviter en prémédication\nRéduire les doses, injecter lentement, vasopresseur prêt
 
 // ---------- Prémédication ----------
-Faut-il une prémédication médicamenteuse systématique ? :: Non : pas de bénéfice sur le vécu, réveil plus long\nOn privilégie la prémédication comportementale
-En quoi consiste la prémédication comportementale ? :: Informer, expliquer le déroulé\nUtiliser un langage positif ou neutre\nFaire entrer un proche, musique
+Faut-il une prémédication médicamenteuse systématique ? :: Non : pas de bénéfice sur le vécu du patient, réveil et récupération cognitive plus lents\nBenzodiazépine : amnésie des consignes en ambulatoire, confusion chez le sujet âgé, passage placentaire\nHydroxyzine : allongement du QT, effets anticholinergiques\nOn privilégie la prémédication comportementale
+En quoi consiste la prémédication comportementale ? :: Informer, expliquer le déroulé en consultation et en visite\nÉtablir le contact : se présenter, prendre le temps\nLangage positif ou neutre : éviter « piqûre », « douleur », « ne bougez pas »\nMusique choisie par le patient, hypnose\nPrésence d'un proche (parent en pédiatrie, conjoint en césarienne)

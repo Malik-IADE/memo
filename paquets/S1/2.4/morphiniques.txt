@@ -1,59 +1,75 @@
 // Cours 2.4 – Morphiniques et antagonistes
-// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées).
+// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées). Relues et complétées le 4 décembre 2026 ; partie historique non reprise.
 // Format Mémo : « question :: réponse » ; \n = puce ; \n- = sous-puce ; « Titre : texte » en gras.
 
 # IADE – Pharmacologie – Morphiniques
 
 // ---------- Bases ----------
 Quelle est la différence entre nociception et douleur ? :: Nociception : détection et transmission d'un stimulus lésionnel, même sans conscience\nDouleur : expérience consciente qui naît de l'intégration de ce message
-Pourquoi donner des morphiniques à un patient sous anesthésie générale, qui ne ressent pas la douleur ? :: La nociception persiste sous anesthésie\nElle déclenche des réponses motrices, sympathiques (tachycardie, HTA) et neuroendocriniennes
-Sur quel récepteur agissent les morphiniques utilisés en anesthésie ? :: Le récepteur µ (agonistes)
+Pourquoi donner des morphiniques à un patient sous anesthésie générale, qui ne ressent pas la douleur ? :: La nociception persiste sous anesthésie\nElle déclenche des réponses motrices, sympathiques (tachycardie, HTA) et neuroendocriniennes\nLa curarisation empêche le mouvement mais pas la réponse autonome
+//= Sur quel récepteur agissent les morphiniques utilisés en anesthésie ?
+Comment agissent les morphiniques sur les récepteurs opioïdes ? :: Agonistes du récepteur µ (cible des endorphines) ; δ : enképhalines ; κ : dynorphines\nFermeture des canaux calciques présynaptiques, ouverture des canaux potassiques : hyperpolarisation\nMoins de glutamate et de substance P dans la corne dorsale ; action aussi supraspinale
+Quels effets s'expliquent par la localisation des récepteurs opioïdes ? :: Bulbe : dépression respiratoire\nArea postrema : nausées, vomissements\nTube digestif : constipation, iléus\nSphincter d'Oddi : spasme ; vessie : rétention urinaire\nŒil : myosis ; système limbique : euphorie, dépendance
+Comment classe-t-on les opioïdes ? :: Agonistes purs : morphine, sufentanil, alfentanil, rémifentanil, oxycodone, méthadone\nAgoniste partiel : buprénorphine (effet plafond)\nAgonistes-antagonistes : nalbuphine\nAntagonistes purs : naloxone, naltrexone
 
 // ---------- Molécules ----------
-Quels sont le délai, le pic et la durée d'action de la morphine IV ? :: Délai : 5 à 10 min\nPic : environ 20 min\nDurée : 3 à 4 h
-Pourquoi la morphine est-elle dangereuse chez l'insuffisant rénal ? :: Son métabolite M6G est actif (analgésique et dépresseur respiratoire) et éliminé par le rein\n→ accumulation : éviter ou réduire fortement
-Quels sont les effets de l'histaminolibération par la morphine ? :: Flush, prurit, hypotension\nPrudence chez l'asthmatique et l'hypovolémique
-Quels sont le délai, la durée d'un bolus et la puissance du sufentanil ? :: Délai : 2 à 4 min\nDurée d'un bolus : 30 à 60 min\nPuissance : 500 à 1 000 fois la morphine
-Quelles sont les doses de sufentanil à l'induction et en réinjection ? :: Induction : 0,1 à 0,5 µg/kg\nRéinjections : 0,1 à 0,2 µg/kg
-Quelles cibles d'AIVOC de sufentanil utilise-t-on ? :: Induction : 0,3 à 0,5 ng/mL\nEntretien : 0,1 à 0,5 ng/mL selon la stimulation
-Quels sont le délai, la durée d'un bolus et la puissance de l'alfentanil ? :: Délai : environ 1 min\nDurée d'un bolus : 10 à 15 min\nPuissance : 10 à 25 fois la morphine
+Quels sont le délai, le pic et la durée d'action de la morphine IV ? :: Délai : 5 à 10 min\nPic : environ 20 min\nDurée : 3 à 4 h\nTrop lente pour l'entretien peropératoire : titration postopératoire et voie périmédullaire
+Pourquoi la morphine est-elle dangereuse chez l'insuffisant rénal ? :: Son métabolite M6G est actif (analgésique et dépresseur respiratoire) et éliminé par le rein\n→ accumulation : éviter ou réduire fortement, préférer sufentanil ou rémifentanil
+Quels sont les effets de l'histaminolibération par la morphine ? :: Flush, prurit, hypotension\nMécanisme non immunologique : ce n'est pas une allergie\nPrudence chez l'asthmatique et l'hypovolémique
+Quels sont les intérêts et les pièges de l'oxycodone ? :: Relais oral postopératoire, en libération immédiate, sur une durée courte\nBiodisponibilité orale élevée (60 à 87 %), environ 2 fois celle de la morphine\nAccumulation en insuffisance rénale ou hépatique\nInteractions par le CYP3A4 (azolés, clarithromycine, ritonavir)
+Quels sont le délai, la durée d'un bolus et la puissance du sufentanil ? :: Délai : 2 à 4 min\nDurée d'un bolus : 30 à 60 min\nPuissance : 500 à 1 000 fois la morphine\nDemi-vie contextuelle relativement stable : chirurgies longues
+//= Quelles sont les doses de sufentanil à l'induction et en réinjection ?
+Quelles posologies de sufentanil utilise-t-on ? :: Induction : 0,1 à 0,5 µg/kg\nRéinjections : 0,1 à 0,2 µg/kg, selon la stimulation\nAIVOC : cible de 0,3 à 0,5 ng/mL à l'induction, 0,1 à 0,5 ng/mL en entretien
+Quels sont le délai, la durée d'un bolus et la puissance de l'alfentanil ? :: Délai : environ 1 min\nDurée d'un bolus : 10 à 15 min\nPuissance : 10 à 25 fois la morphine\nInduction : 20 à 40 µg/kg ; gestes brefs et stimulants
 Comment le rémifentanil est-il éliminé, et quelle conséquence ? :: Par des estérases, indépendamment du foie et du rein\nPas d'accumulation, même après des heures de perfusion : l'effet disparaît 3 à 5 min après l'arrêt
-Quelles cibles d'AIVOC de rémifentanil utilise-t-on ? :: Induction : 3 à 6 ng/mL\nEntretien : 2 à 8 ng/mL selon la stimulation
-Quel est le principal piège du rémifentanil ? :: Il ne laisse aucune analgésie résiduelle à l'arrêt\nLe relais antalgique doit être installé avant l'arrêt
-Comment organiser le relais antalgique avant l'arrêt du rémifentanil ? :: Paracétamol, AINS, ALR ou infiltration\nMorphine environ 0,1 mg/kg, 30 min avant la fin\nL'analgésie postopératoire s'anticipe, elle ne se rattrape pas
+Quelles cibles d'AIVOC de rémifentanil utilise-t-on ? :: Induction : 3 à 6 ng/mL\nEntretien : 2 à 8 ng/mL selon la stimulation\nNeurochirurgie éveillée : 1 à 2 ng/mL pendant les tests
+//= Quel est le principal piège du rémifentanil ?
+Comment organiser le relais antalgique avant l'arrêt du rémifentanil ? :: Il ne laisse aucune analgésie résiduelle : le relais s'installe avant l'arrêt\nParacétamol, AINS, ALR ou infiltration\nMorphine environ 0,1 mg/kg, 30 min avant la fin\nRisque associé : hyperalgésie postopératoire
 Pourquoi l'effet du fentanyl se prolonge-t-il après une perfusion longue ? :: Après un bolus, son effet court vient de la redistribution\nEn perfusion prolongée, les tissus saturent : demi-vie contextuelle très allongée
 
 // ---------- Préparation ----------
-À quelle concentration prépare-t-on la morphine pour une titration ? :: 1 mg/mL
-Quelle est la concentration usuelle du sufentanil et de l'alfentanil ? :: Sufentanil : 5 µg/mL\nAlfentanil : 500 µg/mL
+//= Quelle est la concentration usuelle du sufentanil et de l'alfentanil ?
+Quelles concentrations usuelles pour la morphine, le sufentanil et l'alfentanil ? :: Morphine de titration : 1 mg/mL\nSufentanil prêt à l'emploi : 5 µg/mL\nAlfentanil prêt à l'emploi : 500 µg/mL
 Comment prépare-t-on le rémifentanil ? :: Poudre à reconstituer puis diluer\n2 mg dans 100 mL → 20 µg/mL\n5 mg dans 100 mL → 50 µg/mL
 
 // ---------- Choix et administration peropératoire ----------
 Quel morphinique choisir selon la durée et le type d'intervention ? :: Courte et peu stimulante (ambulatoire) : alfentanil\nMoyenne, patient stable : sufentanil en réinjections\nLongue et stable : sufentanil en AIVOC\nLongue avec instabilité hémodynamique : rémifentanil en AIVOC
+Quels sont les 6 A de la gestion peropératoire des morphiniques ? :: Anticiper le stimulus\nAdapter l'opioïde à sa cinétique\nAdministrer la dose nécessaire\nAttendre le délai d'action\nAnalyser la réponse\nAnticiper le postopératoire
+Tachycardie et HTA peropératoires : faut-il remorphiniser ? :: Pas automatiquement\nVérifier : stimulus, profondeur d'hypnose, ventilation, volémie, curarisation, température, vessie pleine, adrénaline\nSi stimulus nociceptif : titrer, attendre le délai, réévaluer
 
 // ---------- Voie périmédullaire ----------
-Quelle dose de morphine utilise-t-on par voie intrathécale ? :: 100 à 300 µg (100 µg après une césarienne)
-Quel est le risque principal de la morphine intrathécale ? :: Une dépression respiratoire retardée, jusqu'à 12 à 24 h\n→ surveillance respiratoire obligatoire
+//= Quelle dose de morphine utilise-t-on par voie intrathécale ?
+Quelle dose de morphine intrathécale, et quel risque ? :: 100 à 300 µg (100 µg après une césarienne) ; péridurale : 2 à 4 mg\nAnalgésie de 12 à 24 h\nDépression respiratoire retardée jusqu'à 12 à 24 h → hospitalisation et surveillance
+Pourquoi associer du sufentanil à l'anesthésique local en péridurale ? :: Liposoluble : action rapide et surtout locale\nSynergie : moins d'anesthésique local, donc moins de bloc moteur\nObstétrique : sufentanil 10 µg en bolus, puis ropivacaïne faiblement concentrée
 
 // ---------- SSPI et effets indésirables ----------
 Comment réaliser une titration de morphine en SSPI ? :: Bolus de 2 à 3 mg IV toutes les 5 à 10 min jusqu'à l'objectif de douleur\nÀ chaque palier : fréquence respiratoire et sédation\nArrêt si sédation ou bradypnée
-Quel est le signe précoce de surdosage en morphinique ? :: La sédation\nLa fréquence respiratoire baisse avant le volume courant
-Pourquoi la SpO2 est-elle un mauvais marqueur de dépression respiratoire aux morphiniques ? :: C'est un signe tardif, surtout sous O2 : une SpO2 normale n'exclut pas une hypoventilation
-Quels sont les facteurs de risque d'apnée aux morphiniques ? :: Patient : âge, obésité, apnée du sommeil, BPCO, insuffisance rénale\nTraitement : dose élevée, injection rapide, association aux benzodiazépines ou au propofol\nContexte : postopératoire immédiat, sommeil
-Comment administrer la naloxone ? :: Titration IV : 40 à 100 µg toutes les 2 à 3 min (relais en perfusion possible)\nObjectif : ventilation suffisante en gardant l'analgésie
-Pourquoi surveiller longtemps un patient après de la naloxone ? :: Sa demi-vie (30 à 80 min) est plus courte que celle de la plupart des opioïdes : risque de renarcotisation
-Dans quelles circonstances survient une rigidité thoracique sous morphinique ? :: Bolus rapide à forte dose de sufentanil ou de rémifentanil
-Quelle est la conséquence d'une rigidité thoracique aux morphiniques, et comment la traiter ? :: Ventilation au masque impossible (paroi thoracique et cordes vocales rigides)\nTraitement : curarisation rapide\nPrévention : injection lente
-Quels autres effets indésirables des morphiniques faut-il surveiller ? :: Nausées et vomissements\nPrurit (surtout en périmédullaire)\nRétention urinaire\nConstipation, iléus\nMyosis
+//= Quel est le signe précoce de surdosage en morphinique ?
+Comment dépister précocement une dépression respiratoire aux morphiniques ? :: Fréquence respiratoire (baisse avant le volume courant) et sédation\nLa SpO2 est un signe tardif, surtout sous O2 : une SpO2 normale n'exclut pas une hypoventilation
+Quels sont les facteurs de risque d'apnée aux morphiniques ? :: Terrain : sujet âgé, obésité, apnée du sommeil non appareillée, insuffisance rénale\nAssociation aux benzodiazépines ou au propofol\nEffet résiduel au réveil
+//= Comment administrer la naloxone ?
+Comment administrer la naloxone, et pourquoi surveiller longtemps ensuite ? :: Titration IV : 40 à 100 µg toutes les 2 à 3 min (dilution à 40 µg/mL ; relais en perfusion possible)\nObjectif : ventilation suffisante en gardant l'analgésie\nDemi-vie de 30 à 80 min, plus courte que celle des opioïdes : risque de renarcotisation
+Pourquoi ne pas utiliser la naloxone pour accélérer un réveil ? :: C'est un traitement d'urgence de la dépression respiratoire sévère\nRéveil brutal sans analgésie : douleur intense, poussée hypertensive, tachycardie, voire OAP\nSevrage brutal possible chez le patient dépendant
+//= Quelle est la conséquence d'une rigidité thoracique aux morphiniques, et comment la traiter ?
+Qu'est-ce que la rigidité thoracique aux morphiniques, et comment la traiter ? :: Bolus rapide à forte dose de sufentanil ou de rémifentanil\nParoi thoracique et cordes vocales rigides : ventilation au masque impossible\nTraitement : curarisation rapide ; prévention : injection lente
+Pourquoi la bradycardie des morphiniques peut-elle être grave ? :: Stimulation vagale, surtout sufentanil et rémifentanil en bolus rapide ; majorée par les bêtabloquants\nDébit = VES × FC : un ventricule altéré dépend de sa fréquence\nElle s'ajoute à l'effet des hypnotiques → atropine si symptomatique
+//= Quels autres effets indésirables des morphiniques faut-il surveiller ?
+Comment se manifeste et se traite le prurit des morphiniques ? :: Surtout après voie périmédullaire, par un mécanisme central non histaminique\nLes antihistaminiques ne correspondent pas à ce mécanisme\nNaloxone à très faible dose ou nalbuphine 2,5 à 5 mg IV, sans annuler l'analgésie
 Quelle est la différence entre tolérance aiguë et hyperalgésie induite par les opioïdes ? :: Tolérance : il faut plus de morphinique pour le même effet\nHyperalgésie : le patient devient plus sensible à la douleur, via une sensibilisation centrale (récepteurs NMDA)
+Que faire devant une douleur qui résiste à l'escalade morphinique en SSPI ? :: Rechercher d'abord une complication chirurgicale\nÉvoquer une hyperalgésie (surtout après fortes doses de rémifentanil)\nChanger de mécanisme : kétamine à dose sub-anesthésique, multimodale, alpha-2-agonistes\nLa naloxone ne traite pas cette sensibilisation
 
 // ---------- Analgésie multimodale et interactions ----------
-Quels médicaments composent l'analgésie multimodale ? :: Paracétamol, AINS\nALR ou infiltration\nKétamine, lidocaïne IV\nClonidine, dexmédétomidine\nDexaméthasone
-Quelle interaction des morphiniques est une cause fréquente d'incidents évitables ? :: L'association aux benzodiazépines ou au propofol : synergie sur la dépression respiratoire et l'hypotension
+Quels médicaments composent l'analgésie multimodale ? :: Paracétamol, AINS\nALR ou infiltration (le levier le plus puissant)\nKétamine, lidocaïne IV\nClonidine, dexmédétomidine\nDexaméthasone\nÀ démarrer dès l'induction
+Quelles interactions des morphiniques faut-il connaître ? :: Benzodiazépines ou propofol : dépression respiratoire et hypotension (incidents évitables)\nTramadol ou fentanyl + antidépresseurs sérotoninergiques : syndrome sérotoninergique\nAnesthésiques locaux périmédullaires : synergie recherchée
+Le tramadol empêche-t-il la morphine d'agir ? :: Non : agoniste µ plein de très faible affinité (environ 6 000 fois moins que la morphine), il ne la déplace pas\nEffets additifs\nMais il ajoute peu à un agoniste fort, avec plus d'effets indésirables
 
 // ---------- Antagonistes et terrains ----------
-Quel est le profil de la nalbuphine ? :: Agoniste-antagoniste : agoniste κ, antagoniste µ, avec effet plafond
-Quelle dose de nalbuphine pour traiter le prurit des opioïdes ? :: 2,5 à 5 mg IV
-Quel morphinique privilégier chez l'insuffisant rénal ? :: Sufentanil ou rémifentanil\nÉviter ou réduire fortement la morphine (M6G)
-Comment adapter les morphiniques chez le sujet âgé ? :: Réduire les doses de 30 à 50 %\nInjection lente, titration
-Comment doser les morphiniques chez le patient obèse ? :: Pas sur le poids total\nAIVOC sur la masse maigre
+//= Quel est le profil de la nalbuphine ?
+Quel est le profil de la nalbuphine ? :: Agoniste-antagoniste : agoniste κ, antagoniste µ, avec effet plafond (vers 0,3 à 0,4 mg/kg)\nDose analgésique : 0,1 à 0,2 mg/kg\nPeut réduire l'effet d'un agoniste µ pur et déclencher un sevrage chez le patient dépendant
+Comment gérer un patient sous traitement de substitution aux opioïdes ? :: Maintenir méthadone ou buprénorphine, y compris le matin de l'intervention\nTolérance croisée : doses peropératoires majorées (sufentanil 1,5 à 2 fois)\nMultimodale renforcée, ALR ; éviter la nalbuphine\nMéthadone : allongement du QT
+Pourquoi un patient sous naltrexone pose-t-il problème au bloc ? :: Antagoniste pur au long cours (alcool, opioïdes)\nIl peut être résistant aux morphiniques en cas de douleur aiguë\nAnticiper l'arrêt avec le prescripteur ; prévoir multimodale, kétamine, ALR
+Quel morphinique privilégier chez l'insuffisant rénal ou hépatique ? :: Insuffisance rénale : sufentanil ou rémifentanil, éviter ou réduire fortement la morphine (M6G)\nInsuffisance hépatique sévère : rémifentanil (estérases)
+Comment adapter les morphiniques chez le sujet âgé ? :: Réduire les doses de 30 à 50 %\nInjection lente, titration\nSensibilité accrue à la dépression respiratoire
+Comment doser les morphiniques chez le patient obèse ? :: Pas sur le poids total, qui surestime les besoins\nAIVOC sur la masse maigre (modèle de Minto), moins fiable dans l'obésité majeure\nSurveillance prolongée en position demi-assise
+Quand administrer le morphinique lors d'une césarienne en urgence sous anesthésie générale ? :: Idéalement après le clampage du cordon : les morphiniques IV franchissent le placenta (fentanyl, rémifentanil rapidement)\nCésarienne programmée : morphine intrathécale 100 µg pour l'analgésie
+Pourquoi un traumatisme crânien avec HTIC non ventilé contre-indique-t-il les morphiniques ? :: Morphinique → hypoventilation → hypercapnie → hausse de la pression intracrânienne\nChez le patient ventilé, la capnie est contrôlée

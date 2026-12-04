@@ -1,53 +1,70 @@
 // Cours 2.1 – Biologie cellulaire : expression des gènes
-// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées).
+// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées). Relues et complétées le 4 décembre 2026 ; fréquences des maladies non reprises.
 // Format Mémo : « question :: réponse » ; \n = puce ; \n- = sous-puce ; « Titre : texte » en gras.
 
 # IADE – Biologie – Cellulaire
 
 // ---------- Génome et organisation de la cellule ----------
-Qu'est-ce que le génome ? :: L'ensemble de l'information héréditaire d'un organisme\nIl est présent en totalité dans chaque cellule
+Qu'est-ce que le génome ? :: L'ensemble de l'information héréditaire d'un organisme, présent en totalité dans chaque cellule\n3,2 milliards de bases : 40 % sont transcrits, moins de 2 % codent des protéines\nUn gène n'est pas entièrement codant : 27 kb en moyenne, dont 1,3 kb codants
 Quelle est la différence entre une cellule eucaryote et une cellule procaryote ? :: Eucaryote : possède un noyau entouré d'une enveloppe, qui contient l'ADN\nProcaryote : n'a pas de noyau
-Où se déroulent la transcription et la traduction dans la cellule eucaryote ? :: Transcription : dans le noyau\nTraduction : par les ribosomes, notamment à la surface du réticulum endoplasmique
-Qu'est-ce que la chromatine ? :: L'ADN associé à des protéines, les histones\nLe nucléosome est l'unité d'empaquetage : l'ADN s'enroule autour des histones
+Où se déroulent la transcription et la traduction dans la cellule eucaryote ? :: Transcription : dans le noyau\nTraduction : par les ribosomes, notamment à la surface du réticulum endoplasmique\nLes deux étapes sont séparées dans le temps et dans l'espace
+Quelles sont les particularités des mitochondries ? :: Elles produisent l'ATP (« usines à ATP »)\nElles abondent dans les cellules à forts besoins énergétiques, comme la cellule musculaire\nElles possèdent leur propre ADN, transmis par la mère
+Qu'est-ce que la chromatine ? :: L'ADN associé à des protéines, les histones\nLe nucléosome est l'unité d'empaquetage : l'ADN s'enroule autour des histones\nPlus l'empaquetage est serré, moins l'information est accessible
+Quelle est la différence entre euchromatine et hétérochromatine ? :: Euchromatine : conformation ouverte, accessible → activation de la transcription\nHétérochromatine : conformation fermée, peu accessible → répression\nL'ouverture est locale, sélective et réversible selon les besoins de la cellule
+Qu'est-ce que l'épigénétique ? :: Une régulation de l'expression des gènes par l'organisation de la chromatine\nSans changement de la séquence des bases\nSes dérèglements peuvent réprimer des gènes qui devraient être exprimés (cancers)
+Quelles sont les étapes de la mitose ? :: Prophase : condensation des chromosomes, fuseau de division\nMétaphase : alignement des chromosomes doubles sur le plan équatorial\nAnaphase : séparation et migration des chromatides\nTélophase : regroupement à chaque pôle\nCytodiérèse : deux cellules filles à 2n chromosomes simples
 
 // ---------- De l'ADN à la protéine ----------
-Dans quel sens circule l'information génétique dans la cellule ? :: ADN → ARN messager → protéine\nL'information ne revient pas de la protéine vers l'ARN ou l'ADN
-Qu'est-ce que la transcription ? :: La production d'un ARN messager à partir de l'ADN
-Qu'est-ce que la traduction ? :: La lecture de l'ARN messager pour fabriquer une protéine (chaîne d'acides aminés)
-Qu'est-ce qu'un facteur de transcription ? :: Une protéine qui régule la transcription en se fixant sur des séquences régulatrices de l'ADN\nIl peut être activateur ou répresseur
+Dans quel sens circule l'information génétique dans la cellule ? :: ADN → ARN messager → protéine\nL'information ne revient pas de la protéine vers l'ARN ou l'ADN\nLe messager est instable : présent quelques minutes à quelques heures selon le besoin
+Qu'est-ce que la transcription ? :: La production d'un ARN messager à partir de l'ADN, dans le noyau\nEnzyme : l'ARN polymérase\nDans l'ARN, l'uracile (U) remplace la thymine (T)
+Qu'est-ce que la traduction ? :: La lecture de l'ARN messager par les ribosomes pour fabriquer une protéine (chaîne d'acides aminés)
+Qu'est-ce qu'un facteur de transcription ? :: Une protéine qui régule la transcription en se fixant sur des séquences régulatrices de l'ADN (éléments cis)\nActivateur ou répresseur\nC'est la combinaison de plusieurs facteurs qui sélectionne le gène exprimé, au bon moment
+Comment un signal extérieur modifie-t-il l'expression d'un gène ? :: Signal → récepteur → signalisation intracellulaire → facteurs de transcription → gènes cibles\nLa réponse est spécifique et limitée dans le temps\nUn récepteur activé de façon autonome peut entretenir une prolifération tumorale
 
 // ---------- Maturation de l'ARN ----------
-Qu'est-ce qu'un exon ? :: Une portion du gène conservée dans l'ARN messager mature
-Qu'est-ce qu'un intron ? :: Une portion du gène retirée du pré-ARN messager lors de la maturation
-Qu'est-ce que l'épissage ? :: Le retrait des introns du pré-ARN messager et la réunion des exons retenus\nIl produit l'ARN messager mature\nIl est réalisé par le spliceosome
-Qu'est-ce que l'épissage alternatif ? :: Un même gène donne plusieurs ARN messagers matures selon les exons retenus\n→ plusieurs isoformes de la protéine
+//= Qu'est-ce qu'un exon ?
+Quelle est la différence entre un exon et un intron ? :: Exon : portion du gène conservée dans l'ARN messager mature\nIntron : portion retirée du pré-ARN messager lors de l'épissage
+Qu'est-ce que l'épissage ? :: Le retrait des introns du pré-ARN messager et la réunion des exons retenus\nIl produit l'ARN messager mature\nIl est réalisé par le spliceosome, qui reconnaît des sites précis\nUne mutation d'un site de coupure peut modifier le messager final
+Qu'est-ce que l'épissage alternatif ? :: Un même gène donne plusieurs ARN messagers matures selon les exons retenus → plusieurs isoformes\n20 000 à 25 000 gènes codants pour au moins 100 000 protéines ; 90 % des gènes concernés\nVarie selon le tissu (tropomyosine du muscle strié et du muscle lisse), le développement ou le signal
 
 // ---------- Traduction ----------
-Qu'est-ce qu'un codon ? :: Un triplet de bases de l'ARN messager lu pendant la traduction\nIl correspond à un acide aminé (ou à un arrêt)
+Qu'est-ce qu'un codon ? :: Un triplet de bases de l'ARN messager lu pendant la traduction\n4 × 4 × 4 = 64 codons, dont 61 correspondent à des acides aminés\nLe code est redondant : plusieurs codons pour un même acide aminé (le tryptophane n'en a qu'un) ; un codon ne désigne qu'un acide aminé
 Quels sont le codon de départ et les codons stop de la traduction ? :: Départ : AUG, qui correspond à la méthionine\nStop : UAA, UAG et UGA (ils n'ajoutent pas d'acide aminé)
-Quels sont les rôles du ribosome et des ARN de transfert dans la traduction ? :: Ribosome : lit les codons de l'ARN messager\nARN de transfert : apportent les acides aminés correspondant aux codons lus
+Quels sont les rôles du ribosome et des ARN de transfert dans la traduction ? :: Ribosome : lit les codons de l'ARN messager\nARN de transfert : apportent les acides aminés correspondant aux codons lus, grâce à un triplet complémentaire\nPlusieurs ribosomes peuvent lire en même temps un même messager
+Quelles sont les trois étapes de la traduction ? :: Initiation : départ sur le codon AUG (méthionine)\nÉlongation : un acide aminé par codon, relié au précédent par une liaison peptidique\nTerminaison : codon stop, la chaîne est libérée et le ribosome se désassemble
 
 // ---------- Structure et fonctions des protéines ----------
-Qu'est-ce qu'une liaison peptidique ? :: La liaison qui relie deux acides aminés dans une chaîne\nChaque acide aminé possède une fonction acide, une fonction amine et une chaîne latérale
-Qu'est-ce que la structure primaire d'une protéine ? :: La succession ordonnée des acides aminés dans la chaîne polypeptidique\nElle oriente toute l'organisation future de la protéine
+Qu'est-ce qu'une liaison peptidique ? :: La liaison qui relie deux acides aminés dans une chaîne ; sa formation libère une molécule d'eau\nChaque acide aminé possède une fonction acide, une fonction amine et une chaîne latérale\nLes peptidases coupent ces liaisons (digestion)
+Qu'est-ce que la structure primaire d'une protéine ? :: La succession ordonnée des acides aminés dans la chaîne polypeptidique\nElle dépend de l'ordre des codons et oriente toute l'organisation future de la protéine
+Qu'est-ce qu'un pont disulfure ? :: Une liaison S-S entre deux cystéines, dans une chaîne ou entre deux chaînes\nIl s'ajoute à la succession des acides aminés sans la modifier\nSa bonne organisation participe à la maturation de la protéine
 Qu'est-ce que la structure secondaire d'une protéine ? :: L'organisation locale de la chaîne, notamment en hélice alpha ou en feuillet bêta
-Qu'est-ce que la structure tertiaire d'une protéine ? :: Son organisation tridimensionnelle complète, obtenue par le repliement (folding)
+Qu'est-ce qu'un motif et qu'est-ce qu'un domaine protéique ? :: Motif : organisation locale reconnaissable (hélices, feuillets et leurs liaisons)\n- Exemples : motif de liaison à l'ADN, motif EF-hand fixant le calcium\nDomaine : région de la structure tertiaire portant une fonction (la pyruvate kinase en compte trois)
+Qu'est-ce que la structure tertiaire d'une protéine ? :: Son organisation tridimensionnelle complète, obtenue par le repliement (folding)\nElle intègre motifs et domaines ; plusieurs sous-unités peuvent ensuite s'associer
+Comment classe-t-on les protéines ? :: Forme : fibreuses (kératine, collagène), globulaires (enzymes, hémoglobine), membranaires (récepteurs, canaux)\nFonction : enzymes, transport, structure, contraction, défense, régulation, réserve\nComposition : simples (albumine) ou conjuguées à un groupe prosthétique (hémoglobine et son hème)
 
 // ---------- Contrôle de qualité ----------
-Que devient une protéine mal repliée ? :: Elle peut être marquée par l'ubiquitine puis détruite par le protéasome\nSes acides aminés sont recyclés
+//= Que devient une protéine mal repliée ?
+Que deviennent un ARN messager anormal et une protéine mal repliée ? :: ARN avec stop prématuré : peut être éliminé avant d'être traduit\nProtéine mal repliée : marquée par l'ubiquitine puis détruite par le protéasome ; ses acides aminés sont recyclés\nLes agrégats non éliminés sont toxiques (maladies neurodégénératives)
 Qu'est-ce que l'autophagie ? :: Une voie d'élimination : une vésicule englobe le matériel à détruire (ex. amas de protéines) puis rejoint un lysosome\nLe lysosome, acide et riche en enzymes, le dégrade ; les composants sont recyclés
 
 // ---------- Mutations ----------
-Quels sont les trois types de mutation ponctuelle selon leur effet sur la protéine ? :: Synonyme : même acide aminé, pas de changement\nFaux-sens : un acide aminé est remplacé par un autre\nNon-sens : apparition d'un codon stop prématuré
-Qu'est-ce qu'une substitution nucléotidique ? :: Le remplacement d'une base par une autre\nC'est le mécanisme de mutation le plus fréquent
-Qu'est-ce qu'un décalage du cadre de lecture ? :: La perte ou l'ajout d'un ou deux nucléotides décale le regroupement des bases en codons\nToute la suite de la protéine est modifiée après la mutation
-Qu'est-ce qu'un remaniement chromosomique ? :: Une modification touchant un segment entier de chromosome\nDélétion : perte du segment\nDuplication : copie supplémentaire\nInversion : retournement du segment\nTranslocation : déplacement d'un segment vers un autre chromosome
+Quels sont les trois types de mutation ponctuelle selon leur effet sur la protéine ? :: Synonyme : même acide aminé, pas de changement\nFaux-sens : un acide aminé est remplacé par un autre\nNon-sens : apparition d'un codon stop prématuré\nL'effet dépend de la nature du changement et de sa position
+Qu'est-ce qu'une substitution nucléotidique ? :: Le remplacement d'une base par une autre : 70 % des mutations\nTransition : base de même famille (A ↔ G, C ↔ T), la plus fréquente\nTransversion : purine ↔ pyrimidine\nCauses : agents mutagènes, métabolisme endogène, erreurs de réplication non réparées
+Qu'est-ce qu'un décalage du cadre de lecture ? :: La perte ou l'ajout d'un ou deux nucléotides décale le regroupement des bases en codons\nToute la suite de la protéine est modifiée ; un stop prématuré peut apparaître\nLa perte d'un triplet complet retire un codon sans décaler la suite
+Qu'est-ce qu'un remaniement chromosomique ? :: Une modification touchant un segment entier de chromosome\nDélétion : perte du segment\nDuplication : copie supplémentaire\nInversion : retournement du segment\nTranslocation : déplacement d'un segment vers un autre chromosome (leucémie myéloïde chronique)
+Qu'est-ce qu'une expansion de triplets ? :: L'augmentation du nombre de répétitions d'un même groupe de trois nucléotides\nElle peut répéter un acide aminé dans la protéine (Huntington : répétitions CAG, région polyglutamine allongée)\nLe nombre de répétitions peut augmenter d'une génération à l'autre
 Qu'est-ce que le mosaïsme ? :: La coexistence chez un même individu de populations de cellules génétiquement différentes\nChaque cellule n'est pas « à moitié anormale » : certaines le sont, d'autres non
+Qu'est-ce que l'apoptose ? :: Une mort cellulaire programmée\nElle élimine une cellule dont l'ADN est trop endommagé pour être réparé\nSi la mort cellulaire diminue alors que la prolifération continue : risque de cancer
 
 // ---------- Hérédité ----------
-Comment reconnaître une hérédité autosomique dominante sur un arbre généalogique ? :: Un seul allèle anormal suffit à exprimer la maladie\nTransmission verticale : sujets atteints à chaque génération\nLes deux sexes sont touchés
-Comment reconnaître une hérédité autosomique récessive sur un arbre généalogique ? :: La maladie s'exprime quand les deux copies du gène sont anormales\nDes parents non atteints peuvent avoir un enfant atteint\nLes deux sexes sont touchés
+Comment reconnaître une hérédité autosomique dominante sur un arbre généalogique ? :: Un seul allèle anormal suffit à exprimer la maladie\nTransmission verticale : sujets atteints à chaque génération\nLes deux sexes sont touchés\nExemples : maladie de Willebrand de type I, Huntington, hypercholestérolémie familiale
+Comment reconnaître une hérédité autosomique récessive sur un arbre généalogique ? :: La maladie s'exprime quand les deux copies du gène sont anormales\nDes parents non atteints peuvent avoir un enfant atteint\nLes deux sexes sont touchés\nExemples : mucoviscidose, drépanocytose, thalassémies
 Comment se transmet une maladie récessive liée à l'X ? :: Les sujets atteints sont des hommes\nLa transmission passe par des femmes non atteintes (conductrices)\nExemples : hémophilies A et B, myopathie de Duchenne
+Comment se transmet une maladie dominante liée à l'X ? :: Un père atteint a des filles atteintes et des fils non atteints\nUne mère atteinte a des enfants atteints et non atteints, des deux sexes\nExemples : syndrome de l'X fragile, syndrome de Rett
 Quelle anomalie est en cause dans les hémophilies A et B ? :: Une anomalie des facteurs de la coagulation\nHémophilie A : facteur VIII\nHémophilie B : facteur IX\nTransmission récessive liée à l'X
+Quelle anomalie est en cause dans la maladie de Willebrand de type I ? :: Une anomalie quantitative du facteur de Willebrand (vWF)\nTransmission autosomique dominante
 Quelle anomalie est en cause dans la mucoviscidose ? :: Une anomalie de CFTR, transporteur membranaire du chlore\nTransmission autosomique récessive
-Quelle anomalie est en cause dans la drépanocytose et les thalassémies ? :: Une anomalie de la globine (chaînes de l'hémoglobine)\nDrépanocytose : mutation ponctuelle de la globine\nTransmission autosomique récessive
+Quelle anomalie est en cause dans la drépanocytose et les thalassémies ? :: Une anomalie de la globine (chaînes de l'hémoglobine)\nDrépanocytose : mutation ponctuelle de la globine\nThalassémies : fréquentes en zone d'endémie paludéenne, les hétérozygotes étant protégés des formes graves\nTransmission autosomique récessive
+
+// ---------- Techniques d'étude du génome ----------
+Sur quel principe repose le séquençage Sanger ? :: Des ddNTP fluorescents arrêtent l'allongement de la chaîne à différentes positions\nLes fragments, de longueurs différentes, sont séparés par électrophorèse capillaire\nLa succession des couleurs donne la séquence (chromatogramme)

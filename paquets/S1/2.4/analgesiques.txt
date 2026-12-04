@@ -12,7 +12,7 @@ Pourquoi les paliers de l'OMS sont-ils mal adaptés à la douleur aiguë ? :: Il
 Comment la classification de Lussier et Beaulieu range-t-elle les antalgiques ? :: Par mécanisme d'action\n- Antinociceptifs : non opioïdes et opioïdes\n- Antihyperalgésiques : antagonistes NMDA (kétamine)\n- Modulateurs des contrôles descendants : antidépresseurs\n- Modulateurs de la transmission périphérique : anesthésiques locaux, capsaïcine\n- Mixtes : tramadol
 
 // ---------- Paracétamol ----------
-Comment agit le paracétamol, et quelles propriétés n'a-t-il pas ? :: Action centrale : un métabolite agit sur TRPV1 et renforce les contrôles inhibiteurs descendants\nAntalgique et antipyrétique\nNi anti-inflammatoire ni inhibiteur des COX périphériques
+Comment agit le paracétamol, et quelles propriétés n'a-t-il pas ? :: Pro-médicament à action centrale : son métabolite AM404 active TRPV1 et renforce les contrôles inhibiteurs descendants\nAntalgique et antipyrétique\nNi anti-inflammatoire ni inhibiteur des COX périphériques
 //= Quel est le délai d'action du paracétamol IV ?
 Quel est le délai d'action du paracétamol selon la voie ? :: IV : 10 à 15 min, effet maximal en 30 min, pas plus efficace que la voie orale\nComprimé effervescent : 15 min\nVoie orale : 30 à 60 min, plein effet en 1 à 2 h\nVoie rectale : 2 à 3 h, résorption lente et imprévisible
 Quelle est la dose maximale de paracétamol par défaut chez l'adulte ? :: 3 g par 24 h, au moins 4 h entre deux prises ; sujet âgé : 3 g au maximum\n4 g seulement sur avis médical, au-delà de 50 kg et sans facteur de risque\nMoins de 50 kg ou dénutri : 3 g et 60 mg/kg/j au maximum\nAlcoolisme chronique, insuffisance hépatique légère à modérée : 2 g ; insuffisance hépatique sévère : contre-indiqué
@@ -32,9 +32,9 @@ Quels AINS font l'objet d'alertes européennes ? :: Coxibs et diclofénac : risq
 Pourquoi associer systématiquement un AINS à la morphine en postopératoire ? :: Épargne morphinique, la plus forte des non-morphiniques\nMoins de nausées-vomissements, de sédation et d'iléus\nEffet plafond : augmenter la dose ajoute surtout des effets indésirables
 Quels sont les effets indésirables digestifs des AINS ? :: Mineurs : gastralgies, vomissements\nGraves : ulcère, perforation, hémorragie\nAussi : ulcère œsophagien, aggravation d'une diverticulose
 Quels sont les effets rénaux des AINS ? :: Insuffisance rénale fonctionnelle\nHyperkaliémie\nRétention hydrosodée\nPlus rarement néphropathie interstitielle
-Quels effets cutanés, hépatiques et hématologiques graves peuvent donner les AINS ? :: Syndromes de Lyell et de Stevens-Johnson : rares, surtout les oxicams, les 8 premières semaines\nHépatite, souvent silencieuse, possible avec tous les AINS\nAgranulocytose avec les AINS pyrazolés
+//= Quels effets cutanés, hépatiques et hématologiques graves peuvent donner les AINS ?
+Quels effets cutanés, allergiques, hépatiques et hématologiques peuvent donner les AINS ? :: Syndromes de Lyell et de Stevens-Johnson : rares, surtout les oxicams, les 8 premières semaines\nAsthme induit par l'aspirine, œdème de Quincke\nHépatite, souvent silencieuse, possible avec tous les AINS\nAgranulocytose avec les AINS pyrazolés
 Quelles interactions des AINS faut-il connaître ? :: Aspirine : ulcère et hémorragie digestive\nHéparine, AVK, antiagrégants : risque hémorragique\nIEC ou ARA2 + diurétique : insuffisance rénale (association la plus dangereuse, surtout si déshydratation ou âge)\nLithium : lithémie augmentée, coxibs compris\nCorticoïdes : complications digestives\nMéthotrexate à forte dose : toxicité hématologique
-Quel est l'effet des AINS chez un patient asthmatique sensible à l'aspirine ? :: Ils peuvent déclencher un asthme (asthme induit par l'aspirine) ou un œdème de Quincke
 Pourquoi les AINS demandent-ils de la prudence en cas d'infection ? :: Ils peuvent masquer les symptômes et retarder la prise en charge\nPrudence en cas d'infection pulmonaire, ORL ou cutanée sévère\nAspirine contre-indiquée en cas de varicelle (syndrome de Reye)
 Comment prescrire un AINS chez le sujet âgé ? :: Les éviter si possible, comme la polymédication\nSinon : plus petite dose, demi-vie la plus courte, durée brève, surveillance\nRisque de syndrome confusionnel
 //= À partir de quand les AINS sont-ils formellement contre-indiqués pendant la grossesse ?
@@ -42,9 +42,12 @@ Comment utiliser les AINS pendant la grossesse ? :: Paracétamol : antalgique de
 
 // ---------- Corticoïdes ----------
 Quels corticoïdes sont les plus puissants ? :: Bétaméthasone et dexaméthasone : 25 à 30 fois l'hydrocortisone, demi-vie de 36 à 54 h\nPrednisone, prednisolone : 4 fois\n0,75 mg de dexaméthasone équivaut à 5 mg de prednisone et 20 mg d'hydrocortisone
-Quand faut-il arrêter progressivement une corticothérapie ? :: Après plus de 3 mois (corticothérapie prolongée) : arrêt progressif avec hydrocortisone\nRisque d'insuffisance surrénalienne par freinage de l'axe hypothalamo-hypophysaire\nCure courte (10 à 15 jours) : arrêt sans décroissance
+Quand faut-il arrêter progressivement une corticothérapie ? :: Après plus de 3 mois (corticothérapie prolongée) : arrêt progressif avec hydrocortisone\nRisque d'insuffisance surrénalienne par freinage de l'axe hypothalamo-hypophysaire\nRisque surtout au-delà de 5 mg/j d'équivalent prednisone\nCure courte (5 à 15 jours) : arrêt sans décroissance
 Quels sont les principaux effets indésirables des corticoïdes au long cours ? :: Cushing iatrogène\nHypokaliémie, rétention hydrosodée, HTA, hyperglycémie\nMyopathie proximale, ostéoporose, ostéonécrose (hanche)\nInfections, troubles neuropsychiques, retard de cicatrisation\nCataracte, glaucome
-Pourquoi éviter d'associer un corticoïde et un AINS ? :: Les complications digestives s'additionnent\nLe corticoïde seul donne moins d'ulcères et de saignements que l'AINS
+Que contient une infiltration de corticoïdes, et quelles précautions impose-t-elle ? :: Souvent un anesthésique local (lidocaïne à 0,5 %) et un corticoïde retard
+Indications : articulations, tendinites, syndromes canalaires, radiculalgies
+Asepsie stricte, respect des contre-indications, parfois repérage radioscopique
+Effets systémiques possibles, surtout chez l'enfant
 Quels sont les intérêts de la dexaméthasone en périopératoire ? :: Sans activité antalgique propre, elle agit en réduisant l'inflammation et l'œdème\nÉpargne morphinique\nPrévention des nausées-vomissements (donnée avant l'induction)\nProlongation des blocs nerveux périphériques (par voie IV)
 
 // ---------- Néfopam ----------
@@ -56,7 +59,7 @@ Quels sont les effets indésirables du néfopam ? :: Atropiniques : bouche sèch
 
 // ---------- MEOPA ----------
 //= Pour quelles douleurs le MEOPA est-il le médicament de choix ?
-Comment utiliser le MEOPA pour un soin douloureux ? :: Médicament de choix des douleurs provoquées par les soins, par un personnel formé\nDébuter le soin après 3 min d'inhalation ; l'effet dure le temps de l'inhalation\nDès 1 mois, auto-administration conseillée dès 4 ans ; possible chez le sujet âgé\nInhalation limitée à 1 h par soin
+Comment utiliser le MEOPA pour un soin douloureux ? :: Médicament de choix des douleurs provoquées par les soins, par un personnel formé\nDébuter le soin après 3 min d'inhalation ; l'effet dure le temps de l'inhalation\nDès 1 mois, auto-administration conseillée dès 4 ans ; possible chez le sujet âgé\nInhalation limitée à 1 h par soin\nUn AINS de fond ne couvre pas les pics douloureux du soin
 Quelles sont les contre-indications du MEOPA ? :: Gaz ophtalmique tant que la bulle persiste\nÉpanchement aérique : pneumothorax, distension abdominale\nChirurgie de l'oreille moyenne, de l'oreille interne et des sinus\nDéficit non substitué en vitamine B12 ou B9
 
 // ---------- Anesthésiques locaux ----------
@@ -64,6 +67,7 @@ Qu'est-ce que le bloc différentiel des anesthésiques locaux ? :: Les fibres so
 Quelles sont les signes précurseurs d'une toxicité systémique aux anesthésiques locaux ? :: Goût métallique, fourmillements autour de la bouche\nAcouphènes, troubles visuels\nDifficultés d'élocution\nPuis convulsions et troubles du rythme
 Quel est l'antidote de la toxicité systémique des anesthésiques locaux, et comment la prévenir ? :: Antidote : émulsion lipidique à 20 % (Intralipide®)\nPrévention : injection lente et fractionnée, test d'aspiration, respect des doses maximales
 Pourquoi anticiper le relais après un bloc nerveux périphérique en injection unique ? :: Pour éviter la douleur de rebond à la levée du bloc
+Quel anesthésique local pour quel usage ? :: Lidocaïne : infiltrations et blocs des actes courts (< 1 h)\nBupivacaïne : surtout anesthésies médullaires, délai d'action prolongé\nRopivacaïne, lévobupivacaïne : blocs périphériques et anesthésies médullaires\nAdjuvants (adrénaline, clonidine, opiacés) : délai plus court, bloc plus long et plus puissant
 
 // ---------- Kétamine ----------
 Pourquoi la kétamine est-elle anti-hyperalgésique ? :: Au repos, le magnésium bloque le récepteur NMDA ; lors d'une stimulation répétée, il s'ouvre et le calcium entre (sensibilisation centrale)\nLa kétamine bloque le canal au site PCP\nElle prévient aussi la tolérance aiguë aux opioïdes
@@ -72,7 +76,6 @@ Quels sont les effets indésirables de la kétamine ? :: Effets psychodysleptiqu
 
 // ---------- Délais et analgésie multimodale ----------
 Quels sont les facteurs de risque de douleur chronique post-chirurgicale ? :: Douleur élevée pendant les 24 premières heures\nChirurgies thoracique, mammaire, prothèses de hanche et de genou\nHyperalgésie induite par les opioïdes\nUne chirurgie réussie ne l'exclut pas
-Quels analgésiques de base donner en postopératoire, et comment ? :: Paracétamol + AINS, de façon systématique et programmée (pas à la demande), sauf contre-indication\nDexaméthasone en complément selon la chirurgie
+Quels analgésiques de base donner en postopératoire, et comment ? :: Paracétamol + AINS, de façon systématique et programmée (pas à la demande), sauf contre-indication\nDexaméthasone en complément selon la chirurgie\nOpioïde fort si besoin : morphine ou oxycodone, de préférence per os
 Quelle est la place de la lidocaïne IV et de la gabapentine en postopératoire ? :: Lidocaïne IV : chirurgie majeure sans ALR ; AMM (Xylocard®) en chirurgie abdominale, 24 h au plus, sous ECG continu\nGabapentine, prégabaline : pas d'usage systématique (sédation, vertiges, aucun effet sur la douleur chronique)
 Quelle est la différence entre un effet additif et un effet synergique ? :: Additif : l'effet de l'association égale la somme des effets\nSynergique : il la dépasse\nAntagoniste : il est inférieur\nExemple : paracétamol + ibuprofène est additif
-

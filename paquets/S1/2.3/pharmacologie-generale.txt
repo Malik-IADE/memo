@@ -1,59 +1,75 @@
 // Cours 2.3 – Pharmacologie générale
-// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées).
+// Questions inspirées d'Anki, réadaptées au support de cours (seules les notions présentes dans le cours sont gardées). Relues et complétées le 4 décembre 2026 ; constantes des modèles non reprises.
 // Format Mémo : « question :: réponse » ; \n = puce ; \n- = sous-puce ; « Titre : texte » en gras.
 
 # IADE – Pharmacologie – Générale
 
 // ---------- Pharmacocinétique : définitions ----------
-Qu'étudie la pharmacocinétique ? :: L'évolution des concentrations du médicament dans l'organisme au cours du temps\nC'est « ce que l'organisme fait au médicament »\nElle suit le trajet du produit, de l'administration à l'élimination (ADME)
+//= Qu'étudie la pharmacocinétique ?
+Qu'étudie la pharmacocinétique, et que signifie ADME ? :: L'évolution des concentrations du médicament dans l'organisme au cours du temps\nC'est « ce que l'organisme fait au médicament »\nADME : Absorption, Distribution, Métabolisme, Élimination
 Qu'étudie la pharmacodynamie ? :: Les effets du médicament sur l'organisme et la façon dont ils se produisent (interaction avec le récepteur)\nC'est « ce que le médicament fait à l'organisme »
-Que signifie l'acronyme ADME en pharmacocinétique ? :: Absorption\nDistribution\nMétabolisme\nÉlimination
-Qu'est-ce que la Cmax d'un médicament ? :: La concentration plasmatique maximale atteinte après l'administration (le sommet de la courbe)
-Qu'est-ce que le Tmax d'un médicament ? :: Le temps nécessaire pour atteindre la Cmax
-Que représente l'aire sous la courbe (ASC) des concentrations plasmatiques ? :: L'exposition totale de l'organisme au médicament\nElle sert notamment à calculer la biodisponibilité
-Qu'est-ce que la demi-vie d'élimination d'un médicament ? :: Le temps nécessaire pour que sa concentration plasmatique diminue de moitié
-Qu'est-ce que l'effet de premier passage hépatique ? :: Par voie orale, le médicament passe par l'intestin, la veine porte puis le foie avant la circulation générale\nUne partie est transformée par le foie avant d'atteindre la circulation\nLa dose orale est souvent plus élevée que la dose IV pour un même effet
-Qu'est-ce que la biodisponibilité d'un médicament ? :: La fraction de la dose administrée qui atteint la circulation générale\nRéférence : la voie IV (100 %)\nElle se calcule en comparant les aires sous la courbe
+//= Qu'est-ce que la Cmax d'un médicament ?
+Que représentent la Cmax, le Tmax et l'aire sous la courbe ? :: Cmax : concentration plasmatique maximale, le sommet de la courbe\nTmax : temps nécessaire pour atteindre la Cmax\nASC : exposition totale au médicament ; sert à calculer la biodisponibilité
+Qu'est-ce que la demi-vie d'élimination d'un médicament ? :: Le temps nécessaire pour que sa concentration plasmatique diminue de moitié\nAprès un bolus, la décroissance est exponentielle : chaque demi-vie divise à nouveau par deux\nLe médicament est considéré comme éliminé après 5 à 7 demi-vies
+Qu'est-ce que l'absorption et de quoi dépend-elle ? :: Le passage du médicament de son site d'administration à la circulation générale\nDéterminants : voie, dose, ionisation, transport trans-membranaire, liaison protéique, débit sanguin local\nLa voie IV est la référence : toute la dose atteint la circulation
+Quel trajet suivent les voies orale, sublinguale et rectale ? :: Orale : tube digestif → veine porte → foie → veine cave\nSublinguale : directement vers la veine cave, sans premier passage hépatique (trinitrine)\nRectale : en partie par la veine hémorroïdale inférieure vers la veine cave
+Qu'est-ce que l'effet de premier passage hépatique ? :: Par voie orale, le médicament passe par l'intestin, la veine porte puis le foie avant la circulation générale\nUne partie est transformée par le foie avant d'atteindre la circulation\nSource importante de variabilité entre patients\nLa dose orale est souvent plus élevée que la dose IV pour un même effet
+Qu'est-ce que la biodisponibilité d'un médicament ? :: La fraction de la dose administrée qui atteint la circulation générale\nRéférence : la voie IV (100 %)\nElle se calcule en comparant les aires sous la courbe (F de 0 à 1)\nUne forte affinité pour les enzymes hépatiques la réduit
 Qu'est-ce que le cycle entérohépatique ? :: Le médicament ou son métabolite (ex. dérivé glucuronoconjugué) est éliminé dans la bile vers l'intestin\nUne partie est réabsorbée et revient dans la circulation\nIl prolonge la présence du médicament dans l'organisme
 
 // ---------- Distribution ----------
-Quelle est la seule forme active d'un médicament dans le sang ? :: La forme libre\nSeule la forme libre se fixe sur le récepteur, diffuse dans les tissus et est filtrée par le rein
-Quelle est la conséquence d'une baisse de l'albumine pour un médicament très lié aux protéines ? :: Moins de forme liée → plus de forme libre\n→ effet plus important, risque de surdosage\nSituations : dénutrition, cirrhose, grossesse, réanimation\nTitrer la dose
-Qu'est-ce que le volume de distribution d'un médicament ? :: Le volume fictif dans lequel le médicament se répartirait à la même concentration que dans le plasma\nQuantité dans l'organisme = volume de distribution × concentration plasmatique
-Que signifie un volume de distribution élevé ? :: Le médicament diffuse et se stocke beaucoup dans les tissus (molécules liposolubles)\nPour une même dose, sa concentration plasmatique est plus basse
-Pourquoi un médicament liposoluble comme le sévoflurane peut-il retarder le réveil chez le patient obèse ? :: Il se stocke dans le tissu adipeux, plus abondant chez l'obèse\nIl est ensuite relargué progressivement dans le sang\nAnticiper l'arrêt de l'administration pour le réveil
+Quelle est la seule forme active d'un médicament dans le sang ? :: La forme libre\nSeule la forme libre se fixe sur le récepteur, diffuse dans les tissus et est filtrée par le rein\nLiaison réversible aux protéines, selon la loi d'action de masse
+Quelle est la conséquence d'une baisse de l'albumine pour un médicament très lié aux protéines ? :: Moins de forme liée → plus de forme libre\n→ effet plus important, risque de surdosage\nSituations : grossesse, dénutrition, cirrhose, brûlés, syndrome néphrotique\nExemple : thiopental chez le cirrhotique → titrer la dose
+Quand l'α1-glycoprotéine acide varie-t-elle ? :: Protéine de transport des médicaments, avec l'albumine et les lipoprotéines\nBaisse : grossesse, contraception orale, nouveau-né, cirrhose\nHausse : inflammation, maladies rhumatologiques, sepsis
+Quelle est la différence entre diffusion passive et transport actif ? :: Diffusion passive : selon le gradient de concentration (loi de Fick), sans dépense d'énergie\nTransport actif : par des systèmes membranaires, avec énergie, possible contre le gradient ; saturable, soumis à compétition
+//= Qu'est-ce que le volume de distribution d'un médicament ?
+Qu'est-ce que le volume de distribution, et que signifie un volume élevé ? :: Le volume fictif dans lequel le médicament se répartirait à la même concentration que dans le plasma : Q = Vd × C\nLe plus petit est le volume plasmatique : environ 3 L (0,04 L/kg)\nVd élevé : le médicament diffuse et se stocke dans les tissus ; concentration plasmatique plus basse pour une même dose
+//= Pourquoi un médicament liposoluble comme le sévoflurane peut-il retarder le réveil chez le patient obèse ?
+Quels facteurs modifient la distribution d'un médicament ? :: Volumes liquidiens : âge, déshydratation\nMasse maigre et tissu adipeux : obésité, stockage des produits liposolubles (sévoflurane) → anticiper l'arrêt pour le réveil\nHémodynamique : choc, insuffisance cardiaque\nLiaison protéique
 
 // ---------- Métabolisme et élimination ----------
-Qu'est-ce que la clairance d'un médicament ? :: Le volume de plasma totalement épuré du médicament par unité de temps (en mL/min)
-Comment évolue le rocuronium chez un patient en insuffisance hépatocellulaire ? :: Volume de distribution augmenté\nDurée d'action augmentée\nExemple de variabilité pharmacocinétique → monitorer la curarisation
+Qu'est-ce que le métabolisme d'un médicament ? :: Sa transformation par l'organisme, possible dans tous les organes, surtout le foie (cytochrome P450)\nSouvent par plusieurs voies\nLes métabolites peuvent être inactifs, actifs, voire plus actifs ; certaines molécules doivent être transformées pour agir
+Qu'est-ce qu'une induction enzymatique et un polymorphisme génétique ? :: Induction : un médicament stimule les enzymes et accélère le métabolisme d'autres produits\nPolymorphisme : métaboliseurs lents, rapides ou ultrarapides\n→ réponses différentes à une même dose : interroger sur les traitements, titrer
+Pourquoi un déficit en butyrylcholinestérase prolonge-t-il l'effet de la succinylcholine ? :: La succinylcholine est dégradée par cette enzyme plasmatique\nDéficit congénital ou acquis (grossesse, dénutrition, âge, insuffisance hépatique) → curarisation prolongée\nVentiler et maintenir l'hypnose : un patient immobile peut être conscient\nDoser l'activité, informer le patient, enquête familiale
+Comment le rein élimine-t-il un médicament ? :: Filtration glomérulaire de la forme libre : libre sous 5 000 de poids moléculaire, partielle de 5 000 à 50 000\nRéabsorption tubulaire de la forme non ionisée, selon le pH urinaire\nSécrétion tubulaire active\nClairance rénale = filtration + sécrétion − réabsorption
+Quelles sont les voies d'élimination autres que le rein ? :: Bile, avec un possible cycle entérohépatique\nPoumons : halogénés, CO2\nSalive : en général négligeable\nLait : attention à l'allaitement
+//= Qu'est-ce que la clairance d'un médicament ?
+Qu'est-ce que la clairance d'un médicament ? :: Le volume de plasma totalement épuré du médicament par unité de temps (en mL/min)\nElle réunit biotransformation et excrétion\nClairance totale = somme des clairances d'organe (rénale, hépatique, intestinale, pulmonaire…)
+Comment évolue le rocuronium chez un patient en insuffisance hépatocellulaire ? :: Volume de distribution augmenté\nDurée d'action augmentée, à clairance comparable\nExemple de variabilité pharmacocinétique → monitorer la curarisation
 
 // ---------- Administrations répétées ----------
-Qu'est-ce que l'accumulation d'un médicament lors d'injections répétées ? :: Chaque nouvelle dose s'ajoute à ce qui reste de la précédente\nExemple : dose de 100, il reste 50 au moment de réinjecter → la concentration atteint 150, et ainsi de suite
-Au bout de combien de demi-vies atteint-on l'état stationnaire lors d'injections répétées ? :: Environ 5 demi-vies\nLa concentration oscille alors entre deux valeurs stables
+//= Qu'est-ce que l'accumulation d'un médicament lors d'injections répétées ?
+Comment évoluent les concentrations lors d'injections répétées ? :: Chaque nouvelle dose s'ajoute à ce qui reste de la précédente (dose de 100, reste de 50 → 150…)\nL'état stationnaire est atteint après environ 5 demi-vies : la concentration oscille entre deux valeurs stables\nSi la demi-vie s'allonge sans adaptation : accumulation ; espacer les doses
 Pourquoi une PCA de morphine réglée de façon standard est-elle dangereuse chez l'insuffisant rénal ? :: La morphine s'accumule car son élimination est ralentie\n→ surdosage : sédation, dépression respiratoire\nSurveiller la conscience et la respiration même si l'analgésie est bonne
-Qu'est-ce que la demi-vie contextuelle ? :: Le temps nécessaire pour que la concentration diminue de moitié après l'arrêt d'une perfusion\nElle dépend de la durée de la perfusion
+Qu'est-ce que la demi-vie contextuelle ? :: Le temps nécessaire pour que la concentration diminue de moitié après l'arrêt d'une perfusion\nElle dépend de la durée de la perfusion\nFentanyl et thiopental : s'allonge nettement ; propofol, alfentanil : peu ; rémifentanil : presque stable
 
 // ---------- Pharmacodynamie ----------
 Quelle est la différence entre un agoniste et un antagoniste ? :: Agoniste : se fixe sur le récepteur et l'active → effet\nAntagoniste : occupe le récepteur sans l'activer → s'oppose à l'effet\nExemples d'antagonistes : naloxone (morphiniques), flumazénil (benzodiazépines)
-Qu'est-ce que la DE50 d'un médicament ? :: La dose qui permet d'obtenir 50 % de l'effet maximal
-Que représente le plateau Emax d'une courbe dose-effet ? :: L'effet maximal\nAu-delà, augmenter la dose n'apporte plus d'effet supplémentaire
-Qu'est-ce que la puissance d'un médicament ? :: Plus la dose ou la concentration (CE50) nécessaire pour obtenir un effet est faible, plus le médicament est puissant
+//= Qu'est-ce que la DE50 d'un médicament ?
+Que montre la courbe dose-effet ? :: Un pied, puis une zone où l'effet est proportionnel à la dose, puis un plateau : l'effet maximal (Emax)\nDE50 : dose qui donne 50 % de l'effet maximal\nLes doses d'induction des curares reposent sur un multiple de la DE95
+Qu'est-ce que la puissance d'un médicament ? :: Plus la dose ou la concentration (CE50) nécessaire pour obtenir un effet est faible, plus le médicament est puissant\nL'efficacité, elle, correspond à l'effet maximal (Emax)
 Qu'est-ce que la fenêtre thérapeutique ? :: La zone entre la concentration minimale efficace et la concentration toxique\nEn dessous : pas d'effet\nAu-dessus : effets indésirables
-Pourquoi un anesthésique local injecté près d'un nerf peut-il devenir toxique ? :: Il peut diffuser vers le sang\nSi l'exposition devient excessive : toxicité neurologique ou cardiaque
-Qu'est-ce que la titration d'un médicament ? :: Administrer le médicament, observer la réponse du patient, puis poursuivre jusqu'à obtenir l'effet recherché\nElle répond à la variabilité entre patients
+Pourquoi un anesthésique local injecté près d'un nerf peut-il devenir toxique ? :: Il peut diffuser vers le sang : convulsions, troubles cardiaques jusqu'à l'arrêt\nRopivacaïne : seuil toxique de 3,4 mg/L\nLa dose en mg/kg dépend du poids de référence (réel, idéal, masse maigre) ; les apports répétés s'accumulent, la toxicité peut être retardée
+Qu'est-ce que la titration d'un médicament ? :: Administrer le médicament, observer la réponse du patient, puis poursuivre jusqu'à obtenir l'effet recherché\nRespecter le délai d'action avant de réinjecter\nElle répond à la variabilité entre patients et limite les doses
+Quel est le devenir de la morphine orale à libération immédiate ? :: Premier passage hépatique > 50 % : biodisponibilité 30 % par rapport à l'IV\nLiée à 30 % aux protéines\nGlucuronoconjugaison : 6-glucuronide environ 50 fois plus actif, cycle entérohépatique ; normorphine\nÉlimination surtout urinaire
+Quels effets la morphine a-t-elle sur le système nerveux et le muscle lisse ? :: Analgésie dose-dépendante ; sédation ou excitation ; dépression respiratoire (s'atténue au long cours) ; nausées, vomissements ; myosis\nMuscle lisse : constipation, spasme des sphincters (Oddi, pylore, vessie : rétention urinaire)
 
 // ---------- Modèles et AIVOC ----------
+Comment fonctionnent les modèles à deux et trois compartiments ? :: V1 central : le médicament y est injecté et en est éliminé\nV2 : distribution rapide, organes richement vascularisés (environ 75 % du débit cardiaque)\nV3 : distribution lente (graisse, os)\nCourbe : phase de distribution rapide, puis phase d'élimination plus lente
 Qu'est-ce que le compartiment effet ? :: Un compartiment virtuel qui représente le site d'action du médicament\nIl explique le décalage dans le temps entre la concentration plasmatique et l'effet\nRespecter le délai d'action avant de réinjecter
-Qu'est-ce que l'AIVOC ? :: L'anesthésie intraveineuse à objectif de concentration\nOn choisit une concentration cible (plasma ou site effet)\nLa pompe calcule et adapte le débit grâce à un modèle pharmacocinétique
-Qu'est-ce que la dexmédétomidine et quel est son principal risque ? :: Un agoniste alpha-2 utilisé pour la sédation, avec un intérêt dans l'épargne opioïde\nRisque : bradycardie, surtout en cas de bolus trop important
+Qu'est-ce que l'AIVOC ? :: L'anesthésie intraveineuse à objectif de concentration\nOn choisit une concentration cible (plasma ou site effet) ; la pompe calcule et adapte le débit\nModèles : Schnider ou Eleveld (propofol), Minto (rémifentanil)\nLes concentrations affichées sont calculées, pas mesurées
+Comment suivre l'effet hypnotique pendant l'anesthésie ? :: BIS : index issu de l'EEG, pour titrer notamment le propofol ; créé pour limiter la mémorisation peropératoire\nHalogénés : fraction expirée sur l'analyseur de gaz\nDes boucles fermées peuvent ajuster l'administration
+Qu'est-ce que la dexmédétomidine et quel est son principal risque ? :: Un agoniste alpha-2 (comme la clonidine) utilisé pour la sédation, avec un intérêt dans l'épargne opioïde\nRisque : bradycardie, extrême voire asystolie, en cas de bolus trop important
 
 // ---------- Sécurité et calculs ----------
-Quelles règles de sécurité s'appliquent à l'administration d'un médicament injectable ? :: Bon produit\nBonne dose\nBonne voie\nBon débit\nRègles d'hygiène\nLire le nom ET la concentration sur l'étiquette
+Quelles règles de sécurité s'appliquent à l'administration d'un médicament injectable ? :: Bon produit, bonne dose, bonne voie, bon débit, règles d'hygiène\nErreurs de débit : jusqu'à 73 % des erreurs sur injectables, les pompes augmentent ce risque\nVoies multiples mal étiquetées : erreurs de voie\nLire le nom ET la concentration sur l'étiquette
 Qu'est-ce qu'une communication en boucle fermée ? :: La demande est énoncée (produit, dose, voie)\nL'IADE la répète à voix haute\nLe prescripteur confirme
-De quelle couleur sont les étiquettes des seringues d'opioïdes, d'hypnotiques et de curares ? :: Opioïdes : bleu\nHypnotiques : jaune\nCurares : rouge\nLire l'étiquette reste indispensable
-Quel est le piège des seringues préremplies ? :: Un même médicament peut exister en plusieurs concentrations\nExemple : atropine à 0,1 et à 0,2 mg/mL\n→ toujours lire la concentration
-Que signifie une concentration exprimée en pourcentage ? :: X % = X grammes pour 100 mL\nExemple : NaCl à 20 % = 20 g pour 100 mL, donc une ampoule de 10 mL contient 2 g
-Combien de grammes de glucose contient une poche de 500 mL de G5 ? :: 25 g\nG5 = glucose à 5 % = 5 g pour 100 mL → 5 × 500 / 100 = 25 g
+De quelle couleur sont les étiquettes des seringues selon la classe ? :: Hypnotiques : jaune ; benzodiazépines : orange\nCurares : rouge ; opioïdes : bleu\nSympathomimétiques : violet ; anesthésiques locaux : gris ; atropine : vert ; antiémétiques : saumon\nAntagonistes : couleur de la classe avec bandes diagonales\nLire l'étiquette reste indispensable
+//= Quel est le piège des seringues préremplies ?
+Quels pièges d'identification guettent la préparation des médicaments ? :: Seringues préremplies : un même produit existe en plusieurs concentrations (atropine 0,1 et 0,2 mg/mL)\nAmpoules de classes différentes qui se ressemblent, et présentations qui changent avec les fournisseurs\n→ lire nom et concentration, préparer sans interruption
+//= Que signifie une concentration exprimée en pourcentage ?
+Que signifie une concentration exprimée en pourcentage ? :: X % = X grammes pour 100 mL\nNaCl à 20 % : une ampoule de 10 mL contient 2 g\nG5 : une poche de 500 mL contient 25 g de glucose
+À quoi correspond un gamma ? :: 1 gamma (γ) = 1 µg = 10⁻⁶ g\nCertains dispositifs écrivent « mcg » pour le microgramme\nExemple : 150 γ de clonidine = 0,15 mg
 Comment préparer une seringue de 5 mL de fentanyl pour pouvoir injecter 5 µg, à partir d'une ampoule de 100 µg/2 mL ? :: Concentration de l'ampoule : 50 µg/mL\nPrélever 1 mL (50 µg) + 4 mL de sérum physiologique → 5 mL à 10 µg/mL\n5 µg = 0,5 mL
 Comment obtenir de l'éphédrine à 3 mg/mL à partir d'une ampoule de 1 mL à 30 mg/mL ? :: C1 × V1 = C2 × V2\n30 × 1 = 3 × V2 → V2 = 10 mL\n1 mL d'éphédrine + 9 mL de NaCl 0,9 %
 Comment obtenir de la noradrénaline à 250 µg/mL à partir d'une ampoule de 4 mL à 2 mg/mL ? :: Quantité : 4 × 2 = 8 mg\n250 µg/mL = 0,25 mg/mL\nVolume final : 8 / 0,25 = 32 mL\n4 mL de noradrénaline + 28 mL de NaCl 0,9 %
