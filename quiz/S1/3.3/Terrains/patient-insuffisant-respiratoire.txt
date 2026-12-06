@@ -35,7 +35,7 @@ Concernant la classification GOLD et la mécanique respiratoire de la BPCO, quel
 @ p. 20, 38 et 39
 
 QCM · Emphysème bulleux et constante de temps
-Un patient porteur d'un emphysème bulleux sévère doit subir une chirurgie programmée. Quelle(s) proposition(s) est (sont) exacte(s) ?
+Concernant l'anesthésie du patient porteur d'un emphysème bulleux sévère, quelle(s) proposition(s) est (sont) exacte(s) ?
 + La compliance et les résistances élevées allongent la constante de temps expiratoire. :: La constante de temps vaut compliance × résistance : chez l'emphysémateux, les deux augmentent.
 - La compliance pulmonaire est effondrée dans l'emphysème, ce qui raccourcit l'expiration. :: La destruction des cloisons alvéolaires augmente la compliance, et non l'inverse.
 - Les bulles d'emphysème tolèrent sans dommage des pressions d'insufflation élevées. :: Leur paroi fragile peut éclater sous pression : le risque majeur est le pneumothorax.
@@ -75,7 +75,7 @@ Concernant l'évaluation préopératoire d'un patient insuffisant respiratoire, 
 @ p. 6, 68, 69, 70 et 109
 
 QCU · Patient BPCO présentant des sibilants le matin du bloc
-Un patient BPCO programmé pour une chirurgie herniaire non urgente arrive au bloc avec des sibilants diffus et une SpO2 à 86 % (habituellement à 91 %). Quelle conduite adopter ?
+Concernant un BPCO qui arrive au bloc pour une chirurgie non urgente avec des sibilants diffus et une SpO2 abaissée par rapport à son habitude, quelle conduite adopter ?
 + Différer l'induction, installer le patient assis et réaliser des aérosols bronchodilatateurs. :: L'état respiratoire du jour de l'anesthésie prime sur la consultation : hors urgence vitale, on n'endort pas un patient qui siffle.
 - Poursuivre l'induction au propofol, car son effet bronchodilatateur lèvera les sibilants. :: Induire un patient en bronchoconstriction active expose à un bronchospasme peropératoire sévère.
 - Administrer 1 mg d'atropine IV avant l'induction pour assécher les sécrétions bronchiques. :: L'atropine est déconseillée car elle épaissit les sécrétions et bloque les réflexes bronchiques.
@@ -135,7 +135,7 @@ Concernant le choix entre anesthésie locorégionale (ALR) et anesthésie géné
 @ p. 80, 81 et 111
 
 QCM · Innervation diaphragmatique et chirurgie de l'épaule
-Un patient BPCO sévère doit être opéré de l'épaule. Concernant l'innervation diaphragmatique et les blocs nerveux, quelle(s) proposition(s) est (sont) exacte(s) ?
+Concernant l'innervation diaphragmatique et les blocs nerveux de l'épaule chez le BPCO sévère, quelle(s) proposition(s) est (sont) exacte(s) ?
 + Le bloc interscalénique et le bloc cervical profond sont contre-indiqués chez l'insuffisant respiratoire. :: Ils exposent à un blocage du nerf phrénique (C3-C5) et à une paralysie diaphragmatique.
 - Le nerf phrénique naît des racines cervicales C6 à C8 et échappe au bloc interscalénique. :: Le nerf phrénique provient des racines C3 à C5 de chaque côté.
 - Une lésion médullaire située en dessous de C5 supprime l'autonomie respiratoire diaphragmatique. :: L'autonomie diaphragmatique est conservée en dessous de C5 et perdue au-dessus de C3.
@@ -205,17 +205,17 @@ Concernant les complications peropératoires chez l'insuffisant respiratoire, qu
 @ p. 67, 88 et 92
 
 QCM · Hausse brutale des pressions chez un patient intubé
-Au cours d'une cœlioscopie en Trendelenburg chez un patient BPCO intubé, les pressions d'insufflation montent brutalement à 50 cmH2O et la courbe de capnographie perd son plateau. Quelles propositions sont exactes ?
+Concernant une hausse brutale des pressions d'insufflation avec perte du plateau du capnogramme chez un BPCO intubé, quelles propositions sont exactes ?
 + Une cause mécanique sur le circuit ou la sonde est à écarter avant de conclure au bronchospasme. :: Vérifier tuyau comprimé, sonde pliée ou bouchée par des sécrétions, hernie du ballonnet et intubation sélective.
 + Un silence auscultatoire avec sonde bien placée constitue un signe d'extrême gravité. :: Il indique que presque plus aucun air ne circule ; penser aussi à une anaphylaxie ou à une inhalation.
-- Un laryngospasme est le premier diagnostic différentiel à évoquer chez ce patient intubé. :: Un patient intubé ne fait pas de laryngospasme, qui concerne le patient non intubé.
+- Un laryngospasme est le premier diagnostic différentiel à évoquer chez un patient intubé. :: Un patient intubé ne fait pas de laryngospasme, qui concerne le patient non intubé.
 - Une asymétrie auscultatoire élimine une intubation sélective et confirme un bronchospasme pur. :: Une asymétrie oriente au contraire vers une intubation sélective (fréquente en Trendelenburg) ou un pneumothorax.
 - L'absence d'hypotension artérielle suffit à écarter le diagnostic de pneumothorax au bloc. :: Un pneumothorax associe souvent mauvaise tolérance hémodynamique et hautes pressions, mais reste à rechercher à l'auscultation.
 > Devant une hausse brutale des pressions chez un patient intubé : éliminer d'abord une cause mécanique (circuit, sonde pliée/obstruée/sélective) et un pneumothorax, puis ausculter (sibilants = bronchospasme ; silence auscultatoire = extrême gravité). Pas de laryngospasme chez le patient intubé.
 @ p. 80, 86, 95, 96 et 100
 
 QCM · Conduite d'urgence devant un bronchospasme peropératoire
-Un bronchospasme sévère est confirmé à l'auscultation chez un patient intubé, avec une pression artérielle à 80/45 mmHg. Quelles mesures immédiates sont adaptées ?
+Concernant un bronchospasme peropératoire sévère avec hypotension chez un patient intubé, quelles mesures immédiates sont adaptées ?
 + Appeler immédiatement à l'aide et passer la FiO2 à 100 % sans attendre. :: Le bronchospasme engage le pronostic vital et doit être traité avant l'installation d'œdème et de mucus.
 + Approfondir l'anesthésie (sévoflurane, propofol ou kétamine) et l'analgésie par un morphinique. :: L'inadéquation entre profondeur d'anesthésie et stimulation nociceptive entretient le spasme.
 + Approfondir la narcose malgré l'hypotension initiale, en soutenant la pression par un vasopresseur. :: La levée des pressions intrathoraciques améliore secondairement le retour veineux et l'hémodynamique.
@@ -235,7 +235,7 @@ Concernant l'administration des bronchodilatateurs au cours d'un bronchospasme p
 @ p. 105, 106 et 107
 
 QCM · Réveil, extubation et suites en SSPI
-Un patient BPCO (SpO2 habituelle 91 %) est en fin d'intervention après une chirurgie abdominale. Quelles propositions sur le réveil et le postopératoire sont exactes ?
+Concernant le réveil, l'extubation et les suites en SSPI du BPCO après chirurgie abdominale, quelles propositions sont exactes ?
 + L'extubation précoce est visée après réveil complet et décurarisation totale au curamètre. :: La ventilation mécanique prolongée accroît le risque de bronchospasme et de surinfection sans prévenir les atélectasies.
 + L'oxygénothérapie au réveil est titrée en respectant la SpO2 de base autour de 90 à 92 %. :: Éviter les FiO2 excessives sans nécessité pour ne pas déprimer la commande ventilatoire.
 + La ventilation non invasive (VNI) dès l'extubation ré-expand les bases atélectasiées. :: La VNI est la technique de référence en postopératoire pour corriger le shunt et prévenir les complications.

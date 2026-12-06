@@ -15,10 +15,10 @@ Concernant l'évaluation neurologique périopératoire d'un patient, quelles pro
 @ p. 6 à 8, 28 et 48
 
 QCM · Score de Glasgow
-Avant d'endormir un traumatisé crânien, vous notez : yeux ouverts à la douleur, sons incompréhensibles, retrait du membre stimulé. Quelles propositions sont exactes ?
-+ Son score de Glasgow est à 8. :: Y2 + V2 + M4.
-+ Il est dans le coma et ses voies aériennes sont à protéger. :: C'est le cas à partir d'un score inférieur ou égal à 8.
-- Le retrait équivaut à localiser la douleur. :: Localiser vaut 5, retirer vaut 4.
+Concernant le score de Glasgow, quelles propositions sont exactes ?
++ Y2, V2 et M4 donnent un score de Glasgow à 8. :: Yeux ouverts à la douleur, sons incompréhensibles, retrait.
++ Un score ≤ 8 définit un coma : voies aériennes à protéger. :: Le score se note avant la sédation.
+- Le retrait du membre stimulé équivaut à localiser la douleur. :: Localiser vaut 5, retirer vaut 4.
 - Le score minimal possible est de 0 chez un patient sédaté. :: Chaque composante vaut au moins 1 : le score va de 3 à 15.
 + Le détail des trois composantes est à noter avec le total. :: Il permet de comparer l'examen suivant, réponse par réponse.
 > Glasgow : yeux 1 à 4, verbal 1 à 5, moteur 1 à 6, total de 3 à 15. Score ≤ 8 : coma, voies aériennes à protéger. Il se note avant la sédation, avec les pupilles.
@@ -65,7 +65,7 @@ Une tumeur bouche l'aqueduc de Sylvius. Quelles cavités se dilatent en amont de
 @ p. 16 à 20
 
 QCM · Dérivation ventriculaire externe (DVE)
-Un patient porteur d'une DVE ouverte réglée à +15 cmH2O doit être mobilisé pour une installation au bloc. Quelles propositions sont exactes ?
+Concernant la mobilisation d'un patient porteur d'une DVE ouverte, quelles propositions sont exactes ?
 + Le zéro s'aligne sur le tragus, repère des trous de Monro. :: Il est à refaire à chaque changement de position.
 + Si la tête monte sans la DVE, le patient risque un hyperdrainage. :: La chambre se retrouve trop basse par rapport au tragus.
 + On ferme pendant le geste, on refait le zéro, puis on rouvre. :: Cela évite un drainage brutal pendant le déplacement.
@@ -75,7 +75,7 @@ Un patient porteur d'une DVE ouverte réglée à +15 cmH2O doit être mobilisé 
 @ p. 20 et 21
 
 QCU · DVE et changement de position
-Une DVE ouverte est réglée à +10 cmH2O du tragus. La table est baissée de 20 cm, la DVE reste accrochée au pied à perfusion. Que se passe-t-il ?
+Concernant une DVE ouverte réglée à +10 cmH2O, que se passe-t-il si la table est baissée de 20 cm sans déplacer la DVE ?
 - Rien : une hauteur prescrite en cmH2O ne dépend pas de la position. :: Elle se compte à partir du tragus du patient.
 - Le LCR s'écoule trop vite et le patient est hyperdrainé. :: Ce serait le cas si la tête montait par rapport à la DVE.
 - Le LCR reflue de la poche vers le ventricule. :: Le seuil monte ; le liquide ne fait pas demi-tour dans le système.
@@ -115,12 +115,12 @@ Concernant la concentration alvéolaire minimale (MAC) des anesthésiques halog�
 @ p. 31 et 32
 
 QCU · Halogéné à faible dose
-Un adulte reçoit 0,5 MAC d'halogéné, sans autre agent. Que peut-on attendre à l'incision ?
-- Il est immobile, mais garde le souvenir du geste. :: L'amnésie vient bien avant l'immobilité.
-- Il est conscient et immobile, la moelle étant la première touchée. :: L'immobilité demande davantage : 1 MAC pour la moitié des patients.
-+ Il dort et ne mémorise probablement pas, mais il bougera. :: Amnésie vers 0,25 MAC, perte de conscience vers 0,3 à 0,5, immobilité à 1.
-- Il dort, il est immobile, mais il garde sa réponse tachycarde. :: L'immobilité n'est pas attendue à cette dose.
-- Ses réponses motrices et adrénergiques sont supprimées. :: Il faudrait environ 1,5 MAC pour la réponse adrénergique.
+Concernant les effets d'un halogéné seul à 0,5 MAC lors de l'incision, quelle proposition est exacte ?
+- Le patient est immobile, mais garde le souvenir du geste. :: L'amnésie vient bien avant l'immobilité.
+- Le patient est conscient et immobile, la moelle étant la première touchée. :: L'immobilité demande davantage : 1 MAC pour la moitié des patients.
++ Le patient dort et ne mémorise probablement pas, mais il bouge. :: Amnésie vers 0,25 MAC, perte de conscience vers 0,3 à 0,5, immobilité à 1.
+- Le patient dort, reste immobile, mais garde sa réponse tachycarde. :: L'immobilité n'est pas attendue à cette dose.
+- Les réponses motrices et adrénergiques sont supprimées. :: Il faudrait environ 1,5 MAC pour la réponse adrénergique.
 > Les effets de l'halogéné apparaissent dans un ordre fixe : on oublie, on s'endort, on ne bouge plus, puis la réponse adrénergique est bloquée.
 @ p. 31 et 32
 
@@ -145,7 +145,7 @@ Parmi les situations suivantes, lesquelles exposent à un risque accru de mémor
 @ p. 36, 37 et 51
 
 QCM · IRM, curare et hypotension
-Un patient sous psychotropes, intubé et curarisé, attend longtemps son IRM. Sa pression baisse. Quelles propositions sont exactes ?
+Concernant l'hypnose d'un patient curarisé, peu stimulé et hypotendu, quelles propositions sont exactes ?
 - La pression basse montre que l'hypnose est suffisante. :: La pression ne mesure pas la conscience.
 + Garder une dose d'hypnotique suffisante. :: Le curare l'empêche de signaler un réveil.
 + Traiter la pression à part, par vasopresseur ou remplissage. :: Chaque facette a ses propres moyens.
@@ -175,7 +175,7 @@ Quels mécanismes contribuent à la baisse de pression artérielle lors de l'ind
 @ p. 39
 
 QCU · Vasopresseurs et récepteurs à l'induction
-Lors d'une anesthésie générale, un patient présente une hypotension artérielle isolée avec une fréquence cardiaque conservée, sans signe de saignement majeur. D'après les effets attendus des récepteurs adrénergiques, quel choix est le plus cohérent en première intention ?
+Concernant une hypotension isolée sous anesthésie générale, avec une fréquence cardiaque conservée, quel vasopresseur est le plus cohérent en première intention ?
 - Atropine, pour stimuler les récepteurs α1 des vaisseaux. :: Elle bloque les récepteurs M2 du cœur et accélère la fréquence.
 + Phényléphrine, pour son effet vasoconstricteur α1. :: Elle augmente résistances et retour veineux.
 - Dobutamine, pour son effet vasoconstricteur β2. :: Elle agit surtout sur β1 ; l'effet β2 dilate.
@@ -185,7 +185,7 @@ Lors d'une anesthésie générale, un patient présente une hypotension artérie
 @ p. 40
 
 QCU · Réveil agité (stade II de Guedel)
-En fin d'intervention, un patient encore intubé s'agite, mord la sonde, présente des pupilles dilatées et une respiration irrégulière, sans répondre aux ordres simples. Quelle conduite est la plus adaptée ?
+Concernant un patient encore intubé au stade II de Guedel, quelle conduite est la plus adaptée ?
 - L'extuber pour supprimer l'irritation due à la sonde. :: Extuber au stade II expose au laryngospasme et à l'inhalation.
 - Le stimuler à la voix et au toucher pour accélérer le réveil. :: Les stimulations aggravent l'hyperréactivité.
 + Le laisser intubé, au calme, ou approfondir s'il y a danger. :: On extube au retour d'un contact calme.
@@ -245,7 +245,7 @@ Concernant le réveil normal et la démarche face à un réveil retardé, quelle
 @ p. 48 et 49
 
 QCU · Retard de réveil en SSPI
-En SSPI, 40 minutes après une anesthésie générale, un patient reste difficilement réveillable ; sa fréquence respiratoire est à 6/min, ses pupilles sont en myosis serré et symétrique, et il n'y a pas de déficit moteur focal. Quelle est l'hypothèse prioritaire ?
+Concernant un retard de réveil associant bradypnée et myosis serré bilatéral, sans déficit focal, quelle hypothèse est prioritaire ?
 - Un AVC du tronc cérébral. :: Il donnerait plutôt des signes de nerfs crâniens ou des pupilles asymétriques.
 - Une curarisation résiduelle. :: Elle ne donne pas de myosis ; elle se vérifie au TOF.
 - Une hypoglycémie. :: Elle se contrôle, mais n'explique pas le myosis serré.
@@ -255,8 +255,8 @@ En SSPI, 40 minutes après une anesthésie générale, un patient reste difficil
 @ p. 48, 49, 61 et 102
 
 QCU · Retard de réveil sans myosis
-En SSPI, un patient qui a reçu du rocuronium respire mal, bouge peu, ses pupilles sont normales et il suit du regard. Quel examen oriente le mieux ?
-- Une glycémie capillaire, à la recherche d'une hypoglycémie. :: L'hypoglycémie altère l'éveil ; ici le patient suit du regard.
+Concernant une faiblesse avec hypoventilation et éveil conservé après un curare non dépolarisant, quel examen oriente le mieux ?
+- Une glycémie capillaire, à la recherche d'une hypoglycémie. :: L'hypoglycémie altère l'éveil, qui est ici conservé.
 - Une pupillométrie, à la recherche d'un effet morphinique. :: Les pupilles sont normales.
 + Un train-de-quatre, avec mesure du rapport T4/T1. :: Faiblesse et éveil conservé évoquent une curarisation résiduelle.
 - Un EEG frontal, à la recherche d'une hypnose résiduelle. :: L'éveil est conservé ; le muscle est en cause.
@@ -285,7 +285,7 @@ Concernant l'occlusion d'une artère cérébrale, quelles associations sont exac
 @ p. 57
 
 QCU · Territoire d'un AVC hémisphérique
-Un patient de 65 ans en fibrillation atriale non anticoagulée présente brutalement une hémiplégie gauche touchant de manière égale la face, le bras et la jambe. Quelle artère est la plus probablement occluse ?
+Concernant une hémiplégie gauche proportionnelle, touchant également face, bras et jambe, quelle artère est la plus probablement occluse ?
 - L'artère cérébrale antérieure droite. :: Elle donne un déficit surtout à la jambe gauche.
 + L'artère cérébrale moyenne droite. :: Son territoire profond irrigue la capsule interne, où convergent les voies de la face, du bras et de la jambe.
 - L'artère cérébrale moyenne gauche. :: Le déficit serait à droite, souvent avec une aphasie.
@@ -295,7 +295,7 @@ Un patient de 65 ans en fibrillation atriale non anticoagulée présente brutale
 @ p. 57 à 60 et 62
 
 QCU · Coma brutal et circulation postérieure
-Un patient en fibrillation atriale présente brutalement des céphalées, des vertiges, une anisocorie et un coma d'emblée nécessitant l'intubation. Quel territoire vasculaire est le plus probablement concerné ?
+Concernant un coma brutal avec céphalées, vertiges et anisocorie, quel territoire vasculaire est le plus probablement concerné ?
 - Carotidien droit. :: Il donne surtout un déficit du côté gauche.
 - Carotidien gauche. :: Il donne un déficit droit et une aphasie.
 + Vertébro-basilaire. :: Il irrigue le tronc (éveil, noyau du III), le cervelet et l'occipital.
@@ -305,7 +305,7 @@ Un patient en fibrillation atriale présente brutalement des céphalées, des ve
 @ p. 63 à 65
 
 QCM · Conduite devant un AVC en SSPI
-Au réveil en SSPI, un patient présente une asymétrie faciale et une faiblesse nouvelle du bras droit, hors territoire d'un bloc locorégional. Quelles actions sont adaptées ?
+Concernant un déficit neurologique focal nouveau au réveil en SSPI, hors territoire d'un bloc, quelles actions sont adaptées ?
 + Noter l'heure du début ou de la dernière normalité. :: Elle conditionne thrombolyse (≤ 4 h 30) et thrombectomie (jusqu'à 24 h selon l'imagerie).
 + Alerter sans délai le médecin anesthésiste et la filière AVC. :: Même filière et même horloge qu'en ville.
 + Contrôler glycémie, pression, SpO2 et température. :: Ces anomalies aggravent les lésions ou imitent un AVC.
@@ -315,7 +315,7 @@ Au réveil en SSPI, un patient présente une asymétrie faciale et une faiblesse
 @ p. 66
 
 QCM · Pénombre ischémique et thrombectomie
-Un patient est pris en charge sous anesthésie générale pour thrombectomie d'un AVC ischémique. Quelles propositions sont exactes ?
+Concernant l'anesthésie générale pour thrombectomie d'un AVC ischémique, quelles propositions sont exactes ?
 + Le débit de la pénombre suit directement la pression artérielle. :: Elle a perdu son autorégulation.
 + Le vasopresseur est prêt avant l'induction. :: Objectif de PAS : 140 à 180 mmHg avant recanalisation.
 - Une hypocapnie modérée améliore le débit des collatérales. :: Elle les contracte ; on vise la normocapnie.
@@ -325,7 +325,7 @@ Un patient est pris en charge sous anesthésie générale pour thrombectomie d'u
 @ p. 67, 68 et 111
 
 QCU · Hypotension pendant une thrombectomie
-Juste après l'induction d'une AG pour thrombectomie, la PAS passe de 165 à 105 mmHg. Quelle est la priorité ?
+Concernant une chute de la PAS juste après l'induction d'une AG pour thrombectomie, quelle est la priorité ?
 - Hyperventiler pour redistribuer le débit vers la zone ischémique. :: L'hypocapnie contracte les collatérales.
 - Attendre la recanalisation, qui rétablira le débit. :: Pendant l'attente, le cœur de l'infarctus s'étend.
 + Remonter la pression sans délai par un vasopresseur. :: La pénombre a perdu son autorégulation.
@@ -355,7 +355,7 @@ Quelques jours après une chute, une patiente a des fourmillements d'une épaule
 @ p. 70 à 72
 
 QCM · Traumatisé médullaire au bloc
-Un patient présente une lésion médullaire traumatique cervicale ou thoracique haute. Quelles propositions sont exactes pour sa prise en charge anesthésique ?
+Concernant l'anesthésie du traumatisé médullaire cervical ou thoracique haut, quelles propositions sont exactes ?
 + Une lésion de C3 à C5 menace le diaphragme. :: Par le nerf phrénique ; au-dessus de C3, c'est l'apnée.
 + Une lésion au-dessus de T6 peut donner hypotension et bradycardie. :: C'est le choc neurogène ; une hémorragie est à chercher aussi.
 - La PAM est maintenue basse pour limiter l'œdème de la moelle. :: On perfuse la moelle : PAM ≥ 75–80 mmHg.
@@ -365,7 +365,7 @@ Un patient présente une lésion médullaire traumatique cervicale ou thoracique
 @ p. 73
 
 QCU · Paraplégique ancien
-Un paraplégique T4 ancien, qui ne sent rien, a une cystoscopie sans anesthésie. Sa pression monte à 220/110 et son pouls tombe à 42/min. Quelle est l'explication ?
+Concernant une poussée hypertensive avec bradycardie lors d'un geste urologique sans anesthésie chez un paraplégique haut (T4) ancien, quelle est l'explication ?
 - Un choc neurogène. :: Il donne une hypotension, à la phase aiguë.
 - Un réflexe de Cushing par hypertension intracrânienne. :: Rien n'évoque une cause crânienne ; le geste vésical déclenche.
 + Une hyperréflexie autonome. :: Une stimulation sous la lésion la déclenche quand celle-ci est en T6 ou au-dessus.
@@ -375,7 +375,7 @@ Un paraplégique T4 ancien, qui ne sent rien, a une cystoscopie sans anesthésie
 @ p. 73
 
 QCM · Croisement des voies et hémisection médullaire
-Un patient présente une lésion touchant uniquement la moitié droite de la moelle épinière thoracique (syndrome de Brown-Séquard). Sous le niveau lésionnel, quelles anomalies sont attendues ?
+Concernant une hémisection droite de la moelle thoracique (syndrome de Brown-Séquard), quelles anomalies sont attendues sous la lésion ?
 + Un déficit moteur à droite. :: La voie pyramidale a déjà croisé dans le bulbe.
 + Une perte de la proprioception à droite. :: Les cordons postérieurs croisent plus haut, dans le bulbe.
 + Une perte de la sensibilité à la douleur et au froid à gauche. :: La voie spinothalamique croise dès l'entrée dans la moelle.
@@ -385,7 +385,7 @@ Un patient présente une lésion touchant uniquement la moitié droite de la moe
 @ p. 74, 75, 79 et 82
 
 QCM · Paralysie faciale centrale et périphérique
-Au réveil d'une intervention, vous observez une asymétrie du visage et demandez au patient de fermer les yeux, plisser le front et montrer les dents. Quelles propositions sont exactes ?
+Concernant la distinction entre paralysie faciale centrale et périphérique, quelles propositions sont exactes ?
 + Un front épargné oriente vers une paralysie centrale. :: Le front est commandé par les deux hémisphères.
 - Un œil qui ne se ferme pas oriente vers une lésion du cortex. :: Il oriente vers une atteinte périphérique.
 + La paralysie périphérique touche tout l'hémivisage du côté de la lésion. :: Le noyau ou le nerf facial est atteint.
@@ -405,17 +405,17 @@ Concernant les repères anatomiques de la rachianesthésie et la gestion d'une e
 @ p. 83 et 84
 
 QCM · Césarienne et mains qui fourmillent
-Dix minutes après une rachianesthésie pour césarienne, la patiente a les mains engourdies, la PA à 75/40, la FC à 44/min, et parle normalement. Quelles propositions sont exactes ?
+Concernant une extension haute d'une rachianesthésie, avec engourdissement des mains, hypotension et bradycardie, quelles propositions sont exactes ?
 + Le bloc atteint les niveaux C6–C8. :: Les mains en dépendent.
 + La bradycardie vient de l'atteinte des fibres T1–T4. :: Ce sont les fibres cardio-accélératrices.
 + Une dyspnée est possible à ce stade. :: Intercostaux et abdominaux sont paralysés.
 + L'extension suivante menace le diaphragme. :: C3–C5, nerf phrénique.
-+ S'il faut l'intuber, elle est d'abord endormie. :: Paralysée ne veut pas dire endormie.
++ Si une intubation est nécessaire, la patiente est d'abord endormie. :: Paralysée ne veut pas dire endormie.
 > Appel à l'aide, O2, rester à la tête ; vasopresseur, atropine si bradycardie, adrénaline si collapsus, remplissage ; jambes surélevées et décubitus latéral gauche ; assister la ventilation, intuber après induction.
 @ p. 84 et 85
 
 QCM · Pupilles et engagements cérébraux
-Un patient victime d'un traumatisme crânien présente un score de Glasgow à 5, une mydriase droite aréactive et un enroulement de l'hémicorps gauche. Quelles propositions sont exactes ?
+Concernant l'engagement temporal associant coma, mydriase droite aréactive et enroulement de l'hémicorps gauche, quelles propositions sont exactes ?
 + La mydriase vient de la compression du nerf III droit. :: Il porte la voie qui resserre la pupille.
 + L'enroulement gauche vient du pédoncule cérébral droit comprimé. :: Les voies motrices n'ont pas encore croisé.
 - La mydriase évoque un surdosage morphinique associé. :: Les morphiniques donnent un myosis des deux côtés.
@@ -435,12 +435,12 @@ Concernant les engagements cérébraux, quelles propositions sont exactes ?
 @ p. 92
 
 QCU · Pupille après bloc interscalénique
-Après réalisation d'un bloc interscalénique droit pour chirurgie de l'épaule, un patient parfaitement réveillé et cohérent présente un myosis et un ptosis de l'œil droit. Quelle est l'explication la plus probable ?
+Concernant un myosis avec ptosis du même côté après un bloc interscalénique, chez un patient bien réveillé, quelle explication est la plus probable ?
 + Un bloc du sympathique cervical (Claude Bernard-Horner). :: Le sympathique dilate la pupille ; son blocage la resserre.
 - Une compression du nerf III par un hématome cervical. :: Elle donnerait une mydriase.
 - Une intoxication systémique aux anesthésiques locaux. :: Elle donnerait des signes généraux, neurologiques ou cardiaques.
 - Un surdosage morphinique de la prémédication. :: Le myosis serait bilatéral, avec somnolence et bradypnée.
-- Une ischémie du tronc cérébral par ponction vertébrale. :: Le patient est réveillé, sans autre signe.
+- Une ischémie du tronc cérébral par ponction vertébrale. :: Elle donnerait d'autres signes neurologiques.
 > Le sympathique pupillaire passe par le ganglion cervical supérieur, proche du bloc. Myosis et ptosis du même côté : effet attendu, qui régresse avec le bloc.
 @ p. 89 à 91
 
@@ -465,11 +465,11 @@ Concernant l'autorégulation cérébrale et son évaluation chez le patient hype
 @ p. 94 et 97 à 99
 
 QCU · Induction d'un hypertendu
-Un hypertendu a une PAM habituelle de 115 mmHg. Après l'induction, elle est à 66 mmHg. Que penser de sa perfusion cérébrale ?
+Concernant la perfusion cérébrale de l'hypertendu chronique après une forte chute de la PAM à l'induction, quelle proposition est exacte ?
 - Elle est assurée, la PAM dépassant 65 mmHg. :: Ce repère ne suffit pas chez l'hypertendu chronique.
-- Elle est assurée, sa courbe revenant à la normale sous anesthésie. :: La courbe ne s'adapte pas aussitôt.
+- Elle est assurée, la courbe d'autorégulation revenant à la normale sous anesthésie. :: La courbe ne s'adapte pas aussitôt.
 - Elle est excessive, l'hypertendu perdant son plateau vers le haut. :: L'hyperhémie menace quand la pression dépasse la limite haute.
-+ Elle est menacée : la PAM peut être sous sa limite inférieure. :: Sa courbe est décalée vers la droite, et la chute dépasse 20 %.
++ Elle est menacée : la PAM peut être sous la limite basse d'autorégulation. :: La courbe de l'hypertendu est décalée vers la droite.
 - Elle est inchangée entre 60 et 150 mmHg de PAM. :: Ces bornes classiques sont théoriques et varient selon le patient.
 > Viser la PA habituelle du patient : PAM ≥ 65 mmHg et pas de chute de plus de 20 %. Chez l'hypertendu chronique, une PAM « normale » peut être insuffisante.
 @ p. 39, 97 à 99 et 111
@@ -517,12 +517,12 @@ Chez un traumatisé crânien, la PAM passe de 72 à 88 mmHg sous noradrénaline 
 @ p. 94, 95 et 104 à 110
 
 QCU · Paramètre à corriger
-Un traumatisé crânien grave est opéré d'un hématome sous-dural, sans capteur de PIC ni signe d'engagement. Quel paramètre faut-il corriger en premier ?
-- PAS 124 mmHg. :: L'objectif est une PAS > 110 mmHg.
-- Glycémie 1,6 g/L. :: L'objectif est 1,4 à 1,8 g/L.
-+ EtCO2 24 mmHg. :: L'objectif est 30–35 mmHg ; l'hypocapnie expose à l'ischémie.
-- SpO2 97 %. :: L'objectif est une SpO2 > 90 %.
-- Température 36,7 °C. :: La normothermie est recherchée.
+Concernant les objectifs physiologiques du traumatisé crânien grave opéré, sans capteur de PIC, quelle proposition est exacte ?
+- La pression artérielle systolique visée est supérieure à 90 mmHg. :: L'objectif est une PAS > 110 mmHg.
+- La glycémie est maintenue au-dessous de 1 g/L. :: L'objectif est 1,4 à 1,8 g/L.
++ L'EtCO2 visée se situe entre 30 et 35 mmHg. :: L'hypocapnie expose à l'ischémie cérébrale.
+- Une hyperventilation prolongée est indiquée pour abaisser la PIC. :: L'hyperventilation n'est qu'un sauvetage bref.
+- Une hypothermie modérée est recherchée pendant l'intervention. :: La normothermie est recherchée.
 > Objectifs : PAS > 110 mmHg avant capteur de PIC, SpO2 > 90 %, EtCO2 30–35 mmHg (PaCO2 35–40), glycémie 1,4–1,8 g/L, normothermie. L'hyperventilation n'est qu'un sauvetage bref.
 @ p. 101, 113 et 114
 
@@ -547,7 +547,7 @@ QCU · Pression au niveau du cerveau
 @ p. 116 et 117
 
 QCM · Chirurgie en position assise
-Lors d'une neurochirurgie en position assise, l'EtCO2 chute brutalement et la pression baisse. Quelles propositions sont exactes ?
+Concernant une chute brutale de l'EtCO2 avec hypotension en neurochirurgie en position assise, quelles propositions sont exactes ?
 + Une embolie gazeuse est à évoquer. :: L'air peut entrer dans un sinus veineux ouvert en pression négative.
 + Le chirurgien est prévenu et la FiO2 passe à 1. :: Ce sont les premières mesures.
 - Une hypotension modérée est recherchée dans cette position. :: On garde une pression cérébrale proche de la pression de base.

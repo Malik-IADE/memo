@@ -15,8 +15,8 @@ Concernant les voies aériennes supérieures, quelles propositions sont exactes 
 @ p. 10 à 14 et 85
 
 QCM · Repères de l'intubation
-Lors d'une laryngoscopie, vous voyez l'épiglotte mais pas la glotte. Quelles propositions sont exactes ?
-+ L'exposition correspond à un grade 3 de Cormack et Lehane. :: Seule l'épiglotte est visible ; au grade 4, elle ne l'est plus.
+Concernant la laryngoscopie et la classification de Cormack et Lehane, quelles propositions sont exactes ?
++ Une épiglotte visible sans la glotte correspond au grade 3. :: Seule l'épiglotte est visible ; au grade 4, elle ne l'est plus.
 - Le grade se note si l'intubation a échoué, pas si elle a réussi. :: Il se note dans le dossier dans les deux cas : il sert à l'anesthésie suivante.
 + La traction sur la lame, dans le sillon épiglottique, soulève l'épiglotte. :: C'est ainsi qu'on cherche à découvrir les cordes vocales.
 + Une sonde poussée sans repère risque d'aller dans l'œsophage, situé en arrière. :: La trachée est en avant de l'œsophage.
@@ -25,7 +25,7 @@ Lors d'une laryngoscopie, vous voyez l'épiglotte mais pas la glotte. Quelles pr
 @ p. 13 et 15 à 18
 
 QCU · Trachéotomie et trachéostomie
-Un patient opéré d'un cancer ORL arrive au bloc avec la trachée abouchée à la peau. Comment accéder à ses voies aériennes ?
+Concernant l'accès aux voies aériennes d'un patient trachéostomisé, trachée abouchée à la peau, quelle proposition est exacte ?
 - Par la bouche, avec un vidéolaryngoscope, en bouchant l'orifice cervical. :: La voie supérieure ne communique plus avec la trachée.
 - Par masque facial puis masque laryngé, l'orifice servant de secours. :: L'air insufflé par la bouche ne rejoint pas la trachée.
 + Par l'orifice cervical : la voie supérieure ne mène plus à la trachée. :: C'est une trachéostomie.
@@ -45,7 +45,7 @@ Concernant l'arbre trachéobronchique, quelle proposition est exacte ?
 @ p. 21, 31 et 32
 
 QCM · Sonde sélective et radiographie
-Après une intubation, la ventilation n'est audible qu'à droite. Quelles propositions sont exactes ?
+Concernant une ventilation audible à droite seulement après une intubation, quelles propositions sont exactes ?
 + La sonde a probablement franchi la carène. :: La trachée mesure environ 12 cm : une sonde trop avancée devient vite sélective.
 + Le départ vers la droite est le plus fréquent dans cette situation. :: Une sonde trop enfoncée devient plus facilement sélective à droite.
 - Sur une radiographie de face, la bronche souche droite est à droite de l'image. :: Le cliché se lit face au patient : sa droite est à gauche de l'image.
@@ -125,7 +125,7 @@ Concernant l'espace mort, quelles propositions sont exactes ?
 @ p. 52 à 57 et 108
 
 QCM · Espace mort instrumental
-Un patient intubé très difficile à ventiler reste hypercapnique. Pour réduire l'espace mort, quelles propositions sont exactes ?
+Concernant la réduction de l'espace mort instrumental chez un patient intubé hypercapnique, quelles propositions sont exactes ?
 + Raccourcir les raccords placés entre la sonde et la pièce en Y. :: Leur volume s'ajoute à la zone de conduction.
 - Augmenter la FiO2 pour laver le CO2 resté dans la sonde. :: La FiO2 agit sur l'oxygénation, pas sur le volume d'espace mort.
 + Réexaminer la place du filtre et du système d'humidification. :: Ils font partie du volume instrumental.
@@ -145,7 +145,7 @@ Concernant l'embolie pulmonaire, quel est le mécanisme initial du trouble des �
 @ p. 55, 56 et 61
 
 QCM · Embolie pulmonaire et retentissement
-Une embolie pulmonaire massive survient au bloc. Quelles conséquences sont attendues ?
+Concernant les conséquences d'une embolie pulmonaire massive peropératoire, quelles propositions sont exactes ?
 + Une dilatation du ventricule droit, visible à l'échographie. :: Le cœur droit éjecte contre un obstacle.
 - Une stase de sang désoxygéné dans les veines pulmonaires. :: Les artères pulmonaires sont obstruées, en amont des poumons.
 + Une hypoxémie, par effet shunt et parfois shunt vrai associés. :: Les trois mécanismes peuvent coexister.
@@ -165,11 +165,11 @@ Concernant le shunt vrai et l'effet shunt, quelles propositions sont exactes ?
 @ p. 58 à 63
 
 QCU · Ventilation alvéolaire
-Deux patients ont une ventilation minute de 6 L/min : l'un respire 500 mL à 12/min, l'autre 250 mL à 24/min. Concernant leur ventilation alvéolaire, avec un espace mort de 150 mL, quelle proposition est exacte ?
+Concernant la ventilation alvéolaire à ventilation minute égale (6 L/min), 500 mL à 12/min ou 250 mL à 24/min, avec 150 mL d'espace mort, quelle proposition est exacte ?
 - Elle est identique, puisque la ventilation minute est la même. :: La ventilation minute inclut l'espace mort, qui pèse plus quand le volume courant baisse.
-- Elle est plus faible chez celui qui respire lentement et amplement. :: Il perd moins de volume en espace mort chaque minute.
-+ Elle est plus faible chez celui qui respire vite et superficiellement. :: (250 − 150) × 24 = 2,4 L/min contre (500 − 150) × 12 = 4,2 L/min.
-- Elle est plus élevée chez celui dont la fréquence est la plus haute. :: Chaque cycle supplémentaire ventile une fois de plus l'espace mort.
+- Elle est plus faible avec la respiration lente et ample. :: Elle perd moins de volume en espace mort chaque minute.
++ Elle est plus faible avec la respiration rapide et superficielle. :: (250 − 150) × 24 = 2,4 L/min contre (500 − 150) × 12 = 4,2 L/min.
+- Elle est plus élevée avec la fréquence la plus haute. :: Chaque cycle supplémentaire ventile une fois de plus l'espace mort.
 - Elle est identique si la PaO2 est corrigée par une FiO2 élevée. :: La FiO2 ne modifie pas la ventilation alvéolaire.
 > VA = (VT − VD) × Fr. À ventilation minute égale, une respiration rapide et superficielle augmente la part de l'espace mort et réduit la ventilation alvéolaire, seule efficace pour les échanges.
 @ p. 72 et 125
@@ -185,12 +185,12 @@ Concernant les pressions au cours du cycle respiratoire, quelles propositions so
 @ p. 75 à 81
 
 QCM · Ventilation en volume contrôlé
-Au bloc, vous ventilez un patient curarisé en volume contrôlé. Quelles propositions sont exactes ?
+Concernant la ventilation en volume contrôlé d'un patient curarisé, quelles propositions sont exactes ?
 + Le respirateur délivre le volume réglé, sous la pression nécessaire. :: La pression dépend des résistances et de la compliance.
 + La fréquence s'ajuste notamment à la PaCO2. :: Elle fait varier la ventilation alvéolaire.
 - Un rapport I/E de 1/2 donne une inspiration plus longue que l'expiration. :: L'expiration occupe la plus grande part du cycle.
 + Un affichage I/(I+E) ne se lit pas comme un affichage I/E. :: Le même chiffre correspond à des durées différentes.
-- Chez un patient de 150 kg, le volume courant se règle sur le poids réel. :: Les poumons ne grandissent pas avec le poids : on retient le poids idéal.
+- Chez l'obèse, le volume courant se règle sur le poids réel. :: Les poumons ne grandissent pas avec le poids : on retient le poids idéal.
 > En volume contrôlé, on règle volume courant, fréquence, rapport des temps et FiO2 ; la pression est la conséquence du patient. Le volume courant se rapporte au poids idéal.
 @ p. 68, 80 et 91
 
@@ -255,7 +255,7 @@ Concernant les explorations fonctionnelles respiratoires, quelles propositions s
 @ p. 93 et 99 à 104
 
 QCM · EFR en consultation d'anesthésie
-Un BPCO doit être opéré : CPT à 130 % de la théorique, VEMS/CV à 45 %, amélioré après bêta-2 mimétique. Quelles propositions sont exactes ?
+Concernant des EFR avec une CPT à 130 % de la théorique et un VEMS/CV à 45 %, amélioré après bêta-2 mimétique, quelles propositions sont exactes ?
 + L'obstruction est sévère. :: VEMS/CV < 50 %.
 - La CPT élevée signifie que les échanges sont préservés. :: Un grand volume ne garantit pas des échanges efficaces.
 + Il existe une distension pulmonaire, non sévère. :: CPT > 120 % ; elle est sévère au-dessus de 150 %.
@@ -275,37 +275,37 @@ Concernant la gazométrie artérielle, quelles propositions sont exactes ?
 @ p. 106 et 110 à 113
 
 QCU · Lecture des gaz du sang
-En SSPI, un patient encore sous l'effet des morphiniques a la gazométrie suivante : pH 7,28, PaCO2 60 mmHg, HCO3− 25 mmol/L. Quelle interprétation est exacte ?
+Concernant une gazométrie à pH 7,28, PaCO2 60 mmHg et HCO3− 25 mmol/L, quelle interprétation est exacte ?
 - Acidose métabolique avec compensation respiratoire. :: Les bicarbonates sont normaux et la PaCO2 est élevée.
 - Acidose respiratoire compensée par le rein. :: Les bicarbonates ne sont pas augmentés : pas encore de compensation.
 + Acidose respiratoire non compensée, par hypoventilation. :: pH bas, PaCO2 élevée en sens opposé, bicarbonates normaux.
 - Acidose mixte, respiratoire et métabolique. :: Il faudrait aussi des bicarbonates abaissés.
 - Alcalose métabolique avec hypoventilation compensatrice. :: Le pH est bas : c'est une acidose.
-> pH < 7,38 : acidose. PaCO2 élevée, de sens opposé au pH : origine respiratoire. Bicarbonates normaux : pas encore de compensation rénale. Les morphiniques résiduels expliquent l'hypoventilation.
+> pH < 7,38 : acidose. PaCO2 élevée, de sens opposé au pH : origine respiratoire. Bicarbonates normaux : pas encore de compensation rénale. En SSPI, des morphiniques résiduels expliquent souvent cette hypoventilation.
 @ p. 113 et 114
 
 QCM · Gaz du sang et sepsis
-Un patient au bloc pour un sepsis urinaire a la gazométrie suivante : pH 7,25, PaCO2 27 mmHg, HCO3− 12 mmol/L, lactates 4,2 mmol/L. Quelles propositions sont exactes ?
+Concernant une gazométrie à pH 7,25, PaCO2 27 mmHg, HCO3− 12 mmol/L et lactates à 4,2 mmol/L, quelles propositions sont exactes ?
 + Le trouble principal est une acidose métabolique. :: pH et bicarbonates sont abaissés ensemble.
 - La PaCO2 basse prouve une alcalose respiratoire primitive. :: Le pH est bas : la baisse de PaCO2 est une compensation.
-+ Le patient hyperventile pour compenser. :: Il élimine du CO2 pour remonter le pH.
-+ Les lactates élevés s'accordent avec le contexte septique. :: La valeur normale est inférieure à 2 mmol/L.
-- Une ventilation réglée pour une PaCO2 de 40 mmHg améliorerait le pH. :: Elle supprimerait la compensation : le pH baisserait encore.
++ La baisse de PaCO2 traduit une hyperventilation compensatrice. :: Il élimine du CO2 pour remonter le pH.
++ Ces lactates élevés peuvent traduire un sepsis. :: La valeur normale est inférieure à 2 mmol/L.
+- Sous ventilation mécanique, viser une PaCO2 à 40 mmHg améliore le pH. :: Elle supprimerait la compensation : le pH baisserait encore.
 > Acidose métabolique lactique, avec compensation respiratoire. Sous anesthésie, le respirateur remplace l'hyperventilation du patient : ramener la PaCO2 à la normale ferait perdre cette compensation.
 @ p. 107, 111 à 113, 116 et 117
 
 QCM · Gaz du sang et occlusion
-Un patient opéré d'une occlusion, avec vomissements répétés, a la gazométrie suivante : pH 7,57, PaCO2 41 mmHg, HCO3− 37 mmol/L, lactates 1 mmol/L. Quelles propositions sont exactes ?
+Concernant une gazométrie à pH 7,57, PaCO2 41 mmHg, HCO3− 37 mmol/L et lactates à 1 mmol/L, quelles propositions sont exactes ?
 + Il s'agit d'une alcalose métabolique. :: pH et bicarbonates sont augmentés ensemble.
 + La PaCO2 montre que la compensation respiratoire n'est pas installée. :: Une compensation l'aurait fait monter.
 + L'aspiration gastrique peut entretenir ce trouble. :: Comme les vomissements, elle fait perdre de l'acide.
 + Un traitement par furosémide peut donner le même profil. :: Les diurétiques sont une cause d'alcalose métabolique.
-+ Des diarrhées abondantes auraient eu l'effet inverse. :: Elles font perdre des bicarbonates : acidose métabolique.
++ Des diarrhées abondantes donnent le trouble inverse. :: Elles font perdre des bicarbonates : acidose métabolique.
 > pH et HCO3− augmentés : alcalose métabolique. Causes : vomissements, aspiration gastrique, diurétiques, hyperaldostéronisme. Les diarrhées donnent l'inverse.
 @ p. 112, 114, 115 et 118
 
 QCU · Gaz du sang et BPCO
-Un BPCO a d'abord : pH 7,35, PaCO2 49 mmHg, HCO3− 28 mmol/L. Après plusieurs jours de diarrhées : pH 7,26, PaCO2 46 mmHg, HCO3− 20 mmol/L. Comment interpréter cette évolution ?
+Concernant une gazométrie de BPCO passant de pH 7,35, PaCO2 49 mmHg, HCO3− 28 mmol/L à pH 7,26, PaCO2 46 mmHg, HCO3− 20 mmol/L après des diarrhées, comment interpréter cette évolution ?
 - Décompensation respiratoire isolée : la ventilation s'est aggravée. :: La PaCO2 n'a pas monté ; ce sont les bicarbonates qui ont chuté.
 - Acidose métabolique avec compensation respiratoire efficace. :: La PaCO2 reste élevée : elle ne compense pas.
 - Retour à l'état habituel avec compensation rénale. :: Le pH s'est abaissé et les bicarbonates ont diminué.
@@ -315,7 +315,7 @@ Un BPCO a d'abord : pH 7,35, PaCO2 49 mmHg, HCO3− 28 mmol/L. Après plusieurs 
 @ p. 111 à 114 et 119
 
 QCU · Gaz du sang et insuffisance rénale
-Un patient en insuffisance rénale aiguë débutante, stable sur le plan hémodynamique et sans traitement, va être opéré. Quelle gazométrie est la plus probable ?
+Concernant l'insuffisance rénale aiguë débutante, sans anomalie hémodynamique ni traitement, quelle gazométrie est la plus probable ?
 - pH 7,27, PaCO2 26, HCO3− 12, lactates 4,1 mmol/L. :: Les lactates élevés évoquent un état de choc, absent ici.
 - pH 7,29, PaCO2 58, HCO3− 28, lactates 1,1 mmol/L. :: C'est une acidose respiratoire.
 + pH 7,36, PaCO2 35, HCO3− 20, lactates 1,2 mmol/L. :: Acidose métabolique modérée, compensée, sans hyperlactatémie.
@@ -345,12 +345,12 @@ Concernant les pressions partielles d'oxygène, quelles propositions sont exacte
 @ p. 126 à 129
 
 QCM · Hypoventilation après l'extubation
-Un patient extubé en air ambiant garde une curarisation résiduelle. Quelles propositions sont exactes ?
-+ Sa PaCO2 augmente parce que le CO2 est moins bien éliminé. :: La ventilation alvéolaire est insuffisante.
+Concernant l'hypoventilation par curarisation résiduelle après l'extubation, en air ambiant, quelles propositions sont exactes ?
++ La PaCO2 augmente parce que le CO2 est moins bien éliminé. :: La ventilation alvéolaire est insuffisante.
 + Le CO2 accumulé dans l'alvéole fait baisser la PO2 alvéolaire. :: PAO2 = PIO2 − PaCO2/R.
-- Sa PaO2 reste stable tant que la FiO2 vaut 21 %. :: Elle baisse avec la PO2 alvéolaire, parfois rapidement.
-- Sa gazométrie montre d'abord des bicarbonates effondrés. :: C'est une acidose respiratoire : le pH baisse et la PaCO2 monte.
-- Son risque principal vient d'une baisse de la fraction d'oxygène de l'air. :: La fraction inspirée est normale ; c'est la ventilation qui manque.
+- La PaO2 reste stable tant que la FiO2 vaut 21 %. :: Elle baisse avec la PO2 alvéolaire, parfois rapidement.
+- La gazométrie montre d'abord des bicarbonates effondrés. :: C'est une acidose respiratoire : le pH baisse et la PaCO2 monte.
+- Le risque principal vient d'une baisse de la fraction d'oxygène de l'air. :: La fraction inspirée est normale ; c'est la ventilation qui manque.
 > En hypoventilation, la PaCO2 monte et la PO2 alvéolaire baisse. Exemple : une PaCO2 à 80 mmHg en air ambiant donne une PAO2 d'environ 50 mmHg. La curarisation résiduelle et les morphiniques sont deux causes à rechercher au réveil.
 @ p. 114, 127 et 128
 
@@ -365,7 +365,7 @@ Concernant le transport de l'oxygène par le sang, quelles propositions sont exa
 @ p. 132 à 136
 
 QCM · Hémorragie et transport de l'oxygène
-Lors d'une chirurgie hémorragique, l'hémoglobine chute alors que la SpO2 reste à 99 %. Quelles propositions sont exactes ?
+Concernant une chute de l'hémoglobine peropératoire avec une SpO2 conservée, quelles propositions sont exactes ?
 + Le contenu artériel en oxygène a diminué. :: Il dépend surtout de la quantité d'hémoglobine.
 - La SpO2 à 99 % garantit l'apport d'oxygène aux tissus. :: La saturation ne dit rien de la quantité d'hémoglobine.
 - Une FiO2 à 100 % remplace l'hémoglobine perdue. :: L'O2 dissous reste marginal.
@@ -385,7 +385,7 @@ Concernant la courbe de dissociation de l'oxyhémoglobine, quelles propositions 
 @ p. 137 à 139
 
 QCU · Désaturation à l'induction
-À l'induction d'un patient obèse, l'intubation est difficile et la SpO2 descend à 90 %. Quelle conduite est la plus adaptée ?
+Concernant une SpO2 qui descend à 90 % pendant une intubation difficile chez l'obèse, quelle conduite est la plus adaptée ?
 - Poursuivre la laryngoscopie : la PaO2 reste proche de 100 mmHg. :: À 90 %, elle est déjà proche de 60 mmHg.
 + Réventiler avant une nouvelle tentative. :: On arrive sur la pente raide : la chute va s'accélérer.
 - Attendre 80 % pour réventiler, la courbe étant en plateau jusque-là. :: Le plateau s'arrête vers 60 mmHg, soit environ 90 %.
@@ -415,7 +415,7 @@ Concernant le transport du CO2 dans le sang, quelles propositions sont exactes ?
 @ p. 139 à 143
 
 QCU · Oxygénation des tissus
-Un blessé d'incendie a une PaO2 normale mais souffre d'une intoxication au monoxyde de carbone. De quel type d'anoxie s'agit-il ?
+Concernant l'intoxication au monoxyde de carbone avec une PaO2 normale, de quel type d'anoxie s'agit-il ?
 - Hypoxémique : l'oxygène ne passe pas la barrière alvéolo-capillaire. :: La PaO2 est normale.
 - Ischémique : le débit sanguin vers les tissus est insuffisant. :: C'est le cas de l'état de choc ou d'une occlusion artérielle.
 + Anémique : l'hémoglobine ne peut plus transporter l'oxygène. :: Le CO rend l'hémoglobine inefficace.
@@ -445,12 +445,12 @@ Concernant la réponse ventilatoire aux variations des gaz du sang, quelles prop
 @ p. 149 à 151 et 153
 
 QCM · BPCO hypercapnique
-Un BPCO hypercapnique chronique est ventilé au bloc. Quelles propositions sont exactes ?
-+ Sa réponse ventilatoire au CO2 est altérée. :: Ses seuils de réponse sont modifiés.
-- Sa PaCO2 doit être ramenée à 40 mmHg avant l'extubation. :: Normaliser les chiffres sans tenir compte de son état habituel peut désadapter son équilibre.
+Concernant la ventilation au bloc du BPCO hypercapnique chronique, quelles propositions sont exactes ?
++ La réponse ventilatoire au CO2 est altérée. :: Les seuils de réponse sont modifiés.
+- La PaCO2 doit être ramenée à 40 mmHg avant l'extubation. :: Normaliser les chiffres sans tenir compte de l'état habituel peut désadapter l'équilibre.
 + Une oxygénation excessive au réveil est dangereuse. :: Sa ventilation dépend moins du CO2.
 + Des bicarbonates élevés peuvent refléter une compensation rénale ancienne. :: Le rein compense l'hypercapnie chronique.
-- Son thorax distendu garantit une bonne réserve d'oxygène. :: De grands volumes peuvent coexister avec de mauvais échanges.
+- Un thorax distendu garantit une bonne réserve d'oxygène. :: De grands volumes peuvent coexister avec de mauvais échanges.
 > Chez le BPCO hypercapnique chronique, la réponse au CO2 est altérée et l'hyperoxygénation dangereuse. Les réglages tiennent compte de ses valeurs habituelles plutôt que de chercher à tout normaliser.
 @ p. 99, 119 et 151
 
@@ -465,7 +465,7 @@ Concernant la chaîne qui va de la commande à la ventilation, quelles propositi
 @ p. 148, 152, 155 et 156
 
 QCM · Apnées du sommeil
-Un patient porteur d'apnées obstructives du sommeil va être extubé. Quelles propositions sont exactes ?
+Concernant l'extubation du patient porteur d'apnées obstructives du sommeil, quelles propositions sont exactes ?
 + Les effets dépresseurs respiratoires résiduels l'exposent à une obstruction. :: Le réveil et l'extubation sont des moments à risque.
 + Des agents d'action courte sont préférables. :: Leur effet s'épuise plus vite au réveil.
 - Les halogénés résiduels tonifient les muscles du pharynx au réveil. :: Ils les dépriment : la filière se collabe plus facilement.
@@ -485,7 +485,7 @@ Concernant les effets de l'anesthésie générale sur la ventilation, quelles pr
 @ p. 155 à 159
 
 QCM · Cœlioscopie
-À l'insufflation du pneumopéritoine, les pressions ventilatoires montent et la SpO2 baisse un peu. Quelles propositions sont exactes ?
+Concernant la hausse des pressions ventilatoires et la légère baisse de SpO2 à l'insufflation du pneumopéritoine, quelles propositions sont exactes ?
 + Le diaphragme refoulé vers le haut réduit la CRF. :: Effet ajouté à ceux du décubitus, de l'anesthésie et de la curarisation.
 - La hausse de pression signe un bronchospasme. :: Le pneumopéritoine suffit à l'expliquer ; le bronchospasme reste à éliminer.
 + Des alvéoles fermées mais perfusées peuvent créer un shunt. :: Les zones comprimées ne participent plus aux échanges.

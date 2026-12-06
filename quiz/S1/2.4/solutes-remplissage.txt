@@ -1,4 +1,4 @@
-// Quiz – Solutés de remplissage (UE 2.4), écrit le 20 novembre 2026 d'après le support « remplissage avec notes » (diapositives et explications de l'oral).
+// Quiz – Solutés de remplissage (UE 2.4), écrit le 20 novembre 2026 d'après le support « remplissage avec notes » (diapositives et explications de l'oral), relu le 6 décembre 2026 (doublons de propositions retirés).
 // Questions type examen sur les notions générales : bénéfice attendu, retour veineux, DO2, risques, monitorage et précharge-dépendance, familles de solutés, osmolarité, équilibre acido-basique, NaCl et cristalloïdes balancés, albumine, colloïdes, recommandations. Pas de cas clinique, pas de chiffres d'études.
 // Format : « QCM · thème » ou « QCU · thème », la question, « + » bonne proposition, « - » fausse, « :: » explication de la proposition, « > » correction, « @ » source.
 
@@ -7,16 +7,16 @@
 QCM · Objectifs du remplissage
 Concernant les objectifs du remplissage vasculaire, quelles propositions sont exactes ?
 + Le remplissage vise d'abord à augmenter le retour veineux. :: C'est le premier maillon de la chaîne recherchée.
-+ Il n'améliore le débit cardiaque que si le patient est précharge-dépendant. :: Les deux ventricules doivent éjecter le volume reçu.
++ L'indication et l'objectif se discutent entre le MAR et l'IADE. :: Juger ensemble du rapport bénéfice-risque, sans être systématique.
 - La présence d'une voie veineuse suffit à justifier un remplissage d'entretien. :: Une voie veineuse n'est pas une indication.
 + L'objectif final est d'adapter la délivrance en oxygène aux besoins des tissus. :: Retour veineux, débit, DO2, puis adéquation à la VO2.
 + Il se discute comme un traitement, avec une balance bénéfice-risque. :: Indication, monitorage, choix du soluté.
-> Avant de remplir : pourquoi (bénéfice attendu), comment vérifier l'effet (monitorage), avec quoi (soluté). La chaîne recherchée va du retour veineux au débit cardiaque, puis à la DO2 et à l'adéquation aux besoins en O2.
-@ p. 2 à 16
+> Avant de remplir : pourquoi (bénéfice attendu), comment vérifier l'effet (monitorage), avec quoi (soluté). La chaîne recherchée va du retour veineux au débit cardiaque, puis à la DO2 et à l'adéquation aux besoins en O2. La décision se discute entre MAR et IADE.
+@ p. 2 à 16 et 28
 
 QCU · Retour veineux
 Concernant le retour veineux, quelle proposition est exacte ?
-- Il augmente quand la pression de l'oreillette droite augmente. :: La POD s'oppose au retour : le gradient diminue.
+- Il est proportionnel à la pression artérielle moyenne. :: Il dépend du gradient entre pression systémique moyenne et POD.
 + Il dépend du gradient entre pression systémique moyenne et pression de l'oreillette droite. :: RV = (PSM − POD) / résistances au retour veineux.
 - Il est indépendant des résistances qui s'opposent à l'écoulement veineux. :: Les résistances sont au dénominateur de la relation.
 - La pression systémique moyenne est la pression artérielle moyenne mesurée au brassard. :: C'est la pression des vaisseaux à débit nul (7 à 12 mmHg).
@@ -24,14 +24,24 @@ Concernant le retour veineux, quelle proposition est exacte ?
 > Retour veineux = (pression systémique moyenne − POD) / résistances au retour veineux. Le remplissage élève la pression systémique moyenne ; une POD qui monte réduit le gradient moteur.
 @ p. 7 à 10
 
+QCM · Courbe du retour veineux
+Concernant la courbe du retour veineux en fonction de la pression de l'oreillette droite, quelles propositions sont exactes ?
++ Le retour veineux s'annule quand la POD atteint la pression systémique moyenne. :: Le gradient moteur devient nul.
++ Une POD qui monte réduit le retour veineux. :: À pression systémique moyenne égale, le gradient diminue.
++ Pour des POD très basses, le retour veineux atteint un plateau. :: Abaisser encore la POD ne l'augmente plus.
+- Faire monter une pression de remplissage garantit une hausse du débit. :: Une POD qui monte peut au contraire limiter le retour veineux.
+- Une baisse des résistances au retour veineux diminue le débit qui revient au cœur. :: Elle l'augmente : les résistances freinent l'écoulement.
+> La courbe de Guyton montre un retour veineux maximal en plateau pour les POD basses, qui diminue quand la POD monte et s'annule quand elle égale la pression systémique moyenne. Augmenter le retour veineux, c'est élever la pression systémique moyenne, sans élever la POD, ou baisser les résistances au retour veineux.
+@ p. 7 à 10
+
 QCM · Le système veineux comme réservoir
 Concernant le rôle de réservoir du système veineux, quelles propositions sont exactes ?
 + Le volume contraint est celui qui participe à la pression systémique moyenne. :: C'est lui qui alimente le gradient moteur du retour veineux.
 + Le volume non contraint constitue une réserve, notamment splanchnique. :: Il ne contribue pas à la pression tant qu'il n'est pas recruté.
-+ La capacitance veineuse modifie la répartition entre ces deux volumes. :: Une veinoconstriction transfère du volume non contraint vers le volume contraint.
++ La capacitance veineuse modifie la répartition entre ces deux volumes. :: Elle détermine la part du volume qui participe à la pression.
 - Le volume perfusé se traduit par une hausse proportionnelle du débit. :: Le lien dépend de l'état du système vasculaire et de la fonction ventriculaire.
-- La pression systémique moyenne se mesure directement au bloc opératoire. :: C'est la pression d'équilibre des vaisseaux à débit nul, une notion physiologique.
-> Le système veineux contient la majeure partie du volume sanguin. Seul le volume contraint participe à la pression systémique moyenne, donc au gradient qui ramène le sang au cœur ; le volume non contraint est une réserve que la veinoconstriction peut recruter. Perfuser ne garantit donc pas une hausse de débit proportionnelle.
+- Le volume non contraint est celui qui génère la pression systémique moyenne. :: C'est le volume contraint ; le non contraint est une réserve.
+> Seul le volume contraint participe à la pression systémique moyenne, donc au gradient qui ramène le sang au cœur ; le volume non contraint est une réserve, notamment splanchnique, dont la part dépend de la capacitance veineuse. Perfuser ne garantit donc pas une hausse de débit proportionnelle.
 @ p. 7 et 8
 
 QCM · Précharge-dépendance
@@ -99,19 +109,19 @@ Concernant les paramètres utilisés de façon empirique pour guider le rempliss
 + La fréquence cardiaque varie avec la douleur ou la profondeur d'anesthésie. :: Ses variations sont multifactorielles.
 + Sous bêtabloquant, la FC peut ne pas augmenter malgré une baisse de précharge. :: De même avec le réflexe de Bezold-Jarisch.
 + La diurèse dépend de nombreux facteurs, dont la ventilation. :: Elle ne mesure pas le gain de débit.
-- Une PVC élevée prédit une bonne réponse au remplissage. :: Seule une PVC basse (< 5 mmHg) est en faveur d'une réponse possible.
-+ La PA est un mauvais reflet des variations du débit. :: Elle est étroitement régulée.
+- Chez un sujet sain, la PVC normale de référence est d'environ 10 mmHg. :: La pression de l'oreillette droite normale est proche de 0 mmHg.
++ Une PVC inférieure à 5 mmHg peut être en faveur d'une réponse au remplissage. :: Ce n'est qu'un indice statique, à confirmer.
 > FC, PA, diurèse et PVC sont des indices empiriques ou statiques, influencés par de nombreux facteurs. Ils ne mesurent pas directement la réponse au remplissage et doivent être complétés par une évaluation dynamique.
-@ p. 31 et 32
+@ p. 7, 31 et 32
 
 QCM · Épreuve de remplissage
 Concernant l'épreuve de remplissage titrée, quelles propositions sont exactes ?
 + Elle repose sur la mesure du VES avant et après un bolus. :: C'est la variation obtenue qui compte.
 - Le premier bolus est de 1 000 mL, avant la première mesure. :: Les bolus sont d'environ 250 mL, chacun suivi d'une nouvelle mesure.
 + Si le VES n'augmente pas, le remplissage est interrompu. :: On n'empile pas les volumes sans effet.
-+ Le Doppler œsophagien est un moyen de suivre le VES. :: D'autres moniteurs de débit existent.
++ Chaque bolus est passé en une dizaine de minutes. :: 200 ± 50 mL en 10 minutes, puis nouvelle mesure du VES.
 + Si le VES augmente, le besoin est réévalué avant un nouveau bolus. :: L'effet obtenu doit encore être nécessaire.
-> Stratégie titrée : bolus de 250 mL guidé par le VES, poursuivi tant que le VES augmente et que le besoin persiste, interrompu en l'absence de réponse. Elle réduit les complications et la durée de séjour.
+> Stratégie titrée : bolus d'environ 250 mL en 10 minutes, guidé par le VES (Doppler œsophagien ou autre moniteur de débit), poursuivi tant que le VES augmente de plus de 10 % et que le besoin persiste, interrompu en l'absence de réponse. Elle réduit les complications et la durée de séjour.
 @ p. 33, 34 et 85
 
 QCM · Interactions cœur-poumon
@@ -130,9 +140,9 @@ Concernant les variations respiratoires de la pression pulsée (delta-PP), quell
 - La pression pulsée est la différence entre PAM et PAD. :: C'est la différence entre PAS et PAD.
 + Un delta-PP supérieur à 12-13 % prédit une hausse du débit au remplissage. :: C'est le signe d'une précharge-dépendance.
 - Un delta-PP élevé contre-indique le remplissage. :: Il indique qu'un remplissage augmentera probablement le débit.
-- Le delta-PP s'interprète chez le patient en ventilation spontanée. :: Il suppose une ventilation mécanique.
-> Pression pulsée = PAS − PAD. Delta-PP > 12-13 % : précharge-dépendance ; < 9 % : absence de précharge-dépendance. Ces seuils ne valent que si les conditions d'interprétation sont réunies.
-@ p. 36 et 37
+- Un delta-PP de 15 % prouve que le remplissage est nécessaire. :: Il prédit une réponse, pas un besoin : l'indication reste à poser.
+> Pression pulsée = PAS − PAD. Delta-PP > 12-13 % : précharge-dépendance ; < 9 % : absence de précharge-dépendance. Être répondeur ne veut pas dire avoir besoin de volume, et ces seuils ne valent que si les conditions d'interprétation sont réunies.
+@ p. 2 à 16, 36 et 37
 
 QCM · Conditions d'interprétation du delta-PP
 Concernant les conditions d'interprétation du delta-PP, quelles propositions sont exactes ?
@@ -140,9 +150,9 @@ Concernant les conditions d'interprétation du delta-PP, quelles propositions so
 - Une ventilation à petit volume courant (5 mL/kg) le rend plus fiable. :: Il faut un volume courant supérieur à 7 mL/kg.
 - Une chirurgie à thorax ouvert n'en modifie pas l'interprétation. :: Les conditions thoraciques doivent être intactes.
 + Une dysfonction ventriculaire en complique l'interprétation. :: Cœur pulmonaire ou défaillance du VG modifient la réponse.
-- Il reste interprétable chez un patient en ventilation spontanée sans assistance. :: Le delta-PP suppose une ventilation mécanique contrôlée sans effort inspiratoire du patient.
+- Il reste interprétable chez un patient en ventilation spontanée sans assistance. :: Le delta-PP repose sur les variations de pression intrathoracique de la ventilation mécanique.
 > Le delta-PP n'est interprétable qu'en ventilation mécanique, rythme sinusal, volume courant > 7 mL/kg, thorax et abdomen fermés, sans défaillance ventriculaire. Sinon, il faut évaluer la réponse autrement (épreuve titrée).
-@ p. 38
+@ p. 35 et 38
 
 QCM · ScvO2 et objectifs
 Concernant la ScvO2 et le remplissage guidé par des objectifs, quelles propositions sont exactes ?
@@ -168,11 +178,11 @@ QCM · Efficacité volémique
 Concernant l'efficacité volémique des solutés, quelles propositions sont exactes ?
 + Une faible part d'un cristalloïde perfusé reste dans le secteur vasculaire. :: Environ 20 à 25 mL pour 100 mL, chez le volontaire sain.
 - L'expansion volémique du NaCl 0,9 % dure plusieurs heures. :: Environ 30 minutes.
-+ L'altération du glycocalyx chez le malade modifie le devenir du soluté perfusé. :: Les échanges avec les tissus augmentent.
-- Les valeurs mesurées chez le volontaire sain s'appliquent telles quelles au patient septique. :: L'état vasculaire du malade change ces valeurs.
++ L'altération du glycocalyx chez le malade rend ces valeurs peu prévisibles. :: Les chiffres du volontaire sain ne se transposent pas au malade.
++ L'expansion due à l'albumine à 4 % dure plusieurs heures. :: Environ 6 à 8 heures.
 - L'albumine à 4 % a une efficacité volémique initiale inférieure à celle du Ringer lactate. :: Environ 80 mL pour 100 mL, contre 20 mL.
 > En théorie, pour 100 mL : NaCl 0,9 % 25 mL et Ringer lactate 20 mL (environ 30 min), albumine 4 % 80 mL (6 à 8 h), gélatine 80 à 100 mL (3 à 4 h). Chez le malade, l'altération du glycocalyx rend ces valeurs peu prévisibles.
-@ p. 44 et 46
+@ p. 44 à 46
 
 QCM · Compartiments liquidiens de l'adulte
 Concernant la répartition de l'eau et du volume sanguin chez un adulte de 70 kg, quelles propositions sont exactes ?
@@ -186,7 +196,7 @@ Concernant la répartition de l'eau et du volume sanguin chez un adulte de 70 kg
 
 QCM · Osmolarité et osmose
 Concernant l'osmolarité des solutés et l'osmose, quelles propositions sont exactes ?
-+ L'osmolarité est le nombre d'osmoles par litre de solution. :: Une osmole correspond à une mole de particules dissoutes.
++ L'osmolarité est le nombre d'osmoles par litre d'eau. :: Une osmole correspond à une mole de particules dissoutes.
 + Une mole de NaCl par litre donne environ 2 osmoles par litre. :: Le sel se dissocie en deux ions, le glucose n'en donne qu'une.
 + L'eau se déplace vers le milieu le plus concentré en particules. :: C'est-à-dire du milieu le plus riche en eau vers celui qui l'est le moins.
 - C'est la pression oncotique qui règle les mouvements d'eau à travers la membrane cellulaire. :: Elle agit au niveau capillaire ; la membrane cellulaire répond à l'osmolarité.
@@ -198,40 +208,40 @@ QCM · Tonicité du soluté et mouvements d'eau
 Concernant l'effet des solutés selon leur tonicité, quelles propositions sont exactes ?
 + Un soluté isotonique augmente le secteur extracellulaire sans modifier le volume des cellules. :: Il ne crée pas de gradient osmotique de part et d'autre de la membrane.
 + Un soluté hypertonique fait sortir de l'eau des cellules. :: Le volume extracellulaire augmente, le volume cellulaire diminue, l'osmolarité monte dans les deux secteurs.
-+ Un soluté hypotonique augmente à la fois les volumes extracellulaire et intracellulaire. :: L'osmolarité des deux secteurs diminue.
-- Un soluté hypotonique est le choix logique chez le patient cérébrolésé. :: L'entrée d'eau dans les cellules cérébrales aggrave l'œdème et l'hypertension intracrânienne.
-- La tonicité du soluté ne change pas le volume des cellules. :: C'est précisément ce qu'elle détermine, par les mouvements d'eau.
++ Un soluté hypotonique augmente à la fois les volumes extracellulaire et intracellulaire. :: L'eau entre dans les cellules jusqu'à un nouvel équilibre.
+- Un soluté isotonique fait baisser l'osmolarité extracellulaire. :: Elle ne change pas : il n'y a pas d'osmose à travers la membrane.
+- Après un soluté hypotonique, l'osmolarité intracellulaire augmente. :: Elle diminue dans les deux compartiments.
 > Isotonique : le volume gagné reste extracellulaire. Hypertonique : l'eau quitte les cellules, le secteur extracellulaire augmente d'autant plus. Hypotonique : l'eau entre dans les cellules, et l'osmolarité baisse partout. C'est ce raisonnement qui écarte les solutés hypotoniques chez le cérébrolésé.
 @ p. 54 à 58
 
 QCM · Osmolarité et cérébrolésé
 Concernant l'osmolarité des solutés, quelles propositions sont exactes ?
-+ Un soluté hypotonique peut aggraver un œdème cérébral. :: L'eau entre dans les cellules cérébrales.
-- Le Ringer lactate est le soluté de choix chez le cérébrolésé. :: Légèrement hypotonique (279 mOsm/L), il n'est pas recommandé.
-- Un soluté isotonique fait entrer l'eau dans les cellules. :: Il ne crée pas de gradient osmotique.
-+ Le NaCl 0,9 % est légèrement hypertonique par rapport au plasma. :: 308 mOsm/L contre environ 285.
-- Un soluté hypertonique augmente le volume intracellulaire. :: Il attire l'eau hors des cellules.
-> L'osmolarité du soluté détermine les mouvements d'eau entre cellules et secteur extracellulaire. Chez le cérébrolésé, éviter les solutés hypotoniques (Ringer lactate, 279 mOsm/L) : NaCl 0,9 % (308) ou balancé isotonique (Plasmalyte, 295).
-@ p. 52 à 58, 71, 81 et 87
++ Chez le cérébrolésé, le NaCl 0,9 % est utilisable : son osmolarité dépasse un peu celle du plasma. :: 308 mOsm/L contre environ 285.
+- Chez le cérébrolésé, le Ringer lactate est préféré car il apporte moins de chlore. :: Légèrement hypotonique (279 mOsm/L), il n'est pas recommandé.
++ Un cristalloïde balancé isotonique, comme le Plasmalyte, convient au cérébrolésé. :: Son osmolarité (295 mOsm/L) est proche de celle du plasma.
+- Un soluté hypotonique limite l'œdème cérébral. :: Il fait entrer l'eau dans les cellules cérébrales et l'aggrave.
+- Chez le cérébrolésé, le volume perfusé n'influence pas la pression intracrânienne. :: Un remplissage excessif peut majorer l'œdème cérébral et l'HTIC.
+> Chez le cérébrolésé, l'osmolarité du soluté prime : un apport hypotonique fait entrer l'eau dans les cellules cérébrales. NaCl 0,9 % (308 mOsm/L) ou cristalloïde balancé isotonique (Plasmalyte, 295) ; pas de Ringer lactate (279). Le volume se titre, car l'excès aggrave l'œdème.
+@ p. 26, 58, 71, 73, 81 et 87
 
 QCU · Trou anionique
-Un patient remis à niveau par de grands volumes de NaCl 0,9 % présente une acidose métabolique avec hyperchlorémie, baisse des bicarbonates et trou anionique normal. Quelle interprétation est exacte ?
-+ Une acidose hyperchlorémique, liée à l'apport de chlore :: La baisse des bicarbonates est compensée par la hausse du chlore.
+Concernant une acidose métabolique avec hyperchlorémie et trou anionique normal, quelle cause est la plus probable ?
++ Un apport massif de NaCl 0,9 % :: La baisse des bicarbonates est compensée par la hausse du chlore.
 - Une acidose lactique par hypoperfusion tissulaire :: Les lactates sont des anions indosés : ils élèvent le trou anionique.
-- Une acidose respiratoire, puisque le trou anionique est normal :: Le trou anionique sert à classer les acidoses métaboliques, pas à les écarter.
-- Une insuffisance rénale aiguë avec rétention d'acides organiques :: Ces acides indosés augmenteraient le trou anionique.
-- Une alcalose métabolique compensée :: Le pH et les bicarbonates sont abaissés : il s'agit bien d'une acidose.
+- Une insuffisance rénale avec rétention d'acides :: Ces acides indosés augmentent le trou anionique.
+- Une accumulation d'acétate ou de phosphate :: Ce sont aussi des anions qui élèvent le trou anionique.
+- Une hypoventilation alvéolaire :: Elle donne une acidose respiratoire, pas métabolique.
 > Trou anionique = Na⁺ − (Cl⁻ + HCO3⁻). Normal, il oriente vers une acidose hyperchlorémique : apports massifs de NaCl 0,9 %, pertes digestives de bicarbonates, acidose tubulaire. Augmenté, il oriente vers des anions indosés : lactates, acétate, phosphate, insuffisance rénale.
-@ p. 62 à 64
+@ p. 60 à 64
 
 QCM · Acidose métabolique
 Concernant les acidoses métaboliques, quelles propositions sont exactes ?
-- Une acidose lactique s'accompagne d'un trou anionique normal. :: Le lactate augmente le trou anionique.
+- Une acidose tubulaire distale donne une acidose à trou anionique augmenté. :: Le trou anionique reste normal : l'acidose est hyperchlorémique.
 + Une diarrhée abondante peut donner une acidose à trou anionique normal. :: Par perte digestive de bicarbonates.
 - Dans une acidose métabolique, la PaCO2 augmente en compensation. :: Elle diminue : la ventilation augmente.
-+ L'insuffisance rénale peut donner une acidose à trou anionique augmenté. :: Par défaut d'excrétion des acides.
++ Les inhibiteurs de l'anhydrase carbonique peuvent donner une acidose à trou anionique normal. :: Par perte de bicarbonates.
 - Les bicarbonates plasmatiques dépendent surtout de la ventilation. :: Ils dépendent surtout du rein ; la PaCO2 dépend de la ventilation.
-> Acidose métabolique : pH et HCO3⁻ bas, PaCO2 abaissée en compensation. Trou anionique augmenté : lactate, acétate, phosphate, insuffisance rénale. Trou anionique normal (hyperchlorémique) : diarrhée, fistule, acidose tubulaire, NaCl en excès.
+> Acidose métabolique : pH et HCO3⁻ bas, PaCO2 abaissée en compensation. Trou anionique augmenté : lactate, acétate, phosphate, insuffisance rénale. Trou anionique normal (hyperchlorémique) : diarrhée, fistule, inhibiteurs de l'anhydrase carbonique, acidose tubulaire distale, NaCl en excès.
 @ p. 60 à 64
 
 QCM · Composition du NaCl 0,9 %
@@ -248,19 +258,19 @@ QCM · Risques du NaCl 0,9 %
 Concernant un remplissage abondant au NaCl 0,9 %, quelles propositions sont exactes ?
 + Il expose à une hyperchlorémie. :: Par l'apport important de chlore.
 + Il peut entraîner une acidose métabolique hyperchlorémique. :: À trou anionique normal.
-+ Il peut augmenter la kaliémie par l'intermédiaire de l'acidose. :: L'acidose fait sortir le potassium des cellules.
-- Il est contre-indiqué chez le cérébrolésé en raison de son hypotonie. :: Il est légèrement hypertonique et utilisable chez le cérébrolésé.
-+ Il a des effets rénaux défavorables. :: Avec des effets immunologiques.
-> Un remplissage abondant au NaCl 0,9 % entraîne hyperchlorémie et acidose hyperchlorémique, avec des effets rénaux et immunologiques et une possible hausse de la kaliémie par transfert. D'où la préférence pour les cristalloïdes balancés.
-@ p. 67, 68, 72 et 87
+- Il n'a pas de retentissement biologique en cours d'intervention. :: La chlorémie monte et le pH baisse dès les premières heures.
++ Il a des effets rénaux et immunologiques défavorables. :: Liés à la charge en chlore.
+- Son effet acide est corrigé par son métabolisme hépatique. :: Le NaCl n'est pas métabolisé : il est éliminé par le rein.
+> Un remplissage abondant au NaCl 0,9 %, non métabolisé, entraîne hyperchlorémie et acidose hyperchlorémique, visibles en cours d'intervention, avec des effets rénaux et immunologiques. D'où la préférence pour les cristalloïdes balancés.
+@ p. 66 à 69
 
 QCM · Plasmalyte
 Concernant le Plasmalyte, quelles propositions sont exactes ?
 + Ses concentrations en sodium et en chlore sont proches de celles du plasma. :: Environ 140 et 98 mmol/L, contre 140 et 100 dans le plasma.
 + Le chlore y est en partie remplacé par de l'acétate et du gluconate. :: C'est ce qui en fait un cristalloïde balancé.
 + Son osmolarité et son pH sont proches des valeurs plasmatiques. :: Environ 295 mOsm/L et un pH de 7,4.
-- Son anion de remplacement est le lactate. :: Il contient de l'acétate et du gluconate ; le lactate est l'anion du Ringer.
-- C'est un colloïde de synthèse, à réserver aux remplissages massifs. :: C'est un cristalloïde balancé, utilisable en première intention.
+- Son anion de remplacement est le lactate, comme dans le Ringer. :: Il contient de l'acétate et du gluconate ; le lactate est l'anion du Ringer.
+- Son osmolarité est inférieure à celle du Ringer lactate, ce qui le rend hypotonique. :: 295 mOsm/L contre 279 pour le Ringer lactate.
 > Le Plasmalyte est le cristalloïde dont la composition se rapproche le plus du plasma : sodium 140, chlore 98, acétate 27, gluconate 23, osmolarité 295 mOsm/L, pH 7,4. Comparé au Ringer lactate (sodium 130, osmolarité 279), il est isotonique, ce qui compte chez le cérébrolésé.
 @ p. 73
 
@@ -268,21 +278,21 @@ QCM · Cristalloïdes balancés
 Concernant les cristalloïdes balancés, quelles propositions sont exactes ?
 + Une partie du chlore y est remplacée par un autre anion. :: C'est leur définition.
 + Le Ringer lactate contient du lactate à la place d'une partie du chlore. :: Environ 28 mmol/L.
-+ Le Plasmalyte contient de l'acétate et du gluconate. :: Ses taux de sodium et de chlore sont proches du plasma.
++ L'Hémosol utilise le bicarbonate comme anion de remplacement. :: Solution employée en épuration.
 + Le lactate du Ringer est transformé en bicarbonate par le foie. :: Via le pyruvate et le cycle de Krebs.
-- Chacun d'eux apporte des bicarbonates à la place du chlore. :: Le bicarbonate est l'anion de l'Hémosol ; Ringer et Plasmalyte en sont dépourvus.
+- Ils sont préférés pour les grands volumes parce qu'ils sont hypertoniques. :: Ils le sont pour limiter la charge en chlore ; le Ringer est même un peu hypotonique.
 > Les cristalloïdes balancés remplacent une partie du chlore par du lactate (Ringer), de l'acétate et du gluconate (Plasmalyte) ou du bicarbonate (Hémosol). Ils limitent l'acidose hyperchlorémique et sont préférés pour les remplissages importants.
 @ p. 70 à 73
 
 QCM · Ringer lactate
 Concernant le Ringer lactate, quelles propositions sont exactes ?
-- Il est contre-indiqué en cas d'hyperkaliémie. :: Il contient peu de potassium et n'entraîne pas d'acidose hyperchlorémique.
 - Son osmolarité dépasse celle du plasma. :: Elle lui est légèrement inférieure : 279 mOsm/L contre environ 285.
 + Sa concentration en sodium est inférieure à celle du plasma. :: Environ 130 mmol/L.
-- Il est recommandé en première intention chez le cérébrolésé. :: Son hypotonie le fait déconseiller.
-- Il est un traitement reconnu de l'hyperkaliémie. :: La baisse observée en greffe rénale ne se généralise pas.
++ Il contient un peu de potassium et de calcium. :: Environ 5 mmol/L de potassium et 1,8 de calcium.
+- Sa teneur en chlore est la même que celle du NaCl 0,9 %. :: 112 mmol/L contre 154.
+- Son pH est plus acide que celui du NaCl 0,9 %. :: 6,5 contre 5,6.
 > Ringer lactate : sodium 130 mmol/L, chlore 112, lactate 28, un peu de potassium et de calcium, osmolarité 279 mOsm/L, pH 6,5. Le lactate est transformé en bicarbonate par le foie. Utilisable malgré une hyperkaliémie, déconseillé chez le cérébrolésé du fait de son hypotonie.
-@ p. 71, 72 et 87
+@ p. 71 et 73
 
 QCM · Kaliémie et remplissage
 Concernant les mouvements du potassium au cours d'un remplissage, quelles propositions sont exactes ?
@@ -296,12 +306,12 @@ Concernant les mouvements du potassium au cours d'un remplissage, quelles propos
 
 QCM · Albumine
 Concernant l'albumine, quelles propositions sont exactes ?
-+ Elle est synthétisée par le foie, à raison de 10 à 15 g par jour. :: Sa demi-vie est d'environ 19 jours.
-- Elle est recommandée en première intention au bloc. :: Aucun argument ne la fait préférer aux autres solutés.
++ Elle est synthétisée par le foie, à raison de 10 à 15 g par jour. :: Petite protéine de 66 kDa, chargée négativement.
++ Elle expose à un risque théorique de transmission d'agents non conventionnels. :: C'est un dérivé d'origine humaine (maladie de Creutzfeldt-Jakob).
 + Elle participe au transport de la bilirubine, d'hormones et de médicaments. :: Ses rôles dépassent la pression oncotique.
 - Sa demi-vie plasmatique est de quelques heures seulement. :: Elle est d'environ 19 jours.
 - L'insuffisance cardiaque décompensée en est une indication. :: C'est une contre-indication, comme la surcharge volémique.
-> L'albumine (4 % ou 20 %) est un dérivé du sang humain, coûteux, avec un risque théorique de transmission et des contre-indications (surcharge, insuffisance cardiaque décompensée, allergie). Elle se discute dans des indications choisies (cirrhose, certains chocs septiques réfractaires).
+> L'albumine (4 % ou 20 %) est un dérivé du sang humain, coûteux, avec un risque théorique de transmission et des contre-indications (surcharge, insuffisance cardiaque décompensée, allergie). Aucun argument ne la fait préférer aux autres solutés ; elle se discute dans des indications choisies (cirrhose, certains chocs septiques réfractaires).
 @ p. 75 à 78
 
 QCM · Colloïdes de synthèse
@@ -317,27 +327,27 @@ Concernant les colloïdes de synthèse, quelles propositions sont exactes ?
 QCM · Choix du soluté
 Concernant le choix du soluté selon la situation, quelles propositions sont exactes ?
 + Les cristalloïdes sont les solutés de première intention. :: De préférence balancés.
-- Chez le cérébrolésé, le Ringer lactate est le cristalloïde de référence. :: Son hypotonie l'écarte : NaCl 0,9 % ou cristalloïde balancé isotonique.
-+ Dans le choc septique, les cristalloïdes balancés sont recommandés. :: Ils limitent l'acidose hyperchlorémique.
-+ Dans le choc anaphylactique, le remplissage se fait par cristalloïdes. :: Avec le traitement spécifique.
++ En anesthésie, les cristalloïdes balancés sont à préférer. :: Soluté iso-osmolaire et balancé, au volume juste nécessaire.
+- Dans le choc septique, le NaCl 0,9 % est préféré aux cristalloïdes balancés. :: Ce sont les cristalloïdes balancés qui sont recommandés.
+- Dans le choc anaphylactique, le remplissage se fait par albumine. :: Il se fait par cristalloïdes.
 + Le choix du soluté ne doit pas suivre une alternance fixe des poches. :: Il dépend de l'état du patient et de son équilibre acido-basique.
 > Cristalloïdes en première intention, de préférence balancés (anesthésie, choc septique). Cérébrolésé : NaCl 0,9 % ou balancé isotonique, pas de Ringer lactate. Choc hémorragique et anaphylaxie : cristalloïdes. Pas d'alternance automatique des poches.
-@ p. 81 et 87
+@ p. 81, 86 et 87
 
 QCU · Choc hémorragique
 Concernant le remplissage initial d'un patient en choc hémorragique, quelle proposition est exacte ?
-+ Le remplissage initial se fait par cristalloïdes, balancés ou NaCl 0,9 % :: Il accompagne le contrôle de l'hémorragie et la transfusion.
++ Le remplissage initial se fait par cristalloïdes, balancés ou NaCl 0,9 % :: Le volume est titré : une pression trop élevée peut majorer le saignement.
 - Les solutés hypertoniques ont démontré un bénéfice clinique dans cette situation :: Leur attrait théorique ne s'est pas traduit en bénéfice démontré.
 - L'albumine est le soluté de première intention :: Aucun argument ne la fait préférer aux cristalloïdes.
 - Les hydroxyéthylamidons sont ici le meilleur choix :: Coagulopathie et atteinte rénale ont écarté ces produits.
-- Le remplissage dispense de rechercher la source du saignement :: Le volume ne remplace pas le contrôle de l'hémorragie.
-> Dans le choc hémorragique, le remplissage initial repose sur les cristalloïdes, balancés ou NaCl 0,9 %. Les solutés hypertoniques restent séduisants en théorie, sans bénéfice clinique établi. Le volume perfusé ne traite pas la cause : il accompagne le contrôle du saignement et la transfusion, et une pression hydrostatique trop élevée peut majorer le saignement.
+- Une pression artérielle élevée est recherchée pour limiter le saignement :: La hausse de pression hydrostatique peut au contraire le majorer.
+> Dans le choc hémorragique, le remplissage initial repose sur les cristalloïdes, balancés ou NaCl 0,9 %. Les solutés hypertoniques restent séduisants en théorie, sans bénéfice clinique établi. Le volume perfusé se titre : une pression hydrostatique trop élevée peut majorer le saignement.
 @ p. 26 et 81
 
 QCM · Recommandations en obstétrique
 Concernant le remplissage en obstétrique, quelles propositions sont exactes ?
-- Un remplissage préventif est recommandé avant une péridurale de travail. :: Il n'est pas recommandé ; l'éphédrine traite l'hypotension, à faible dose.
-+ L'éphédrine reste le traitement de base de l'hypotension sous péridurale de travail. :: À faible dose.
+- Un remplissage préventif est recommandé avant une péridurale de travail. :: Il n'est pas recommandé de façon systématique.
++ L'éphédrine reste le traitement de base de l'hypotension sous péridurale de travail. :: À faible dose, moins de 20 mg.
 - Un pré-remplissage est recommandé avant une rachianesthésie pour césarienne. :: Il n'est pas recommandé.
 + Pour une césarienne sous rachianesthésie, cristalloïdes et vasoconstricteur sont associés à l'installation. :: 1 à 2 L de cristalloïdes avec de la phényléphrine.
 - Les colloïdes de synthèse sont recommandés pour prévenir l'hypotension de la rachianesthésie. :: Ce sont les cristalloïdes, associés à un vasoconstricteur.
@@ -356,9 +366,9 @@ Concernant le remplissage pour une chirurgie mineure de moins de 2 h, quelle pro
 
 QCM · Patient à haut risque
 Concernant le remplissage du patient chirurgical à haut risque, quelles propositions sont exactes ?
-+ Le remplissage est titré en se guidant sur le VES. :: Par épreuves successives.
++ Le Doppler œsophagien est le moniteur à préférer. :: Les mesures des autres moniteurs doivent être confirmées.
 - La valeur absolue du VES suffit à décider du remplissage. :: C'est sa variation après remplissage qui compte.
-+ Le remplissage est interrompu en l'absence d'augmentation du VES. :: Le patient ne répond plus.
+- La SvO2 est indispensable pour conduire cette stratégie. :: Elle est laissée à l'appréciation du médecin.
 + Un delta-PP inférieur à 9 % dispense de tester l'augmentation du VES. :: Il indique l'absence de précharge-dépendance.
 + Cette stratégie vise à réduire la morbidité et la durée de séjour. :: Et à accélérer la reprise de l'alimentation en chirurgie digestive.
 > Chez le patient à haut risque : titrer sur la variation du VES (Doppler œsophagien de préférence), arrêter sans augmentation, réévaluer lors des instabilités. Objectifs : moins de morbidité, séjour plus court, reprise alimentaire plus rapide.

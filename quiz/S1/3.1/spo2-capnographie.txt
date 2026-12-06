@@ -95,7 +95,7 @@ Concernant le choix du capteur d'oxymétrie, quelles propositions sont exactes ?
 @ SpO2 p. 8 et 9
 
 QCU · Limite de l'oxymètre
-Un patient reçoit de l'oxygène pur et affiche une SpO2 à 100 %. Quelle information l'oxymètre ne peut-il pas donner ?
+Concernant les limites de l'oxymètre de pouls sous oxygène pur, quelle information ne peut-il pas donner ?
 - La fréquence cardiaque. :: Il l'affiche à partir de la pléthysmographie.
 + La présence d'une hyperoxie. :: Une fois l'hémoglobine saturée, la SpO2 reste à 100 % quelle que soit la PaO2.
 - La saturation de l'hémoglobine. :: C'est ce qu'il estime.
@@ -125,7 +125,7 @@ Chez un patient intoxiqué au monoxyde de carbone, comment l'oxymètre de pouls 
 @ SpO2 p. 10 et 11
 
 QCU · Alarme de désaturation brutale
-Au bloc, l'alarme de SpO2 sonne brutalement à 78 % chez un patient jusque-là stable. Quel est le premier réflexe ?
+Concernant une alarme de désaturation brutale chez un patient jusque-là stable, quel est le premier réflexe ?
 - Augmenter immédiatement la FiO2 sans regarder le patient. :: Il faut d'abord valider la mesure et le patient.
 + Contrôler le positionnement du capteur et la qualité de la courbe de pléthysmographie, tout en regardant le patient. :: La clinique et la courbe priment sur le chiffre.
 - Changer d'oxymètre. :: La vérification du capteur et de la courbe vient avant.
@@ -175,7 +175,7 @@ Concernant les phases du capnogramme, quelles propositions sont exactes ?
 @ Capnographie p. 8
 
 QCU · Réinhalation de CO2
-Au bloc, la ligne de base du capnogramme ne redescend plus à zéro (PiCO2 > 0). Quelle cause rechercher en premier ?
+Concernant une ligne de base du capnogramme qui ne redescend plus à zéro (PiCO2 > 0), quelle cause rechercher en premier ?
 - Une hyperventilation mécanique réglée trop haut. :: Elle fait baisser la PetCO2, sans remonter la ligne de base inspiratoire.
 + Une chaux sodée saturée ou une défaillance des valves du respirateur. :: Le CO2 expiré n'est plus éliminé et est réinhalé à l'inspiration suivante.
 - Une embolie pulmonaire ou une chute brutale du débit cardiaque. :: Elles font chuter brutalement la PetCO2 sans élever la PiCO2.

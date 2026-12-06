@@ -75,7 +75,7 @@ Concernant le fentanyl et le sufentanil, quelles propositions sont exactes ?
 @ p. 56, 57, 61 et 62
 
 QCU · Alfentanil
-Pour une réduction de fracture des os du nez chez un patient ambulatoire, quel morphinique est le plus adapté ?
+Concernant un geste bref et stimulant en ambulatoire, comme la réduction d'une fracture du nez, quel morphinique est le plus adapté ?
 - Morphine :: Son délai de 5 à 10 minutes et son pic tardif ne conviennent pas à un geste bref et stimulant.
 + Alfentanil :: Délai d'environ 1 minute et durée de bolus de 10 à 15 minutes, adaptés aux gestes brefs.
 - Fentanyl :: Sa durée de 30 à 60 minutes dépasse largement celle du geste.
@@ -95,7 +95,7 @@ Concernant le rémifentanil, quelles propositions sont exactes ?
 @ p. 59, 61 et 62
 
 QCU · Choix selon la cinétique
-Pour une chirurgie orthopédique réglée de longue durée chez un patient stable, quelle stratégie est adaptée ?
+Concernant l'analgésie peropératoire d'une chirurgie réglée de longue durée, chez un patient stable, quelle stratégie est adaptée ?
 - Réinjections horaires de morphine IV pendant la chirurgie :: La morphine n'est pas un agent d'entretien peropératoire : son délai et son pic sont trop longs.
 - Réinjections d'alfentanil répétées pendant trois heures :: L'alfentanil est destiné aux gestes brefs, pas à une chirurgie longue.
 + Sufentanil en réinjections ou en AIVOC, avec analgésie multimodale :: C'est le protocole retenu pour les chirurgies réglées de durée moyenne à longue.
@@ -255,7 +255,7 @@ Concernant la conduite peropératoire des morphiniques, quelles propositions son
 @ p. 100, 113 et 114
 
 QCU · Tachycardie peropératoire
-Un patient présente une tachycardie et une poussée hypertensive en cours d'intervention. Quelle conduite adopter ?
+Concernant une tachycardie avec poussée hypertensive peropératoire, quelle conduite adopter ?
 - Administrer immédiatement un bolus de morphinique :: Tachycardie et hypertension ne signifient pas automatiquement un manque de morphinique.
 + Rechercher le stimulus et les autres causes avant de titrer :: Profondeur hypnotique, ventilation, volémie, curarisation, température, vessie pleine ou infiltration d'adrénaline doivent être examinées.
 - Approfondir l'hypnose, qui suffit alors à couvrir la nociception :: L'hypnose ne couvre pas la nociception : ce sont deux piliers distincts.
@@ -315,7 +315,7 @@ Après un bolus intraveineux unique, quelle molécule atteint son pic de concent
 @ p. 60 et 100
 
 QCU · Relais après le rémifentanil
-Une chirurgie longue a été conduite sous rémifentanil. Que faut-il avoir fait avant d'arrêter la perfusion ?
+Concernant l'arrêt d'une perfusion de rémifentanil après une chirurgie longue, que faut-il avoir fait auparavant ?
 - Rien de particulier : son effet résiduel couvre les premières heures postopératoires :: Il ne laisse aucun relais analgésique : l'effet disparaît en quelques minutes.
 + Avoir installé le relais antalgique en lui laissant le temps d'agir :: L'analgésie postopératoire s'anticipe, elle ne se rattrape pas après coup.
 - Avoir augmenté la cible dans les dernières minutes :: Cela retarde le réveil sans assurer l'analgésie après l'arrêt.
@@ -325,7 +325,7 @@ Une chirurgie longue a été conduite sous rémifentanil. Que faut-il avoir fait
 @ p. 59, 102 et 106
 
 QCU · Prurit après rachianalgésie
-Une patiente présente un prurit après une rachianalgésie morphinique. Quelle explication est exacte ?
+Concernant le prurit après une rachianalgésie morphinique, quelle explication est exacte ?
 - Il s'agit d'une histaminolibération, à traiter par un antihistaminique :: Le prurit périmédullaire relève d'un mécanisme central, non histaminique.
 + Il s'agit d'un mécanisme central, que l'on traite par un antagoniste à très faible dose :: La dose utilisée ne supprime pas l'analgésie.
 - Il s'agit d'une réaction allergique, imposant l'arrêt de l'analgésie morphinique :: Ce n'est ni une allergie ni une indication d'arrêt de l'analgésie.
@@ -365,7 +365,7 @@ Concernant les conséquences physiologiques d'une douleur aiguë non contrôlée
 @ p. 36 à 38
 
 QCU · Effet placebo
-Un patient soulagé par une injection sans principe actif redevient douloureux après une injection de naloxone. Quelle explication est exacte ?
+Concernant la levée par la naloxone d'un soulagement obtenu par placebo, quelle explication est exacte ?
 - La naloxone antagonise directement le liquide injecté au patient. :: Le liquide n'a pas d'action propre à antagoniser.
 + La naloxone bloque les opioïdes endogènes libérés par le patient. :: Une partie de l'effet placebo passe par le système opioïde endogène.
 - L'effet placebo ne relève que de l'imagination du patient. :: Il peut être réel et mesurable, par une modulation physiologique.

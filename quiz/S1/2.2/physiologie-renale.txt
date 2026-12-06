@@ -65,7 +65,7 @@ Concernant l'osmolarité plasmatique calculée, quelles propositions sont exacte
 @ p. 46 et 162
 
 QCU · Mannitol
-Un patient reçoit du mannitol pour un œdème cérébral. Concernant ses effets sur les compartiments, quelle proposition est exacte ?
+Concernant les effets du mannitol sur les compartiments liquidiens, quelle proposition est exacte ?
 + L'eau quitte les cellules vers le secteur extracellulaire. :: Le mannitol augmente l'osmolarité plasmatique.
 - L'eau quitte le plasma vers l'interstitium, d'où une baisse de volémie. :: Le mannitol attire au contraire l'eau vers le secteur extracellulaire.
 - La natrémie s'élève d'abord, puis attire l'eau des cellules. :: La natrémie peut au contraire baisser : c'est le mannitol lui-même qui attire l'eau.
@@ -185,11 +185,11 @@ Devant une hyponatrémie, quelles propositions sont exactes ?
 @ p. 60 à 65
 
 QCU · Hyponatrémie et hyperglycémie
-Un patient diabétique a une glycémie à 50 mmol/L et une natrémie à 124 mmol/L. Quelle proposition est exacte ?
-- Ses cellules sont hyperhydratées, car sa natrémie est basse. :: Le glucose attire l'eau hors des cellules.
-+ Son plasma peut être hyperosmolaire malgré cette natrémie. :: Le glucose compte fortement dans l'osmolarité.
+Concernant une hyponatrémie associée à une hyperglycémie majeure, quelle proposition est exacte ?
+- Les cellules sont hyperhydratées, puisque la natrémie est basse. :: Le glucose attire l'eau hors des cellules.
++ Le plasma peut être hyperosmolaire malgré la natrémie basse. :: Le glucose compte fortement dans l'osmolarité.
 - Il faut restreindre l'eau et apporter du sel concentré. :: Il faut d'abord reconnaître la fausse hyponatrémie et traiter l'hyperglycémie.
-- Sa natrémie basse signe un manque de sel. :: La natrémie est une concentration, pas un stock.
+- La natrémie basse signe un manque de sel. :: La natrémie est une concentration, pas un stock.
 - Cette hyponatrémie s'accompagne d'une osmolarité normale. :: C'est le cas de l'hyperprotidémie et de l'hypertriglycéridémie.
 > Hyponatrémie avec hyperosmolarité : hyperglycémie majeure, alcools, mannitol. Les cellules sont déshydratées, pas gonflées.
 @ p. 46, 60, 61 et 162
@@ -265,17 +265,17 @@ Concernant l'estimation du DFG à partir de la créatinine, quelles propositions
 @ p. 87 à 91
 
 QCM · Même créatininémie, deux patients
-Deux hommes ont une créatininémie à 110 µmol/L et une diurèse de 2 L : l'un a 26 ans et pèse 110 kg, l'autre a 79 ans et pèse 59 kg. Quelles propositions sont exactes ?
-+ Le plus âgé a une filtration nettement plus basse. :: Environ 37 mL/min contre 101 mL/min.
+Concernant l'interprétation de la créatininémie, quelles propositions sont exactes ?
++ À créatininémie égale, un sujet âgé et maigre filtre nettement moins. :: Il produit moins de créatinine.
 + La masse musculaire explique une production de créatinine différente. :: Le sujet musclé en produit et en élimine davantage.
 - Une diurèse identique traduit une filtration identique. :: Filtrer et produire de l'urine sont deux choses différentes.
 - La créatininémie augmente en proportion de la baisse du DFG. :: La relation n'est pas linéaire.
-- Cette valeur suffit à rassurer pour le patient âgé. :: Une valeur qui paraît normale peut cacher une fonction altérée.
+- Une créatininémie normale suffit à rassurer chez le sujet âgé. :: Une valeur qui paraît normale peut cacher une fonction altérée.
 > Une même créatininémie peut correspondre à des filtrations très différentes : tenir compte de l'âge, de la masse musculaire et des valeurs antérieures.
 @ p. 88 à 90 et 163
 
 QCU · Créatininémie et baisse de la filtration
-La filtration glomérulaire d'un patient passe de la normale à la moitié de la normale. Que fait sa créatininémie, une fois stable ?
+Concernant une filtration glomérulaire divisée par deux, que fait la créatininémie, une fois stable ?
 - Elle reste inchangée, car l'autre moitié de la filtration compense. :: Elle augmente, car la même production est éliminée moins vite.
 + Elle double environ. :: Sur la courbe, elle passe de 1 à 2 mg/100 mL : une hausse modeste pour une perte de moitié.
 - Elle est multipliée par quatre, la courbe étant raide dès le début. :: La pente est faible au début ; elle devient raide quand la filtration est très basse.
@@ -305,7 +305,7 @@ Devant une créatininémie élevée, concernant la distinction entre insuffisanc
 @ p. 93 à 95
 
 QCU · Absence d'urines chez un patient sondé
-En SSPI, un patient sondé n'a plus d'urine dans la poche depuis une heure. Que vérifier en premier ?
+Concernant une absence d'urines dans la poche d'un patient sondé en SSPI, que vérifier en premier ?
 - La natriurèse, pour reconnaître une forme fonctionnelle. :: Elle vient après la recherche d'un obstacle.
 - L'effet d'une injection de furosémide. :: Un diurétique ne lève pas un obstacle.
 - L'effet d'un remplissage de 500 mL. :: Le volume ne corrige pas un problème d'évacuation.
@@ -355,9 +355,9 @@ Avant l'anesthésie d'un patient dialysé, quelles propositions sont exactes ?
 @ p. 110 et 113
 
 QCM · Abords et remplissage du dialysé
-Au bloc, chez un patient dialysé porteur d'une fistule, quelles propositions sont exactes ?
+Concernant les abords et le remplissage du patient dialysé porteur d'une fistule, quelles propositions sont exactes ?
 + Les voies veineuses et artérielles se posent du côté opposé à la fistule. :: On limite aussi les abords à un seul bras.
-- La voie sous-clavière est préférée, pour épargner les veines du bras. :: Elle est à éviter chez ce patient.
+- La voie sous-clavière est préférée, pour épargner les veines du bras. :: Elle est à éviter sur ce terrain.
 + Les solutés de remplissage ne contiennent pas de potassium. :: Le volume est guidé par le monitorage.
 - Un hydroxyéthylamidon convient si le remplissage est monitoré. :: Il n'est pas utilisé chez l'insuffisant rénal.
 - La dose d'anesthésique local est réduite de moitié. :: Elle n'est pas modifiée ; on vérifie l'hémostase.
@@ -385,11 +385,11 @@ Concernant les mouvements de potassium entre les cellules et le plasma, quelles 
 @ p. 120 à 126
 
 QCM · Hyperkaliémie à plusieurs causes
-Un patient sous IEC, déshydraté par une diarrhée, reçoit une perfusion contenant du potassium. Sa kaliémie est à 6,3 mmol/L. Quelles propositions expliquent cette valeur ?
+Concernant les mécanismes d'une hyperkaliémie, quelles propositions sont exactes ?
 + L'hypoperfusion du rein diminue l'élimination du potassium. :: C'est l'insuffisance rénale fonctionnelle.
-+ L'IEC freine l'aldostérone, qui élimine le potassium. :: Même effet avec un ARA2.
++ Un IEC freine l'aldostérone, qui élimine le potassium. :: Même effet avec un ARA2.
 - La diarrhée retient le potassium dans le plasma. :: Elle fait perdre du potassium.
-+ L'apport de potassium s'ajoute au défaut d'élimination. :: Cause iatrogène.
++ Un apport de potassium s'ajoute à un défaut d'élimination. :: Cause iatrogène.
 - L'acidose liée à la diarrhée fait entrer le potassium dans les cellules. :: L'acidose l'en fait sortir, ce qui aggrave l'hyperkaliémie.
 > Association classique : déshydratation avec insuffisance rénale fonctionnelle, IEC et apport de potassium. Chercher apport, élimination et transfert.
 @ p. 125, 134 à 136 et 141
@@ -405,7 +405,7 @@ Concernant une hyperkaliémie menaçante, quelles propositions sont exactes ?
 @ p. 106, 130 et 132
 
 QCM · Hyperkaliémie et ECG
-Un patient en insuffisance rénale aiguë a une kaliémie à 7,2 mmol/L. L'ECG montre des ondes T pointues, des ondes P absentes et des QRS élargis. Quelles propositions sont exactes ?
+Concernant une hyperkaliémie sévère avec ondes T pointues, ondes P absentes et QRS élargis, quelles propositions sont exactes ?
 + Le gluconate de calcium passe en premier. :: Il protège le cœur.
 - L'élargissement des QRS est un signe de début. :: Les ondes T amples viennent d'abord ; les QRS larges annoncent l'arythmie ventriculaire.
 + Un aérosol de bêta-2-mimétique se met en route rapidement. :: Il fait entrer le potassium dans les cellules.

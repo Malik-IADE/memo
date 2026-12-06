@@ -55,7 +55,7 @@ Concernant l'évaporateur à dérivation utilisé pour les halogénés, quelles 
 @ p. 17, 18 et 25
 
 QCU · Erreur de remplissage
-Un évaporateur de sévoflurane est rempli par erreur avec de l'isoflurane, malgré le détrompeur, puis réglé sur 2 %. Que reçoit le patient ?
+Concernant un évaporateur de sévoflurane rempli par erreur d'isoflurane, puis réglé sur 2 %, que reçoit le patient ?
 - Moins d'anesthésique que prévu :: La chambre se sature à la vapeur de l'agent présent. L'isoflurane, plus volatil, enrichit davantage le mélange.
 + Plus d'anesthésique que prévu :: La vapeur saturante de l'isoflurane (environ 31 %) dépasse celle du sévoflurane (environ 21 %). Avec la même répartition des flux, la sortie est plus concentrée. L'isoflurane est en outre plus puissant.
 - Exactement 2 % d'isoflurane :: L'évaporateur est calibré pour la vapeur saturante du sévoflurane : le chiffre affiché ne vaut que pour cet agent.
@@ -85,7 +85,7 @@ Concernant le débit de gaz frais (DGF), quelles propositions sont exactes ?
 @ p. 22 et 24
 
 QCU · Réglé et expiré
-Un adulte est entretenu au sévoflurane avec une FE cible de 2 %. Le DGF est de 0,5 L/min. Quelle valeur d'évaporateur (FD) est la plus probable pour maintenir cette FE ?
+Concernant l'entretien au sévoflurane à bas débit (DGF 0,5 L/min) avec une FE cible de 2 %, quelle valeur d'évaporateur (FD) est la plus probable ?
 - 1,0 % :: Une FD inférieure à la FE cible ne permet pas de maintenir 2 % dans l'alvéole pendant que le patient capte encore l'agent.
 - 2,0 % :: À haut débit, FD et FI sont proches. À bas débit, le gaz recyclé, appauvri, domine le mélange inspiré.
 + 3,4 % :: À 0,5 L/min, plus de 90 % du gaz inspiré est du gaz expiré recyclé : le gaz frais doit être plus concentré pour compenser.
@@ -105,7 +105,7 @@ Concernant les fractions d'halogéné surveillées au bloc, quelles propositions
 @ p. 25 et 29
 
 QCU · Constante de temps du circuit
-Lors d'un entretien en circuit filtre à très bas débit de gaz frais (0,5 L/min), vous augmentez brutalement le réglage de l'évaporateur pour approfondir l'anesthésie. Quelle proposition décrit le mieux le comportement du circuit ?
+Concernant une hausse brutale du réglage de l'évaporateur en circuit filtre à très bas débit de gaz frais (0,5 L/min), quelle proposition décrit le mieux le comportement du circuit ?
 - La concentration inspirée rejoint la nouvelle cible en moins d'une minute grâce à l'évaporateur. :: À bas débit, l'inertie du circuit est élevée (τ = V / DGF) : le renouvellement du volume circuit + poumons prend plusieurs dizaines de minutes.
 - Une constante de temps suffit à atteindre 95 % de la nouvelle concentration cible. :: Une constante de temps τ réalise environ 63 % du changement ; il faut environ 3 τ pour atteindre 95 %.
 + Le renouvellement du circuit est très lent ; pour approfondir rapidement, il faut augmenter le débit de gaz frais. :: La constante de temps τ = V / DGF diminue quand on monte le DGF, ce qui accélère le changement de concentration.
@@ -235,12 +235,12 @@ Parmi les situations suivantes, lesquelles diminuent la MAC d'un halogéné ?
 @ p. 43
 
 QCU · MAC du sujet âgé
-Un patient de 80 ans est entretenu au sévoflurane. Pourquoi régler la même fraction expirée que chez un adulte de 40 ans pose-t-il problème ?
-- Parce que la MAC augmente avec l'âge, ce qui expose le patient de 80 ans à une mémorisation peropératoire. :: La MAC diminue au contraire d'environ 6 % par décennie d'âge.
-+ Parce que la MAC diminue avec l'âge, ce qui expose le sujet âgé à un surdosage, une hypotension et un réveil retardé. :: Il faut vérifier que le moniteur affiche une MAC ajustée à l'âge (MAC-age) et titrer la concentration.
-- Parce que le sévoflurane est davantage métabolisé par le foie chez le sujet âgé, réduisant son efficacité. :: La baisse de la MAC est un phénomène pharmacodynamique lié au vieillissement cérébral, pas à un hypermétabolisme.
-- Parce que le moniteur de gaz ne peut pas mesurer la fraction expirée chez un patient de plus de 75 ans. :: Le moniteur mesure parfaitement la FE, mais sa conversion en MAC n'est juste que si l'âge est renseigné.
-- Parce que la sensibilité cérébrale aux halogénés ne varie qu'au-dessous de 18 ans et reste fixe chez l'adulte. :: La MAC décroît régulièrement tout au long de la vie adulte (environ −6 % par décennie).
+Concernant la MAC du sévoflurane chez le sujet âgé, quelle proposition est exacte ?
+- La MAC augmente avec l'âge, ce qui expose le sujet âgé à une mémorisation. :: La MAC diminue au contraire d'environ 6 % par décennie d'âge.
++ La MAC diminue avec l'âge : la cible de l'adulte jeune expose au surdosage. :: Hypotension et réveil retardé ; lire une MAC ajustée à l'âge (MAC-age) et titrer.
+- Le sévoflurane, plus métabolisé chez le sujet âgé, y perd de son efficacité. :: La baisse de la MAC est pharmacodynamique, liée au vieillissement cérébral.
+- Le moniteur ne mesure plus la fraction expirée au-delà de 75 ans. :: Il la mesure, mais sa conversion en MAC n'est juste que si l'âge est renseigné.
+- La sensibilité cérébrale aux halogénés ne varie plus après 18 ans. :: La MAC décroît tout au long de la vie adulte (environ −6 % par décennie).
 > La MAC diminue avec l'âge, d'environ 6 % par décennie. Chez le sujet âgé, appliquer la MAC de l'adulte jeune expose au surdosage : hypotension et réveil retardé. Il faut lire une MAC ajustée à l'âge ou adapter la cible.
 @ p. 42 et 43
 
@@ -275,12 +275,12 @@ Concernant les effets des halogénés sur les bronches et l'épithélium respira
 @ p. 50 à 54
 
 QCU · Commande respiratoire
-Un patient en ventilation spontanée sous sévoflurane passe d'une fréquence de 14/min et d'un volume courant de 500 mL à une fréquence de 28/min et un volume courant de 200 mL. Quelle interprétation est exacte ?
-- Sa ventilation minute augmente : l'hypnose stimule la respiration. :: Elle passe de 7 L/min (14 × 0,5) à 5,6 L/min (28 × 0,2) : elle diminue.
-+ C'est une polypnée superficielle avec hypoventilation et hausse de la PaCO₂. :: Les halogénés dépriment la ventilation de façon dose-dépendante ; la hausse de PaCO₂ stimule la fréquence.
-- La hausse de fréquence prouve que la ventilation reste efficace. :: La ventilation minute dépend aussi du volume courant, qui chute ici fortement.
-- La PaCO₂ baisse, puisque la fréquence respiratoire a doublé. :: L'élimination du CO₂ dépend de la ventilation minute et alvéolaire, qui diminuent.
-- Ce profil traduit un bronchospasme lié au sévoflurane. :: Le sévoflurane est bronchodilatateur. Il s'agit d'une dépression de la commande respiratoire.
+Concernant l'effet des halogénés sur la ventilation spontanée, quelle proposition est exacte ?
+- La ventilation minute augmente : l'hypnose stimule la respiration. :: Elle diminue : le volume courant chute plus que la fréquence ne monte.
++ Ils donnent une polypnée superficielle avec hypoventilation et hausse de la PaCO₂. :: Les halogénés dépriment la ventilation de façon dose-dépendante ; la hausse de PaCO₂ stimule la fréquence.
+- La hausse de fréquence prouve que la ventilation reste efficace. :: La ventilation minute dépend aussi du volume courant, qui chute fortement.
+- La PaCO₂ baisse, puisque la fréquence respiratoire augmente. :: L'élimination du CO₂ dépend de la ventilation minute et alvéolaire, qui diminuent.
+- Cette polypnée traduit un bronchospasme lié au sévoflurane. :: Le sévoflurane est bronchodilatateur. Il s'agit d'une dépression de la commande respiratoire.
 > Les halogénés entraînent une polypnée superficielle : la fréquence augmente, le volume courant baisse, la ventilation minute diminue et la PaCO₂ monte. Ils diminuent aussi la réponse à l'hypoxie, même à faible concentration. En ventilation spontanée et en SSPI, il faut surveiller l'EtCO₂ et la fréquence, sans se fier à une fréquence élevée.
 @ p. 55
 
@@ -335,7 +335,7 @@ Concernant l'induction et l'entretien d'une anesthésie aux halogénés, quelles
 @ p. 64 et 65
 
 QCU · Réveil rapide
-En fin d'intervention, pour réveiller rapidement un patient anesthésié au sévoflurane, quelle conduite est adaptée ?
+Concernant le réveil rapide après une anesthésie au sévoflurane, quelle conduite est adaptée ?
 - Fermer l'évaporateur et garder un DGF de 0,5 L/min :: Le circuit garde une forte inertie : l'agent expiré recircule au lieu d'être évacué.
 + Fermer l'évaporateur, augmenter le DGF (6 à 8 L/min d'O₂) et maintenir la ventilation :: On arrête l'apport, on lave le circuit et on garde l'élimination pulmonaire.
 - Réduire l'évaporateur à 0,5 MAC et augmenter la FiO₂ à 100 % en gardant le même DGF :: Maintenir l'évaporateur ouvert et un DGF bas ralentit fortement l'élimination de l'agent.

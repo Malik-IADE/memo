@@ -205,7 +205,7 @@ Concernant le thiopental, quelles propositions sont exactes ?
 @ p. 66 à 72
 
 QCU · Choix de l'hypnotique selon le terrain
-Un patient hypovolémique en état de choc doit être intubé en séquence rapide. Quel hypnotique est le plus adapté, à dose réduite ?
+Concernant l'induction en séquence rapide du patient hypovolémique en état de choc, quel hypnotique est le plus adapté, à dose réduite ?
 - Propofol :: Sa vasodilatation sans tachycardie réflexe est particulièrement mal tolérée dans ce contexte.
 - Thiopental :: Veinodilatation et effet inotrope négatif le rendent dangereux chez l'hypovolémique.
 + Étomidate :: Ses effets hémodynamiques sont minimes ; la kétamine est l'autre option, en réduisant les doses.
@@ -285,7 +285,7 @@ Concernant les voies d'administration du midazolam, quelles propositions sont ex
 @ p. 88
 
 QCU · Titration en sédation procédurale
-Chez une patiente âgée et fragile qui doit recevoir du midazolam en sédation procédurale, associé à un morphinique, quelle conduite est adaptée ?
+Concernant la titration du midazolam en sédation procédurale chez le sujet âgé et fragile recevant un morphinique, quelle conduite est adaptée ?
 - Un bolus initial de 5 mg, puis réévaluation à 15 minutes :: Cette dose est très supérieure aux repères pour ce terrain et expose à une dépression respiratoire.
 + Un bolus initial de 0,5 à 1 mg, puis des fractions de 0,5 mg espacées :: La dose totale reste souvent inférieure à 3,5 mg sur ce terrain.
 - Un bolus initial de 2,5 mg, renouvelé chaque minute jusqu'à la sédation :: C'est la dose de l'adulte sans fragilité, et réinjecter avant l'effet maximal superpose les doses.
@@ -405,7 +405,7 @@ Concernant la prémédication avant une intervention programmée, quelles propos
 @ p. 118 à 122 et 130
 
 QCU · Choisir ses mots avant une ponction
-Avant l'anesthésie locale qui précède la pose d'une péridurale, quelle formulation est la plus adaptée ?
+Concernant la communication avant l'anesthésie locale d'une péridurale, quelle formulation est la plus adaptée ?
 - « Attention, je vous pique ; surtout, ne bougez pas. » :: Centrer l'annonce sur la piqûre augmente les réactions de douleur.
 - « Vous allez sentir une grosse piqûre ; c'est le moment le plus douloureux. » :: Cette formulation nocebo augmente nettement la douleur ressentie.
 + « Je vais endormir la peau avant de poser la péridurale. » :: Elle informe sur le geste sans focaliser l'attention sur la douleur.
@@ -415,21 +415,21 @@ Avant l'anesthésie locale qui précède la pose d'une péridurale, quelle formu
 @ p. 121, 126 et 128
 
 QCM · Dépression respiratoire en sédation
-Une patiente de 84 ans et 52 kg, en insuffisance rénale chronique modérée et traitée depuis trois jours par clarithromycine, reçoit 3 mg de midazolam en bolus unique puis un morphinique. À cinq minutes, elle est aréactive, avec une fréquence respiratoire à 6/min. Quels facteurs expliquent la dépression respiratoire à ce moment précis ?
-+ Le bolus de 3 mg administré sans titration :: La dose initiale recommandée à cet âge est de 0,5 à 1 mg, et le pic d'effet survient justement vers 3 à 5 minutes.
+Concernant une dépression respiratoire précoce après un bolus de midazolam associé à un morphinique chez le sujet âgé, quels facteurs expliquent ce pic ?
++ Une dose initiale non titrée, trop forte pour l'âge :: La dose de départ recommandée est de 0,5 à 1 mg ; le pic d'effet survient vers 3 à 5 minutes.
 - L'âge, qui diminue la sensibilité cérébrale aux hypnotiques :: La sensibilité augmente au contraire : l'effet apparaît à une concentration plus faible.
-- L'insuffisance rénale chronique modérée :: Elle prolonge les effets par accumulation du métabolite actif, mais n'explique pas le pic à cinq minutes.
+- L'insuffisance rénale chronique modérée :: Elle prolonge les effets par accumulation du métabolite actif, mais n'explique pas le pic précoce.
 + L'association au morphinique :: Les deux produits agissent en synergie sur la commande ventilatoire.
-- La clarithromycine, inhibiteur du CYP3A4 :: Elle ralentit l'élimination et allonge donc la durée des effets, mais ne modifie pas le pic à cinq minutes.
-> À cinq minutes, ce sont la dose, le terrain et la synergie avec le morphinique qui expliquent la dépression respiratoire. L'inhibition du CYP3A4 par la clarithromycine et l'insuffisance rénale comptent pour la durée, pas pour le pic. Il faut distinguer interaction pharmacodynamique immédiate et ralentissement pharmacocinétique.
+- Un inhibiteur du CYP3A4, comme la clarithromycine :: Il ralentit l'élimination et allonge la durée des effets, mais ne modifie pas le pic précoce.
+> Au pic précoce, ce sont la dose, le terrain et la synergie avec le morphinique qui expliquent la dépression respiratoire. Un inhibiteur du CYP3A4 et l'insuffisance rénale comptent pour la durée, pas pour le pic. Il faut distinguer interaction pharmacodynamique immédiate et ralentissement pharmacocinétique.
 @ p. 131 et 132
 
 QCU · Conduite devant cette dépression respiratoire
-Devant cette patiente aréactive avec une fréquence respiratoire à 6/min, quelle est la priorité immédiate ?
+Concernant une dépression respiratoire sévère sous sédation par benzodiazépine, quelle est la priorité immédiate ?
 + Stimuler, libérer les voies aériennes, oxygéner et ventiler au masque si besoin :: L'antagoniste vient en complément de cette prise en charge, une fois la ventilation assurée.
 - Injecter en une fois 1 mg de flumazénil :: L'antagonisation se titre, et ne remplace pas la prise en charge ventilatoire.
-- Attendre quelques minutes que la hausse de PaCO₂ stimule spontanément la reprise ventilatoire :: Laisser la patiente en hypoventilation sévère expose à l'hypoxie et à l'acidose respiratoire.
+- Attendre quelques minutes que la hausse de PaCO₂ stimule spontanément la reprise ventilatoire :: Laisser le patient en hypoventilation sévère expose à l'hypoxie et à l'acidose respiratoire.
 - Poursuivre simplement l'oxygénothérapie au masque tant que la SpO₂ reste supérieure à 90 % :: Sous oxygène, la saturation peut rester correcte malgré une hypoventilation majeure et une hypercapnie.
 - Organiser le retour en service d'hospitalisation dès que le flumazénil a levé la somnolence :: Le flumazénil s'élimine avant la benzodiazépine : la surveillance prolongée en SSPI est indispensable contre la resédation.
-> Ventiler d'abord, antagoniser ensuite, surveiller longtemps. On stimule, on libère les voies aériennes, on oxygène et on ventile au masque si nécessaire, en appelant le médecin anesthésiste. L'antagoniste est ensuite titré. Comme il s'élimine avant la benzodiazépine, dont la demi-vie est ici allongée par l'âge et la clarithromycine, la patiente ne peut pas regagner le service : la surveillance se poursuit en SSPI, avec un repère d'au moins deux heures après la dernière dose de flumazénil.
+> Ventiler d'abord, antagoniser ensuite, surveiller longtemps. On stimule, on libère les voies aériennes, on oxygène et on ventile au masque si nécessaire, en appelant le médecin anesthésiste. L'antagoniste est ensuite titré. Comme il s'élimine avant la benzodiazépine, dont la demi-vie peut être allongée par l'âge et les inhibiteurs du CYP3A4, le patient ne regagne pas le service : la surveillance se poursuit en SSPI, avec un repère d'au moins deux heures après la dernière dose de flumazénil.
 @ p. 133
