@@ -2,10 +2,11 @@
 // Une catégorie par ligne « == dossier | libellé » (dans l'ordre d'affichage),
 // puis une fiche par ligne « dossier/fichier.txt | titre » (rangées par ordre alphabétique dans l'app).
 // Les fenêtres des termes en bleu sont écrites dans « glossaire.txt ».
+// Catégorie suivie de « | bientôt » : affichée « Bientôt », fermée dans les menus et la recherche, mais ses fiches restent ouvertes par les liens.
 // Pharmacologie : 3e champ = molécules de la famille, cibles des liens {{molécule}} (« midazolam, diazepam »).
 == Terrains | Risques terrains
 == Positions | Risques positions chirurgicales
-== Pharmacologie | Pharmacologie
+== Pharmacologie | Pharmacologie | bientôt
 Terrains/etats-de-choc.txt | États de choc
 Terrains/estomac-plein.txt | Patient à estomac plein
 Terrains/patient-cardiaque.txt | Patient cardiaque

@@ -39,7 +39,8 @@ export function init(tools) {
   const modal = document.getElementById('modal');
   modal?.addEventListener('close', () => { if (!modal.open) document.documentElement.classList.remove('sans-defilement'); });
 }
-export const knownList = () => list;
+/** Ce qui se montre dans les menus et l'accueil : sans les fiches des catégories « Bientôt ». */
+export const knownList = () => ({ cats: list.cats, fiches: list.fiches.filter((f) => !catOf(f.cat)?.bientot) });
 
 /** Lit « fiches/liste.txt » ; renvoie vrai si la liste a changé. Hors ligne : la dernière liste connue reste. */
 let chargement = null; // lecture de liste.txt en cours ou faite pendant cette session
@@ -56,7 +57,12 @@ async function lireListe() {
       const l = raw.trim();
       if (!l || l.startsWith('//')) continue;
       const cat = l.match(/^==\s*([^|]+?)\s*\|\s*(.+)$/);
-      if (cat) { cats.push({ dir: cat[1], label: cat[2].trim() }); continue; }
+      if (cat) {
+        // « == dossier | libellé | bientôt » : catégorie fermée (« Bientôt »), ses fiches restent ouvertes par les liens
+        const [label, etat = ''] = cat[2].split('|').map((s) => s.trim());
+        cats.push({ dir: cat[1], label, bientot: /^bient[oô]t$/i.test(etat) });
+        continue;
+      }
       const [file, titre = '', mols = ''] = l.split('|').map((s) => s.trim());
       const m = file.match(/^([^/]+)\/([^/]+)\.txt$/);
       if (m) fiches.push({ cat: m[1], slug: m[2], path: file, title: titre || m[2], mols: mols.split(',').map(slugify).filter(Boolean) });
@@ -69,7 +75,7 @@ async function lireListe() {
   } catch { return false; }
 }
 
-const fichesOf = (dir) => list.fiches.filter((f) => f.cat === dir)
+const fichesOf = (dir) => list.fiches.filter((f) => f.cat === dir && !catOf(dir)?.bientot)
   .sort((a, b) => a.title.localeCompare(b.title, 'fr', { sensitivity: 'base', numeric: true }));
 const catOf = (dir) => list.cats.find((c) => c.dir === dir);
 
