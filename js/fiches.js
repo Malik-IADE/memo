@@ -42,7 +42,12 @@ export function init(tools) {
 export const knownList = () => list;
 
 /** Lit « fiches/liste.txt » ; renvoie vrai si la liste a changé. Hors ligne : la dernière liste connue reste. */
-export async function loadList() {
+let chargement = null; // lecture de liste.txt en cours ou faite pendant cette session
+export function loadList() {
+  chargement = lireListe();
+  return chargement;
+}
+async function lireListe() {
   try {
     const res = await fetch(`${DIR}/liste.txt`, { cache: 'no-cache' });
     if (!res.ok) return false;
@@ -189,8 +194,15 @@ const plain = (s) => s.replace(TERME, (_, cle, texte, med, medTexte) => texte ||
 // Médicament en bleu touché : la fiche d'où l'on vient (et sa position), pour que la flèche y ramène.
 let origine = null;
 
-export function render(dir, slug, mol) {
+export async function render(dir, slug, mol) {
   const ici = location.hash;
+  // Première visite (ou fiche toute neuve) : la liste n'est pas encore connue ; l'attendre plutôt que renvoyer ailleurs.
+  const connue = !dir || (catOf(dir) && (!slug || list.fiches.some((f) => f.cat === dir && f.slug === slug)));
+  if ((!list.cats.length || !connue) && ctx) {
+    ctx.$app.innerHTML = `${ctx.topbarFolder('#/', 'Fiches')}<main class="page"><p class="hint center pad">Chargement…</p></main>`;
+    await (chargement || loadList());
+    if (location.hash !== ici) return; // on a quitté l'écran pendant le chargement
+  }
   if (origine && ici !== origine.from && !ici.startsWith(origine.to)) origine = null;
   if (dir && slug) return renderFiche(dir, slug, mol);
   if (dir) return renderCat(dir);
