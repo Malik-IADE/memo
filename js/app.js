@@ -4,6 +4,7 @@ import { parseText, deckToText } from './format.js';
 import { syncLibrary } from './library.js';
 import * as quiz from './quiz.js';
 import * as duel from './duel.js';
+import * as fiches from './fiches.js';
 
 const $app = document.getElementById('app');
 const modal = document.getElementById('modal');
@@ -78,6 +79,7 @@ const ico = {
   medal: svg('<circle cx="12" cy="15" r="6"/><path d="M8.5 9.5 6 2h12l-2.5 7.5"/>'),
   home: svg('<path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/>'),
   quiz: svg('<rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7 9 1.5 1.5L11 8M7 15.5l1.5 1.5 2.5-2.5M14 9h3M14 15.5h3"/>'),
+  fiche: svg('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>'),
 };
 
 function toast(msg) {
@@ -177,6 +179,8 @@ function render() {
   if (r.view === 'recherche') return renderSearch(searchQuery);
   if (r.view === 'carte' && r.id) return renderCard(r.id);
   if (r.view === 'resultats') return renderResults();
+  if (r.view === 'fiches') return fiches.render(r.id, r.sub, r.item);
+  if (r.view === 'annales-menu') return renderAnnalesMenu();
   if (COLLECTIONS[r.view]) {
     if (r.id && r.sub) return renderAnnalesUE(r.id, r.sub, r.view);
     if (r.id) return renderAnnalesSem(r.id, r.view);
@@ -199,6 +203,8 @@ function trackView() {
       : `/quiz${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`)
     : r.view === 'quiz-aleatoire' ? `/quiz-aleatoire${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`
     : r.view === 'duel' ? `/duel${r.id ? `/${r.id}` : ''}`
+    : r.view === 'fiches' ? `/fiches${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`
+    : r.view === 'annales-menu' ? '/annales-menu'
     : COLLECTIONS[r.view] ? `/${r.view}${[r.id, r.sub].filter(Boolean).map((s) => `/${s}`).join('')}`
     : r.view === 'deck' ? `/cours/${name(r.id)}`
     : r.view === 'review' ? `/revision/${name(r.id)}`
@@ -460,11 +466,15 @@ function renderSearch(q = '') {
       return;
     }
     const res = searchCards(texte);
+    const fs = fiches.search(texte, fold);
+    const blocFiches = fs.length ? `
+      <p class="results-count">${plural(fs.length, 'fiche')}</p>
+      <ul class="folder-list">${fs.map((f) => folderRow(f.href, f.titre, f.sous, 0, ico.fiche)).join('')}</ul>` : '';
     if (!res.length) {
-      $zone.innerHTML = `<p class="hint center pad">Aucune carte ne contient « ${esc(texte.trim())} ».</p>`;
+      $zone.innerHTML = `${blocFiches}<p class="hint center pad">Aucune carte ne contient « ${esc(texte.trim())} ».</p>`;
       return;
     }
-    $zone.innerHTML = `
+    $zone.innerHTML = `${blocFiches}
       <p class="results-count">${plural(res.length, 'carte')}${res.length > 60 ? ' · 60 affichées' : ''}</p>
       <section class="panel flush">
         <ul class="card-list">${res.slice(0, 60).map(({ c, d, nom }) => `
@@ -759,13 +769,10 @@ function renderHome() {
   const fcKeys = sortSems([...sems.keys()].filter((k) => !isSingleCategory(k)));
   const fcRows = fcKeys.flatMap((k) => sems.get(k));
   const fcUes = new Set(fcRows.map((r) => `${r.loc.sem}/${r.loc.ue}`).filter((k) => !k.endsWith('/null')));
-  const annaleRow = (kind) => {
-    const as = annalesIn(kind);
-    if (!as.length) return '';
-    const ues = new Set(as.map((a) => `${a.sem}/${a.ue}`));
-    return folderRow(`#/${kind}`, COLLECTIONS[kind].label,
-      [`${ues.size} UE`, plural(as.length, 'annale')].join(' · '), 0, ico.exam);
-  };
+  // Un seul bouton « Annales » : il ouvre le choix entre officielles et non officielles.
+  const nAnnales = Object.keys(COLLECTIONS).reduce((n, k) => n + annalesIn(k).length, 0);
+  const annalesRow = nAnnales ? folderRow('#/annales-menu', 'Annales',
+    `Officielles et non officielles · ${plural(nAnnales, 'annale')}`, 0, ico.exam) : '';
 
   $app.innerHTML = `${topbarHome(sumTodo(rows))}
     <main class="page">
@@ -777,8 +784,8 @@ function renderHome() {
           [`${fcUes.size} UE`, plural(fcRows.length, 'cours')].join(' · '),
           sumTodo(fcRows) + sumTodo(FC_CATS.flatMap((k) => sems.get(k) || [])), ico.cards) : ''}
         ${quizHomeRow()}
-        ${annaleRow('annales')}
-        ${annaleRow('annales-nf')}
+        ${fichesHomeRow()}
+        ${annalesRow}
         ${cats.map((k) => catRow(k, sems.get(k))).join('')}
       </ul>
       <a class="duel-cta" href="#/duel">
@@ -826,6 +833,30 @@ function renderFlashcards() {
     </main>`;
 }
 
+/** Ligne « Fiches » de l'accueil, d'après la liste gardée en mémoire. */
+function fichesHomeRow() {
+  const { cats, fiches: fs } = fiches.knownList();
+  if (!cats.length) return '';
+  return folderRow('#/fiches', 'Fiches', [plural(cats.length, 'catégorie'), plural(fs.length, 'fiche')].join(' · '), 0, ico.fiche);
+}
+
+/** Annales : le choix entre les sujets officiels et non officiels. */
+function renderAnnalesMenu() {
+  session = null;
+  const kinds = Object.keys(COLLECTIONS).filter((k) => annalesIn(k).length);
+  if (!kinds.length) { location.hash = '#/'; return; }
+  $app.innerHTML = `${topbarFolder('#/', 'Annales')}
+    <main class="page">
+      <ul class="folder-list">
+        ${kinds.map((k) => {
+          const as = annalesIn(k);
+          const ues = new Set(as.map((a) => `${a.sem}/${a.ue}`));
+          return folderRow(`#/${k}`, COLLECTIONS[k].label, [`${ues.size} UE`, plural(as.length, 'annale')].join(' · '), 0, ico.exam);
+        }).join('')}
+      </ul>
+    </main>`;
+}
+
 /** Annales : un dossier par semestre. */
 function renderAnnales(kind) {
   session = null;
@@ -834,7 +865,7 @@ function renderAnnales(kind) {
   const c = COLLECTIONS[kind];
   const sems = [...new Set(all.map((a) => a.sem))].sort(byKey);
 
-  $app.innerHTML = `${topbarFolder('#/', c.label)}
+  $app.innerHTML = `${topbarFolder('#/annales-menu', c.label, 'Annales')}
     <main class="page">
       <p class="hint center">${c.sub}</p>
       <ul class="folder-list">
@@ -1902,12 +1933,16 @@ if ('serviceWorker' in navigator) {
 }
 
 duel.init({ $app, esc, nb, rich, ico, toast, plural, topbarFolder, statEvents });
+fiches.init({ $app, esc, nb, ico, toast, plural, topbarFolder, folderRow });
 render();
 trackView();
 flushStats();
 updateLibrary(true);
 loadAnnales();
 const prevQuizList = JSON.stringify(quiz.knownList());
+fiches.loadList().then((changed) => {
+  if (changed && ['home', 'fiches'].includes(route().view) && !modal.open) render();
+});
 quiz.loadList().then((list) => {
   if (JSON.stringify(list) !== prevQuizList && route().view === 'home' && !modal.open) render();
 });

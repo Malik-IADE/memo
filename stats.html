@@ -497,6 +497,7 @@
   const decode = (p) => { try { return decodeURIComponent(p); } catch { return p; } };
   const sorted = (map) => [...map].sort((a, b) => b[1] - a[1]);
   const add = (map, k, n) => map.set(k, (map.get(k) || 0) + n);
+  const FICHES_CATS = { Terrains: 'Risques terrains', Positions: 'Risques positions chirurgicales', Pharmacologie: 'Pharmacologie' };
   function summarize(hits) {
     const revisions = new Map(), courses = new Map(), ues = new Map(), revDays = new Map(),
       exams = new Map(), screens = new Map(), quizzes = new Map();
@@ -543,6 +544,10 @@
       } else if (path === '/annales') add(screens, 'Annales officielles', n);
       else if (path === '/annales-nf') add(screens, 'Annales non officielles', n);
       else if (path === '/flashcards') add(screens, 'Flashcards', n);
+      else if (path === '/annales-menu') add(screens, 'Annales', n);
+      else if (path === '/fiches') add(screens, 'Fiches', n);
+      else if ((m = path.match(/^\/fiches\/([^/]+)$/))) add(screens, `Fiches · ${FICHES_CATS[m[1]] || m[1]}`, n);
+      else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) add(screens, `Fiche · ${m[2].replace(/-/g, ' ')}`, n);
       else if (path === '/flashcards-aleatoires') add(screens, 'Flashcards aléatoires', n);
       else if (path === '/accueil') add(screens, 'Accueil', n);
       else if ((m = path.match(/^\/duel(?:\/(creer|rejoindre|partie))?$/))) add(screens, { creer: 'Duel · créer', rejoindre: 'Duel · rejoindre', partie: 'Duel · partie' }[m[1]] || 'Duel 1 contre 1', n);

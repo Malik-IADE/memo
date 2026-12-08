@@ -1,3 +1,16 @@
+/* Police IBM Plex Sans (licence OFL, fonts/OFL-IBM-Plex-Sans.txt), hébergée ici : la CSP interdit les polices extérieures.
+   Sous-ensemble latin (accents, œ, flèches ↑↓) ; un caractère absent (≥, ≤…) s'affiche dans la police du système. */
+@font-face {
+  font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("fonts/ibm-plex-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans"; font-style: italic; font-weight: 400 700; font-display: swap;
+  src: url("fonts/ibm-plex-sans-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --bg: #f5f4f0;
   --surface: #ffffff;
@@ -48,7 +61,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  font: 16px/1.5 "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
 }
@@ -669,3 +682,88 @@ a.search-box:active { transform: scale(.995); }
 @media (prefers-reduced-motion: reduce) { .duel-dots i, .duel-sablier svg, .duel-compte b { animation: none; } }
 .duel-adv .duel-decompte, .duel-parti .duel-decompte { color: var(--hard); font-variant-numeric: tabular-nums; }
 .duel-parti { margin: 4px 0 0 !important; font-size: .85rem; color: var(--hard) !important; font-weight: 600; }
+
+/* ---------- Fiches : risques et conduite à tenir ---------- */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.fiche-essentiel {
+  margin: 0; padding: 12px 16px; border-radius: var(--radius); font-weight: 650; font-size: .92rem; line-height: 1.4;
+  background: linear-gradient(135deg, rgba(59,130,246,.13), rgba(139,92,246,.13), rgba(236,72,153,.13));
+  border: 1px solid rgba(139,92,246,.28);
+}
+/* Rouge et vert clairs, propres aux fiches (pastilles, flèches) */
+:root { --fiche-risque: #f58b8b; --fiche-cat: #4cc98a; --fiche-titre: #0f766e;
+  /* Flèche coudée (vers le bas puis la droite) devant chaque conduite à tenir */
+  --fleche-cat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 3.5a1.5 1.5 0 0 1 1.5-1.5h1A1.5 1.5 0 0 1 8 3.5V13h7V9.6a.8.8 0 0 1 1.3-.6l6.2 5.2a1 1 0 0 1 0 1.5l-6.2 5.2a.8.8 0 0 1-1.3-.6V17H5.5A1.5 1.5 0 0 1 4 15.5z'/%3E%3C/svg%3E"); }
+@media (prefers-color-scheme: dark) { :root { --fiche-risque: #ffb3b3; --fiche-cat: #9be8be; --fiche-titre: #5fd4c4; } }
+/* Page derrière une fenêtre ouverte : immobile */
+html.sans-defilement, html.sans-defilement body { overflow: hidden; }
+dialog { overscroll-behavior: contain; }
+.fiche-legende { display: flex; gap: 16px; margin: 2px 4px -6px; font-size: .8rem; font-weight: 600; color: var(--muted); }
+.fiche-legende span { display: inline-flex; align-items: center; gap: 6px; }
+.fl-risque::before { content: "–"; color: var(--fiche-risque); font-weight: 800; }
+.fl-cat::before { content: ""; width: .95em; height: .95em; background: var(--fiche-cat); -webkit-mask: var(--fleche-cat) no-repeat center / contain; mask: var(--fleche-cat) no-repeat center / contain; }
+/* Titre d'une fiche (« Patient insuffisant hépatique et cirrhotique ») : deux lignes plutôt que coupé */
+.topbar:has(~ .fiche) .title-sm { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.2; hyphens: auto; }
+/* Fiches de pharmacologie : une carte par section ou par molécule */
+.ph-bloc { scroll-margin-top: 76px; }
+.ph-bloc .fiche-h small { margin-left: 4px; font-size: .85rem; font-weight: 500; color: var(--muted); }
+.ph-corps { padding: 2px 16px 14px; line-height: 1.45; overflow-wrap: anywhere; }
+.ph-texte { margin: 4px 0 8px; }
+.ph-effets { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 4px; padding: 0; list-style: none; }
+.ph-effets li { border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; font-size: .9rem; }
+.ph-rub { margin: 14px 0 4px; font-size: .95rem; font-weight: 650; }
+.ph-list, .ph-poso { margin: 0; padding: 0; list-style: none; }
+.ph-list li { position: relative; padding-left: 16px; margin: 3px 0; }
+.ph-list li::before { content: "–"; position: absolute; left: 1px; color: var(--muted); }
+.ph-poso li { padding: 6px 0; }
+.ph-poso li + li { border-top: 1px solid var(--border); }
+.ph-voie { display: block; font-weight: 600; font-size: .92rem; }
+.ph-dose { display: block; }
+@media (min-width: 640px) { .ph-poso li { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 14px; } }
+.ph-flash { animation: ph-flash 1.6s ease-out; }
+@keyframes ph-flash { from { box-shadow: 0 0 0 2px var(--fiche-titre), var(--shadow); } to { box-shadow: var(--shadow); } }
+.fiche-sec { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+/* Titre de fonction : un vrai titre, sobre, dans la couleur du texte */
+.fiche-h { margin: 0; padding: 16px 16px 6px; font-size: 1.05rem; font-weight: 700; letter-spacing: -.01em; color: var(--fiche-titre); }
+.fiche-h::after { content: ""; display: block; width: 2.2em; height: 2px; margin-top: 5px; border-radius: 2px; background: currentColor; opacity: .75; }
+.fiche-list { list-style: none; margin: 0; padding: 0 16px 6px; }
+.fiche-item { display: grid; gap: 3px; padding: 9px 0; line-height: 1.4; overflow-wrap: anywhere; }
+.fiche-item + .fiche-item { border-top: 1px solid var(--border); }
+.fiche-risque { position: relative; padding-left: 16px; font-weight: 600; }
+/* Tiret devant le risque */
+.fiche-risque::before { content: "–"; position: absolute; left: 1px; top: 0; color: var(--fiche-risque); font-weight: 800; }
+.fiche-cat { position: relative; padding-left: 19px; font-size: .92rem; color: color-mix(in srgb, var(--text) 82%, var(--muted)); }
+.fiche-cat::before { content: ""; position: absolute; left: 0; top: .22em; width: .95em; height: .95em; background: var(--fiche-cat);
+  -webkit-mask: var(--fleche-cat) no-repeat center / contain; mask: var(--fleche-cat) no-repeat center / contain; }
+/* Ordinateur : deux colonnes de même poids, séparées par un trait fin */
+@media (min-width: 640px) {
+  .fiche-item { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; }
+  .fiche-risque { font-weight: 450; padding-right: 18px; }
+  .fiche-cat { font-size: inherit; color: var(--text); padding-left: 37px; border-left: 1px solid var(--border); }
+  .fiche-cat::before { left: 14px; }
+  .fiche-legende { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0 16px; margin-left: 0; margin-right: 0; }
+  .fiche-legende .fl-cat { padding-left: 18px; }
+}
+/* Terme en bleu : ouvre sa fenêtre */
+.gl-terme {
+  color: var(--easy); cursor: pointer;
+  text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px;
+}
+.gl-terme:hover { text-decoration-style: solid; }
+.gl-terme:focus-visible { outline: 2px solid var(--easy); outline-offset: 2px; border-radius: 3px; }
+.gl-body { gap: 0; }
+.gl-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+.gl-head h2:focus { outline: none; }
+.gl-head h2 { flex: 1; min-width: 0; font-size: 1.25rem; font-weight: 750; padding-top: 6px; letter-spacing: -.015em; }
+.gl-head .icon-btn { flex-shrink: 0; margin: -4px -8px 0 0; color: var(--muted); }
+.gl-head .gl-retour { margin: -4px -2px 0 -10px; color: var(--text); }
+/* Phrase d'introduction : plus discrète que la liste, sans encadré */
+.gl-note { margin: 12px 0 2px; font-size: .9rem; line-height: 1.45; color: var(--muted); font-style: italic; }
+/* Sous-titres : colorés et soulignés, comme les titres des fiches */
+.gl-sous { margin: 18px 0 8px; font-size: 1rem; font-weight: 700; letter-spacing: -.01em; color: var(--fiche-titre); }
+.gl-sous::after { content: ""; display: block; width: 2.2em; height: 2px; margin-top: 4px; border-radius: 2px; background: currentColor; opacity: .75; }
+.gl-body .answer-list { gap: 7px; font-size: .93rem; margin-top: 12px; }
+.gl-body .gl-sous + .answer-list { margin-top: 0; }
+.gl-body .answer-list li { padding-left: 15px; }
+.gl-body .answer-list li::before { width: 5px; height: 5px; top: .6em; left: 3px; background: var(--text); }
+.gl-body > .hint { margin-top: 16px; padding-top: 10px; border-top: 1px solid var(--border); font-size: .76rem; }
