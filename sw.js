@@ -1,11 +1,12 @@
 // Service worker : permet à l'app de fonctionner hors ligne.
 // Stratégie « réseau d'abord » : la dernière version est utilisée quand il y a
 // du réseau, la copie en cache sinon. Changez CACHE à chaque mise en ligne.
-const CACHE = 'memo-v123';
+const CACHE = 'memo-v124';
 const ASSETS = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
-  'js/app.js', 'js/store.js', 'js/srs.js', 'js/format.js', 'js/library.js', 'js/collectives.js', 'js/quiz.js', 'js/duel.js', 'js/reprise-annale.js', 'js/count.js',
+  'js/app.js', 'js/store.js', 'js/srs.js', 'js/format.js', 'js/library.js', 'js/collectives.js', 'js/quiz.js', 'js/duel.js', 'js/fiches.js', 'js/reprise-annale.js', 'js/count.js',
   'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-512.png',
+  'fonts/ibm-plex-sans-latin.woff2', 'fonts/ibm-plex-sans-italic-latin.woff2',
   'exemples/capitales.txt',
 ];
 
@@ -55,9 +56,9 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req).then((res) => store(req, res))));
     return;
   }
-  // Cours partagés : toujours la version du serveur quand le réseau répond, même lentement
+  // Cours partagés, quiz et fiches : toujours la version du serveur quand le réseau répond, même lentement
   // (sinon une ancienne copie des cartes peut rester affichée). Cache seulement hors ligne.
-  if (url.pathname.includes('/paquets/') || url.pathname.includes('/quiz/')) {
+  if (url.pathname.includes('/paquets/') || url.pathname.includes('/quiz/') || url.pathname.includes('/fiches/')) {
     e.respondWith(fresh(req).then((res) => store(req, res), fallback));
     return;
   }
