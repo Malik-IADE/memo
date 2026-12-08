@@ -1,0 +1,23 @@
+// Fiches de Mémo.
+// Une catégorie par ligne « == dossier | libellé » (dans l'ordre d'affichage),
+// puis une fiche par ligne « dossier/fichier.txt | titre » (rangées par ordre alphabétique dans l'app).
+// Les fenêtres des termes en bleu sont écrites dans « glossaire.txt ».
+// Pharmacologie : 3e champ = molécules de la famille, cibles des liens {{molécule}} (« midazolam, diazepam »).
+== Terrains | Risques terrains
+== Positions | Risques positions chirurgicales
+== Pharmacologie | Pharmacologie
+Terrains/etats-de-choc.txt | États de choc
+Terrains/estomac-plein.txt | Patient à estomac plein
+Terrains/patient-cardiaque.txt | Patient cardiaque
+Terrains/patient-hta.txt | Patient hypertendu
+Terrains/patient-addict.txt | Patient addictif
+Terrains/patient-allergique.txt | Patient allergique
+Terrains/patient-insuffisant-hepatique.txt | Patient insuffisant hépatique et cirrhotique
+Terrains/patient-insuffisant-respiratoire.txt | Patient insuffisant respiratoire
+Terrains/patient-obese.txt | Patient obèse
+Terrains/sujet-age.txt | Patient âgé
+Terrains/patient-psychiatrique.txt | Patient psychiatrique, dément ou infirme moteur cérébral
+Terrains/patient-transplante.txt | Patient transplanté
+Terrains/sujet-denutri.txt | Patient dénutri
+Pharmacologie/benzodiazepines.txt | Benzodiazépines | midazolam, diazepam, flumazenil
+Pharmacologie/hypnotiques-iv.txt | Hypnotiques intraveineux | propofol, etomidate, ketamine, thiopental

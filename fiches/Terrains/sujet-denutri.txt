@@ -1,0 +1,68 @@
+// Source : cours « Patient dénutri » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 16, bible de l'IADE p. 61-67 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : diagnostic sur un seul critère, IMC < 18 (carnet) ou < 21 kg/m² après 70 ans, albuminémie < 30 g/L comme critère
+// diagnostique (bible ; cours : 1 critère phénotypique + 1 étiologique, IMC < 18,5 ou < 22 après 70 ans, albumine = sévérité), grades nutritionnels GN
+// (bible ; obsolètes), ALR préférée à l'AG (bible ; cours : pas de supériorité), renutrition à risque si IMC < 13 (bible ; cours : IMC < 18,5).
+// Non repris : épidémiologie, signes carentiels, marasme et kwashiorkor, classes de risque chirurgical, immunonutrition, cibles et délais de nutrition.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient dénutri
+
+## Respiratoire
+// force du diaphragme et des muscles accessoires ↓, peu de réserve [carnet] [bible] ; préoxygénation en proclive, IOT rapide [bible]
+- Muscles respiratoires affaiblis : peu de réserve, désaturation précoce à l'apnée :: Préoxygénation en proclive jusqu'à FeO2 > 90 % ; intubation rapide
+// hypoxémie, atélectasies [carnet] [bible] ; demi-assis, O2 en SSPI [carnet]
+- Atélectasies, hypoxémie postopératoire :: Ventilation protectrice ; [[extubation|extubation]] bien réveillé, demi-assis, O2 en SSPI
+// BZD dépresseurs respiratoires [carnet] [bible]
+- Dépression respiratoire par les {{benzodiazepines|benzodiazépines}} de la prémédication :: Pas de {{benzodiazepines|benzodiazépines}} en prémédication
+
+## Digestif
+// p. 21, 26
+- Vidange gastrique ralentie (dénutrition sévère, agonistes du GLP-1), même à jeun :: Échographie gastrique au moindre doute ; [[isr|séquence rapide]] si estomac plein
+// p. 9, 21
+- Jeûne prolongé : catabolisme protéique aggravé :: [[jeune|Jeûne]] court : liquides clairs jusqu'à 2 h, repas léger 6 h avant
+
+## Cardiovasculaire
+// instabilité à l'induction : VES ↓, troubles ioniques, vasoplégie des agents [carnet] [bible]
+- Instabilité hémodynamique à l'induction : VES ↓, troubles ioniques :: Hypnotiques titrés ; vasopresseurs prêts ; VVP de bon calibre
+// OAP si remplissage excessif, remplissage optimisé [carnet] [bible]
+- OAP si remplissage excessif :: Remplissage adapté, guidé par le monitorage
+// troubles ioniques : troubles du rythme, bradycardie ; néostigmine bradycardisante [bible]
+- Bradycardie, troubles du rythme (troubles ioniques) :: Ionogramme corrigé, scope ; éviter la décurarisation par néostigmine
+
+## Métabolique
+// p. 25 ; hypoglycémie, troubles ioniques, sérum glucosé [bible] ; surveillance glycémique [carnet]
+- Hypoglycémie, troubles ioniques (jeûne, apports insuffisants, insulinorésistance) :: Glycémie per- et postopératoire, sérum glucosé si besoin ; ionogramme vérifié
+// p. 16, 22
+- [[renutrition|Syndrome de renutrition]] : ↓ K, Ph, Mg et B1 à la reprise des apports :: Corriger K, Ph, Mg avant ; thiamine ; reprise progressive ; ionogramme et ECG
+
+## Thermique
+// p. 25 ; peu de tissu adipeux, conséquences, dès l'arrivée jusqu'en SSPI, sonde [bible]
+- Hypothermie : saignement, bradycardie, ischémie, infection :: Réchauffement actif dès l'arrivée et jusqu'en SSPI ; sonde de température
+
+## Infectieux
+// p. 2, 4, 9, 10, 14, 16 ; asepsie, antibioprophylaxie [carnet] [bible] ; lâchage de suture [carnet]
+- [[denutrition-criteres|Dénutrition]] ([[gnri|GNRI]], [[conut|CONUT]]) : infections, cicatrisation lente, lâchage de suture :: Asepsie stricte ; antibioprophylaxie avant l'incision ; normothermie
+
+## Pharmacologie
+// p. 12, 25, 26
+- Albumine ↓ : fraction libre ↑, effet majoré, surdosage :: Titrer chaque agent ; pas d'agent spécifique, ni de supériorité de l'AG sur l'ALR
+// p. 11, 13, 25, 26 ; retard de réveil [bible]
+- Masse maigre ↓, élimination rénale et hépatique altérée : effets prolongés :: Doses réduites et titrées ; monitorage du BIS et curarisation quantitative
+// p. 25
+- Modèles d'AIVOC peu fiables aux poids extrêmes :: AIVOC prudente ; antagonisation selon le poids réel
+
+## Installation
+// p. 25 ; gel, manipulation douce, axe tête-cou-tronc [carnet] [bible]
+- Escarres et fractures : peau fine, peu de masse musculaire :: Points d'appui protégés (gel), manipulation douce, axe tête-cou-tronc
+// p. 8, 10 ; état cutané [carnet]
+- Peau fragile, cicatrisation lente :: Vérifier les points d'appui après l'installation et l'état cutané au réveil
+
+## Postopératoire
+// p. 25
+- Fortes doses de morphine : vomissements qui retardent la reprise alimentaire :: Épargne morphinique, prévention des NVPO
+// p. 19, 24, 26
+- Jeûne postopératoire prolongé :: Reprise alimentaire précoce et progressive ; autre voie si l'alimentation orale reste impossible
+// p. 10, 24 ; lever précoce [carnet]
+- Fonte musculaire, perte d'autonomie :: Lever précoce ; diététicien et kinésithérapeute tout au long du parcours
+
+@ Cours Patient dénutri (UE 3.3) ; compléments : carnet magique, bible de l'IADE

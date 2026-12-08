@@ -1,0 +1,90 @@
+// Source : cours « Patient psychiatrique, dément ou infirme moteur cérébral » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 9, bible de l'IADE p. 277 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : midazolam en prémédication « si besoin » chez l'anxieux (carnet ; cours : BZD de prémédication à limiter, la meilleure prémédication est l'absence de prémédication).
+// Non repris : épidémiologie, définitions et étiologies des troubles psychiatriques et des démences, kétamine et eskétamine en psychiatrie, sismothérapie (aucune conduite au bloc),
+// aspects médicolégaux (consentement, LATA), autisme et TDAH, chirurgies propres à l'infirmité motrice cérébrale, épilepsie de l'infirme moteur cérébral (dans sa fenêtre).
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient psychiatrique, dément ou infirme moteur cérébral
+
+## Respiratoire
+// p. 49, 51, 53, 55, 60
+- [[infirmite-motrice-cerebrale|Infirmité motrice cérébrale]] : pneumopathies, hyperréactivité bronchique :: Report si pneumopathie ; kiné et bronchodilatateurs avant ; {{ketamine|kétamine}} plutôt que {{thiopental|thiopental}}
+// p. 49, 51, 53, 60 (ATM, dents mobiles)
+- Infirmité motrice cérébrale : [[id|intubation difficile]] (ATM, dents mobiles, rachis raide) :: Chariot d'intubation difficile prêt en salle
+// p. 17, 54
+- {{benzodiazepines|Benzodiazépines}}, baclofène, dantrolène : dépression respiratoire, reprise de VS retardée :: Poursuivis (baclofène sans arrêt brutal) ; titrer morphiniques et hypnotiques
+// p. 57, 58
+- Infirmité motrice cérébrale : complications respiratoires au réveil (toux faible) :: [[extubation|Extubation]] bien réveillé, décurarisé, après aspiration ; kiné, PPC ou VNI si besoin
+
+## Digestif
+// p. 49, 51, 53, 55, 60
+- RGO, déglutition ↓ (infirmité motrice cérébrale) : inhalation :: Antireflux poursuivis ; antiacides IV + métoclopramide ; sonde nasogastrique
+// p. 51, 53, 55, 57, 60
+- Hypersialorrhée : sécrétions qui stagnent, laryngoscopie gênée, inhalation :: Glycopyrrolate IV dès la VVP ; aspirations après l'induction et avant l'extubation
+
+## Cardiovasculaire
+// p. 14, 17, 18
+- Antipsychotiques : hypotension à l'induction (effet alpha-bloquant), QT long :: Induction titrée ; ECG, K+ et Mg2+ ; prudence avec dropéridol et ondansétron
+// p. 16
+- Éphédrine sous IMAO ou tricycliques : crise hypertensive (inefficace au long cours) :: Vasopresseur direct titré, noradrénaline sous IMAO ; ECG sous tricycliques (QT, arythmies)
+// p. 49, 51, 55
+- Infirmité motrice cérébrale : hypotension, 1re complication peropératoire :: Titrer les anesthésiques ; épargne sanguine, remplissage si hypovolémie
+// p. 39
+- Dément : vasoplégie à l'induction sur terrain athéromateux, ischémie :: Induction titrée ; PNI toutes les 2 min, voire cathéter artériel ; objectifs tensionnels élevés
+
+## Neurologique
+// p. 25, 35, 42, 44
+- Dément : [[delire|délire postopératoire]], souvent hypoactif et silencieux :: 4AT ou CAM-ICU de J0 à J3 ; un patient ralenti qui ne parle plus est suspect
+// p. 35, 36, 46
+- Dément : bloc inhabituel, jeûne long → désorientation, anxiété :: Début de journée, jeûne court ; aidant à l'induction et en SSPI ; lunettes, appareils auditifs gardés
+// p. 30, 38, 43
+- Corps de Lewy, Parkinson : hypersensibilité aux neuroleptiques, rigidité sous morphiniques :: Ni halopéridol ni dropéridol ; morphiniques titrés
+// p. 8, 12, 20 ; malaise vagal, besoins anesthésiques ↑, accueil calme [carnet]
+- Anxiété préopératoire : malaise vagal à la VVP, besoins anesthésiques ↑ :: Dépister (APAIS, HADS) ; accueil calme, explications ; {{benzodiazepines|benzodiazépines}} de prémédication limitées
+
+// p. 14, 17, 52, 54
+- Convulsions : arrêt brutal des {{benzodiazepines|benzodiazépines}}, surdosage en lithium, épilepsie :: {{benzodiazepines|benzodiazépines}} et antiépileptiques poursuivis, sans arrêt brutal ; lithémie si doute
+
+## Hématologique
+// p. 17, 54
+- Valproate : troubles plaquettaires, saignement :: Plaquettes vérifiées (ALR) ; pertes surveillées
+
+## Thermique
+// p. 14, 18
+- Hyperthermie + rigidité sous psychotropes :: Penser au [[syndrome-malin|syndrome sérotoninergique ou malin]] ; hyperthermie maligne si peropératoire
+// p. 14, 50, 55, 57
+- Hypothermie : maigreur (infirmité motrice cérébrale), antipsychotiques, antidépresseurs :: Salle chauffée, solutés réchauffés, Bair Hugger ; sinon réveil retardé
+
+## Pharmacologie
+// p. 12, 14, 16, 17, 20
+- [[psychotropes|Psychotropes]] : rechute, sevrage ou décompensation à l'arrêt :: Poursuivis, prise possible à H−2 avec de l'eau ; sauf IMAO et lithium (chirurgie majeure)
+// p. 14, 17
+- Lithium : curares prolongés, besoins anesthésiques ↓, accumulation (élimination rénale) :: Lithémie, ionogramme, ECG ; TOF ; pas d'AINS ; arrêt 72 h avant si chirurgie majeure
+// p. 16, 18 ; tramadol moins efficace sous antidépresseur sérotoninergique [bible]
+- ISRS ou IMAO + tramadol, péthidine : syndrome sérotoninergique :: Pas de tramadol ni de péthidine sous IMAO ; tramadol évité sous ISRS (moins efficace)
+// p. 33, 40, 64
+- IAChE : succinylcholine prolongée sans antagoniste, non dépolarisants moins efficaces :: Atracurium, cisatracurium ou rocuronium + sugammadex ; TOF ; néostigmine incertaine
+// p. 37, 38, 39
+- Dément : sensibilité ↑ aux agents ; {{benzodiazepines|benzodiazépines}} et anticholinergiques confusogènes :: Titration, agents courts, AIVOC + BIS ; {{propofol|propofol}} plutôt que {{benzodiazepines|benzodiazépines}} ; ni tramadol ni hydroxyzine
+// p. 54, 56, 60
+- Infirmité motrice cérébrale : CAM ↓, sensible à la succinylcholine, résiste au rocuronium :: Titrer les halogénés ; doses de curares adaptées ; monitorage de la curarisation
+
+## Installation
+// p. 49, 50, 55, 60
+- Rétractions, scoliose : escarres, luxations ; VVP et ALR difficiles :: Appuis rembourrés ; EMLA, échoguidage, sinon induction inhalatoire au sévoflurane
+// p. 49, 51, 53, 57, 60
+- Allergie au latex fréquente (soins répétés) :: Salle sans latex, en 1re position au programme
+
+## Postopératoire
+// p. 19
+- Schizophrène : douleur peu exprimée, complication masquée (perforation, IDM) :: Examen clinique systématique en SSPI (palpation abdominale), pas seulement l'interrogatoire
+// p. 37, 43, 50, 57
+- Douleur mal exprimée (dément, infirmité motrice cérébrale) : sous-traitée, délire :: Aidant dès le réveil, [[douleur-agee|échelles comportementales]] ; ALR, multimodal ; ni néfopam ni hydroxyzine
+// p. 19, 43
+- Agitation dangereuse en SSPI :: Dialogue, désescalade verbale ; puis loxapine (psychiatrie) ou halopéridol 0,5 mg IV titré (dément)
+// p. 45
+- Dément agité : chute, arrachage des dispositifs ; contention qui aggrave le délire :: Contention en dernier recours, prescrite, pour une durée minimale, réévaluée
+// p. 12, 13, 19
+- Sevrage (J1-J2, consommation non déclarée), rechute plus tardive :: Traitements repris per os dès que possible, sinon IV ou IM ; penser au sevrage devant une agitation
+
+@ Cours Patient psychiatrique, dément ou infirme moteur cérébral (UE 3.3) ; compléments : carnet magique, bible de l'IADE

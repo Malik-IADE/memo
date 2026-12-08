@@ -1,0 +1,131 @@
+// Source : cours « Hypnotiques, benzodiazépines et neuroleptiques » (UE 2.4), PDF avec notes (pages en commentaire).
+// Compléments, dans l'ordre : bible de l'IADE, carnet magique (p. 21, 126), RCP de la base publique des médicaments ([rcp] :
+// midazolam Aguettant 5 mg/ml, Diazépam Renaudin 10 mg/2 ml, Flumazénil Panpharma 0,1 mg/ml). Le cours prime en cas de désaccord.
+// Écartés car contraires au cours : midazolam en induction 0,15-0,35 mg/kg (rcp ; cours : pas un agent d'induction),
+// sédation vigile 2-2,5 mg d'emblée (rcp ; cours 1-2,5 mg), amnésie rétrograde et injection douloureuse (carnet ; cours : antérograde,
+// injection non douloureuse), flumazénil IVSE 0,2-0,8 mg/h (carnet ; cours 0,1-0,4 mg/h), IVSE 2-4 mg/h (carnet ; dose du rcp en mg/kg/h retenue).
+// Non repris : pédiatrie, soins palliatifs, benzodiazépines anxiolytiques per os (sauf le patient traité au long cours), rémimazolam en dose (RCP européen).
+// Format : « ## section » ou « ### Molécule | spécialité », puis « : texte », « * effets », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Benzodiazépines
+
+## Mécanisme
+// p. 78
+: Modulateurs allostériques positifs du récepteur GABA-A (site entre les sous-unités α et γ) : affinité pour le GABA ↑, ouverture du canal chlore plus fréquente. Sans GABA, pas d'effet.
+// p. 78, 83
+: Effet plafond quand elles sont seules ; il disparaît avec l'alcool, les morphiniques et les hypnotiques : dépression respiratoire et hypotension.
+// p. 76
+* Anxiolytique ; Hypnotique ; Anticonvulsivant ; Myorelaxant ; Amnésie antérograde ; Tolérance
+
+### Midazolam | Hypnovel®
+// p. 86, 88
+: Benzodiazépine de l'anesthésie : la plus rapide, mais pas un agent d'induction. IV : effet maximal vers 5 min ; demi-vie ≈ 2 h.
++ Indications
+// p. 86 ; [rcp]
+- Sédation procédurale (sédation vigile)
+// p. 86, 120
+- Prémédication (rare)
+// p. 86 ; [rcp]
+- Sédation en association à d'autres agents anesthésiques ; sédation en réanimation
+// p. 77, 86
+- Crise convulsive, état de mal
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité aux benzodiazépines ; sédation vigile si insuffisance respiratoire sévère ou dépression respiratoire aiguë
+// p. 87 ; [rcp] SAOS, myasthénie, encéphalopathie hépatique
+- Prudence : SAOS, BPCO, myasthénie, insuffisance hépatique sévère (encéphalopathie), insuffisance cardiaque
+// p. 82, 89
+- Accumulation : sujet âgé (demi-vie × 2 à 4), cirrhose, insuffisance rénale (métabolite actif), obésité, inhibiteur du CYP3A4
+// p. 80, 88, 120
+- Grossesse, allaitement : passage placentaire et dans le lait
++ Posologies (adulte)
+// p. 90
+- Bolus IV lent (sédation) :: 1 à 2,5 mg, puis 1 mg toutes les 3 à 5 min ; attendre l'effet maximal avant de réinjecter
+// p. 90
+- Bolus IV, sujet âgé, fragile ou avec morphinique :: 0,5 à 1 mg, puis 0,5 mg ; dose totale souvent < 3,5 mg
+// [rcp]
+- Prémédication :: 1 à 2 mg IV, à renouveler si besoin ; ou 0,07 à 0,1 mg/kg IM
+// [rcp]
+- IVSE (sédation associée) :: 0,03 à 0,1 mg/kg/h ; en réanimation, entretien 0,03 à 0,2 mg/kg/h
+// p. 88
+- Autres voies :: IM (pic ≈ 30 min), orale (≈ 40 %, pic 30 à 60 min), buccale ou intranasale (crise convulsive)
++ Effets indésirables
+// p. 87 ; [rcp] arrêt respiratoire
+- Dépression respiratoire : Vt et FR ↓, apnée obstructive pendant 60 à 120 min ; majorée par les morphiniques, l'âge, la BPCO, le SAOS
+// p. 87
+- Hypotension modérée, majorée par l'hypovolémie et chez l'enfant
+// p. 79 ; [rcp]
+- Effet paradoxal (enfant, sujet âgé, alcool) : agitation, agressivité ; ne pas augmenter les doses
+// p. 76, 120 ; [rcp] chutes
+- Amnésie antérograde (consignes oubliées en ambulatoire), confusion et chutes du sujet âgé
+// p. 76, 93 ; [rcp]
+- Tolérance ; sevrage à l'arrêt brutal après une sédation prolongée
+
+### Diazépam | Valium®
+// p. 77, 93
+: Anxiolytique de longue durée : biodisponibilité orale ≈ 100 %, demi-vie ≈ 35 h, métabolites actifs.
++ Indications
+// p. 77 ; [rcp]
+- Crise convulsive, état de mal épileptique
+// p. 77 ; [rcp]
+- Sevrage alcoolique, delirium tremens ; crise d'angoisse ou d'agitation
++ Contre-indications et précautions
+// [rcp]
+- Insuffisance respiratoire sévère, SAOS, insuffisance hépatique sévère (encéphalopathie), myasthénie
+// [rcp]
+- Sujet âgé, insuffisant rénal ou hépatique : dose la plus faible possible (moitié, par exemple)
++ Posologies (adulte)
+// [rcp] ; 1 ampoule = 10 mg [carnet] p. 21
+- Bolus IV lent ou IM :: 0,1 à 0,2 mg/kg (1 ampoule = 10 mg), dans une grosse veine ; jusqu'à 4 fois par 24 h
+// [rcp]
+- État de mal convulsif :: 2 mg/min IV jusqu'à 20 mg
++ Effets indésirables
+// p. 93
+- Sédation prolongée (métabolites actifs) ; sevrage à l'arrêt d'un traitement au long cours
+// [rcp]
+- Apnée si injection IV rapide
+
+### Flumazénil | Anexate®, antagoniste
+// p. 97
+: Antagoniste compétitif du site des benzodiazépines, pro-convulsivant. Délai 1 à 2 min ; demi-vie 40 à 80 min, plus courte que celle des benzodiazépines.
++ Indications
+// p. 96 ; [rcp]
+- Surdosage en benzodiazépine, sédation trop profonde, dépression respiratoire
+// p. 96
+- Réveil prolongé après une sédation (accumulation de midazolam) ; test diagnostique devant un coma
++ Contre-indications et précautions
+// [rcp]
+- Benzodiazépine donnée pour une pathologie vitale : hypertension intracrânienne, état de mal épileptique
+// p. 96, 98
+- Épileptique traité par benzodiazépine ; intoxication aux tricycliques ou polymédicamenteuse
+// p. 96, 98
+- Benzodiazépine au long cours : sevrage aigu
++ Posologies (adulte)
+// p. 98 ; [rcp]
+- Bolus IV, titration :: 0,2 mg en 15 s, puis 0,1 mg toutes les 60 s ; dose habituelle 0,3 à 0,6 mg
+// p. 98 ; [rcp]
+- Dose maximale :: 1 mg en anesthésie, 2 mg en réanimation
+// p. 98 ; [rcp]
+- IVSE (resédation) :: 0,1 à 0,4 mg/h
+// p. 98
+- Préparation :: 1 ampoule de 0,5 mg dans 5 mL : 1 mL = 0,1 mg, toutes les 30 à 60 s
++ Effets indésirables
+// p. 97, 98
+- Resédation quand il s'élimine : surveillance prolongée après la dernière dose
+// p. 97 ; [rcp]
+- Convulsions ; sevrage aigu (agitation, anxiété) chez le patient dépendant
+// [rcp]
+- Nausées, vomissements (surtout avec des opiacés) ; palpitations, anxiété si injection rapide
+
+## Patient traité au long cours
+// p. 93
+- Tolérance : anxiété à l'arrivée au bloc, besoins en {{propofol|propofol}} ↑
+// p. 93
+- Arrêt brutal : sevrage (agitation, tremblements, convulsions, confusion postopératoire) ; poursuivre jusqu'au matin de l'intervention
+
+## Rémimazolam (Byfavo®)
+// p. 92
+: Benzodiazépine porteuse d'un ester, hydrolysée en métabolite inactif : pas d'accumulation. Moins d'hypotension et d'apnées que le {{propofol|propofol}} ; antagonisable par le flumazénil.
+// p. 92
+: En France : sédation procédurale de l'adulte, usage hospitalier.
+
+@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

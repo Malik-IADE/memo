@@ -1,0 +1,87 @@
+// Source : cours « Patient hypertendu » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 26, bible de l'IADE p. 45 à 47 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : remplissage avant l'induction (carnet ; cours : expansion volémique titrée, risque de congestion),
+// diurétiques arrêtés à J-1 (bible ; cours : prise du matin omise), cible unique PAM 70 ou 70-80 mmHg (bible, carnet ; cours : > 90 % de l'habituelle ou > 70 mmHg).
+// Non repris (hors bloc) : urgence hypertensive et HTA maligne (prises en charge avant le bloc), épidémiologie, études et leurs seuils, causes d'HTA secondaire, doses de la bible.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient hypertendu
+
+## Cardiovasculaire
+// p. 19, 38, 97, 120 ; hypovolémie démasquée, PA toutes les 2 min, AIVOC [carnet] ; agents dépresseurs [bible]
+- Hypotension à l'induction : hypovolémie relative démasquée, baroréflexe altéré :: Hypnotiques titrés (AIVOC) ; PA toutes les 2 min ; vasopresseur prêt ; éviter {{thiopental|thiopental}}, desflurane
+// p. 63, 146 ; absence de tachycardie compensatrice [carnet]
+- Sous bêtabloquant : pas de tachycardie compensatrice, chute de PA plus profonde :: Une FC basse n'exclut pas une hypovolémie ; éphédrine ou atropine si bradycardie
+// p. 37, 40, 54, 88, 122, 144 ; organes hypoperfusés [carnet] [bible]
+- Hypotension peropératoire, même brève : cœur, rein, cerveau, intestin hypoperfusés :: PAM > 90 % de l'habituelle ou > 70 mmHg ; PAS à ± 20 % de la base ; traiter dès le début
+// p. 17, 19, 51, 92, 93 ; IOT, incision, réveil, frissons [carnet] ; analgésie avant les stimulations [bible]
+- Accès hypertensif : laryngoscopie (PAS jusqu'à +90 mmHg), incision, douleur, réveil :: Analgésie suffisante avant chaque temps douloureux ; approfondir l'anesthésie
+// p. 94 ; dissection aortique [bible]
+- Poussée hypertensive : OAP, ischémie myocardique, dissection aortique :: Traiter tôt : approfondir, puis antihypertenseur IV titré ; proclive si possible
+// p. 21, 22, 24, 53, 90, 99 ; tachycardie et ACFA mal tolérées [carnet] [bible]
+- VG hypertrophié et rigide : mal toléré si précharge ↓, tachycardie ou ACFA :: Remplissage titré (congestion si excès) ; VES et VPP si risque élevé ; éviter la tachycardie
+// p. 10, 40, 115 ; sus- ou sous-décalage de ST, causes à corriger [bible]
+- Ischémie myocardique sur hypotension, tachycardie ou pic hypertensif :: ECG 5 branches, analyse du ST ; corriger PA, FC, anémie, hypoxémie, hypothermie
+
+## Thromboembolique
+// p. 35, 94 ; migration de caillots lors des poussées, HBPM postopératoire [carnet]
+- Embolie lors d'une poussée hypertensive (AVC), ischémie sur hypotension :: Éviter les variations brutales de PA ; HBPM postopératoire selon prescription
+
+## Neurologique
+// p. 20, 145
+- [[autoregulation|Autorégulation]] décalée : une PA « normale » peut hypoperfuser le cerveau :: Cible rapportée à la PA habituelle notée en consultation, pas aux chiffres d'un normotendu
+// p. 94 ; œdème cérébral, encéphalopathie [bible]
+- Pic hypertensif : œdème cérébral (chirurgie carotidienne), déficit au réveil :: Prévenir et traiter tôt les pics ; examen neurologique au réveil
+// p. 100
+- Hypotension qui mime une anesthésie profonde : risque de mémorisation :: BIS ou entropie ; ne pas alléger l'hypnose sur la seule chute de pression
+
+## Rénal et urinaire
+// p. 30, 37, 40, 54, 122
+- Néphrangiosclérose ; insuffisance rénale aiguë après hypotension, même sans IR connue :: Tenir la cible de PAM chez tout hypertendu ; surveiller la diurèse
+// p. 113 ; globe vésical [carnet] [bible]
+- Globe urinaire : cause classique de poussée hypertensive :: Le rechercher devant une HTA, surtout chez un patient qui paraît peu douloureux
+
+## Hématologique
+// p. 94 ; surveillance des saignements [bible]
+- Saignement du site opératoire majoré par les pics hypertensifs :: Contrôler la PA aux temps hémorragiques ; surveiller les pertes
+
+## Métabolique
+// p. 69, 70 ; kaliémie si diurétique [carnet]
+- Diurétique de l'anse ou thiazidique : hypokaliémie, troubles du rythme :: Vérifier la kaliémie ; surveillance du scope
+// p. 71 ; kaliémie si diurétique [carnet]
+- Épargneur de potassium (spironolactone) : hyperkaliémie, troubles du rythme :: Vérifier la kaliémie ; le sens du trouble dépend de la classe de diurétique
+
+## Thermique
+// p. 113 ; réchauffement, Warm air en salle [carnet] ; T > 36,5 °C [bible]
+- Hypothermie et frissons : poussée hypertensive, consommation d'O2 ↑ :: Réchauffement dès l'arrivée en salle, T > 36,5 °C ; frissons traités au réveil
+
+## Pharmacologie
+// p. 73, 75, 77, 78, 85
+- [[antihypertenseurs|IEC, ARA2]] : hypotension sévère sous anesthésie, parfois réfractaire :: HTA isolée : arrêt > 12 h ; insuffisance cardiaque : poursuivis ; noradrénaline si réfractaire
+// p. 63, 65, 81, 82, 144, 146
+- Arrêt d'un bêtabloquant ou de la clonidine : rebond (tachycardie, ischémie, HTA) :: Poursuivis, prise du matin ; clonidine : majore l'hypotension sous anesthésie
+// p. 64, 66, 67, 82
+- Inhibiteur calcique, alphabloquant : vasodilatation (tachycardie réflexe des IC) :: Poursuivis, donnés avec la prémédication ; effet additif aux agents d'anesthésie
+// p. 69 à 71, 83, 85, 97
+- Diurétique : hypovolémie majorée par le jeûne et l'anesthésie :: Prise du matin omise en l'absence d'insuffisance cardiaque ou rénale
+// p. 91, 111, 112 ; éphédrine, néosynéphrine, noradrénaline [bible]
+- Vasopresseur : relever la PA sans effondrer le débit (PA = Q × R) :: Bradycardie : éphédrine ; sinon noradrénaline, qui préserve mieux le débit que la phényléphrine
+// p. 94, 95, 114
+- Antihypertenseur IV (nicardipine, urapidil, clonidine, esmolol) après un stimulus bref :: Titrer, en pensant à la durée d'action : la PA redescend quand le stimulus cesse
+
+## Installation
+// p. 8, 57, 116, 120 ; constantes de référence [carnet]
+- [[hta-grades|PA élevée à l'arrivée au bloc]] (stress, blouse blanche) :: Pas de report si PAS < 180 et PAD < 110 mmHg ; pas d'antihypertenseur « pour le chiffre »
+// p. 10, 55, 89, 90 ; ECG 5 branches, ST [carnet] ; brassard adapté, alarmes [bible]
+- Variations brutales de PA et ischémie non vues :: ECG 5 branches avec ST ; brassard adapté ; PA continue selon le niveau de risque
+// p. 120 ; VVP, drogues prêtes, constantes de référence [carnet] ; inclinaison de la table [bible]
+- Chute de PA sans moyen prêt :: VVP > 18 G, éphédrine et atropine prêtes, noradrénaline à disposition ; PA de référence notée
+
+## Postopératoire
+// p. 113, 114, 146 ; douleur, hypothermie, globe, NVPO [carnet]
+- HTA en SSPI : douleur, frissons, NVPO, hypercapnie, globe, confusion, hypoxémie :: Traiter la cause d'abord ; puis antihypertenseur IV titré et relais
+// p. 47, 115, 121
+- Hypotension postopératoire (IEC, péridurale, hypovolémie) jusqu'à J3 :: Chercher la cause ; transmettre la cible de PA, surveillance poursuivie en service
+// p. 63, 81, 82 (tableau en image : « idéalement 48 h ») ; reprise précoce des traitements [bible]
+- Reprise des traitements : rebond si bêtabloquant oublié, hypotension si IEC trop tôt :: Bêtabloquant repris sans délai ; IEC, ARA2 quand PA et volémie normalisées (vers 48 h)
+
+@ Cours Patient hypertendu (UE 3.3) ; compléments : carnet magique, bible de l'IADE

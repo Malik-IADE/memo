@@ -1,0 +1,67 @@
+// Source : cours « Patient à estomac plein » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 22, bible de l'IADE p. 14-17 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : aucun morphinique à l'induction (bible ; le cours admet un agent court), étomidate 0,2-0,4 mg/kg (bible ; cours 0,3-0,5),
+// grossesse dès 16 SA (bible ; cours 15e SA), Sellick à 30 N d'emblée (carnet ; cours 10 N puis 30 N), corticoïdes après inhalation (bible ; cours : pas de preuve).
+// Non repris : épidémiologie, études citées, physiologie détaillée de la vidange, réanimation de l'inhalation.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient à estomac plein
+
+## Respiratoire
+// p. 9, 33, 52
+- Inhalation à l'induction (plus de la moitié des cas), surtout autour de la laryngoscopie :: [[isr|Séquence rapide]] : le moins de temps possible entre perte des réflexes et ballonnet gonflé
+// p. 53, 55
+- Désaturation pendant l'apnée, sans ventilation au masque :: Préoxygénation FiO2 100 % en proclive 20-30°, FeO2 > 90 % (3 min ; en urgence, 8 grandes inspirations)
+// p. 5, 37, 47 à 49
+- Pneumopathie chimique (Mendelson) : gravité selon pH, volume et débris :: Citrate de sodium + anti-H2 avant l'induction (efficace en 5 à 10 min) ; IPP trop lents (4 h)
+// p. 35, 41, 90
+- Intubation difficile associée : ventilation au masque prolongée :: Évaluer [[vmd|ventilation]] et [[id|intubation]] ; difficulté prévue : intubation vigile sous fibroscopie
+// p. 90
+- Intubation difficile imprévue pendant la séquence rapide :: Mandrin d'Eschmann, vidéolaryngoscope, puis masque laryngé ; oxygéner avant tout
+
+## Digestif
+// p. 21, 25, 26, 35, 36
+- [[estomac-plein|Estomac plein]] : jeûne non respecté, urgence, douleur, diabète, opiacés :: Heure et nature du dernier repas ; [[jeune|règles de jeûne]] ; terrain qui ralentit la vidange
+// p. 18, 67, 71
+- Vacuité non garantie, même après un jeûne long ou une aspiration :: Sonde gastrique si occlusion ou distension ; elle ne dispense pas de la séquence rapide
+// p. 28, 29, 52, 65
+- Régurgitation passive si insufflation gastrique (PIG > PSIO) :: Pas de ventilation au masque avant l'intubation, sauf désaturation : alors à basse pression
+// p. 30
+- Vomissement actif si laryngoscopie sur anesthésie trop légère :: Hypnotique à dose efficace, adaptée au terrain, avant de laryngoscoper
+// p. 100 ; prévenir l'équipe [bible]
+- Vomissement à l'induction, avant que la trachée soit protégée :: Aspiration, Trendelenburg ou décubitus latéral ; intuber sans attendre, ballonnet gonflé
+// p. 100
+- Sonde dans l'œsophage pendant un vomissement :: La laisser en place, ballonnet gonflé, et refaire une laryngoscopie
+// p. 36
+- Chirurgie programmée, jeûne non respecté :: Reporter l'intervention plutôt que de faire une séquence rapide
+
+## Pharmacologie
+// p. 73
+- Hypnotique : il faut le délai le plus court ; {{benzodiazepines|benzodiazépines}} contre-indiquées :: {{propofol|Propofol}} ; {{etomidate|étomidate}} ou {{ketamine|kétamine}} si instabilité ({{etomidate|étomidate}} évité si sepsis)
+// p. 74, 75
+- Curare : délai court, durée brève (reprise de la VS si échec) :: Succinylcholine 1 mg/kg (poids réel) en première intention
+// p. 75, 76
+- [[succinylcholine|Contre-indication à la succinylcholine]] :: Rocuronium 1 à 1,2 mg/kg (poids idéal) ; sugammadex 16 mg/kg disponible
+// p. 31, 32, 80
+- Morphinique avant intubation : SIO relâché, protection pharyngée ↓ :: Classiquement évité ; si besoin, agent de courte durée d'action
+// p. 79
+- Allergie aux curares de la séquence rapide (succinylcholine, rocuronium) :: Séquence rapide réservée aux vraies indications, pas à tous les patients
+// entretien débuté le plus rapidement possible [carnet]
+- Mémorisation : agents de la séquence rapide brefs, entretien débuté trop tard :: Entretien (hypnotique, morphinique) dès la position de la sonde vérifiée (EtCO2)
+// drogues prêtes [carnet]
+- Hypotension à l'induction en urgence (hypovolémie) :: Éphédrine et atropine prêtes ; remplissage préalable si besoin
+
+## Installation
+// p. 51 ; sonde de gros calibre, télécommande [bible]
+- Vomissement sans moyen prêt :: Aspiration de gros calibre en marche, table mobilisable, VVP, matériel d'intubation vérifié
+
+## Postopératoire
+// p. 9, 91, 95
+- Inhalation à l'extubation (35 %) et au réveil (15 %) :: Extuber selon les [[extubation|critères d'extubation]] : réveillé, déglutition, TOF > 90 %, demi-assis
+// p. 32, 93, 94
+- Curarisation résiduelle : déglutition et protection altérées :: Curamètre : ouvrir les yeux ou respirer seul ne suffit pas
+// p. 99 ; prévenir l'équipe [bible]
+- Inhalation chez le patient intubé :: Vérifier le ballonnet, aspirer par SNG et dans la sonde, lavage au sérum physiologique
+// p. 101 ; traçabilité [bible]
+- Suites d'une inhalation :: Gaz du sang, radio de thorax ; fibroscopie et antibiotiques selon la gravité ; tracer
+
+@ Cours Patient à estomac plein (UE 3.3) ; compléments : carnet magique, bible de l'IADE

@@ -1,0 +1,79 @@
+// Source : cours « Patient obèse » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 38-39, bible de l'IADE p. 18-23 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : propofol au poids idéal, antibioprophylaxie doublée.
+// Non repris : épidémiologie, techniques de chirurgie bariatrique, études citées.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut (demandé le 8 déc.).
+# Fiche – Patient obèse
+
+## Respiratoire
+// p. 12, 38, 39
+- Désaturation très rapide en apnée (CRF ↓, VO2 ↑) :: Préoxygénation en proclive jusqu'à FeO2 > 90 % ; VNI (AI + PEP) ou OHD
+// p. 14, 43 ; matériel [carnet], [bible]
+- [[vmd|Ventilation au masque]] et [[id|intubation]] difficiles ([[saos|SAOS]], gros cou, [[mallampati|Mallampati]] 3 ou 4) :: Chariot d'intubation difficile prêt, manche court, être à deux ; installation en proclive
+// p. 11, 46
+// Pplat [bible]
+- Atélectasies sous AG, surtout à plat :: Vt 6-8 mL/kg de poids idéal, PEP 6-8 cmH2O, recrutements réguliers, Pplat < 30 cmH2O
+// p. 14, 49, 50
+// AI + PEP, recrutement [carnet], [bible]
+- Obstruction et hypoxémie au réveil ([[saos|SAOS]]) :: Extubation réveillé, en demi-assis, sous AI + PEP après recrutement ; PPC reprise si appareillé
+// p. 12, 29, 49
+- Sensibilité aux dépresseurs respiratoires :: Pas de {{benzodiazepines|benzodiazépines}} en prémédication ; épargne morphinique (ALR, analgésie multimodale)
+// coelioscopie : risque respiratoire peropératoire accru [carnet]
+- Cœlioscopie : pression intra-abdominale ↑, hypoxémie peropératoire (shunt) :: Proclive, PEP, recrutements ; adapter la ventilation à l'EtCO2 et aux pressions
+
+## Digestif
+// p. 16, 29, 41, 44, 45
+- [[estomac-plein|Inhalation]] si RGO, gastroparésie ou agoniste du GLP-1 (l'IMC seul ne suffit pas) :: [[imc|IMC]] ≥ 40 : curare à délai court (succinylcholine ou rocuronium) ; 35 à 40 : au cas par cas ; anti-H2
+
+## Cardiovasculaire
+// p. 15, 47
+// collapsus à l'induction, vasopresseurs prêts [carnet]
+- HTA, coronaropathie, troubles du rythme ; collapsus à l'induction :: Vasopresseurs prêts ; éviter l'hypotension (induction, saignement)
+// p. 15, 46
+- Retour veineux gêné à plat ou par une PEP élevée :: Proclive ; adapter la PEP à la pression artérielle
+// p. 15, 31
+- Accès veineux difficile :: VVP sous échographie, voie centrale si échec
+// p. 15 ; ischémie myocardique, troubles du rythme [carnet] ; défibrillateur, ECG 5 branches [bible]
+- Ischémie myocardique révélée par une chute de PA, une tachycardie, un saignement :: ECG 5 branches si coronarien ; lutter contre hypotension, anémie, hypoxie, douleur, hypothermie
+// p. 31
+- Pression artérielle faussée :: Brassard de taille adaptée
+
+## Thromboembolique
+// p. 15, 29, 50
+- Thrombose veineuse, embolie pulmonaire (terrain prothrombotique, stase) :: BAT ou CPI, anticoagulant, mobilisation précoce
+// chute brutale de l'EtCO2 si EP [bible]
+- Embolie pulmonaire peropératoire :: Y penser devant une chute brutale de l'EtCO2 avec désaturation et hypotension
+
+## Métabolique
+// p. 16, 47
+- Diabète ; l'hyperglycémie favorise l'infection du site opératoire :: Contrôle glycémique périopératoire
+
+## Thermique
+// hypothermie majorée, réchauffement, sonde de température [carnet] ; hypothermie et consommation d'O2 [bible]
+- Hypothermie majorée : consommation d'O2 ↑, frissons au réveil :: Réchauffement actif dès l'arrivée, sonde de température
+
+## Pharmacologie
+// p. 17 à 19, 31, 34, 35
+- Distribution modifiée : la dose calculée n'est qu'une indication :: Titration à l'effet, BIS et curamètre ; [[poids|poids de référence]] selon la molécule
+// p. 17, 33 ; desflurane, relargage [carnet], [bible]
+- Relargage des agents liposolubles : réveil et décurarisation retardés :: Agents courts, desflurane plutôt que sévoflurane ; curamètre jusqu'au réveil
+// p. 19, 34, 44 ; curarisation résiduelle [carnet]
+- Curarisation résiduelle : obstruction et hypoxémie au réveil :: TOF > 90 % avant l'extubation ; décurarisation adaptée au poids ; [[poids|poids de référence]]
+// p. 32
+- Antibioprophylaxie :: Dose habituelle, sauf cas particuliers (IMC > 50 kg/m²)
+
+## Installation
+// p. 30
+- Table inadaptée au poids :: Vérifier la table à l'avance ; installer en proclive avant l'induction
+// p. 15 ; chute, brancards peu adaptés, axe tête-cou-tronc [bible]
+- Chute au transfert ou glissement sur la table :: Transfert à plusieurs, matériel adapté au poids, sangles, axe tête-cou-tronc
+// [carnet], [bible]
+- Compressions aux appuis : rhabdomyolyse, lésions nerveuses et cutanées :: Gel aux points d'appui, appuis et sangles adaptés ; CPK si intervention > 2 h
+
+## Postopératoire
+// p. 14, 49 ; apnée et hypoxie jusqu'à 72 h, morphiniques [carnet] ; continuité de l'O2 [bible]
+- Apnées et hypoxémie postopératoires (jusqu'à 72 h), majorées par les morphiniques :: Demi-assis, O2 continu, VNI ou PPC si SAOS ; surveillance FR et SpO2 en SSPI ; épargne morphinique
+// régurgitation au réveil [carnet]
+- Régurgitation au réveil :: Extubation réveillé, réflexes présents, demi-assis ; aspiration prête
+
+@ Cours Patient obèse (UE 3.3) ; compléments : carnet magique, bible de l'IADE

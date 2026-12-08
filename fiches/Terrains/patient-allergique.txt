@@ -1,0 +1,75 @@
+// Source : cours « Patient allergique » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 7-8, bible de l'IADE p. 96 et 272 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : prémédication méthylprednisolone + hydroxyzine (carnet ; cours : prémédication antihistaminique inefficace),
+// latex en 1re position plus de 12 h après le dernier patient (carnet ; cours : 1re position, pause non allongée), atracurium à favoriser (carnet ;
+// cours : cisatracurium si curare inconnu, atracurium histaminolibérateur), propofol contre-indiqué si allergie œuf/soja (bible ; cours : autorisé),
+// antihistaminique en prophylaxie (bible, chapitre asthme ; cours : non recommandé).
+// Non repris : études citées (PROPHYLAL, GERAP, ALPHO), épidémiologie, mécanismes immunologiques, chaînes R2, chirurgie cardiaque et bioprothèses,
+// test cutané chez la femme enceinte en détail, doses d'hydrocortisone et de glucagon (carnet), bilan biologique de référence avant l'AG (carnet).
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient allergique
+
+## Respiratoire
+// p. 23 (grades) ; conduite [bible] p. 96, salbutamol [carnet] p. 8
+- Angio-œdème, bronchospasme : grade II-III d'[[anaphylaxie]] :: O2 pur, contrôle des voies aériennes ; salbutamol si bronchospasme
+// p. 30, 33
+- Intubation sans curare : moins de succès à la 1re tentative, plus de lésions laryngées :: Seulement sans facteur d'[[id|intubation difficile]] ; décision justifiée par écrit
+// p. 29, 33
+- Séquence rapide si curare coupable inconnu (rocuronium ↔ succinylcholine : 42 %) :: Discuter une intubation vigile sous fibroscope ; « Rémi-crush » au seul sujet jeune sans comorbidité
+
+## Cardiovasculaire
+// p. 23, 26 ; conduite [bible] p. 96, [carnet] p. 8
+- [[anaphylaxie|Anaphylaxie]] peropératoire : de l'urticaire généralisée à l'arrêt cardio-respiratoire :: Arrêter le produit, appel à l'aide, O2 pur, Trendelenburg, remplissage ; adrénaline selon le [[anaphylaxie|grade]]
+// bêtabloquant : adrénaline augmentée, glucagon [carnet] p. 8, [bible] p. 96
+- Anaphylaxie sous bêtabloquant : adrénaline peu efficace :: Augmenter les doses d'adrénaline ; glucagon si échec
+// femme enceinte : éphédrine, décubitus latéral gauche, extraction [carnet] p. 8, [bible] p. 96 ; p. 15
+- Anaphylaxie chez la femme enceinte :: Éphédrine d'abord, décubitus latéral gauche ; adrénaline si inefficace ; envisager l'extraction
+// p. 10, 11, 30
+- Gélatines : allergène (alpha-gal, réaction peropératoire non explorée) :: Pas de gélatine fluide injectable en urgence chez ces patients
+
+## Hématologique
+// p. 10, 11
+- Alpha-gal chez un patient O : réaction aux PFC ou plaquettes de groupe B ou AB :: Demander activement viande rouge et abats à l'interrogatoire ; y penser avant de transfuser
+
+## Infectieux
+// p. 17 à 21, 26
+- Allergie à la pénicilline déclarée : céfazoline évitée à tort, ISO × 2 :: Interrogatoire précis ; réaction bénigne, familiale ou digestive : céfazoline (pas de R1 commune)
+// p. 21, 23
+- Réaction immédiate grave, retardée (> 6 h), traitée, ou non clarifiée :: Grave : alternative aux céphalosporines ; non clarifiée : éviction des bêtalactamines
+
+## Pharmacologie
+// p. 33 ; inefficace sur choc constitué [carnet] p. 8
+- Prémédication antihistaminique pour prévenir l'anaphylaxie :: Inefficace, non recommandée (exception : produits de contraste iodés)
+// p. 30, 31
+- Urgence, antécédent de réaction périopératoire non explorée :: Éviction latex, chlorhexidine, gélatines ; privilégier l'ALR
+// p. 28 à 31
+- AG nécessaire : curares, allergènes à réactions croisées imprévisibles :: Éviter le curare ; sinon autre classe si coupable connu, cisatracurium s'il est inconnu
+// p. 29
+- Allergie connue à l'atracurium (stéréoisomère du cisatracurium, ~50 % de croisement) :: Pas de cisatracurium
+// p. 26
+- Atracurium, vancomycine : histaminolibération directe mimant une anaphylaxie :: Atracurium sur 30 s, vancomycine sur 1 h ; diluer, le moins de produits possible
+// p. 15, 30, 33
+- Allergie aux AL déclarée (souvent passage intravasculaire ou malaise vagal) :: Test SC monitoré : 0,5 à 1 mL d'AL pur non adrénaliné, 30 min ; négatif = AL utilisable
+// p. 10, 14
+- Allergie œuf, soja, arachide, poisson, fruits de mer ; prise de pholcodine :: Protocole inchangé : {{propofol|propofol}}, protamine, povidone iodée, PCI autorisés
+
+## Peau et squelette
+// p. 30
+- Chlorhexidine : allergie en forte hausse (antiseptiques, cathéters, bains de bouche) :: Éviction en cas d'antécédent non exploré, cathéters imprégnés compris
+
+## Installation
+// p. 10 ; matériel PVC ou silicone [carnet] p. 7
+- [[latex|Allergie au latex]], syndrome latex-fruit (avocat, banane, kiwi, papaye, châtaigne) :: Bloc sans latex, 1re position au programme ; risque inscrit dans le dossier
+
+// drogues d'urgence, solutés, atropine et éphédrine prêtes [carnet] p. 7
+- Réaction grave sans traitement prêt :: Adrénaline, salbutamol, solutés de remplissage en salle ; atropine et éphédrine prêtes
+
+## Postopératoire
+// p. 6, 11, 23 ; surveillance en soins intensifs 24 h [carnet] p. 8
+- Réaction retardée ou récidive après une anaphylaxie :: Surveillance prolongée, en soins intensifs 24 h après un choc
+// p. 5, 31 ; tryptase H+1 à H+2 et H+24 [carnet] p. 8
+- Réaction au bloc : agent responsable à identifier :: Prélèvements datés ; [[bilan-allergologique|consultation d'allergo-anesthésie]] même si tryptase normale ou non dosée
+// p. 6, 26, 31
+- Dossier incomplet, mention d'allergie effacée : enquête et défense compromises :: Chronologie de tous les produits, feuilles d'anesthésie et de SSPI, pharmacovigilance ; tracer
+
+@ Cours Patient allergique (UE 3.3) ; compléments : carnet magique, bible de l'IADE

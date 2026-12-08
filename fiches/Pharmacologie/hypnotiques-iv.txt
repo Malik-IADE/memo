@@ -1,0 +1,164 @@
+// Source : cours « Hypnotiques, benzodiazépines et neuroleptiques » (UE 2.4), PDF avec notes (pages en commentaire).
+// Compléments, dans l'ordre : carnet magique (p. 123 à 125), RCP de la base publique des médicaments ([rcp] : Propofol Kabi 10 mg/mL,
+// Étomidate Lipuro, Kétamine Panpharma, Thiopental Panpharma). Le cours prime en cas de désaccord.
+// Écartés car contraires au cours : propofol contre-indiqué si allergie au soja ou à l'arachide (rcp ; cours Patient allergique : autorisé),
+// kétamine IM 6,5-13 mg/kg (rcp ; cours 5-10), propofol induction 1,5-2,5 mg/kg (rcp ; cours 2-3), contre-indications « absolues » du carnet
+// (épilepsie et sepsis pour l'étomidate, épilepsie et HTIC pour la kétamine ; cours : HTIC discutée, choc septique controversé).
+// Non repris : pédiatrie, sédation en réanimation prolongée, analgésie de la douleur chronique, histoire, études.
+# Fiche – Hypnotiques intraveineux
+
+## Mécanisme
+// p. 38, 47, 68
+: Propofol, étomidate et thiopental agissent sur le récepteur GABA-A ; la kétamine est un antagoniste non compétitif du récepteur NMDA.
+// p. 38, 47, 56
+: Aucun n'est analgésique, sauf la kétamine : hypnose ≠ analgésie, l'intubation demande un morphinique.
+
+## Choisir selon le terrain
+// p. 73
+- Choc, hypovolémie :: Étomidate ou kétamine, doses réduites ; éviter propofol et thiopental
+// p. 73
+- Coronarien instable, rétrécissement aortique :: Étomidate ; éviter la kétamine (tachycardie) et le thiopental
+// p. 73
+- Asthme, BPCO :: Propofol ou kétamine ; éviter le thiopental
+// p. 73
+- Ambulatoire ; intubation sans curare :: Propofol (avec un morphinique pour l'intubation)
+// p. 73
+- HTIC, état de mal épileptique :: Propofol ou thiopental ; porphyrie : propofol, jamais le thiopental
+
+### Propofol | Diprivan®
+// p. 35, 38, 43
+: Hypnotique de référence, induction et entretien. Émulsion lipidique 1 % (10 mg/mL) ou 2 % (20 mg/mL). Délai 30 à 45 s ; bolus efficace 5 à 10 min.
++ Indications
+// p. 43
+- Induction et entretien de l'anesthésie ; agent de choix en ambulatoire
+// p. 39, 43
+- Asthmatique, BPCO (bronchodilatateur) ; intubation sans curare possible
+// p. 41, 73
+- Porphyrie, terrain d'hyperthermie maligne
+// [rcp]
+- Sédation
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité au propofol ; sédation en réanimation avant 16 ans ; allaitement non recommandé
+// p. 40, 43
+- Hypovolémie, sujet âgé, rétrécissement aortique serré : dose réduite, injection lente, vasopresseur prêt
+// p. 35
+- Émulsion sans conservateur : asepsie stricte, seringue jetée après 6 h, tubulure changée toutes les 12 h, pas de filtre
+// p. 41
+- Allergie à l'œuf : pas une contre-indication
++ Posologies (adulte)
+// p. 36, 137
+- Bolus IV (induction) :: 2 à 3 mg/kg, injectés lentement et titrés
+// p. 36, 137
+- Bolus IV, sujet âgé ou fragile :: 1 mg/kg ou moins ; après 80 ans, 0,3 à 0,5 mg/kg titrés
+// p. 36 ; [rcp]
+- IVSE (entretien) :: 4 à 12 mg/kg/h
+// [rcp]
+- IVSE (sédation) :: 1 à 4 mg/kg/h
+// [carnet] p. 123
+- AIVOC (concentration cible) :: induction 4 à 6 µg/mL ; entretien 3 à 6 µg/mL selon la chirurgie ; réveil 1 à 2 µg/mL
++ Effets indésirables
+// p. 40, 43
+- Hypotension : vasodilatation artérielle et veineuse, sans tachycardie réflexe
+// p. 39
+- Apnée après bolus ; réflexes laryngés déprimés
+// p. 41, 43
+- Douleur à l'injection : grosse veine, lidocaïne IV, morphinique avant
+// p. 42
+- PRIS (> 4 mg/kg/h plus de 48 h) : acidose lactique, rhabdomyolyse, hyperkaliémie, troubles du rythme ; arrêt immédiat
+// p. 38
+- Effet euphorisant : risque d'abus (conservation sécurisée)
+
+### Étomidate | Hypnomidate®, Étomidate Lipuro®
+// p. 46, 47, 48
+: Hypnotique de l'induction du patient à haut risque hémodynamique : effet hémodynamique minime. Pas d'accumulation, pas de métabolite actif.
++ Indications
+// p. 48, 52
+- Induction, notamment en séquence rapide : choc, hypovolémie, coronarien, rétrécissement aortique
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité à l'étomidate ou aux émulsions lipidiques
+// p. 46, 50
+- Jamais en entretien ni en sédation (inhibition du cortisol) ; choc septique : usage controversé
+// p. 47
+- Ne bloque pas la réponse sympathique à l'intubation : associer un morphinique, surtout si HTIC
++ Posologies (adulte)
+// p. 46, 52, 137 ; [rcp]
+- Bolus IV (induction) :: 0,2 à 0,3 mg/kg ; réduire et titrer si grande fragilité ou choc
+// p. 46
+- IVSE, AIVOC :: Non : induction uniquement
++ Effets indésirables
+// p. 50
+- Inhibition de la 11β-hydroxylase : synthèse du cortisol ↓ dès une dose, jusqu'à 24 h
+// p. 49
+- Douleur à l'injection (le plus douloureux), thrombophlébite
+// p. 49, 52
+- Myoclonies (sujet jeune non prémédiqué) : pas un réveil ; NVPO fréquentes
+
+### Kétamine | Kétalar®
+// p. 54, 56, 62
+: Anesthésie dissociative, analgésique et anti-hyperalgésique. Ventilation spontanée préservée ; voies IV, IM, intranasale. Eskétamine : doses divisées par 2.
++ Indications
+// p. 62
+- Induction du patient en choc ou de l'asthmatique ; urgence, patient agité sans voie veineuse (IM)
+// p. 59, 62
+- Analgésie et anti-hyperalgésie peropératoires, avec les morphiniques (surtout après rémifentanil à forte dose)
++ Contre-indications et précautions
+// [rcp]
+- Hypertension artérielle, insuffisance cardiaque sévère
+// p. 61
+- Relatives : coronaropathie instable, psychose, globe oculaire ouvert ; HTIC discutée
+// p. 58
+- Choc avec réserves épuisées : effet inotrope négatif démasqué, collapsus possible
++ Posologies (adulte)
+// p. 55, 137
+- Bolus IV (induction) :: 1 à 2 mg/kg ; délai 30 à 60 s
+// p. 55, 137
+- IM (induction) :: 5 à 10 mg/kg
+// p. 55, 137 ; [rcp]
+- Bolus IV (analgésie) :: 0,15 à 0,3 mg/kg, maximum 0,5 mg/kg, après l'induction
+// p. 55, 137 ; arrêt 30 min avant la fin [rcp]
+- IVSE (anti-hyperalgésie) :: 0,125 à 0,25 mg/kg/h ; arrêt en fin d'intervention
++ Effets indésirables
+// p. 56
+- Effets psychodysleptiques au réveil : hallucinations, dysphorie (réduits par une {{benzodiazepines|benzodiazépine}})
+// p. 58
+- Tachycardie, HTA, consommation d'O2 myocardique ↑
+// p. 57, 61
+- Hypersalivation, hypersécrétion bronchique ; réflexes laryngés conservés mais pas protecteurs
+// p. 61
+- Hypertonie, mouvements tonico-cloniques ; pression intraoculaire ↑
+
+### Thiopental | Pentothal®
+// p. 66, 67, 72
+: Barbiturique : délai le plus court (20 à 40 s), bolus efficace 5 à 15 min, mais demi-vie de 6 à 11 h. Usage devenu rare.
++ Indications
+// p. 68, 72
+- État de mal épileptique réfractaire, HTIC réfractaire
++ Contre-indications et précautions
+// p. 71, 72 ; [rcp]
+- Porphyrie aiguë ; hypersensibilité aux barbituriques
+// [rcp]
+- Choc, état de mal asthmatique, intoxication aiguë (alcool, sédatifs), hypertension maligne
+// p. 69
+- Hypovolémie, insuffisance cardiaque, coronarien instable : mal toléré
+// p. 66
+- Solution très alcaline (pH > 10) : jamais dans le Ringer lactate, précipite avec le rocuronium
++ Posologies (adulte)
+// p. 66, 137
+- Bolus IV (induction) :: 5 à 7 mg/kg, sans dépasser 500 mg
+// p. 66, 137
+- Préparation :: 500 mg dans 20 mL (2,5 % = 25 mg/mL) ; 24 h au réfrigérateur
+// p. 67
+- IVSE, AIVOC :: Non : accumulation massive, inutilisable en entretien
++ Effets indésirables
+// p. 69
+- Hypotension (veinodilatation, inotrope négatif) compensée par une tachycardie, sauf hypovolémie
+// p. 68
+- Dépression respiratoire ; réflexes laryngés conservés : pas d'intubation sans curare
+// p. 71
+- Extravasation : nécrose ; injection intra-artérielle : spasme et ischémie
+// p. 72
+- Réveil de mauvaise qualité, NVPO
+
+@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4) ; compléments : carnet magique, RCP (base publique des médicaments)

@@ -1,0 +1,101 @@
+// Source : cours « Patient addictif » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 5-6, 25, 51, bible de l'IADE p. 73-84 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : 1 verre = 12 g (bible ; cours 10 g), cannabis sans interaction avec l'anesthésie et arrêt 6-12 h avant
+// (bible ; cours : besoins en propofol accrus, effet additif des halogénés, estomac plein), pas de rémifentanil chez le toxicomane
+// (carnet ; cours : sufentanil ou rémifentanil), jeûne tabagique « plus d'actualité » (carnet ; cours : H-2, non rédhibitoire),
+// arrêt du tabac 3 semaines au minimum (bible ; cours : tout arrêt, même tardif, est bénéfique).
+// Non repris : épidémiologie, classes et mécanismes des substances, métabolisme de l'éthanol, chiffres d'études,
+// équivalences entre opioïdes (bible), score de Cushman (cité sans ses items), kétamine et halogénés à éviter (carnet, absents du cours).
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient addictif
+
+## Respiratoire
+// p. 43, 45, 52
+- Tabac : HbCO jusqu'à 15 %, délivrance d'O2 aux tissus diminuée :: Préoxygénation soigneuse ; jeûne tabagique H-2, non rédhibitoire
+// p. 48, 52, 71
+- Hyperréactivité bronchique (tabac, cannabis) : laryngospasme, bronchospasme :: AG profonde, morphiniques avant l'intubation ; entretien par sévoflurane, {{propofol|propofol}} ou {{ketamine|kétamine}}
+// p. 42, 52 ; encombrement, aspiration trachéale soigneuse [carnet]
+- Sécrétions mal éliminées (tabac) : encombrement au réveil :: Aspiration trachéale soigneuse ; vigilance aux sécrétions à l'extubation
+
+## Digestif
+// p. 25, 29, 34, 35, 72
+- [[estomac-plein|Estomac plein]] : intoxication aiguë (alcool, cannabis), protection des VAS altérée :: [[isr|Séquence rapide]] ; rechercher un [[saos|SAOS]] chez l'alcoolique
+// p. 62
+- Toxicomane opéré en urgence : motilité gastrique diminuée :: Estomac plein, sauf héroïnomane substitué équilibré sous buprénorphine
+
+## Cardiovasculaire
+// p. 14, 58, 67, 68 ; éviter kétamine, éphédrine, adrénaline [bible]
+- Cocaïne : HTA, tachycardie, spasme coronaire, troubles du rythme, AVC :: ECG ; AG profonde contre les « hyper » ; éviter {{ketamine|kétamine}}, éphédrine, adrénaline
+// p. 24, 29, 35 ; remplissage préalable [bible] ; surcharge mal tolérée [carnet]
+- Alcool : cardiomyopathie dilatée, FA ; intoxication aiguë : vasodilatation, hypotension :: ECG ; remplissage préalable prudent ; tachycardie réflexe mal tolérée si cardiomyopathie
+// p. 14, 75
+- Drogues de synthèse (MDMA…) : activation sympathique plusieurs heures, hyperthermie :: Différer de quelques heures si possible ; traitement symptomatique ; {{benzodiazepines|benzodiazépines}} si agitation
+
+## Thromboembolique
+// prévention thromboembolique [carnet] p. 6
+- Thrombose veineuse postopératoire :: Prophylaxie prescrite, lever précoce
+
+## Neurologique
+// p. 32, 37
+- [[sevrage-alcool|Sevrage alcoolique]] : dès 6 h ; convulsions après 48 h ; delirium tremens :: Le rechercher ; {{benzodiazepines|benzodiazépines}} guidées par le score de Cushman plutôt qu'en systématique
+// p. 22, 34, 37, 61
+- Carence en B1 (Gayet-Wernicke après apport glucosé), hématome sous-dural :: Supplémenter en B1 ; signe neurologique inhabituel : ne pas l'attribuer à l'ivresse, TDM
+// p. 57, 64
+- Sevrage aux opiacés : dès 4 h (héroïne) à 12 h (méthadone), maximal à 24-72 h :: Poursuivre la [[opioides-substitution|substitution]] ; non substitué : clonidine, bêtabloquant, {{ketamine|kétamine}}
+// p. 35, 57
+- Sevrage des {{benzodiazepines|benzodiazépines}} au long cours : état de mal convulsif, risque vital :: Reprendre le traitement habituel ; antécédent convulsif : prudence avec néfopam, tramadol
+
+## Hématologique
+// p. 27, 34, 35 ; ALR selon l'hémostase et la polynévrite [bible]
+- Alcool, cirrhose : thrombopénie, thrombopathie, déficit en facteurs :: Bilan d'hémostase avant ALR ; pas d'AINS si cirrhose (hémostase, rein)
+// p. 61, 68
+- Cocaïne : thrombopénie, parfois sans saignement apparent :: Plaquettes avant toute anesthésie périmédullaire
+
+// anémie, fibrinolyse ↑, pertes et Hémocue, 2 VVP selon la chirurgie [carnet]
+- Alcool : saignement peropératoire (anémie, troubles de coagulation, fibrinolyse ↑) :: Pertes surveillées, Hémocue ; deux VVP selon la chirurgie ; groupe et RAI
+
+## Métabolique
+// p. 27, 35 ; surveillance de la glycémie [bible]
+- Intoxication alcoolique aiguë : hypoglycémie, acidose lactique :: Surveiller la glycémie, prévenir l'hypoglycémie
+// p. 26, 27, 37
+- Alcool chronique : dénutrition, carences (vitamines, K+, phosphore, Mg), hyponatrémie :: Ionogramme ; corriger K+ et phosphore ; hydratation adaptée à la corpulence
+
+## Thermique
+// p. 29, 35 ; réchauffement, température [carnet] ; hyperthermie des stimulants [carnet] p. 51
+- Alcool : hypothermie (vasodilatation) ; stimulants : hyperthermie, rhabdomyolyse :: Température surveillée ; réchauffement ou refroidissement selon le cas
+
+## Infectieux
+// p. 20, 21, 36, 39, 46, 47, 51 ; antibioprophylaxie, asepsie rigoureuse [carnet]
+- Alcool ([[audit-c|AUDIT-C]]), tabac : infections, cicatrisation lente, nécrose de lambeau :: Asepsie rigoureuse, antibioprophylaxie ; [[tabac-arret|arrêt du tabac]] encouragé, substituts
+// p. 58, 61 ; prévention des AES [carnet]
+- Injection IV : endocardite, abcès, VIH, hépatites B et C :: Sérologies si statut inconnu et accord du patient ; prévention des AES
+
+## Pharmacologie
+// p. 35
+- Alcool : aigu, sensibilité accrue ; chronique, tolérance croisée (induction enzymatique) :: Aigu : titrer, atracurium ou cisatracurium ; chronique : doses selon l'effet et le monitorage
+// p. 36
+- Naltrexone (maintien du sevrage alcoolique) : effet des morphiniques diminué :: L'interrompre 48 h avant si possible
+// p. 62, 65
+- [[opioides-substitution|Opioïdes]] : tolérance, hyperalgésie, besoins élevés :: ALR si possible ; sufentanil ou rémifentanil ; {{ketamine|kétamine}} ; analgésie multimodale
+// p. 65
+- Naloxone, nalbuphine chez le dépendant aux opioïdes : sevrage aigu :: À éviter ; dépression respiratoire : antagoniser pour ventiler, pas pour un réveil brutal
+// p. 72
+- Cannabis (intoxication aiguë) : besoins en {{propofol|propofol}} accrus de 50 à 100 % :: Titrer, monitorage ; éviter {{ketamine|kétamine}}, atropine, éphédrine, adrénaline
+// p. 73, 74
+- Protoxyde d'azote récréatif : vitamine B12 inactivée, myélopathie, anémie :: N2O contre-indiqué ; NFS, B12, homocystéine ; B12 et méthionine si signes
+
+## Installation
+// p. 59
+- Capital veineux altéré par les injections :: Échographie précoce plutôt que des ponctions répétées ; anticiper un autre abord
+// p. 22, 34, 74
+- Polynévrite (alcool), neuropathie (N2O) : lésions nerveuses d'installation :: Protéger les points d'appui ; déficits tracés avant l'anesthésie
+
+## Postopératoire
+// p. 66
+- Manque aux opiacés au réveil :: Morphine IV titrée jusqu'à disparition des signes, puis toutes les 4 h ; {{benzodiazepines|benzodiazépines}} si anxiété
+// p. 49
+- Manque nicotinique : anxiété, agitation, besoins antalgiques accrus :: Substituts nicotiniques pendant le séjour
+// p. 60, 76
+- Dissimulation, consommations pendant le séjour :: Contrat de soins : traiter douleur et angoisse, prévenir le manque ; lien avec l'addictologie
+
+@ Cours Patient addictif (UE 3.3) ; compléments : carnet magique, bible de l'IADE

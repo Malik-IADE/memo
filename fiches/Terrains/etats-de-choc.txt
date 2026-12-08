@@ -1,0 +1,86 @@
+// Source : cours « États de choc » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 119-120, bible de l'IADE p. 85-91 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : kétamine 0,5-1,5 mg/kg, et 0,5 mg/kg dans le choc cardiogénique (bible ; cours 1 à 2 mg/kg),
+// propofol 2-3 mg/kg ou thiopental dans le choc hémorragique (bible ; cours : kétamine ou étomidate privilégiés).
+// Non repris : formules et valeurs de TaO2 / VO2, courbes d'extraction, atteinte hépatique, critères PAM < 65 et PAD < 40 (bible),
+// grades et doses de l'anaphylaxie (fiche Patient allergique), traitements hors bloc du choc cardiogénique (fibrinolyse, pontage).
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – États de choc
+
+## Respiratoire
+// p. 31 ; ISR [bible]
+- Intubation en urgence, patient [[estomac-plein|à estomac plein]] : inhalation :: [[isr|Séquence rapide]] : rocuronium (Esméron) ou [[succinylcholine|succinylcholine]] (Célocurine)
+// p. 17, 25 ; intubation pour diminuer la demande [bible]
+- Hypoxémie, épuisement respiratoire (acidose, demande en O2 ↑) :: Préoxygénation FiO2 100 % ; ventilation contrôlée : elle réduit la demande en O2
+// p. 29 ; O2 pur [bible]
+- [[anaphylaxie|Choc anaphylactique]] : œdème des voies aériennes qui progresse :: Contrôle précoce des voies aériennes si atteinte haute ; O2 pur, FiO2 100 %
+
+## Cardiovasculaire
+// p. 25, 31 ; ACR, troubles du rythme en phase avancée [bible]
+- Collapsus, arrêt cardiaque à l'induction : sympatholyse + ventilation en pression positive :: Noradrénaline (± diluée) débutée avant l'hypnotique, pas seulement préparée ; remplissage
+// p. 2, 3, 15, 16
+- [[types-de-choc|Choc]] sous-estimé : PA encore normale en phase compensée (FC > 120/min) :: Suivre la tendance et la perfusion (marbrures, lactates, diurèse) ; traiter la cause en même temps
+// p. 22, 25
+- Soutien circulatoire : [[soutien-choc|« Rempli / Caté / Moni »]] :: Remplissage, noradrénaline ± inotrope, SpO2-ECG-PNI d'emblée
+// p. 24
+- Objectifs : PAM > 70 mmHg, PAD − POD > 40 mmHg :: SvO2 > 70 %, PvCO2 − PaCO2 < 6 mmHg, à confronter à la cause du choc
+// p. 30
+- Choc cardiogénique : remplissage mal toléré (congestion pulmonaire) :: Remplissage prudent ; noradrénaline + inotrope ; assistance circulatoire (ECMO VA)
+// bradycardie du choc décompensé [bible] ; atropine contre-indiquée dans le choc hypovolémique [carnet]
+- Bradycardie vagale d'un choc hémorragique décompensé :: Pas d'atropine : risque de fibrillation ventriculaire sur cœur « vide »
+
+## Neurologique
+// p. 16, 25
+- Agitation, confusion, puis coma (Glasgow ≤ 8) : hypoperfusion cérébrale :: Signe de mauvaise perfusion, même sous vasopresseur ; sédation : vasoplégie et retour veineux ↓
+
+## Rénal et urinaire
+// p. 14 ; oligurie, créatinine, plus difficile à apprécier au bloc [bible]
+- Insuffisance rénale aiguë : oligurie < 0,5 mL/kg/h :: Sonde urinaire, diurèse horaire ; tenir la PAM ; créatinine à la relève
+
+## Hématologique
+// p. 27
+- Choc hémorragique : saignement actif :: Stopper l'hémorragie (chirurgien, compression, embolisation) en parallèle de la réanimation
+// p. 27 ; dose d'Exacyl [bible]
+- Coagulopathie de l'hémorragie massive :: CGR/PFC 1/1, plaquettes, fibrinogène, Exacyl (1 g en 15 min), calcium
+// p. 27 ; objectifs chiffrés [bible]
+- Objectifs transfusionnels de l'hémorragie massive :: Hb 7-9 g/dL, plaquettes > 50 000/mm³, calcium ionisé > 0,9 mmol/L
+
+## Métabolique
+// p. 11, 13, 14, 19, 26
+- Lactatémie > 2 mmol/L, pH < 7,35 : métabolisme anaérobie :: Suivre lactates, marbrures, recoloration (≈ 3 s), diurèse (< 0,5 mL/kg/h) : mesures répétées
+// p. 8, 24
+- Choc septique : SvO2 normale malgré hyperlactatémie (extraction altérée) :: Une SvO2 normale ne rassure pas : suivre lactates et signes de perfusion
+
+## Thermique
+// p. 27 ; triade létale [bible]
+- Hypothermie : triade létale avec acidose et coagulopathie (s'entretiennent) :: Produits passés au réchauffeur-accélérateur ; réchauffement actif, température surveillée
+
+## Infectieux
+// p. 28 ; vraie urgence [bible]
+- Choc septique : antibiothérapie oubliée dans l'urgence (accès, chirurgie) :: Antibiotique = urgence : vérifier sa préparation, puis son administration
+// p. 28
+- Foyer infectieux persistant :: Chirurgie ou drainage du foyer, en complément de l'antibiothérapie
+
+## Pharmacologie
+// p. 31
+- Hypnotique : chute tensionnelle à l'induction :: {{ketamine|Kétamine}} 1 à 2 mg/kg ou {{etomidate|étomidate}} 0,1 à 0,2 mg/kg, titrés
+// diminution des posologies : volume de distribution ↓, fraction libre ↑ [bible]
+- Surdosage : volume de distribution ↓, fraction libre ↑ (protéines diluées) :: Doses réduites et titrées ; besoins en halogénés très faibles
+// p. 31
+- Entretien : agents vasoplégiants et dépresseurs :: Titration des halogénés, des curares et du sufentanil IVSE
+
+## Installation
+// p. 22, 24, 31
+- Monitorage insuffisant pour piloter le choc :: SpO2, ECG, PNI d'emblée ; KTA et KTC (PVC, ScvO2) ; débit cardiaque selon le contexte
+// demi-assis, induction au dernier moment, VS [bible] ; p. 30
+- Choc cardiogénique : induction et ventilation mécanique mal tolérées :: Demi-assis, induction au dernier moment ; VS idéale (ALR ou sédation)
+// p. 1
+- Hémorragie massive : nombreux intervenants, produits qui n'arrivent pas :: Tâches réparties explicitement ; un coordinateur vérifie que chaque action est faite
+
+## Postopératoire
+// p. 21
+- Vasoplégie inflammatoire après une chirurgie longue :: Diagnostic d'élimination : chercher saignement, hypovolémie, défaillance cardiaque, infection
+// p. 12
+- Relève d'un patient en état de choc :: Cause, puis chaque organe : vasopresseurs, diurèse, créatinine, conscience, respiration, lactates
+
+@ Cours États de choc (UE 3.3) ; compléments : carnet magique, bible de l'IADE

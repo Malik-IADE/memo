@@ -1,0 +1,114 @@
+// Source : cours « Patient transplanté » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 53-54, bible de l'IADE p. 73-77 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : pas de paracétamol chez le greffé hépatique (carnet ; cours : permis si greffon normal),
+// doubler les corticoïdes (carnet ; cours : hydrocortisone de stress en plus du traitement), perte du réflexe de toux et hypercapnie
+// permissive du greffé pulmonaire (carnet ; cours : toux conservée si anastomose bronchique, normocapnie), culots et plaquettes
+// irradiés (bible ; cours : seulement si immunosuppression sévère), risque d'hyperthermie maligne sous tacrolimus (carnet ; cours : halogénés utilisables).
+// Non repris : épidémiologie, historique, mécanismes des immunosuppresseurs, niveaux de preuve, recommandations générales sans
+// particularité du greffé, absence de vésicule du greffé hépatique, acide tranexamique en résection hépatique.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient transplanté
+
+## Respiratoire
+// p. 42, 43, 53
+- Greffe pulmonaire : clairance mucociliaire altérée, risque infectieux majeur :: ALR si possible, sinon ventilation protectrice ; kinésithérapie, analgésie épargne-opioïdes
+// p. 43
+- Désaturation ou toux inhabituelle chez le greffé pulmonaire :: Rechercher une infection ou un rejet : ne pas banaliser
+// p. 42, 60 ; surcharge mal tolérée [bible]
+- Œdème pulmonaire : drainage lymphatique du greffon interrompu :: Volémie guidée : ni déplétion, ni remplissage réflexe
+
+// p. 43 ; encombrement, bronchospasme, réponse aux bêta-2 conservée, extubation précoce [bible]
+- Poumon greffé : encombrement, bronchospasme (dénervation), pneumopathie :: Aspirations, bêta-2 mimétique efficace ; extubation précoce, kinésithérapie
+
+## Digestif
+// p. 47
+- Gastroparésie (vagotomie) après greffe cardiaque ou pulmonaire :: Jeûne strict, non raccourci ; jeûne incertain en programmé : décaler de quelques heures
+// p. 48
+- Inhalation : gastroparésie, opioïdes, diabète, reflux, urgence :: Évaluer le risque réel ; [[isr|séquence rapide]] non systématique chez le transplanté
+// p. 33, 49
+- Greffe hépatique : fonction actuelle du greffon (bilan hépatique, TP, plaquettes) :: Greffon normal : paracétamol, {{benzodiazepines|benzodiazépines}}, agents usuels permis ; dysfonction : règles du cirrhotique
+// souffrance du greffon : hypotension, hypoxie, hypercapnie, PEP > 10 cmH2O, décubitus latéral droit [bible]
+- Foie greffé sans autorégulation : souffrance si hypotension, hypoxie, hypercapnie :: Volémie et PAM tenues, normocapnie, PEP ≤ 10 cmH2O ; éviter le décubitus latéral droit
+
+## Cardiovasculaire
+// p. 38, 59
+- [[coeur-denerve|Cœur greffé dénervé]] : débit dépendant de la précharge, sans baroréflexe :: Volémie maintenue ; prévenir la vasodilatation brutale (induction, cœlioscopie, clampage)
+// p. 38, 41 ; troubles du rythme la 1re année, Isuprel ou entraînement électrosystolique [carnet] ; sensibilité au potassium [bible]
+- Cœur greffé : troubles du rythme et de la conduction ; atropine inefficace :: Kaliémie, ECG ; Isuprel ou entraînement électrosystolique prêts
+// dénervation sensitive : ischémie et angor silencieux [carnet]
+- Cœur greffé : ischémie silencieuse (pas d'angor) :: ECG 5 branches avec ST ; normothermie, pas d'hypovolémie
+// p. 53, 70
+- Rachianesthésie ou péridurale chez le greffé cardiaque : hypotension brutale :: Pas de bloc central (sympatholyse sans baroréflexe)
+// p. 36
+- Greffé rénal : ancien insuffisant rénal, coronaropathie (53 %), HTA :: Vigilance hémodynamique, même si la fonction rénale est normale
+// p. 60
+- Hypotension : perfusion des greffons rénal et cardiaque menacée :: PAM autour de 65-70 mmHg ; 80-90 mmHg réservée à la reperfusion d'une greffe rénale
+
+## Thromboembolique
+// prévention thromboembolique [bible]
+- Thrombose veineuse postopératoire :: Prophylaxie prescrite, lever précoce
+
+## Rénal et urinaire
+// p. 35, 36, 69
+- Greffon rénal sans autorégulation : débit suivant la pression :: Éviter hypotension, hypovolémie, néphrotoxiques, hyperkaliémie
+// p. 22, 63
+- Néphrotoxicité des anticalcineurines (tacrolimus, ciclosporine) :: Pas d'AINS ; prudence : aminosides, vancomycine, amphotéricine B, produits de contraste
+// p. 30, 37
+- Capital veineux, anastomose iliaque du greffé rénal :: Pas de sous-clavière ni de fémorale côté greffon ; jugulaire interne ou fémorale opposée
+
+// FAV à protéger, ne pas perfuser la veine [carnet] p. 54 ; protéger la fistule [bible]
+- Fistule artérioveineuse du greffé rénal : thrombose :: Ni brassard, ni perfusion, ni compression sur ce bras ; la signaler à l'installation
+
+## Hématologique
+// p. 50, 70
+- Lymphocytes passagers (greffon O, receveur A) : hémolyse :: Culots du groupe du greffon, environ 2 à 3 mois ; Hb qui ne monte pas : y penser
+// p. 50, 51
+- RAI souvent positives, transmission du CMV :: Groupe et RAI anticipés ; CMV négatif si greffe pulmonaire ; irradiés si immunosuppression sévère
+// p. 50, 59
+- Plaquettes ou fibrinogène prophylactiques : thrombose du greffon :: Pas de transfusion sans saignement, même vers 10 000 plaquettes/mm³
+// p. 59, 67
+- Hémoconcentration : thrombose des anastomoses vasculaires :: Éviter la déshydratation ; volémie maintenue jusqu'en postopératoire
+
+## Métabolique
+// diabète dû au tacrolimus et aux corticoïdes, instabilité glycémique [bible]
+- Hyperglycémie (corticoïdes, tacrolimus, diabète) :: Glycémie capillaire surveillée pendant et après
+// p. 14, 28
+- Corticoïdes au long cours : surrénales au repos, insuffisance surrénale aiguë :: Hydrocortisone dès l'induction, en plus du traitement : 50 ou 100 mg × 3/j, 48 h
+// p. 27
+- Hypotension inexpliquée sous corticoïdes :: Évoquer une insuffisance surrénale aiguë
+
+## Infectieux
+// p. 30
+- Immunodépression : infection possible sans fièvre :: Rechercher frissons, toux, diarrhée, signes urinaires ; fièvre : appeler le centre de greffe
+// p. 30, 34, 61 ; retrait précoce [bible]
+- Infection de cathéter ou du site opératoire, BMR (greffé hépatique) :: Asepsie stricte, cathéters raisonnés et retirés tôt ; antibioprophylaxie standard
+
+## Pharmacologie
+// p. 14, 25, 31, 69
+- Arrêt des [[immunosuppresseurs]] : rejet :: Poursuivis, dose du matin avant l'induction ; prévenir le centre de greffe
+// p. 19, 20, 21
+- Anti-mTOR (sirolimus, évérolimus) : défaut de cicatrisation, abcès :: Arrêt 7 à 15 j avant, relais par le centre de greffe ; sinon reporter le programmé
+// p. 22
+- Interactions CYP3A4 (azolés, macrolides, inhibiteurs calciques, pamplemousse) :: Surdosage en tacrolimus : taux résiduel, QT, potassium, fonction rénale
+// p. 55, 58 ; [bible]
+- Anticalcineurines : potentialisent curares, barbituriques, fentanyl :: Titrer ; monitorage quantitatif, décurarisation confirmée avant extubation
+// p. 41
+- Cœur dénervé : atropine sans effet, éphédrine émoussée :: Adrénaline, noradrénaline titrées (effet exagéré) ; inotropes conservés
+
+## Peau et squelette
+// peau fragile, retard de cicatrisation [bible]
+- Peau fragile, cicatrisation lente (corticoïdes, immunosuppresseurs) :: Installation et fixations douces ; protéger les points d'appui
+
+## Postopératoire
+// p. 25, 26, 67
+- Reprise des immunosuppresseurs : vomissements, iléus, voie IV néphrotoxique :: Per os le soir même si possible, sinon sonde gastrique ; IV en dernier recours
+// p. 67
+- Dégradation du greffon, saignement, thrombose, infection, rejet :: Soins continus ou réanimation selon le cas ; informer le centre de greffe
+// p. 54, 63
+- Douleur : opioïdes délétères (respiration, transit, cognition) :: Analgésie multimodale, blocs de paroi (TAP, ESPB) ; pas d'AINS
+// ulcère de stress [bible]
+- Ulcère de stress du greffé rénal :: Prévention prescrite poursuivie
+// p. 29, 62
+- NVPO chez le patient sous hydrocortisone de stress :: Dexaméthasone inutile ; reprise alimentaire précoce selon la gastroparésie
+
+@ Cours Patient transplanté (UE 3.3) ; compléments : carnet magique, bible de l'IADE

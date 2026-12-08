@@ -1,0 +1,689 @@
+// Fenêtres des termes en bleu des fiches. Dans une fiche : [[clé]] ou [[clé|texte affiché]].
+// « == clé | titre », puis « > » phrase mise en avant, « ## » sous-titre, « - » ligne de liste, « @ » source.
+
+== vmd | Ventilation au masque difficile
+@ Cours Patient à estomac plein (UE 3.3), p. 43 (seuils retenus) ; compléments : cours Processus d'anesthésie (UE 3.1) p. 20, carnet magique p. 29
+- Âge > 55 ans
+- [[imc|IMC]] > 25 kg/m²
+- Barbe
+- Édentation
+- Ronflements, [[saos|apnée du sommeil]]
+- Protrusion mandibulaire limitée
+- Cou court
+
+== id | Intubation difficile
+@ Cours Patient à estomac plein (UE 3.3), p. 45 (seuils retenus) ; compléments : cours Processus d'anesthésie (UE 3.1) p. 20, carnet magique p. 29
+- [[mallampati|Mallampati]] ≥ 3
+- Distance thyro-mentonnière ≤ 65 mm
+- Ouverture de bouche ≤ 35 mm
+- Protrusion mandibulaire limitée
+- Rachis cervical raide, flexion-extension du cou limitée
+- [[imc|IMC]] > 35 kg/m²
+- Tour de cou > 45 cm, surtout avec une [[saos|apnée du sommeil]]
+- Tumeur ORL, chirurgie des VAS, radiothérapie cervicale
+- Macroglossie, goitre
+- Antécédent d'intubation difficile
+- Incisives proéminentes, dysmorphie faciale, signe du prieur
+
+== poids | Poids de référence chez l'obèse
+@ Cours Patient obèse (UE 3.3), p. 18 et 19
+> La dose calculée n'est qu'une indication : titrer.
+## Poids réel
+- Succinylcholine
+- Sufentanil, alfentanil
+## Poids idéal théorique
+- {{etomidate|Étomidate}}, rocuronium
+- Rémifentanil, sugammadex
+## Poids ajusté
+- {{propofol|Propofol}}, {{ketamine|kétamine}}
+- Curares non dépolarisants
+- Lidocaïne, agents décurarisants
+## Formules (T = taille en cm)
+- Poids idéal, homme : T − 100 − (T − 150) / 4 ; approximation T − 100
+- Poids idéal, femme : T − 100 − (T − 150) / 2,5 ; approximation T − 110
+- Poids ajusté : poids idéal + 0,4 × (poids réel − poids idéal)
+
+== delire | Délire postopératoire
+@ Cours Patient âgé (UE 3.3), p. 26, 59 et 61 ; bible de l'IADE p. 58
+> Début aigu, fluctuant, avec inattention, jusqu'à J7 ou la sortie. Un patient calme peut en faire un.
+## Facteurs de risque
+- Âge, sexe masculin
+- Antécédent de confusion, démence, dépression
+- Dépendance, immobilité, chutes
+- Baisse de la vue ou de l'audition
+- Dénutrition, déshydratation
+- {{benzodiazepines|Benzodiazépines}}, anticholinergiques
+## Prévention
+- Dépistage du risque dès 60 ans, partagé et tracé dans le dossier
+- Lunettes, appareils auditifs, réorientation, sommeil
+- Mobilisation précoce, hydratation, nutrition, présence des proches
+- Induction dans le calme, réassurance ; surveiller le globe vésical
+## Conduite à tenir
+- Dépister chaque jour, au moins jusqu'à J3
+- Chercher une cause : douleur, rétention urinaire, hypoxémie, infection, médicaments
+- Pas de {{benzodiazepines|benzodiazépines}}, sauf délire de sevrage alcoolique
+
+== analgesie-agee | Analgésie du patient âgé
+@ Cours Patient âgé (UE 3.3), p. 53 à 55
+- Paracétamol : délai d'action long, à donner tôt
+- Néfopam : à éviter (tachycardisant, seuil épileptogène abaissé, anticholinergique)
+- Tramadol : risque de confusion ; doses réduites, prises espacées
+- AINS : à éviter après 75 ans ; non si clairance < 30 mL/min, anticoagulant curatif ou maladie artérielle sévère
+- Morphine : titration par bolus IV de 2 mg toutes les 5 min (1 mg après 90 ans)
+- PCA possible si le patient la comprend ; oxygène et surveillance rapprochée
+- ALR périphérique et infiltrations : douleur à la mobilisation, épargne morphinique
+
+// ---------- Scores ----------
+
+== mallampati | Score de Mallampati
+@ Cours Processus d'anesthésie (UE 3.1), p. 21 ; seuil : cours Patient à estomac plein (UE 3.3), p. 45
+> Évalué chez le patient éveillé, bouche ouverte : prédit une intubation difficile.
+- I : luette visible en entier
+- II : luette visible en partie
+- III : palais mou et palais dur seulement
+- IV : palais dur seulement
+## Seuil
+- ≥ 3 : critère d'[[id|intubation difficile]]
+## À ne pas confondre
+- Cormack-Lehane : vue de la glotte pendant la laryngoscopie
+
+== imc | Indice de masse corporelle (IMC)
+@ Cours Patient obèse (UE 3.3), p. 6 ; seuils au bloc : cours Patient à estomac plein (UE 3.3), p. 43 et 45
+> IMC = poids (kg) / taille² (m²)
+- 18,5 à 24,9 : normal
+- 25 à 29,9 : surpoids
+- 30 à 34,9 : obésité modérée (grade 1)
+- 35 à 39,9 : obésité sévère (grade 2)
+- ≥ 40 : obésité morbide (grade 3)
+## Repères au bloc
+- > 25 : critère de [[vmd|ventilation au masque difficile]]
+- > 35 : critère d'[[id|intubation difficile]]
+- ≥ 40 : curare à délai d'action court pour l'intubation
+
+== saos | Syndrome d'apnées obstructives du sommeil (SAOS)
+@ Cours Patient obèse (UE 3.3), p. 13 et 14 ; carnet magique p. 50. STOP-Bang : version usuelle du score, citée mais non détaillée dans le cours.
+> Index d'apnées-hypopnées (IAH) > 5 par heure et somnolence diurne.
+- Léger : IAH 5 à 15 ; modéré : 15 à 30 ; sévère : > 30
+- Au bloc : [[vmd|ventilation]] et [[id|intubation]] difficiles, puis obstruction et hypoxémie au réveil
+- Patient appareillé : il apporte sa machine de PPC
+## Dépistage : STOP-Bang (1 point par oui)
+- S (Snoring) : ronflements forts
+- T (Tired) : fatigue ou somnolence dans la journée
+- O (Observed) : apnées constatées pendant le sommeil
+- P (Pressure) : HTA traitée ou non
+- B (BMI) : IMC > 35 kg/m²
+- A (Age) : âge > 50 ans
+- N (Neck) : tour de cou > 40 cm
+- G (Gender) : sexe masculin
+## Interprétation
+- 0 à 2 : risque faible
+- 3 à 4 : risque intermédiaire
+- 5 à 8 : risque élevé de SAOS modéré à sévère
+
+== fragilite | Fragilité
+@ Cours Patient âgé (UE 3.3), p. 4, 6 et 25
+> Peu de réserves face à un stress aigu (chirurgie, complication), avec un risque de basculer vers la dépendance. Le patient peut paraître robuste au repos.
+## Dépistage
+- CFS (Clinical Frailty Scale) : du robuste au vulnérable, puis légèrement, modérément ou extrêmement fragile
+- Questionnaire Q8 : appétit, perte de poids, mobilité, troubles neuropsychologiques, IMC, polymédication
+- Q8 ≤ 14 : vulnérabilité ou fragilité, évaluation gériatrique avant la chirurgie
+## Ce que ça change
+- Rapport bénéfice/risque de l'intervention discuté
+- Prise en charge physique, cognitive, sociale et nutritionnelle
+
+== lee | Score de Lee
+@ Cours Patient âgé (UE 3.3), p. 28 et 29
+> Risque de complications cardiaques postopératoires : 1 point par critère, plus le score est haut, plus le risque l'est.
+- Chirurgie à haut risque
+- Cardiopathie ischémique
+- Insuffisance cardiaque
+- Antécédent d'AVC ou d'AIT
+- Diabète insulinotraité
+- Insuffisance rénale
+## Chez le patient âgé
+- Âge ≥ 65 ans : facteur de risque cardiovasculaire à part entière
+- Capacité fonctionnelle : ≥ 4 METs = monter deux étages
+- Chirurgie à risque intermédiaire ou élevé : ECG, troponine hs (avant, H24, H48), ± BNP
+- Une urgence (FESF) n'est pas retardée par le bilan
+
+== douleur-agee | Évaluer la douleur du patient âgé
+@ Cours Patient âgé (UE 3.3), p. 52. Items et seuil d'ALGOPLUS : version usuelle, absente du cours.
+> Le patient âgé a mal même s'il ne le dit pas : changer d'outil plutôt que conclure à l'absence de douleur.
+## Patient qui peut répondre
+- EVA, EVS ou EN (autoévaluation)
+## Troubles cognitifs : hétéroévaluation
+- ALGOPLUS (douleur aiguë), 1 point par item observé : visage, regard, plaintes, attitudes corporelles, comportements
+- ALGOPLUS ≥ 2 : douleur probable, traiter puis réévaluer
+- ECPA : observation du comportement, avant et pendant les soins
+
+// ---------- Estomac plein (lot 1) ----------
+
+== estomac-plein | Estomac plein
+@ Cours Patient à estomac plein (UE 3.3), p. 24 à 27, 35 et 36
+> Contenu gastrique de 25 mL ou plus de 0,4 mL/kg. L'inhalation demande trois conditions : estomac plein, reflux (PIG > PSIO) et voies aériennes non protégées.
+## Facteurs de risque d'inhalation
+- Urgence, douleur intense, traumatologie, alcool
+- Anesthésie trop légère, morphinique avant l'induction
+- Pathologie abdominale aiguë ou chronique, occlusion
+- RGO, hernie hiatale, pathologie de l'œsophage, anneau gastrique
+- Obésité (IMC > 35), surtout avec reflux ou diabète
+- Diabète avec gastroparésie
+- Grossesse dès la 15e SA, jusqu'au 8e jour après l'accouchement
+- Troubles de la conscience, Trendelenburg
+- Intubation difficile avec ventilation au masque prolongée
+- Jeûne non respecté, ASA élevé
+## Ce qui ralentit la vidange
+- Repas riche, émotion, stress douloureux aigu
+- Opiacés, médicaments ralentisseurs du transit
+- Obstacle digestif, maladie neurologique (Parkinson), diabète, hypothyroïdie
+- Agonistes du GLP-1 (sémaglutide)
+
+== jeune | Règles de jeûne
+@ Cours Patient à estomac plein (UE 3.3), p. 16, 18, 19 et 21
+> Un jeûne plus long ne garantit pas un estomac vide.
+- Solides (repas léger) : 6 h
+- Liquides non clairs (lait, jus avec pulpe, boissons gazeuses) : 6 h
+- Liquides clairs (eau, thé ou café sans lait, jus sans pulpe), sucrés possibles, jusqu'à 400 mL : jusqu'à 2 h avant
+- Ni alcool, ni tabac
+- Vidange ralentie (diabète, douleur…) : règles plus strictes, jeûne plus long
+
+== isr | Induction en séquence rapide (ISR)
+@ Cours Patient à estomac plein (UE 3.3), p. 51 à 53, 61, 65, 70, 73 à 76 et 82 à 90
+> But : réduire au minimum le temps entre la perte des réflexes de protection et la sonde avec ballonnet gonflé.
+## Avant l'induction
+- Aspiration en marche, table mobilisable, VVP fonctionnelle
+- Laryngoscope (vidéolaryngoscope), sonde avec mandrin, seringue sur le ballonnet
+- Préoxygénation FiO2 100 % jusqu'à FeO2 > 90 %, en proclive
+## Séquence
+- Hypnotique d'action rapide ({{propofol|propofol}} ; {{etomidate|étomidate}} ou {{ketamine|kétamine}} si instabilité)
+- Perte de conscience ([[sellick|Sellick]] à 30 N si pratiqué)
+- [[succinylcholine|Succinylcholine]] 1 mg/kg, sans ventilation au masque
+- Laryngoscopie, intubation, ballonnet gonflé
+- Vérification : EtCO2 (6 capnogrammes), auscultation
+- Puis relâcher Sellick, vider l'estomac, morphinique ± curare non dépolarisant
+## Exception
+- Désaturation : ventiler à basse pression, l'oxygénation prime
+
+== sellick | Manœuvre de Sellick
+@ Cours Patient à estomac plein (UE 3.3), p. 56, 58, 60, 63, 65 et 66
+> Pression sur le cartilage cricoïde pour écraser l'œsophage contre C6. Efficacité discutée : elle n'est plus présentée comme obligatoire.
+## Réalisation
+- 10 N avant l'induction (au-delà de 20 N : douleur, toux, régurgitation)
+- 30 N dès la perte de conscience (au-delà de 40 N : obstruction, intubation difficile, fracture du cartilage)
+- Maintenue jusqu'à l'intubation vérifiée
+## Limites
+- Dégrade la vue laryngée (Cormack) : la relâcher si l'exposition est mauvaise
+- Vomissement actif : l'arrêter (risque de rupture de l'œsophage)
+## Contre-indications
+- Traumatisme du rachis cervical ou du larynx
+- Vomissements actifs, corps étranger des VAS
+- Trachéostomie, diverticule pharyngé
+
+== succinylcholine | Succinylcholine (Célocurine)
+@ Cours Patient à estomac plein (UE 3.3), p. 75, 79 et 103
+> Curare de la séquence rapide : 1 mg/kg (poids réel), délai le plus court (0,8 min en moyenne), durée brève. Elle n'est pas synonyme d'estomac plein.
+## Contre-indications
+- Allergie : curare le plus allergisant
+- Hyperthermie maligne
+- Hyperkaliémie (elle élève la kaliémie de 0,5 à 1 mEq/L)
+- Paraplégie, hémiplégie, dénervation > 48 h
+- Myopathie, myotonie
+- Déficit en butyrylcholinestérases
+- Brûlures étendues
+## Si contre-indiquée
+- Rocuronium 1 à 1,2 mg/kg (poids idéal), sugammadex 16 mg/kg prêt
+
+== extubation | Critères d'extubation
+@ Cours Patient à estomac plein (UE 3.3), p. 9, 94 à 97
+> Le risque d'inhalation persiste au réveil, même après une vidange gastrique.
+- Au bloc ou en SSPI, patient bien réveillé
+- Décurarisation complète : rapport T4/T1 > 90 %
+- Réflexe de déglutition présent
+- Respiration régulière, échanges gazeux satisfaisants
+- Hémodynamique stable, patient réchauffé
+- Pas de complication chirurgicale immédiate attendue
+- Position plutôt demi-assise
+## Ne suffisent pas à eux seuls
+- Ouvrir les yeux, lever la tête, respirer seul, 4 réponses au train de quatre
+
+// ---------- Patient dénutri ----------
+
+== denutrition-criteres | Dénutrition : diagnostic et sévérité
+@ Cours Patient dénutri (UE 3.3), p. 2, 4, 7 et 16
+> Diagnostic = au moins 1 critère phénotypique + 1 critère étiologique. Possible avec un IMC normal ou élevé.
+## Critères phénotypiques
+- Perte de poids ≥ 5 % en 1 mois, ≥ 10 % en 6 mois ou ≥ 10 % du poids habituel
+- [[imc|IMC]] < 18,5 kg/m² (< 22 kg/m² à partir de 70 ans)
+- Masse ou fonction musculaire réduite (≥ 70 ans : sarcopénie confirmée, force ET masse)
+## Critères étiologiques
+- Prise alimentaire ↓ ≥ 50 % plus d'une semaine, ou toute baisse plus de 2 semaines
+- Malabsorption, maldigestion
+- Agression : maladie aiguë, chronique évolutive ou maligne ; chirurgie à risque intermédiaire ou élevé
+## Dénutrition sévère (un critère suffit)
+- IMC ≤ 17 kg/m² (< 20 kg/m² à partir de 70 ans)
+- Perte ≥ 10 % en 1 mois, ≥ 15 % en 6 mois ou ≥ 15 % du poids habituel
+- Albuminémie ≤ 30 g/L (modérée : 30-35 g/L), à lire avec la CRP et l'hydratation
+
+== gnri | GNRI (Geriatric Nutritional Risk Index)
+@ Cours Patient dénutri (UE 3.3), p. 5 et 16
+> Score de risque nutritionnel : plus il est bas, plus le risque est grand.
+- GNRI = 1,489 × albumine (g/L) + 41,7 × (poids / poids idéal)
+- Poids idéal (Lorentz), homme : T − 100 − (T − 150) / 4 (T = taille en cm)
+- Poids idéal (Lorentz), femme : T − 100 − (T − 150) / 2
+## Niveaux
+- > 98 : pas de risque nutritionnel
+- 92 à 98 : risque faible
+- 82 à 91 : risque modéré
+- < 82 : risque majeur
+
+== conut | Score CONUT (Controlling Nutritional Status)
+@ Cours Patient dénutri (UE 3.3), p. 5 et 16
+> Albuminémie, lymphocytes et cholestérol total ; total de 0 à 12. Au-delà de 1 : plus de complications postopératoires.
+## Points
+- Albuminémie ≥ 35 / 30-34,9 / 25-29,9 / < 25 g/L : 0 / 2 / 4 / 6
+- Lymphocytes > 1,6 / 1,2-1,6 / 0,8-1,2 / < 0,8 G/L : 0 / 1 / 2 / 3
+- Cholestérol total ≥ 180 / 140-179 / 100-139 / < 100 mg/dL : 0 / 1 / 2 / 4
+## Niveaux
+- 0-1 : normal
+- 2-4 : léger
+- 5-8 : modéré
+- 9-12 : sévère
+
+== renutrition | Syndrome de renutrition inappropriée
+@ Cours Patient dénutri (UE 3.3), p. 16 et 22
+> Troubles hydroélectrolytiques et vitaminiques à la reprise des apports après dénutrition ou jeûne prolongé : ↓ phosphore, potassium, magnésium, vitamine B1.
+## Patients à risque
+- IMC < 18,5 kg/m², perte de poids récente de 5 à 10 %
+- Ingesta ↓ de 50 à 75 %, ou jeûne prolongé
+- Hypokaliémie, hypophosphatémie, hypomagnésémie avant la renutrition
+- Cancer, alcoolisme chronique, malabsorption, anorexie ; diurétiques, IPP, insuline
+## Manifestations
+- Arythmie, insuffisance cardiaque, insuffisance respiratoire
+- Encéphalopathie, convulsions, rhabdomyolyse, hémolyse
+## Prévention
+- Corriger K, Ph, Mg avant de débuter ; thiamine et micronutriments
+- Reprise progressive des apports ; ionogramme et ECG quotidiens les premiers jours
+
+
+// ---------- Patient cardiaque ----------
+
+== nyha | Classification NYHA
+@ Cours Patient cardiaque (UE 3.3), p. 10 et 17
+> Retentissement fonctionnel de la dyspnée de l'insuffisant cardiaque.
+- I : pas de symptôme, activité ordinaire sans limite
+- II : symptômes légers, gêne aux efforts importants, rien au repos
+- III : limitation nette, gêne aux efforts modérés, bien seulement au repos
+- IV : symptômes au moindre effort ou au repos
+## Au bloc
+- Insuffisance cardiaque non compensée ou classe III-IV : patient instable, chirurgie non urgente retardée
+
+== mets | Capacité à l'effort (METs)
+@ Cours Patient cardiaque (UE 3.3), p. 12, 19 et 20
+> Demander ce que le patient fait sans s'arrêter : le repère est 4 METs, soit monter un à deux étages.
+- > 10 : excellente (natation, tennis en simple)
+- 7 à 10 : bonne (monter 2 étages ou plus, gros travaux)
+- 4 à 7 : modérée (monter 1 à 2 étages, faire le ménage)
+- < 4 : faible (marcher dans son domicile, se laver, s'habiller)
+## Au bloc
+- < 4 METs et [[lee|Lee]] élevé avant une chirurgie à risque : tests d'ischémie si la chirurgie peut attendre
+
+== rcri-chirurgie | Risque cardiaque lié à la chirurgie
+@ Cours Patient cardiaque (UE 3.3), p. 15
+> Risque de décès cardiovasculaire ou d'infarctus à 30 jours selon le geste.
+## Faible (< 1 %)
+- Chirurgie superficielle, sein, dentaire, thyroïde, œil
+- Gynécologie, orthopédie et urologie mineures (ménisque, RTUP)
+## Intermédiaire (1 à 5 %)
+- Intrapéritonéale (cholécystectomie, hernie hiatale, splénectomie)
+- Carotide symptomatique, angioplastie, endoprothèse aortique
+- Tête et cou, orthopédie majeure (hanche, rachis), urologie ou gynécologie majeures
+- Transplantation rénale, intrathoracique non majeure
+## Élevé (> 5 %)
+- Chirurgie aortique et vasculaire majeure, revascularisation ou amputation d'un membre
+- Duodénopancréatectomie, hépatectomie, œsophagectomie, perforation digestive
+- Surrénalectomie, cystectomie totale, pneumonectomie, transplantation pulmonaire ou hépatique
+
+== valvulopathies | Valvulopathies : objectifs hémodynamiques
+@ Cours Patient cardiaque (UE 3.3), p. 49 à 52
+## Rétrécissement aortique : plein, régulier, fermé
+- Précharge élevée, PAM > 80 mmHg
+- Fréquence normale, rythme sinusal ; la tachycardie est mal tolérée
+- L'hypotension est plus dangereuse que l'hypertension (ischémie)
+## Rétrécissement mitral
+- Normovolémie, fréquence lente : laisser le temps au remplissage
+## Insuffisance aortique ou mitrale
+- Précharge maintenue, fréquence normale à un peu rapide (la bradycardie ↑ la fuite)
+- Vasodilatation systémique : favoriser le débit vers l'avant
+
+== antiagregants | Antiagrégants plaquettaires avant chirurgie
+@ Cours Patient cardiaque (UE 3.3), p. 30, 32 et 33
+> Balance entre risque hémorragique du geste et risque thrombotique de l'arrêt : décision avec le chirurgien.
+- Risque thrombotique élevé : stent récent, syndrome coronarien aigu de moins d'un an
+- Aspirine : arrêt à J-3 si le geste l'impose
+- Clopidogrel, ticagrélor : arrêt à J-5
+- Reprise dès que l'hémostase le permet
+- Bêtabloquants et statines : poursuivis
+
+== pacemaker | Pacemaker et défibrillateur implantable (DAI)
+@ Cours Patient cardiaque (UE 3.3), p. 61 à 67
+## Avant
+- Repérer le boîtier, carte du dispositif, dernier contrôle ; ECG (rythme entraîné ?)
+- Programmé : avis rythmologue, réponse à l'aimant, déprogrammation ; urgence : un aimant
+## Au bloc
+- Plaque du bistouri près du site, loin du boîtier ; bipolaire si possible
+- Surveiller SpO2 ou pression sanglante : l'ECG ne suffit pas
+- Aimant et Isuprel en PSE prêts ; patchs à plus de 10 cm du boîtier
+## Risques
+- Inhibition, déprogrammation, brûlure endocardique, choc inapproprié
+## Après
+- Contrôle du dispositif ; DAI réactivé avant la sortie
+
+
+// ---------- Patient hypertendu ----------
+
+== hta-grades | HTA : quand reporter ?
+@ Cours Patient hypertendu (UE 3.3), p. 8, 57, 59 et 116
+> Le grade 3 attire l'attention : PAS > 180 mmHg et/ou PAD > 110 mmHg.
+- En dessous (PAS < 180 et PAD < 110) : pas de report de l'intervention
+- Au-dessus : discuter l'opportunité et les conditions de l'anesthésie
+- Chercher l'équilibre habituel et l'effet blouse blanche
+- Pas de traitement agressif juste avant le bloc : il favorise l'hypotension peropératoire
+
+== autoregulation | Autorégulation chez l'hypertendu
+@ Cours Patient hypertendu (UE 3.3), p. 20, 37, 54 et 145
+> Le débit du cerveau et du rein reste stable dans une plage de pression ; chez l'hypertendu chronique, cette plage est décalée vers le haut.
+- Une PA « normale » pour un normotendu peut hypoperfuser ses organes
+- Cible : PAM > 90 % de la PAM habituelle ou > 70 mmHg
+- Noter la PA habituelle en consultation et la PA de référence avant l'induction
+
+== antihypertenseurs | Antihypertenseurs avant l'anesthésie
+@ Cours Patient hypertendu (UE 3.3), p. 63 à 85 (tableaux p. 81 et 82)
+## Poursuivis, prise du matin
+- Bêtabloquants, clonidine : arrêt = rebond (tachycardie, ischémie, HTA)
+- Inhibiteurs calciques, alphabloquants
+- Clonidine, alphabloquant : dose réduite si PA basse ; pas de prise si PAS < 120 mmHg le matin
+## Arrêtés
+- IEC, ARA2 pour une HTA isolée : arrêt plus de 12 h avant (hypotension parfois réfractaire)
+- Diurétiques : prise du matin omise (hypovolémie)
+## Poursuivis malgré tout
+- IEC, ARA2 en cas d'insuffisance cardiaque
+## Après
+- IEC, ARA2 repris quand PA et volémie sont normalisées, idéalement vers 48 h
+
+
+// ---------- États de choc ----------
+
+== types-de-choc | États de choc
+@ Cours États de choc (UE 3.3), p. 2, 3, 24, 26 à 30
+> PAS < 90 mmHg + au moins une défaillance d'organe (hypoxie tissulaire). Sans défaillance d'organe : collapsus.
+## Selon la cause
+- Hémorragique : stopper le saignement ; transfusion 1/1, fibrinogène, Exacyl, calcium
+- Septique : antibiotique en urgence, contrôle du foyer
+- [[anaphylaxie|Anaphylactique]] : éviction, adrénaline, voies aériennes
+- Cardiogénique : noradrénaline + inotrope, remplissage prudent
+## 4 indicateurs, mesures répétées
+- Marbrures, diurèse, temps de recoloration, lactates
+
+== soutien-choc | Soutien circulatoire : « Rempli / Caté / Moni »
+@ Cours États de choc (UE 3.3), p. 22 à 25
+## 4 moyens
+- Remplissage
+- Vasopresseur : noradrénaline en premier
+- Transfusion de CGR
+- Sédation (réduit la demande en O2)
+## 4 objectifs
+- PAM > 70 mmHg
+- PAD − POD > 40 mmHg
+- SvO2 > 70 %
+- PvCO2 − PaCO2 < 6 mmHg
+## Monitorage d'emblée
+- SpO2, ECG, PNI ; puis KTA, KTC
+
+// ---------- Patient allergique ----------
+
+== anaphylaxie | Anaphylaxie peropératoire
+@ Cours États de choc (UE 3.3), p. 29 ; cours Patient allergique (UE 3.3), p. 5, 6 et 31 ; grades : carnet magique p. 8
+## Conduite
+- Arrêter le produit suspect (antibiotique en cours…), appeler à l'aide, O2 pur
+- Adrénaline (seringue à 0,1 mg/mL), titrée selon le grade
+- Voies aériennes : contrôle précoce si atteinte haute (œdème qui progresse)
+- Prélèvements datés, puis consultation d'allergologie (même si tryptase normale)
+## Grades (carnet magique)
+- I : signes cutanéo-muqueux (érythème, œdème)
+- II : + toux, dyspnée, tachycardie, hypotension
+- III : + bronchospasme, cyanose, choc
+- IV : arrêt respiratoire ou circulatoire
+
+== bilan-allergologique | Consultation d'allergo-anesthésie
+@ Cours Patient allergique (UE 3.3), p. 3 à 7, 30 et 31
+> Chirurgie différable : consultation avant l'intervention (4 à 6 semaines d'attente au moins).
+## Qui adresser
+- Réaction d'hypersensibilité immédiate périopératoire
+- Antécédent de réaction périopératoire non explorée
+- Suspicion d'allergie au [[latex]] non explorée
+- Suspicion d'allergie à la viande de mammifère (alpha-gal) non explorée
+## À savoir
+- L'orientation ne dépend pas du bilan biologique : une tryptase normale n'exclut rien
+- Dossier complet : feuilles d'anesthésie et de SSPI, chronologie des injections
+## Urgence non explorée
+- Éviction latex, chlorhexidine, gélatines ; ALR ; cisatracurium si le curare est inconnu
+
+== latex | Allergie au latex
+@ Cours Patient allergique (UE 3.3), p. 10 ; matériel : carnet magique p. 7
+- Syndrome latex-fruit : avocat, banane, kiwi, papaye, châtaigne
+- Bloc sans latex, patient en 1re position au programme
+- Matériel sans latex (PVC, silicone)
+- Risque inscrit dans le dossier
+
+
+// ---------- Patient transplanté ----------
+
+== coeur-denerve | Cœur greffé dénervé
+@ Cours Patient transplanté (UE 3.3), p. 38 à 41, 53 et 59
+> Ni sympathique ni parasympathique : pas de baroréflexe, débit dépendant de la précharge.
+- Fréquence de base plus élevée (90-100/min), pas de réponse vagale
+- Troubles de conduction et FA fréquents
+## Médicaments
+- Atropine, anticholinestérasiques : aucun effet
+- Éphédrine (indirecte) : effet émoussé
+- Adrénaline, noradrénaline (directes) : effet exagéré, titrer
+- Inotropes (dobutamine) : effet conservé
+## Au bloc
+- Volémie maintenue, pas de vasodilatation brutale ; pas de rachianesthésie ni de péridurale
+
+== immunosuppresseurs | Immunosuppresseurs au bloc
+@ Cours Patient transplanté (UE 3.3), p. 14, 19 à 29 et 55
+> Ne pas interrompre sans concertation : poursuivis le jour opératoire, centre de greffe prévenu.
+- Noter dernière prise, dose, voie et taux résiduel
+- Anticalcineurines (tacrolimus, ciclosporine) : néphrotoxiques, interactions CYP3A4, potentialisent les curares
+- Anti-mTOR (sirolimus, évérolimus) : cicatrisation ↓ ; arrêt 7 à 15 j avant, relais par le centre
+- Corticoïdes : insuffisance surrénale aiguë ; hydrocortisone de stress en plus du traitement
+- Voie orale impossible : sonde gastrique, IV en dernier recours
+
+
+// ---------- Patient addictif ----------
+
+== sevrage-alcool | Sevrage alcoolique
+@ Cours Patient addictif (UE 3.3), p. 32 et 37 ; score de Cushman : version usuelle, absente du cours
+> Quatre niveaux, qui se succèdent ou se chevauchent.
+- Niveau 1 (6 à 24 h) : tremblements, tachycardie, HTA, sueurs, agitation, nausées
+- Niveau 2 (6 à 48 h) : troubles de l'attention, hallucinations
+- Niveau 3 (après 48 h) : tremblements intenses, convulsions
+- Niveau 4 : delirium tremens (fièvre, hyperventilation, délire)
+## Conduite
+- {{benzodiazepines|Benzodiazépines}} selon le score de Cushman plutôt qu'en systématique
+- Vitamines B1, B6, PP, folates ; corriger K+ et phosphore ; hydratation
+## Score de Cushman (7 items de 0 à 3)
+- FC, PAS, FR, tremblements, sueurs, agitation, troubles sensoriels
+- < 7 : léger ; 7 à 14 : modéré, {{benzodiazepines|benzodiazépines}} per os ; > 14 : sévère, traitement IV
+
+== audit-c | Questionnaire AUDIT-C
+@ Cours Patient addictif (UE 3.3), p. 20 (1 verre standard = 10 g d'alcool, p. 21)
+- Fréquence de consommation : de jamais (0) à au moins 4 fois par semaine (4)
+- Verres un jour de consommation : de 1-2 (0) à 10 ou plus (4)
+- Six verres ou plus en une occasion : de jamais (0) à presque tous les jours (4)
+## Interprétation (score sur 12)
+- ≥ 3 chez la femme, ≥ 4 chez l'homme : mésusage
+- ≥ 10 : dépendance probable
+
+== opioides-substitution | Opioïdes et substitution
+@ Cours Patient addictif (UE 3.3), p. 57, 62 à 66
+- Méthadone (agoniste pur), buprénorphine (agoniste-antagoniste) : poursuivies avant et après
+- Urgence : pas d'objectif de sevrage ; estomac plein, sauf substitué équilibré sous buprénorphine
+- Non substitué : rechercher le manque (sueurs, mydriase, agitation) ; clonidine, bêtabloquant, {{ketamine|kétamine}}
+- ALR si possible : sépare la douleur du besoin de substitution
+- Besoins élevés : sufentanil ou rémifentanil, {{ketamine|kétamine}}, multimodal
+- Éviter naloxone et nalbuphine : sevrage aigu
+
+== tabac-arret | Arrêt du tabac
+@ Cours Patient addictif (UE 3.3), p. 43 à 52
+> Tout arrêt est bénéfique, même tardif.
+- Infections ×3, retard de cicatrisation, nécrose de lambeau, consolidation osseuse plus lente
+- HbCO jusqu'à 15 % : moins d'O2 délivré aux tissus
+- Jeûne tabagique : H-2, non rédhibitoire
+- Substituts nicotiniques et addictologie, aussi pendant le séjour
+
+
+// ---------- Patient insuffisant respiratoire ----------
+
+== bronchospasme | Bronchospasme peropératoire
+@ Cours Patient insuffisant respiratoire (UE 3.3), p. 92 à 108 ; arrêt de la stimulation : carnet magique p. 10
+> Urgence vitale : appeler à l'aide sans attendre ; plus on tarde, plus il est difficile à lever.
+## Signes chez le patient ventilé
+- Pressions d'insufflation ↑, EtCO2 ↓, capnogramme sans plateau
+- Sibilants ; silence auscultatoire = gravité (penser à l'anaphylaxie)
+- Éliminer d'abord sonde coudée, bouchée ou sélective, et pneumothorax
+## Trois mesures simultanées
+- Approfondir : sévoflurane, {{propofol|propofol}}, {{ketamine|kétamine}} 1 mg/kg si instable ; morphinique ; curare si lutte
+- FiO2 100 %, ventilation manuelle douce (pressions < 50 cmH2O), expiration allongée, FR ↓
+- Salbutamol 10 à 15 bouffées (chambre d'inhalation), puis IV 0,1 à 0,5 µg/kg/min
+- Adrénaline : bolus titrés de 0,1 mg puis 0,1 µg/kg/min, d'emblée si choc
+- Arrêter la stimulation chirurgicale ; gazométrie pour surveiller
+
+== efr | Exploration fonctionnelle respiratoire (EFR)
+@ Cours Patient insuffisant respiratoire (UE 3.3), p. 13, 38, 45, 46, 72, 86, 87
+> VEMS : volume expiré à la 1re seconde ; rapport de Tiffeneau = VEMS / CV.
+## Obstructif (asthme, BPCO) : débits ↓
+- Tiffeneau < 0,70, VEMS ↓, CV normale, CPT et VR ↑ (trapping)
+- Réversible sous bronchodilatateur : rassurant ; non réversible avec VEMS très bas : gravité
+- Respirateur : allonger l'expiration (I/E ↓)
+## Restrictif : volumes ↓
+- CV ↓, Tiffeneau normal ou ↑ (fibrose, résection pulmonaire, obésité, épanchement)
+- Respirateur : I/E rapproché de 1/1, PEP augmentée
+## Mixte (BPCO + obésité ou grossesse)
+- VEMS, CV et Tiffeneau ↓
+
+== bpco | BPCO et insuffisance respiratoire : gravité
+@ Cours Patient insuffisant respiratoire (UE 3.3), p. 11, 12, 35, 39, 70, 72, 110
+> Obstruction permanente et progressive : remodelage bronchique et emphysème, après tabac ou polluants.
+## Stades selon le VEMS (Tiffeneau < 0,70)
+- Léger > 80 % de la valeur prédite ; modéré 50 à 80 %
+- Sévère 30 à 50 % ; très sévère < 30 %
+## Grades de dyspnée
+- 0 : pas en activité normale ; 1 : après 2 étages ; 2 : avant le 2e étage
+- 3 : activités de la vie courante ; 4 : au repos, à la parole
+## Autres signes de gravité
+- Hypoxémie (PaO2 < 60 mmHg) avec hypercapnie de base (PaCO2 > 50 mmHg)
+- Signes droits (HTAP), emphysème bulleux
+
+== asthme | Asthme : évaluer le risque
+@ Cours Patient insuffisant respiratoire (UE 3.3), p. 49, 52, 53, 68, 71
+> Inflammation bronchique avec hyperréactivité : bronchoconstriction exagérée à un stimulus (allergène, douleur, anesthésie légère).
+## Gravité à l'interrogatoire
+- Traitement de fond quotidien plutôt que Ventoline occasionnelle
+- Nombre et sévérité des crises
+- Hospitalisation en réanimation, surtout récente
+- Observance : Ventoline sur soi, traitement pris matin et soir
+## Triade de Widal
+- Asthme, polypose naso-sinusienne, intolérance aux AINS
+## Le jour de l'intervention
+- Sibilants ou désaturation : hors urgence, différer ; aérosols
+
+
+// ---------- Patient insuffisant hépatique et cirrhotique ----------
+
+== child-pugh | Score de Child-Pugh
+@ Cours Patient insuffisant hépatique et cirrhotique (UE 3.3), p. 69, 70, 81 à 83
+> Gravité de la cirrhose et risque opératoire, de 5 à 15 points.
+## Items (1, 2 ou 3 points)
+- Encéphalopathie : absente, confusion, coma
+- Ascite : absente, discrète, abondante
+- Bilirubine (µmol/L) : < 35, 35-50, > 50
+- Albumine (g/L) : > 35, 28-35, < 28
+- TP (%) : > 50, 40-50, < 40
+## Classes
+- Child A (5-6) : chirurgie programmée possible après préparation
+- Child B (7-9) : prudence, avis d'un centre expert
+- Child C (10-15) : pas de chirurgie programmée
+
+== meld | Score MELD
+@ Cours Patient insuffisant hépatique et cirrhotique (UE 3.3), p. 73, 81 à 83, 142
+> Mortalité à 3 mois d'après créatinine, bilirubine et INR ; sert à l'attribution des greffons.
+- MELD < 10 : chirurgie programmée possible après préparation
+- MELD 10-15 : prudence, avis d'un centre expert
+- MELD > 15 : pas de chirurgie programmée
+- Seul, il ne suffit pas à estimer le risque opératoire
+
+== encephalopathie-hepatique | Encéphalopathie hépatique
+@ Cours Patient insuffisant hépatique et cirrhotique (UE 3.3), p. 28, 43, 46, 125, 133 ; carnet magique p. 12
+> Les shunts porto-caves amènent au cerveau l'ammoniaque et des substances non détoxifiées par le foie.
+## Signes
+- Ralentissement, astérixis, confusion, coma
+## Déclencheurs
+- Infection, hémorragie digestive, chirurgie
+- {{benzodiazepines|Benzodiazépines}} (à proscrire), tramadol (à bannir)
+## Conduite
+- Surveillance neurologique, dépistage des hypoglycémies
+- Agents de demi-vie courte, titrés
+
+== hemostase-cirrhose | Hémostase du cirrhotique
+@ Cours Patient insuffisant hépatique et cirrhotique (UE 3.3), p. 97 à 101, 109, 120, 142
+> Facteurs pro- et anticoagulants baissent ensemble : TP bas et INR élevé ne prédisent pas le saignement.
+- Plus de thromboses que d'hémorragies : thromboprophylaxie postopératoire
+- Ni PFC ni facteurs prophylactiques : le PFC fait monter la pression portale
+- Plaquettes > 30 000/mm³ (bas risque), > 50 000/mm³ (haut risque, rachianesthésie, péridurale)
+- Fibrinogène > 1 g/L pour un geste à haut risque
+- Saignement actif : PPSB plutôt que PFC ; Exacyl seulement s'il saigne
+- TEG/ROTEM aide à cibler les apports
+
+
+// ---------- Patient psychiatrique, dément ou infirme moteur cérébral ----------
+
+== psychotropes | Psychotropes au bloc
+@ Cours Patient psychiatrique, dément ou infirme moteur cérébral (UE 3.3), p. 12, 14, 16, 17, 40 ; bible de l'IADE p. 277
+> En règle générale, poursuivis, prise possible à H−2 avec de l'eau : l'arrêt expose à la rechute ou au sevrage.
+## Poursuivis
+- ISRS, IRSNa : saignement ↑ (avec AINS, anticoagulants) ; syndrome sérotoninergique (tramadol, ondansétron)
+- Tricycliques : QT long, arythmies ; pas d'éphédrine
+- Antipsychotiques : QT long, hypotension, hypothermie
+- {{benzodiazepines|Benzodiazépines}} : arrêt brutal → convulsions ; CAM ↑ au long cours
+- Valproate (saignement), carbamazépine (curares à doses ↑)
+- Donépézil, avec monitorage de la curarisation
+## À discuter avec le psychiatre
+- Lithium : arrêt 72 h avant une chirurgie majeure ; curares prolongés, CAM ↓, pas d'AINS
+- IMAO : arrêt 2 semaines avant (relais) ; ni éphédrine, ni tramadol, ni péthidine
+- Galantamine, rivastigmine : arrêt à J−1 si curarisation
+
+== syndrome-malin | Hyperthermie sous psychotropes : trois syndromes
+@ Cours Patient psychiatrique, dément ou infirme moteur cérébral (UE 3.3), p. 14, 18
+> Hyperthermie (39-40 °C) et rigidité chez un patient sous psychotropes : penser à son traitement.
+## Syndrome sérotoninergique (SSPI, < 12 h)
+- ISRS, IMAO + tramadol ; clonus, hyperréflexie, diarrhée, sueurs, tachycardie
+- Arrêt + cyproheptadine
+## Syndrome malin des neuroleptiques (1 à 14 jours)
+- Antipsychotique, majoré par dropéridol ou métoclopramide ; rigidité « en tuyau de plomb »
+- Arrêt + dantrolène ou bromocriptine ; antiémétique : ondansétron 4 mg
+## Hyperthermie maligne (peropératoire)
+- Halogénés, succinylcholine ; spasme des masséters, hypercapnie
+- Arrêt + dantrolène
+
+== infirmite-motrice-cerebrale | Infirmité motrice cérébrale
+@ Cours Patient psychiatrique, dément ou infirme moteur cérébral (UE 3.3), p. 48 à 54
+> Lésion cérébrale précoce (anté- ou périnatale), non évolutive : tonus, motricité, posture ; persiste à l'âge adulte.
+- Forme spastique la plus fréquente (70 %) ; dyskinétique, ataxique, mixte
+- Déficience intellectuelle dans 2/3 des cas : ne pas la présumer
+- Épilepsie jusqu'à 50 %
+- Respiratoire : 1re cause de morbi-mortalité (inhalations, bronchospasme, scoliose)
+- Allergie au latex fréquente
+- Traitements poursuivis : antiépileptiques, antispastiques (baclofène), antireflux
+- Aidant : partenaire pour la coopération et l'évaluation de la douleur

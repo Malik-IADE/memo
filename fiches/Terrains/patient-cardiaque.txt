@@ -1,0 +1,86 @@
+// Source : cours « Anesthésie du patient cardiaque et vasculaire en chirurgie non cardiaque » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 14, 15, 33, 34, bible de l'IADE p. 36 à 44 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : « Lee > 2 = investigations obligatoires » (carnet ; cours : Lee ≥ 2 vasculaire ou ≥ 3, puis MET, tests si capacité mauvaise),
+// kétamine à privilégier dans le rétrécissement aortique (bible ; cours : éviter la tachycardie), PAM > 70 mmHg (carnet ; cours : PAM > 65 mmHg).
+// Non repris : épidémiologie, examens cardiologiques détaillés (sensibilités, scintigraphie), choix de la revascularisation, Swan-Ganz, seuils d'hémoglobine (absents du cours, discordants entre carnet et bible).
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient cardiaque
+
+## Respiratoire
+// p. 3, 11, 40, 53
+- Congestion pulmonaire de l'insuffisant cardiaque gauche, aggravée par un excès de volume :: Remplissage guidé par le VES (Doppler œsophagien) ; arrêter si le VES n'augmente plus
+// p. 45, 53, 57
+- Hypoxémie : apport en oxygène au myocarde ↓ :: Préoxygénation ; normoxémie, normocapnie
+
+## Cardiovasculaire
+// p. 9, 12, 13, 19, 20, 29, 39 ; ECG, troponine, USIC si risque élevé [carnet]
+- Ischémie probable : [[lee|Lee]] élevé, [[rcri-chirurgie|chirurgie à risque]], < 4 [[mets|MET]] :: ECG 5 brins avec ST, KTA si à risque ; troponine et soins intensifs postopératoires
+// p. 16, 17, 36, 55 ; choc cardiogénique, amines prêtes, défibrillateur testé [carnet]
+- Patient instable ([[nyha|NYHA]] III-IV, SCA < 1 mois) opéré en urgence : choc cardiogénique :: Amines prêtes, Isuprel et défibrillateur en salle ; KTA ; titration stricte
+// p. 45, 57 ; laryngoscopie douce, ECG 5 brins, analyse du ST [carnet]
+- Ischémie : tachycardie, HTA, douleur (besoins ↑) ; hypotension, anémie (apports ↓) :: Éviter le stress (PREPA), analgésie, laryngoscopie douce ; ECG 5 brins avec ST
+// p. 36 ; sympathique inhibé par l'anesthésie [bible]
+- Insuffisance cardiaque : chute brutale du débit quand l'anesthésie inhibe le sympathique :: Induction titrée ({{etomidate|étomidate}} ou AIVOC) ; vasopresseur prêt ; Doppler œsophagien selon la chirurgie
+// p. 39 ; éphédrine, atropine prêtes [carnet]
+- Hypotension à l'induction, période la plus à risque : IDM, AVC, décès :: PAM > 65 mmHg ; éphédrine, atropine prêtes ; KTA posé avant l'induction si à risque
+// p. 17, 31, 49, 51
+- [[valvulopathies|Rétrécissement aortique ou mitral]] : tachycardie mal tolérée :: RA : plein, régulier, fermé, PAM > 80 mmHg ; RM : normovolémique, lent, fermé
+// p. 50, 52 ; phényléphrine évitée dans l'IA [bible]
+- [[valvulopathies|Insuffisance aortique ou mitrale]] : la bradycardie ↑ la fuite :: Plein, fréquence normale à ↑, vasodilatation systémique ; phényléphrine évitée (IA)
+
+## Thromboembolique
+// p. 30, 33
+- Thrombose de stent si [[antiagregants|antiagrégants]] arrêtés (stent actif, SCA < 1 an) :: Vérifier ce qui a été arrêté et quand (aspirine J-3, clopidogrel J-5) ; reprise dès l'hémostase
+// p. 35
+- Thrombose si anticoagulant arrêté : FA avec accident ischémique, valve, IC sévère :: Relais vérifié : quoi, avec quoi, depuis quand ; reprise selon prescription
+
+## Hématologique
+// p. 43
+- Rétrécissement aortique : anomalie type Willebrand (temps de saignement allongé) :: En tenir compte avant une ALR, comme les anticoagulants et antiagrégants
+
+// p. 33, 57 ; pertes, Hémocue [carnet] ; surveillance des saignements [bible]
+- Saignement sous antiagrégant maintenu ; anémie : apport d'O2 au myocarde ↓ :: Surveiller pertes et Hémocue ; transfusion selon le seuil prescrit
+
+## Thermique
+// p. 39, 45 ; clonidine [carnet]
+- Hypothermie : frissons et tachycardie au réveil, comme une épreuve d'effort :: Température surveillée, réchauffement ; clonidine contre les frissons
+
+## Infectieux
+// p. 65 ; antibioprophylaxie, prévention de l'endocardite [carnet]
+- Endocardite (valvulopathie, prothèse, dispositif implanté) :: Antibioprophylaxie selon prescription ; asepsie des abords
+
+## Pharmacologie
+// p. 32
+- Arrêt du bêtabloquant : tachycardie dès l'arrivée au bloc :: Poursuivre bêtabloquants et statines ; vérifier la prise
+// p. 34 ; IEC maintenu si insuffisance cardiaque [carnet]
+- IEC ou ARA II pris pour une HTA : hypotension à l'induction :: Arrêt au moins 12 h avant si HTA ; maintenus si insuffisance cardiaque
+// curarisation résiduelle [carnet] ; néostigmine et atropine à éviter [bible]
+- Décurarisation par néostigmine et atropine : tachycardie ; curarisation résiduelle :: Curamètre ; éviter cette association si possible ; extuber TOF > 90 %
+// p. 39, 46, 47, 53
+- {{propofol|Propofol}} et sévoflurane vasodilatateurs ; {{ketamine|kétamine}} tachycardisante :: {{etomidate|Étomidate}} peu hémodynamique ; titrer, AIVOC ; BIS 40-60 (< 45 : complications ↑)
+// p. 54
+- Noradrénaline diluée : nécrose si diffusion, bolus si la ligne est manipulée :: Protocole de service, ligne dédiée (Octopus) étiquetée, débutée avec l'induction
+// p. 43, 44, 68
+- Rachianesthésie, péridurale : hypotension ; bloc T4 : FC et contractilité ↓ :: ALR périphérique échoguidée de préférence ; anticiper le soutien tensionnel
+
+## Installation
+// p. 61, 64, 65 ; éviter le monopolaire [carnet]
+- [[pacemaker|Pacemaker ou DAI]] : inhibition, déprogrammation, choc inapproprié :: Plaque du BE près du site, loin du boîtier ; bipolaire si possible ; aimant prêt
+// p. 64
+- ECG parasité par le bistouri : rythme non contrôlé :: Suivre SpO2 ou pression sanglante ; Isuprel en PSE prêt
+// p. 64, 66
+- Fibrillation chez un porteur de DAI, protection suspendue par l'aimant :: Patchs de défibrillation à plus de 10 cm du boîtier, défibrillateur externe prêt
+
+## Postopératoire
+// p. 45, 68 ; poussée hypertensive [carnet]
+- Réveil = épreuve d'effort : douleur, frissons, tachycardie, poussée hypertensive :: Analgésie anticipée, normothermie ; surveillance rapprochée en SSPI
+// p. 56
+- OAP (surcharge, arrêt de la pression positive) : orthopnée, désaturation, mousse :: Revoir les apports et la PA ; VNI selon conscience et coopération
+// p. 57
+- Infarctus postopératoire, souvent silencieux :: Corriger tachycardie, HTA, hypothermie, hypoxémie, hypotension, anémie ; troponine
+// p. 53, 58, 59
+- Trouble du rythme nouveau ; perte de la systole auriculaire mal tolérée :: Ionogramme, gaz du sang ; rétablir le rythme sinusal ; juger la tolérance
+// p. 67
+- [[pacemaker|DAI]] désactivé ou dispositif reprogrammé :: Contrôle avant le retour à domicile ; DAI de nouveau fonctionnel avant la sortie
+
+@ Cours Patient cardiaque (UE 3.3) ; compléments : carnet magique, bible de l'IADE

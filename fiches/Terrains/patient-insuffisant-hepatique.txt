@@ -1,0 +1,95 @@
+// Source : cours « Patient insuffisant hépatique et cirrhotique » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 12-13 et 35, bible de l'IADE p. 48-53 ; le cours prime en cas de désaccord.
+// Écartés car contraires au cours : paracétamol contre-indiqué ou évité, morphine à éviter (carnet, bible ; cours : paracétamol 2 à 3 g/j, morphine titrée),
+// PFC si TP < 50 % et correction préopératoire de l'hémostase (bible ; cours : ni PFC ni facteurs prophylactiques), Exacyl d'emblée (carnet ; cours : seulement si saignement),
+// anticoagulation seulement si TP > 50 % (carnet ; cours : thromboprophylaxie indispensable), pas d'anesthésie médullaire (bible ; cours : ALR possible en Child A, hémostase normale).
+// Non repris : IHA sur foie sain et IHPH (centres experts), ACLF détaillée, études et registres, TIPS et Sandostatine préopératoires (non validés), réanimation des défaillances, transplantation, score de risque chirurgical spécialisé.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Patient insuffisant hépatique et cirrhotique
+
+## Respiratoire
+// p. 105 ; préoxygénation longue, proclive, PEP [bible]
+- Ascite, hydrothorax, atélectasies : réserve en oxygène ↓, désaturation rapide :: Préoxygénation longue (FeO2 > 90 %), proclive ; ventilation protectrice avec PEP
+// p. 83, 105 ; corrigée par FiO2 à 1, SpO2 > 94 %, pression positive [bible]
+- Syndrome hépato-pulmonaire, HTAP porto-pulmonaire : hypoxémie peropératoire :: FiO2 ↑, SpO2 > 94 % ; extubation en pression positive, O2 postopératoire
+// éviter l'hypercapnie : débit hépatique ↓ [bible]
+- Hypercapnie : débit sanguin hépatique ↓ :: Normocapnie, EtCO2 surveillée
+
+## Digestif
+// p. 57, 58, 61, 70, 79, 82, 90
+- Cirrhose évoluée ([[child-pugh|Child-Pugh]] C, [[meld|MELD]] > 15) ou urgence : décompensation :: Équipe senior, cœlioscopie, geste court ; manipulation intestinale : pression portale ↑
+// p. 106 ; ascite volumineuse [carnet]
+- Ascite : régurgitation et inhalation à l'induction :: [[isr|Séquence rapide]] ; interroger sur jeûne réel, vomissements, dernière hémorragie digestive
+// p. 43, 133 ; pas de SNG si varices [bible]
+- Varices œsophagiennes ou gastriques : hémorragie digestive (sonde gastrique) :: Pas de sonde gastrique si varices, surtout après ligature ; sang disponible
+
+## Cardiovasculaire
+// p. 103, 104, 109
+- Circulation hyperdynamique, RVS effondrées : hypotension, noradrénaline peu efficace :: Monitorer le débit cardiaque ; inotrope (dobutamine) plus volontiers si besoin
+// p. 83, 103 ; troubles du rythme, hypokaliémie [carnet]
+- Cardiomyopathie : QT long, troubles du rythme, insuffisance chronotrope :: ECG ; éviter les médicaments qui allongent le QT ; kaliémie surveillée
+// p. 100, 101, 129, 133, 142 ; OAP, œdème cérébral [bible]
+- Remplissage ou PFC excessifs : pression portale et saignement ↑, OAP :: Remplissage réévalué, pas par automatisme ; cristalloïdes (Ringer lactate) en 1re intention
+
+## Neurologique
+// p. 28, 43, 46, 125
+- [[encephalopathie-hepatique|Encéphalopathie hépatique]] (shunts porto-caves) :: Éviter ses déclencheurs : {{benzodiazepines|benzodiazépines}}, tramadol, infection, hémorragie digestive
+// p. 28, 112, 133 ; retard de réveil [carnet, bible]
+- Confusion ou retard de réveil : encéphalopathie ou accumulation des agents :: Agents de demi-vie courte, BIS ; glycémie ; surveillance neurologique au réveil
+
+// sevrage, delirium tremens, prévention du DT si alcool [carnet]
+- Cirrhose alcoolique : [[sevrage-alcool|sevrage]], agitation, delirium tremens au réveil :: Prévenir le sevrage ; vitamine B1 ; surveillance neurologique en SSPI
+
+## Rénal et urinaire
+// p. 43, 105, 133 ; surveillance de la diurèse [carnet]
+- IRA, syndrome hépatorénal ; créatinine qui sous-estime la gravité :: Éviter hypotension prolongée et néphrotoxiques (AINS) ; surveiller la diurèse
+// p. 129 ; hyponatrémie, hypokaliémie [carnet] ; ionogramme, sonde vésicale, bilan entrées-sorties [bible]
+- Rétention hydrosodée, hyponatrémie, hypokaliémie :: Ionogramme avant et après ; restriction hydrosodée ; sonde urinaire, bilan entrées-sorties
+
+## Hématologique
+// p. 97, 99, 101, 142
+- [[hemostase-cirrhose|Hémostase rééquilibrée]] : un INR élevé ne protège pas, ne prédit pas le saignement :: Pas de PFC ni de facteurs prophylactiques ; TEG/ROTEM pour cibler
+// p. 43, 100, 109
+- Thrombopénie (hypersplénisme), fibrinogène bas :: Plaquettes > 30 000/mm³ (geste à bas risque), > 50 000 (haut risque) ; fibrinogène > 1 g/L
+// p. 79, 100, 109, 133 ; carte de groupe et RAI [carnet, bible]
+- Saignement actif :: PPSB plutôt que PFC ; Exacyl seulement s'il saigne ; transfusion restrictive ; carte de groupe, RAI
+// p. 113, 132
+- ALR, péridurale et hémostase :: Possibles en Child A (voire B) sans trouble de l'hémostase ; plaquettes et fibrinogène vérifiés
+
+## Métabolique
+// p. 2, 133, 142
+- Hypoglycémie (néoglucogenèse et glycogénolyse hépatiques ↓) :: Glycémie capillaire répétée pendant et après l'intervention
+// p. 83, 108, 129
+- Dénutrition, sarcopénie (masquées par l'ascite) : infections, complications :: Vitamine B1 ; réalimenter dès la sortie de SSPI
+
+## Infectieux
+// p. 43, 107, 128
+- Infection (1re complication), parfois sans fièvre : ascite, poumon, urines :: Prélèvements (hémocultures, urines, ascite) puis antibiotiques tôt, à bonne dose
+// p. 109, 129
+- Antibioprophylaxie : cirrhotique non classé immunodéprimé :: Protocole standard d'antibioprophylaxie
+
+## Pharmacologie
+// p. 27, 110, 111
+- Volume de distribution ↑, fraction libre ↑ (hypoalbuminémie), clairance ↓ :: Dose initiale réduite, titration, BIS et curamètre, réévaluation
+// p. 28, 112
+- {{benzodiazepines|Benzodiazépines}} ({{midazolam|midazolam}}) : effets prolongés, encéphalopathie masquée :: Pas de {{benzodiazepines|benzodiazépines}}, même en prémédication ; {{propofol|propofol}}, sévoflurane ou desflurane
+// p. 30, 113 ; curares stéroïdiens évités [bible]
+- Curarisation prolongée : succinylcholine (cholinestérases ↓), vécuronium :: Atracurium ou cisatracurium ; monitorer la curarisation
+// p. 29, 113, 125
+- Opioïdes : demi-vie prolongée ; tramadol et codéine à bannir :: Rémifentanil (sans métabolisme hépatique) ; morphine titrée, doses ↓, intervalles ↑
+
+## Installation
+// p. 3 ; deux VVP de gros calibre, accélérateur-réchauffeur [bible]
+- Hépatectomie touchant le segment 1 (accolé à la veine cave) : saignement massif :: Voies veineuses de gros calibre, accélérateur-réchauffeur, pas une simple petite VVP
+// p. 109, 142 ; réchauffement [bible]
+- Hypothermie à prévenir :: Température monitorée, réchauffement du patient et des solutés
+
+## Postopératoire
+// p. 115, 118, 119, 143
+- Décompensation différée : ascite, hémorragie digestive, encéphalopathie, SHR, ACLF :: USC ou réanimation, anticipée ; guetter infection et ascite ; adresser aux hépatologues
+// p. 99, 118, 120, 129
+- Hypercoagulabilité : TVP et EP multipliées par 1,7 à 2 :: Thromboprophylaxie (HBPM dès H+6) ; elle ne majore pas le saignement
+// p. 123, 125, 129
+- Analgésie : paracétamol non contre-indiqué ; AINS seulement sans insuffisance rénale :: Paracétamol 2 à 3 g/j, néfopam, TAP block, infiltration, morphine titrée
+
+@ Cours Patient insuffisant hépatique et cirrhotique (UE 3.3) ; compléments : carnet magique, bible de l'IADE

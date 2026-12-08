@@ -1,0 +1,85 @@
+// Source : cours « Patient âgé » (UE 3.3), PDF avec notes (pages en commentaire).
+// Compléments (marqués [carnet] ou [bible]) : carnet magique p. 47-48, bible de l'IADE p. 55-58 ; le cours prime en cas de désaccord.
+// Écartée car contraire au cours : hydroxyzine en prémédication.
+// Non repris : épidémiologie, études citées, nomenclature détaillée des troubles neurocognitifs, ambulatoire.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut (demandé le 8 déc.).
+# Fiche – Patient âgé
+
+## Respiratoire
+// p. 18, 48
+// PEP peropératoire [carnet]
+- Hypoxémie : PaO2 ↓, réponse à l'hypoxie et à l'hypercapnie ↓ :: Préoxygénation systématique, PEP peropératoire ; oxygène et kinésithérapie postopératoires
+// p. 17, 24
+- [[vmd|Ventilation au masque]] (édenté, visage émacié) et [[id|intubation]] difficiles (rachis raide) :: Masque adapté, être à deux ; masque laryngé ou intubation : mobiliser le cou avec prudence
+// p. 18, 40, 48
+- Dépression respiratoire postopératoire (opioïdes, dépresseurs du SNC) :: Agents de courte durée d'action (rémifentanil) ; titration
+// p. 39, 48
+// installation et décurarisation plus lentes [carnet]
+- Curarisation résiduelle : installation et récupération plus lentes (stéroïdiens) :: Curamètre, quel que soit le curare
+// p. 18 ; toux et déglutition altérées, fausse route [bible] ; régurgitations [carnet]
+- Inhalation, fausse route au réveil : toux et déglutition altérées :: Extubation bien réveillé, demi-assis ; aspiration prête
+
+## Cardiovasculaire
+// p. 16, 36, 37, 46
+- Hypotension à l'induction (baroréflexe altéré), effet retardé du {{propofol|propofol}} :: Titrer et attendre l'effet ; PAM de base connue, hypotension traitée sans délai
+// p. 14, 46
+// OAP si remplissage excessif [carnet]
+- Débit dépendant de la volémie et de la systole auriculaire (FA mal tolérée) :: Corriger l'hypovolémie sans excès (risque d'OAP) ; PAM au-dessus de 70 % de la valeur de base
+// p. 28, 29 ; coronaropathie souvent asymptomatique [carnet]
+- Ischémie myocardique silencieuse (coronaropathie asymptomatique) :: ECG avec ST ; éviter tachycardie et hypotension ; troponine si chirurgie à risque ([[lee|Lee]])
+// p. 14 ; ACFA, troubles de la conduction [carnet] ; tachycardie à éviter [bible]
+- Troubles du rythme et de la conduction : perte de la systole auriculaire :: Scope ; éviter la tachycardie (analgésie, normothermie, volémie)
+// p. 43
+- Rachianesthésie : hypotension imprévisible, prodromes de l'arrêt tardifs :: Si rachianesthésie : rachianesthésie continue, pour titrer
+
+## Thromboembolique
+// thromboembolique, BDC [bible]
+- Thrombose veineuse : alitement, mobilité réduite :: Bas de contention, prophylaxie prescrite, lever précoce
+
+## Neurologique
+// p. 26, 27, 58, 61
+- [[delire|Délire postopératoire]], parfois calme et silencieux :: Dépister le risque dès 60 ans ; lunettes, appareils auditifs, réorientation ; éviter les {{benzodiazepines|benzodiazépines}}
+// p. 28, 58 ; facteurs de risque : ACFA, valvulopathie, antécédent d'AVC [bible]
+- AVC périopératoire, plus fréquent avec l'âge :: Éviter les variations de PA ; examen neurologique au réveil, surtout si ACFA ou antécédent d'AVC
+// p. 11, 51, 52
+- Douleur sous-évaluée (troubles cognitifs, peur de se plaindre) :: [[douleur-agee|EVA, EVS ou EN ; ALGOPLUS ou ECPA]] si troubles cognitifs
+
+## Rénal et urinaire
+// p. 12, 13, 54
+- DFG ↓ malgré une créatinine normale : accumulation, insuffisance rénale aiguë per :: Raisonner sur le DFG ; éviter l'hypotension ; pas d'AINS si clairance < 30 mL/min
+// p. 12, 30, 60
+// globe vésical [bible]
+- Rétention urinaire (prostatisme, anticholinergiques) :: Surveiller le globe vésical, notamment devant un délire
+
+## Hématologique
+// p. 50
+- Anémie, saignement mal toléré (réserves ↓) :: Surveiller pertes et Hb ; transfusion à 7 g/dL, 8 si orthopédie ou cardiopathie
+
+## Thermique
+// p. 49
+- Refroidissement rapide : ischémie, troubles du rythme, coagulation, confusion :: Réchauffement externe dès l'accueil, maintenu à chaque étape
+
+## Infectieux
+// p. 20, 49, 50 ; infectieux [bible]
+- Infection du site opératoire et pneumopathie (défenses ↓, anémie, hypothermie) :: Normothermie, correction de l'anémie ; O2 et kinésithérapie postopératoires
+
+## Pharmacologie
+// p. 21, 22, 38, 47
+- Effet plus intense et plus long (V1 ↓, fraction libre ↑, élimination ↓) :: Doses réduites, titration ; BIS 40 à 60 ; CAM des halogénés plus basse
+// p. 30, 31
+- Polymédication : interactions, confusion (anticholinergiques) :: Revoir tous les traitements ; antiparkinsoniens aux heures habituelles
+// p. 33, 36
+- Anxiété préopératoire :: Information, hypnose ; si besoin {{benzodiazepines|benzodiazépine}} de demi-vie courte (pas d'hydroxyzine)
+
+## Peau et squelette
+// p. 19, 43
+- Fractures, luxations, escarres (ostéoporose, peau fragile, attitudes vicieuses) :: Installer avant l'endormissement en vérifiant le confort ; mobiliser avec prudence
+// p. 19, 24
+- Veines fines et fragiles :: Ponction prudente ; fixation douce, la peau est fragile
+
+## Postopératoire
+// p. 53, 56, 57
+// p. 4, 6, 25
+- Perte d'autonomie, surtout si [[fragilite|fragile]] (douleur, alitement, drains et sondes) :: [[analgesie-agee|Analgésie multimodale]], lever précoce, retrait rapide des dispositifs
+
+@ Cours Patient âgé (UE 3.3) ; compléments : carnet magique, bible de l'IADE
