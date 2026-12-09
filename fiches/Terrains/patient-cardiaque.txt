@@ -14,11 +14,11 @@
 
 ## Cardiovasculaire
 // p. 9, 12, 13, 19, 20, 29, 39 ; ECG, troponine, USIC si risque élevé [carnet]
-- Ischémie probable : [[lee|Lee]] élevé, [[rcri-chirurgie|chirurgie à risque]], < 4 [[mets|MET]] :: ECG 5 brins avec ST, KTA si à risque ; troponine et soins intensifs postopératoires
+- Ischémie probable : [[lee|Lee]] élevé, [[rcri-chirurgie|chirurgie à risque]], < 4 [[mets|MET]] :: ECG 5 branches avec ST, KTA si à risque ; troponine et soins intensifs postopératoires
 // p. 16, 17, 36, 55 ; choc cardiogénique, amines prêtes, défibrillateur testé [carnet]
 - Patient instable ([[nyha|NYHA]] III-IV, SCA < 1 mois) opéré en urgence : choc cardiogénique :: Amines prêtes, Isuprel et défibrillateur en salle ; KTA ; titration stricte
-// p. 45, 57 ; laryngoscopie douce, ECG 5 brins, analyse du ST [carnet]
-- Ischémie : tachycardie, HTA, douleur (besoins ↑) ; hypotension, anémie (apports ↓) :: Éviter le stress (PREPA), analgésie, laryngoscopie douce ; ECG 5 brins avec ST
+// p. 45, 57 ; laryngoscopie douce, ECG 5 branches, analyse du ST [carnet]
+- Ischémie : tachycardie, HTA, douleur (besoins ↑) ; hypotension, anémie (apports ↓) :: Préoxygéner, réchauffer, éviter stress et douleur (réveil à risque) ; laryngoscopie douce ; ECG 5 branches, ST
 // p. 36 ; sympathique inhibé par l'anesthésie [bible]
 - Insuffisance cardiaque : chute brutale du débit quand l'anesthésie inhibe le sympathique :: Induction titrée ({{etomidate|étomidate}} ou AIVOC) ; vasopresseur prêt ; Doppler œsophagien selon la chirurgie
 // p. 39 ; éphédrine, atropine prêtes [carnet]
@@ -30,7 +30,7 @@
 
 ## Thromboembolique
 // p. 30, 33
-- Thrombose de stent si [[antiagregants|antiagrégants]] arrêtés (stent actif, SCA < 1 an) :: Vérifier ce qui a été arrêté et quand (aspirine J-3, clopidogrel J-5) ; reprise dès l'hémostase
+- Thrombose de stent si [[antiagregants|antiagrégants]] arrêtés (stent actif, SCA < 1 an) :: Vérifier ce qui a été arrêté et quand (aspirine J−3, clopidogrel J−5) ; reprise dès l'hémostase
 // p. 35
 - Thrombose si anticoagulant arrêté : FA avec accident ischémique, valve, IC sévère :: Relais vérifié : quoi, avec quoi, depuis quand ; reprise selon prescription
 
@@ -53,7 +53,7 @@
 // p. 32
 - Arrêt du bêtabloquant : tachycardie dès l'arrivée au bloc :: Poursuivre bêtabloquants et statines ; vérifier la prise
 // p. 34 ; IEC maintenu si insuffisance cardiaque [carnet]
-- IEC ou ARA II pris pour une HTA : hypotension à l'induction :: Arrêt au moins 12 h avant si HTA ; maintenus si insuffisance cardiaque
+- [[antihypertenseurs|IEC ou ARA2]] pris pour une HTA : hypotension à l'induction :: Arrêt au moins 12 h avant si HTA ; maintenus si insuffisance cardiaque
 // curarisation résiduelle [carnet] ; néostigmine et atropine à éviter [bible]
 - Décurarisation par néostigmine et atropine : tachycardie ; curarisation résiduelle :: Curamètre ; éviter cette association si possible ; extuber TOF > 90 %
 // p. 39, 46, 47, 53
@@ -65,7 +65,7 @@
 
 ## Installation
 // p. 61, 64, 65 ; éviter le monopolaire [carnet]
-- [[pacemaker|Pacemaker ou DAI]] : inhibition, déprogrammation, choc inapproprié :: Plaque du BE près du site, loin du boîtier ; bipolaire si possible ; aimant prêt
+- [[pacemaker|Pacemaker ou DAI]] : inhibition, déprogrammation, choc inapproprié :: Plaque du bistouri électrique près du site, loin du boîtier ; bipolaire si possible ; aimant prêt
 // p. 64
 - ECG parasité par le bistouri : rythme non contrôlé :: Suivre SpO2 ou pression sanglante ; Isuprel en PSE prêt
 // p. 64, 66

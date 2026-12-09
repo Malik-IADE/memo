@@ -36,8 +36,8 @@
 - Rémifentanil, sugammadex
 ## Poids ajusté
 - {{propofol|Propofol}}, {{ketamine|kétamine}}
-- Curares non dépolarisants
-- Lidocaïne, agents décurarisants
+- Autres curares non dépolarisants
+- Lidocaïne, autres décurarisants
 ## Formules (T = taille en cm)
 - Poids idéal, homme : T − 100 − (T − 150) / 4 ; approximation T − 100
 - Poids idéal, femme : T − 100 − (T − 150) / 2,5 ; approximation T − 110
@@ -142,9 +142,9 @@
 - Insuffisance rénale
 ## Chez le patient âgé
 - Âge ≥ 65 ans : facteur de risque cardiovasculaire à part entière
-- Capacité fonctionnelle : ≥ 4 METs = monter deux étages
+- Capacité fonctionnelle : ≥ 4 [[mets|METs]] = monter deux étages
 - Chirurgie à risque intermédiaire ou élevé : ECG, troponine hs (avant, H24, H48), ± BNP
-- Une urgence (FESF) n'est pas retardée par le bilan
+- Une urgence (fracture de l'extrémité supérieure du fémur) n'est pas retardée par le bilan
 
 == douleur-agee | Évaluer la douleur du patient âgé
 @ Cours Patient âgé (UE 3.3), p. 52. Items et seuil d'ALGOPLUS : version usuelle, absente du cours.
@@ -282,7 +282,8 @@
 ## Points
 - Albuminémie ≥ 35 / 30-34,9 / 25-29,9 / < 25 g/L : 0 / 2 / 4 / 6
 - Lymphocytes > 1,6 / 1,2-1,6 / 0,8-1,2 / < 0,8 G/L : 0 / 1 / 2 / 3
-- Cholestérol total ≥ 180 / 140-179 / 100-139 / < 100 mg/dL : 0 / 1 / 2 / 4
+// Cholestérol < 100 mg/dL coté 4 sur la p. 5 : erreur (total maximal 13 au lieu de 12) ; 3 dans le score d'origine.
+- Cholestérol total ≥ 180 / 140-179 / 100-139 / < 100 mg/dL : 0 / 1 / 2 / 3
 ## Niveaux
 - 0-1 : normal
 - 2-4 : léger
@@ -359,8 +360,8 @@
 @ Cours Patient cardiaque (UE 3.3), p. 30, 32 et 33
 > Balance entre risque hémorragique du geste et risque thrombotique de l'arrêt : décision avec le chirurgien.
 - Risque thrombotique élevé : stent récent, syndrome coronarien aigu de moins d'un an
-- Aspirine : arrêt à J-3 si le geste l'impose
-- Clopidogrel, ticagrélor : arrêt à J-5
+- Aspirine : arrêt à J−3 si le geste l'impose
+- Clopidogrel, ticagrélor : arrêt à J−5
 - Reprise dès que l'hémostase le permet
 - Bêtabloquants et statines : poursuivis
 
@@ -540,7 +541,7 @@
 > Tout arrêt est bénéfique, même tardif.
 - Infections ×3, retard de cicatrisation, nécrose de lambeau, consolidation osseuse plus lente
 - HbCO jusqu'à 15 % : moins d'O2 délivré aux tissus
-- Jeûne tabagique : H-2, non rédhibitoire
+- Jeûne tabagique : H−2, non rédhibitoire
 - Substituts nicotiniques et addictologie, aussi pendant le séjour
 
 
@@ -551,9 +552,9 @@
 > Urgence vitale : appeler à l'aide sans attendre ; plus on tarde, plus il est difficile à lever.
 ## Signes chez le patient ventilé
 - Pressions d'insufflation ↑, EtCO2 ↓, capnogramme sans plateau
-- Sibilants ; silence auscultatoire = gravité (penser à l'anaphylaxie)
+- Sibilants ; silence auscultatoire = gravité (penser à l'[[anaphylaxie]])
 - Éliminer d'abord sonde coudée, bouchée ou sélective, et pneumothorax
-## Trois mesures simultanées
+## Conduite à tenir (mesures simultanées)
 - Approfondir : sévoflurane, {{propofol|propofol}}, {{ketamine|kétamine}} 1 mg/kg si instable ; morphinique ; curare si lutte
 - FiO2 100 %, ventilation manuelle douce (pressions < 50 cmH2O), expiration allongée, FR ↓
 - Salbutamol 10 à 15 bouffées (chambre d'inhalation), puis IV 0,1 à 0,5 µg/kg/min
