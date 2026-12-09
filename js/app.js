@@ -159,8 +159,12 @@ function mixStats(precomputed = null, id = MIX) {
 let session = null;
 let searchQuery = '';   // ce qui est tapé dans la recherche, gardé d'un écran à l'autre
 
+// Lien tronqué ou mal copié (« %E0 », « % » seul) : decodeURIComponent lèverait une erreur
+// et laisserait une page blanche ; le morceau est alors gardé tel quel.
+const decode = (s) => { try { return decodeURIComponent(s); } catch { return s; } };
+
 function route() {
-  const [view, id, sub, item] = (location.hash.slice(1) || '/').split('/').filter(Boolean).map(decodeURIComponent);
+  const [view, id, sub, item] = (location.hash.slice(1) || '/').split('/').filter(Boolean).map(decode);
   return { view: view || 'home', id, sub, item };
 }
 
@@ -196,11 +200,12 @@ function render() {
 function trackView() {
   const r = route();
   const name = (id) => { if (isMix(id)) return mixName(id); const d = store.deck(id); return d ? shortName(d.name) : 'inconnu'; };
-  const path = r.view === 'f' ? `/${[r.id, r.sub].filter(Boolean).join('/')}`
+  // Rubrique d'une UE (« ~Terrains ») : comptée comme écran, pas comme cours (regex de stats.html).
+  const path = r.view === 'f' ? `/${[r.id, r.sub, rubrique(r.item) && r.item].filter(Boolean).join('/')}`
     : r.view === 'fc' ? '/flashcards'
     : r.view === 'fc-aleatoire' ? '/flashcards-aleatoires'
-    : r.view === 'quiz' ? (r.item ? `/quiz-cours/${quizTitle(`${r.id}/${r.sub}/${r.item}`)}`
-      : `/quiz${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`)
+    : r.view === 'quiz' ? (r.item && !rubrique(r.item) ? `/quiz-cours/${quizTitle(`${r.id}/${r.sub}/${r.item}`)}`
+      : `/quiz${[r.id, r.sub, r.item].filter(Boolean).map((x) => `/${x}`).join('')}`)
     : r.view === 'quiz-aleatoire' ? `/quiz-aleatoire${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`
     : r.view === 'duel' ? `/duel${r.id ? `/${r.id}` : ''}`
     : r.view === 'fiches' ? `/fiches${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`
@@ -219,7 +224,8 @@ let hashPrecedent = '#/';
 // Le dernier menu visité (ni révision, ni carte seule) : la croix d'une révision y ramène.
 let menuPrecedent = null;
 window.addEventListener('hashchange', (e) => {
-  const avant = new URL(e.oldURL).hash || '#/';
+  let avant = '#/';
+  try { avant = new URL(e.oldURL).hash || '#/'; } catch {}
   if (!avant.startsWith('#/carte/')) hashPrecedent = avant;
   if (!/^#\/(review|carte|deck)\//.test(avant) && !/^#\/quiz(-aleatoire\/|\/[^/]+\/[^/]+\/[^~/])/.test(avant)) menuPrecedent = avant;
   window.scrollTo(0, 0); render(); trackView();

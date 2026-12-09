@@ -62,6 +62,12 @@ export function parseQuiz(text, file) {
 
 /** Les fichiers de la liste, chargés une seule fois (le service worker les garde pour l'hors-ligne). */
 let cache = null;
+// Chargement incomplet (réseau coupé ou lent pour certains fichiers) : date du chargement, sinon 0.
+// La liste partielle sert tout de suite ; passé RELANCE, le prochain écran de quiz relit les fichiers.
+// Une liste vide n'est jamais gardée : sans cela, Quizz restait vide jusqu'au rechargement de la page.
+let incomplet = 0;
+const RELANCE = 60e3;
+const perime = () => incomplet && Date.now() - incomplet > RELANCE;
 let listCache = null;
 const pathInfo = (file) => {
   const parts = file.split('/');
@@ -89,30 +95,33 @@ export const knownList = () => {
 
 let loading = null;
 export async function loadQuizzes() {
-  if (cache) return cache;
+  if (cache && !perime()) return cache;
   if (loading) return loading;
   loading = (async () => {
     try {
       const list = await loadList();
       const all = new Array(list.length);
-      let next = 0;
+      let next = 0, echecs = 0;
       const worker = async () => {
         while (next < list.length) {
           const i = next++;
           const { file, sem, ue } = list[i];
           try {
             const res = await fetch(`quiz/${file}`, { cache: 'no-cache' });
-            if (!res.ok) continue;
+            if (!res.ok) { echecs++; continue; }
             const quiz = parseQuiz(await res.text(), file);
             quiz.sem = sem; quiz.ue = ue; quiz.group = list[i].group;
             quiz.slug = file.replace(/^.*\//, '').replace(/\.txt$/, '');
             for (const x of quiz.questions) { x.sem = sem; x.ue = ue; }
             if (quiz.questions.length) all[i] = quiz;
-          } catch {}
+          } catch { echecs++; }
         }
       };
       await Promise.all(Array.from({ length: Math.min(6, list.length) }, worker));
-      cache = all.filter(Boolean);
+      const lus = all.filter(Boolean);
+      if (!lus.length) return lus;
+      cache = lus;
+      incomplet = echecs ? Date.now() : 0;
       return cache;
     } finally {
       loading = null;
@@ -120,7 +129,7 @@ export async function loadQuizzes() {
   })();
   return loading;
 }
-export const loadedQuizzes = () => cache;
+export const loadedQuizzes = () => (perime() ? null : cache);
 
 /* ---------- Mémoire locale : dernière auto-évaluation de chaque question ---------- */
 // Lue une seule fois puis gardée en mémoire : les menus interrogent chaque question

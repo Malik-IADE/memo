@@ -17,16 +17,34 @@
   function effacer() { var tout = lire(); if (tout[id]) { delete tout[id]; ecrire(tout); } }
   var corrige = function () { return !resultats.hidden; };
 
-  /** Réponses en cours : cases cochées (par question) et textes (par champ). */
+  // Filtre « Thème » des annales non officielles (hors du formulaire) : le changer vide les réponses.
+  var theme = document.getElementById('topic');
+
+  /* Les propositions sont remélangées à chaque ouverture de l'annale : la lettre (« A », « C »…)
+     ne désigne plus la même proposition à la reprise. Une case cochée est donc gardée par le texte
+     de sa proposition (« t:… ») ; la lettre ne sert que pour un QCM sans propositions écrites. */
+  function texteProposition(el) {
+    var span = el.parentNode && el.parentNode.querySelector('span');
+    if (!span) return '';
+    var copie = span.cloneNode(true);
+    copie.querySelectorAll('strong, small').forEach(function (x) { x.remove(); });
+    return copie.textContent.replace(/^\s*·\s*/, '').replace(/\s+/g, ' ').trim();
+  }
+  function cle(el) { var t = texteProposition(el); return t ? 't:' + t : el.value; }
+
+  /** Réponses en cours : cases cochées (par question), textes (par champ) et thème choisi. */
   function releve() {
     var choix = {}, textes = {}, n = 0;
     form.querySelectorAll('input[type=checkbox]:checked, input[type=radio]:checked').forEach(function (el) {
       if (!el.name) return;
-      (choix[el.name] = choix[el.name] || []).push(el.value);
+      (choix[el.name] = choix[el.name] || []).push(cle(el));
     });
     form.querySelectorAll('textarea[id]').forEach(function (el) { if (el.value.trim()) textes[el.id] = el.value; });
     n = Object.keys(choix).length + Object.keys(textes).length;
-    return n ? { c: choix, x: textes, n: n, t: Date.now() } : null;
+    if (!n) return null;
+    var r = { c: choix, x: textes, n: n, t: Date.now() };
+    if (theme && theme.value) r.s = theme.value;
+    return r;
   }
 
   // « minuterie » n'est non nulle que si un enregistrement attend : la remettre à null
@@ -43,6 +61,7 @@
   function enregistrer() { clearTimeout(minuterie); minuterie = setTimeout(sauver, 250); }
   form.addEventListener('input', enregistrer);
   form.addEventListener('change', enregistrer);
+  if (theme) theme.addEventListener('change', enregistrer);
   // Fermeture de l'onglet ou retour à l'app pendant la saisie : on écrit tout de suite.
   addEventListener('pagehide', function () { if (minuterie) { clearTimeout(minuterie); sauver(); } });
 
@@ -55,11 +74,18 @@
   /* ---------- Remise en place ---------- */
   var sauve = lire()[id];
   if (!sauve || Date.now() - sauve.t > DUREE) { if (sauve) effacer(); return; }
+  // Thème choisi : le remettre d'abord, l'annale refait alors la liste de ses questions.
+  if (theme && sauve.s && theme.value !== sauve.s &&
+      Array.prototype.some.call(theme.options, function (o) { return o.value === sauve.s; })) {
+    theme.value = sauve.s;
+    theme.dispatchEvent(new Event('change'));
+  }
   var remis = 0;
   Object.keys(sauve.c || {}).forEach(function (nom) {
     var ok = false;
     form.querySelectorAll('input[name="' + CSS.escape(nom) + '"]').forEach(function (el) {
-      if (!el.disabled && sauve.c[nom].indexOf(el.value) >= 0) { el.checked = true; ok = true; }
+      // Anciennes sauvegardes (lettres seules) : reprises telles quelles.
+      if (!el.disabled && sauve.c[nom].indexOf(cle(el)) >= 0) { el.checked = true; ok = true; }
     });
     if (ok) remis++;
   });
