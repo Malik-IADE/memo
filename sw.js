@@ -1,7 +1,7 @@
 // Service worker : permet à l'app de fonctionner hors ligne.
 // Stratégie « réseau d'abord » : la dernière version est utilisée quand il y a
 // du réseau, la copie en cache sinon. Changez CACHE à chaque mise en ligne.
-const CACHE = 'memo-v126';
+const CACHE = 'memo-v127';
 const ASSETS = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'js/app.js', 'js/store.js', 'js/srs.js', 'js/format.js', 'js/library.js', 'js/collectives.js', 'js/quiz.js', 'js/duel.js', 'js/fiches.js', 'js/reprise-annale.js', 'js/count.js',
@@ -24,9 +24,10 @@ self.addEventListener('activate', (e) => {
   );
 });
 
-// Images (schémas, ECG, scans) : elles changent rarement → cache d'abord, affichage immédiat.
+// Images (schémas, ECG, scans) et polices : elles changent rarement → cache d'abord, affichage immédiat
+// (les polices sont copiées à l'installation, avec chaque nouvelle version du cache).
 // Le reste : réseau d'abord, mais copie en cache si le réseau traîne plus de 4 s (wifi d'hôpital…).
-const IMAGE = /\.(webp|jpe?g|png|svg|gif)$/i;
+const IMAGE = /\.(webp|jpe?g|png|svg|gif|woff2)$/i;
 const TIMEOUT = 4000;
 
 // GitHub Pages autorise le navigateur à garder chaque fichier 10 min (max-age=600) : sans
