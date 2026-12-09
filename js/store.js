@@ -87,6 +87,8 @@ export function save() {
     localStorage.setItem(KEY, JSON.stringify(db));
   } catch (err) {
     console.error('Enregistrement impossible', err);
+    // L'app affiche un message : sans lui, la progression était perdue sans que personne le sache.
+    try { dispatchEvent(new CustomEvent('memo-enregistrement-impossible')); } catch {}
   }
 }
 
@@ -109,10 +111,10 @@ export function setHidden(id, hidden) {
 export const deck = (id) => (alive(db.decks[id]) ? db.decks[id] : null);
 export const deckByName = (name) => decks().find((d) => norm(d.name) === norm(name)) || null;
 
-export function createDeck(name) {
+export function createDeck(name, { autosave = true } = {}) {
   const d = { id: uid(), name: name.trim(), created: now(), updated: now(), deleted: false };
   db.decks[d.id] = d;
-  save();
+  if (autosave) save();
   return d;
 }
 
@@ -212,7 +214,7 @@ export function importDecks(parsed, { prune = false, source = null, autosave = t
     const src = source ? `${source}#${i}` : null;
     let d = (src && Object.values(db.decks).find((x) => alive(x) && x.source === src))
       || deckByName(p.name)
-      || createDeck(p.name);
+      || createDeck(p.name, { autosave }); // premier lancement : un seul enregistrement pour les 58 paquets
     if (src && (d.source !== src || d.name !== p.name)) {
       Object.assign(d, { source: src, name: p.name, updated: now() });
       changed = true;

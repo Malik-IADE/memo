@@ -51,9 +51,17 @@ export function init(outils) {
     if (document.visibilityState === 'hidden') envoyer({ t: 'absent' });
     else { envoyer({ t: 'present' }); relancerVite(); }
   });
-  // Décompte « forfait dans X s » affiché chez l'adversaire qui reste.
-  setInterval(() => {
-    document.querySelectorAll('.duel-decompte').forEach((el) => { el.textContent = Math.max(0, Math.ceil((+el.dataset.fin - Date.now()) / 1000)); });
+}
+
+// Décompte « forfait dans X s » affiché chez l'adversaire qui reste : la minuterie ne tourne que tant qu'il est
+// à l'écran (avant, elle tournait chaque seconde dans toute l'app, même sans duel).
+let minuterieDecompte = null;
+function lancerDecompte() {
+  if (minuterieDecompte) return;
+  minuterieDecompte = setInterval(() => {
+    const els = document.querySelectorAll('.duel-decompte');
+    if (!els.length) { clearInterval(minuterieDecompte); minuterieDecompte = null; return; }
+    els.forEach((el) => { el.textContent = Math.max(0, Math.ceil((+el.dataset.fin - Date.now()) / 1000)); });
   }, 1000);
 }
 
@@ -457,7 +465,7 @@ function vueAttenteInvite(s) {
     </main>`;
 }
 
-const decompte = (s) => `<b class="duel-decompte" data-fin="${co.recu + s.adv.forfaitDans}">${Math.ceil(s.adv.forfaitDans / 1000)}</b>`;
+const decompte = (s) => { lancerDecompte(); return `<b class="duel-decompte" data-fin="${co.recu + s.adv.forfaitDans}">${Math.ceil(s.adv.forfaitDans / 1000)}</b>`; };
 const advPastille = (s) => (s.adv.forfaitDans != null
   ? `<span class="duel-av b">A</span> Adversaire parti · forfait dans ${decompte(s)} s`
   : `<span class="duel-av b">A</span> Adversaire : ${s.adv.fini ? 'fini' : `${Math.min(s.adv.faites + 1, s.nq)}/${s.nq}`}`);
@@ -771,11 +779,19 @@ function clic(e) {
   else if (a === 'copier') {
     const code = co?.etat?.code;
     if (!code) return;
-    navigator.clipboard?.writeText(code).then(() => { b.querySelector('span').textContent = 'Code copié ✓'; }, () => h.toast(`Code : ${code}`));
+    // Presse-papiers absent ou refusé (navigateur ancien, page non sécurisée) : le code s'affiche.
+    if (!navigator.clipboard?.writeText) { h.toast(`Code : ${code}`); return; }
+    navigator.clipboard.writeText(code).then(() => { b.querySelector('span').textContent = 'Code copié ✓'; }, () => h.toast(`Code : ${code}`));
   } else if (a === 'choix') choisir(+b.dataset.k);
   else if (a === 'valider') valider();
   else if (a === 'quitter') quitter();
-  else if (a === 'quitter-oui') { envoyer({ t: 'abandon' }); if (co?.etat?.phase === 'attente') { ecrireSession(null); detacher(); location.hash = '#/duel'; } else { co.confirmer = false; } }
+  else if (a === 'quitter-oui') {
+    const parti = envoyer({ t: 'abandon' });
+    if (co?.etat?.phase === 'attente') { ecrireSession(null); detacher(); location.hash = '#/duel'; }
+    // Connexion coupée à ce moment : l'abandon n'est pas parti ; le dire, et laisser la confirmation pour réessayer.
+    else if (!parti) h.toast('Connexion perdue : réessaie dans un instant');
+    else co.confirmer = false;
+  }
   else if (a === 'quitter-non') { co.confirmer = false; afficher(co.etat, true); }
   else if (a === 'onglet') {
     co.onglet = b.dataset.o;

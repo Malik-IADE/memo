@@ -546,8 +546,8 @@
       else if (path === '/flashcards') add(screens, 'Flashcards', n);
       else if (path === '/annales-menu') add(screens, 'Annales', n);
       else if (path === '/fiches') add(screens, 'Fiches', n);
-      else if ((m = path.match(/^\/fiches\/([^/]+)$/))) add(screens, `Fiches · ${FICHES_CATS[m[1]] || m[1]}`, n);
-      else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) add(screens, `Fiche · ${m[2].replace(/-/g, ' ')}`, n);
+      else if ((m = path.match(/^\/fiches\/([^/]+)$/))) add(screens, `Fiches · ${ficheNoms?.cats.get(m[1]) || (Object.hasOwn(FICHES_CATS, m[1]) ? FICHES_CATS[m[1]] : m[1])}`, n);
+      else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) add(screens, `Fiche · ${ficheNoms?.fiches.get(`${m[1]}/${m[2]}`) || m[2].replace(/-/g, ' ')}`, n);
       else if (path === '/flashcards-aleatoires') add(screens, 'Flashcards aléatoires', n);
       else if (path === '/accueil') add(screens, 'Accueil', n);
       else if ((m = path.match(/^\/duel(?:\/(creer|rejoindre|partie))?$/))) add(screens, { creer: 'Duel · créer', rejoindre: 'Duel · rejoindre', partie: 'Duel · partie' }[m[1]] || 'Duel 1 contre 1', n);
@@ -571,7 +571,7 @@
   const SCREEN_LABELS = { perso: 'Mes paquets', partages: 'Cours partagés', scores: 'Scores', schemas: 'Schémas' };
 
   /* ---------- Chargement ---------- */
-  let courseCount = null, examCount = null, quizCount = null, last = null, busy = false;
+  let courseCount = null, examCount = null, quizCount = null, ficheNoms = null, last = null, busy = false;
 
   // Une seule demande couvre la période affichée et la précédente ; on la découpe ici,
   // heure par heure, ce qui divise par deux le nombre d'appels à GoatCounter.
@@ -629,7 +629,9 @@
 
   // Lignes utiles d'un fichier « liste.txt » (sans les commentaires).
   async function listLines(file) {
-    const txt = await (await fetch(file, { cache: 'no-cache' })).text();
+    const res = await fetch(file, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`${file} : ${res.status}`); // une page d'erreur HTML ne compte pas comme des cours
+    const txt = await res.text();
     return txt.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('//') && !l.startsWith('#'));
   }
   // Cours de la bibliothèque, hors catégories à part (« Scores/scores.txt »).
@@ -640,6 +642,20 @@
   // Les quizz (QCM et QCU), un fichier par cours.
   async function countQuizzes() {
     try { return (await listLines('quiz/liste.txt')).length; } catch { return null; }
+  }
+  // Titres des fiches et libellés des catégories (fiches/liste.txt), pour les écrans « Fiche · … » des classements.
+  async function loadFicheNoms() {
+    try {
+      const noms = { cats: new Map(), fiches: new Map() };
+      for (const l of await listLines('fiches/liste.txt')) {
+        const c = l.match(/^==\s*([^|]+?)\s*\|\s*([^|]+?)\s*(?:\||$)/);
+        if (c) { noms.cats.set(c[1], c[2]); continue; }
+        const [file, titre] = l.split('|').map((x) => x.trim());
+        const f = file.match(/^([^/]+)\/([^/]+)\.txt$/);
+        if (f && titre) noms.fiches.set(`${f[1]}/${f[2]}`, titre);
+      }
+      return noms;
+    } catch { return null; }
   }
   // Les deux collections d'annales : officielles et non officielles.
   async function countAnnales() {
@@ -654,12 +670,13 @@
     document.querySelector('.refresh')?.classList.add('spin');
     try {
       // Tout part en même temps ; la page ne s'affiche qu'une fois, quand tout est prêt.
-      const [result, courses, annales, quizzes] = await Promise.all([load(),
+      const [result, courses, annales, quizzes, noms] = await Promise.all([load(),
         courseCount == null ? countCourses() : courseCount,
         examCount == null ? countAnnales() : examCount,
         quizCount == null ? countQuizzes() : quizCount,
+        ficheNoms == null ? loadFicheNoms() : ficheNoms,
         DEMO ? null : loadCollectiveStats()]);
-      courseCount = courses; examCount = annales; quizCount = quizzes;
+      courseCount = courses; examCount = annales; quizCount = quizzes; ficheNoms = noms;
       last = result;
       renderDash();
     } catch (e) {
@@ -758,9 +775,6 @@
   const shortDay = (d) => d.slice(5).split('-').reverse().join('/');
 
   function examDetail(row, hist, unit = 'tentative') {
-    // Annales : tant que le relevé du jour n'est pas fait, on ajoute le jour courant avec les données actuelles.
-    const today = new Date().toLocaleDateString('sv-SE');
-    if (unit === 'tentative' && !hist.some((r) => r.day === today)) hist = [...hist, {day: today, average: row.average, participants: row.participants, attempts: row.attempts}];
     if (!hist.length) return h('div', {class: 'exam-detail'}, h('p', {class: 'empty'}, 'Pas d’historique.'));
     const long = (d) => new Date(d + 'T12:00').toLocaleDateString('fr-FR', {weekday: 'long', day: 'numeric', month: 'long'});
     // Diagramme en barres : un jour par barre, du premier relevé à aujourd'hui (14 jours au moins,

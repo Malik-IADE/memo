@@ -84,7 +84,8 @@
   Object.keys(sauve.c || {}).forEach(function (nom) {
     var ok = false;
     form.querySelectorAll('input[name="' + CSS.escape(nom) + '"]').forEach(function (el) {
-      // Anciennes sauvegardes (lettres seules) : reprises telles quelles.
+      // Une lettre seule ne sert que pour un QCM sans propositions écrites : une tentative gardée par lettres
+      // avant le 9 déc. (v127) n'est pas reprise, ses lettres ne désignant plus les mêmes propositions.
       if (!el.disabled && sauve.c[nom].indexOf(cle(el)) >= 0) { el.checked = true; ok = true; }
     });
     if (ok) remis++;

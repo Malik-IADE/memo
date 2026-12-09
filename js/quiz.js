@@ -63,7 +63,8 @@ export function parseQuiz(text, file) {
 /** Les fichiers de la liste, chargés une seule fois (le service worker les garde pour l'hors-ligne). */
 let cache = null;
 // Chargement incomplet (réseau coupé ou lent pour certains fichiers) : date du chargement, sinon 0.
-// La liste partielle sert tout de suite ; passé RELANCE, le prochain écran de quiz relit les fichiers.
+// La liste partielle sert tout de suite ; passé RELANCE, les menus de quiz la relisent en arrière-plan
+// (aRelire), jamais une série en cours, qui garde ses questions.
 // Une liste vide n'est jamais gardée : sans cela, Quizz restait vide jusqu'au rechargement de la page.
 let incomplet = 0;
 const RELANCE = 60e3;
@@ -80,13 +81,17 @@ export async function loadList() {
   try {
     const res = await fetch(LIST, { cache: 'no-cache' });
     if (!res.ok) throw new Error();
-    listCache = (await res.text()).split(/\r?\n/).map((l) => l.trim())
+    const lue = (await res.text()).split(/\r?\n/).map((l) => l.trim())
       .filter((l) => l && !l.startsWith('//')).map((file) => ({ file, ...pathInfo(file) }));
-    try { localStorage.setItem('memo-quiz-list', JSON.stringify(listCache)); } catch {}
-  } catch {
-    try { listCache = JSON.parse(localStorage.getItem('memo-quiz-list')) || []; } catch { listCache = []; }
-  }
-  return listCache;
+    if (lue.length) {
+      listCache = lue;
+      try { localStorage.setItem('memo-quiz-list', JSON.stringify(listCache)); } catch {}
+    }
+  } catch {}
+  // Liste injoignable : copie de la dernière visite ; une liste vide n'est pas gardée (relue la fois suivante).
+  if (!listCache) { try { listCache = JSON.parse(localStorage.getItem('memo-quiz-list')) || null; } catch {} }
+  if (listCache && !listCache.length) listCache = null;
+  return listCache || [];
 }
 export const knownList = () => {
   if (listCache) return listCache;
@@ -119,7 +124,8 @@ export async function loadQuizzes() {
       };
       await Promise.all(Array.from({ length: Math.min(6, list.length) }, worker));
       const lus = all.filter(Boolean);
-      if (!lus.length) return lus;
+      // Rien de lu (hors ligne) : la liste déjà en mémoire reste, la relecture attend RELANCE.
+      if (!lus.length) { if (cache) { incomplet = Date.now(); return cache; } return lus; }
       cache = lus;
       incomplet = echecs ? Date.now() : 0;
       return cache;
@@ -129,7 +135,8 @@ export async function loadQuizzes() {
   })();
   return loading;
 }
-export const loadedQuizzes = () => (perime() ? null : cache);
+export const loadedQuizzes = () => cache;
+export const aRelire = () => !!cache && !!perime();
 
 /* ---------- Mémoire locale : dernière auto-évaluation de chaque question ---------- */
 // Lue une seule fois puis gardée en mémoire : les menus interrogent chaque question
@@ -159,6 +166,8 @@ const readTours = () => {
   return toursCache;
 };
 addEventListener('storage', (e) => { if (e.key === TOUR_KEY || e.key === null) toursCache = null; });
+/** Après la restauration d'une sauvegarde : notes et tours relus dans le stockage. */
+export function relireMemoire() { memCache = null; toursCache = null; }
 /** Repart à 0 : les questions déjà faites pourront être reproposées. */
 export function newTour(z) {
   const tours = readTours();

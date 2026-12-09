@@ -82,13 +82,21 @@ const ico = {
   fiche: svg('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>'),
 };
 
-function toast(msg) {
+function toast(msg, duree = 2800) {
   const t = document.getElementById('toast');
   t.textContent = msg;
   t.classList.add('show');
   clearTimeout(toast.timer);
-  toast.timer = setTimeout(() => t.classList.remove('show'), 2800);
+  toast.timer = setTimeout(() => t.classList.remove('show'), duree);
 }
+
+// Enregistrement refusé par le navigateur (mémoire pleine, stockage bloqué) : message au plus une fois par 5 min.
+let avertiStockage = 0;
+addEventListener('memo-enregistrement-impossible', () => {
+  if (Date.now() - avertiStockage < 5 * 60e3) return;
+  avertiStockage = Date.now();
+  toast('Progression non enregistrée : mémoire du navigateur pleine. Exportez une sauvegarde depuis les Réglages.', 8000);
+});
 
 function download(name, text, type = 'text/plain') {
   const a = document.createElement('a');
@@ -228,6 +236,9 @@ window.addEventListener('hashchange', (e) => {
   try { avant = new URL(e.oldURL).hash || '#/'; } catch {}
   if (!avant.startsWith('#/carte/')) hashPrecedent = avant;
   if (!/^#\/(review|carte|deck)\//.test(avant) && !/^#\/quiz(-aleatoire\/|\/[^/]+\/[^/]+\/[^~/])/.test(avant)) menuPrecedent = avant;
+  // Bouton Précédent avec une fenêtre ouverte (terme des fiches, réglages) : elle se ferme avec la page,
+  // sinon elle restait par-dessus le nouvel écran, page bloquée derrière.
+  if (modal.open) modal.close();
   window.scrollTo(0, 0); render(); trackView();
 });
 
@@ -463,6 +474,8 @@ function renderSearch(q = '') {
   const $sugg = document.getElementById('sugg');
   const $zone = document.getElementById('results-zone');
   let choix = -1, liste = [];
+  // Fenêtres des fiches (STOP-Bang, Mallampati…) : cherchables une fois le glossaire lu ; résultats refaits alors.
+  fiches.precharger().then(() => { if (route().view === 'recherche' && document.getElementById('q') === input && input.value.trim()) montrerResultats(input.value); });
 
   /* --- résultats --- */
   function montrerResultats(texte) {
@@ -474,7 +487,7 @@ function renderSearch(q = '') {
     const res = searchCards(texte);
     const fs = fiches.search(texte, fold);
     const blocFiches = fs.length ? `
-      <p class="results-count">${plural(fs.length, 'fiche')}</p>
+      <p class="results-count">${fs.some((f) => f.fenetre) ? `${plural(fs.length, 'résultat')} dans les fiches` : plural(fs.length, 'fiche')}</p>
       <ul class="folder-list">${fs.map((f) => folderRow(f.href, f.titre, f.sous, 0, ico.fiche)).join('')}</ul>` : '';
     if (!res.length) {
       $zone.innerHTML = `${blocFiches}<p class="hint center pad">Aucune carte ne contient « ${esc(texte.trim())} ».</p>`;
@@ -1251,6 +1264,14 @@ function quizHomeRow() {
   return folderRow('#/quiz', 'Quizz', [`${ues.size} UE`, `${list.length} quiz`].join(' · '), 0, ico.quiz);
 }
 
+/** Liste des quiz incomplète (fichiers injoignables au premier chargement) : relue depuis les menus
+ *  seulement, en arrière-plan ; jamais pendant une série, qui garde ses questions. */
+function relireQuiz() {
+  if (!quiz.aRelire()) return;
+  const ici = location.hash;
+  quiz.loadQuizzes().then(() => { if (location.hash === ici && !quiz.aRelire()) render(); });
+}
+
 /** Écran d'attente pendant le premier chargement des questions. */
 function quizLoading(back, title) {
   $app.innerHTML = `${topbarFolder(back, title)}
@@ -1271,6 +1292,7 @@ function renderQuizMenu(sem, ue, group = null) {
   const all = quiz.loadedQuizzes();
   if (!all) return quizLoading(sem ? '#/quiz' : '#/', sem ? semLabel(sem) : 'Quizz');
   if (!all.length) { location.hash = '#/'; return; }
+  relireQuiz();
 
   if (!sem) {
     const sems = [...new Set(all.map((z) => z.sem))].sort(byKey);
@@ -1333,6 +1355,7 @@ function renderRandomMenu() {
   const all = quiz.loadedQuizzes();
   if (!all) return quizLoading('#/quiz', 'Quiz aléatoire');
   if (!all.length) { location.hash = '#/quiz'; return; }
+  relireQuiz();
   const ues = [...new Set(all.map((z) => `${z.sem}/${z.ue}`))]
     .sort((a, b) => byKey(a.split('/')[0], b.split('/')[0]) || byKey(a.split('/')[1], b.split('/')[1]));
   const sems = new Set(ues.map((k) => k.split('/')[0]));
@@ -1599,7 +1622,16 @@ function flushStats() {
   if (flushStats.busy) return;
   const q = readQueue();
   if (!q.length) return;
-  if (!window.goatcounter?.count || !navigator.onLine) { setTimeout(flushStats, 5000); return; }
+  if (!window.goatcounter?.count || !navigator.onLine) {
+    // Compteur bloqué (bloqueur de publicités) ou hors ligne : un seul nouvel essai en attente, de plus en
+    // plus espacé (5 s, 10 s… 5 min) ; avant, chaque événement ajoutait sa boucle de 5 s, sans fin.
+    if (!flushStats.timer) {
+      flushStats.delai = Math.min((flushStats.delai || 2500) * 2, 300e3);
+      flushStats.timer = setTimeout(() => { flushStats.timer = null; flushStats(); }, flushStats.delai);
+    }
+    return;
+  }
+  flushStats.delai = 0;
   flushStats.busy = true;
   const [ev, ...rest] = q;
   writeQueue(rest);
@@ -1794,14 +1826,56 @@ function settingsModal() {
     importModal();
   });
   modal.querySelector('[data-export]').addEventListener('click', () => {
-    download(`memo-sauvegarde-${new Date().toLocaleDateString('sv')}.json`, store.exportBackup(), 'application/json');
+    download(`memo-sauvegarde-${new Date().toLocaleDateString('sv')}.json`, exportComplet(), 'application/json');
   });
   modal.querySelector('[data-restore]').addEventListener('click', () => {
     pickFile('.json,application/json', (text) => {
-      try { store.importBackup(text); invalidateSearch(); modal.close(); render(); toast('Sauvegarde restaurée'); }
+      try { store.importBackup(text); importExtras(text); invalidateSearch(); modal.close(); render(); toast('Sauvegarde restaurée'); }
       catch (err) { toast(err.message); }
     });
   });
+}
+
+/* ---------- Sauvegarde complète : flashcards (store.js), plus quiz et notes d'annales ---------- */
+// Avant, seules les flashcards partaient dans le fichier : la progression des quiz et les notes d'annales
+// étaient perdues en changeant d'appareil.
+const EXTRAS = { quiz: 'memo-quiz-v1', quizTours: 'memo-quiz-tour-v1', annales: RESULTATS_KEY };
+const lireCle = (cle, vide) => { try { return JSON.parse(localStorage.getItem(cle)) || vide; } catch { return vide; } };
+const cleSure = (k) => typeof k === 'string' && k.length < 300 && !['__proto__', 'constructor', 'prototype'].includes(k);
+function exportComplet() {
+  const d = JSON.parse(store.exportBackup());
+  for (const [champ, cle] of Object.entries(EXTRAS)) { const v = lireCle(cle, null); if (v) d[champ] = v; }
+  return JSON.stringify(d);
+}
+/** Fusionne quiz et notes d'annales d'une sauvegarde : pour chaque élément, la version la plus récente gagne. */
+function importExtras(text) {
+  let d;
+  try { d = JSON.parse(text); } catch { return; }
+  if (!d || typeof d !== 'object') return;
+  const ecrire = (cle, v) => { try { localStorage.setItem(cle, JSON.stringify(v)); } catch {} };
+  if (d.quiz && typeof d.quiz === 'object' && !Array.isArray(d.quiz)) {
+    const mem = lireCle(EXTRAS.quiz, {});
+    for (const [k, v] of Object.entries(d.quiz)) {
+      if (!cleSure(k) || !v || ![0, 1, 2, 3].includes(v.g) || !Number.isFinite(v.t) || !Number.isInteger(v.n)) continue;
+      if (!mem[k] || v.t > (mem[k].t || 0)) mem[k] = { g: v.g, n: v.n, t: v.t };
+    }
+    ecrire(EXTRAS.quiz, mem);
+  }
+  if (d.quizTours && typeof d.quizTours === 'object' && !Array.isArray(d.quizTours)) {
+    const tours = lireCle(EXTRAS.quizTours, {});
+    for (const [k, t] of Object.entries(d.quizTours)) if (cleSure(k) && Number.isFinite(t) && t > (tours[k] || 0)) tours[k] = t;
+    ecrire(EXTRAS.quizTours, tours);
+  }
+  if (Array.isArray(d.annales)) {
+    const parCle = new Map(lireCle(RESULTATS_KEY, []).filter((x) => x && typeof x.cle === 'string').map((x) => [x.cle, x]));
+    for (const x of d.annales) {
+      if (!x || typeof x.cle !== 'string' || typeof x.href !== 'string' || !/^annales(?:-nf)?\//.test(x.href) || !Number.isFinite(x.note)) continue;
+      const cur = parCle.get(x.cle);
+      if (!cur || String(x.date || '') > String(cur.date || '')) parCle.set(x.cle, x);
+    }
+    ecrire(RESULTATS_KEY, [...parCle.values()].sort((a, b) => String(a.date || '').localeCompare(String(b.date || ''))).slice(-300));
+  }
+  quiz.relireMemoire();
 }
 
 async function loadExample() {
@@ -1923,14 +1997,15 @@ async function updateLibrary(force = false) {
   window.memoCollectives?.shareFlashcards();
   if (!r) return;
   if (r.added || r.updated || r.removed || r.changed) invalidateSearch();
-  if ((r.changed || r.added || r.updated || r.removed) && route().view !== 'review' && !modal.open) render();
+  // Une fiche ouverte ne dépend pas des cours : pas reconstruite (sa position de lecture serait perdue).
+  if ((r.changed || r.added || r.updated || r.removed) && !['review', 'fiches'].includes(route().view) && !modal.open) render();
   if (r.added) toast(`Cours mis à jour : ${r.added} nouvelle${r.added > 1 ? 's' : ''} question${r.added > 1 ? 's' : ''}`);
 }
 
 // Au retour au premier plan : compteurs du jour à jour + vérification des cours partagés.
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState !== 'visible') return;
-  if (!['review', 'duel'].includes(route().view) && !modal.open) render();
+  if (!['review', 'duel', 'fiches'].includes(route().view) && !modal.open) render(); // fiche : position de lecture gardée
   updateLibrary();
 });
 
