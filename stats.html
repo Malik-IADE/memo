@@ -393,7 +393,7 @@
     return h('header', { class: 'head' },
       h('div', { class: 'brand' }, h('img', { src: 'icons/icon.svg', alt: '' }),
         h('div', {}, h('h1', {}, 'Statistiques'),
-          h('p', {}, h('span', { class: 'live' + (DEMO ? ' demo' : '') }), DEMO ? 'Mémo · données fictives' : 'Mémo · visites de l\'app'))),
+          h('p', {}, h('span', { class: 'live' + (DEMO ? ' demo' : '') }), DEMO ? 'Mémo · données fictives' : 'Mémo · fréquentation de l\'app'))),
       extra);
   }
 
@@ -412,7 +412,7 @@
     put(header(),
       h('section', { class: 'card setup' },
         h('h2', {}, 'Connexion à GoatCounter'),
-        h('p', {}, 'Cette page affiche les visites de Mémo. Reliez-la une seule fois à votre compte GoatCounter avec une clé en lecture seule.'),
+        h('p', {}, 'Cette page affiche la fréquentation de Mémo. Reliez-la une seule fois à votre compte GoatCounter avec une clé en lecture seule.'),
         h('ol', { class: 'steps' },
           h('li', {}, 'Ouvrez ', h('a', { href: SITE + '/user/api', target: '_blank', rel: 'noopener' }, 'GoatCounter › Paramètres › API'), ' et connectez-vous.'),
           h('li', {}, 'Créez une nouvelle clé en cochant uniquement « Read statistics ».'),
@@ -469,7 +469,9 @@
     month: { label: '30 jours', short: '30 j', days: 30 },
     quarter: { label: '90 jours', short: '90 j', days: 90 },
   };
-  const METRICS = { visits: { label: 'Visites', unit: 'visite' }, revisions: { label: 'Révisions', unit: 'révision' } };
+  // « Écrans vus » : pages vues GoatCounter (un écran ouvert dans l'app) ; « visite » est réservé au relevé du Worker
+  // (ouverture de Mémo ou retour après 30 min), pour ne plus mettre deux sens du même mot sur une ligne (10 déc.).
+  const METRICS = { visits: { label: 'Écrans vus', unit: 'écran' }, revisions: { label: 'Révisions', unit: 'révision' } };
   const iso = (d) => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
   const dayKey = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   function range(days) {
@@ -546,6 +548,11 @@
       else if (path === '/flashcards') add(screens, 'Flashcards', n);
       else if (path === '/annales-menu') add(screens, 'Annales', n);
       else if (path === '/fiches') add(screens, 'Fiches', n);
+      else if (path === '/resultats') add(screens, 'Mes notes', n);
+      else if (path === '/resultats/reponses') add(screens, 'Mes notes · réponses d\'un quiz', n);
+      else if (path === '/recherche') add(screens, 'Recherche', n);
+      else if (path === '/carte') add(screens, 'Carte seule (depuis la recherche)', n);
+      else if ((m = path.match(/^\/(S\d+)$/i))) add(screens, `Flashcards · Semestre ${m[1].slice(1)}`, n);
       else if ((m = path.match(/^\/fiches\/([^/]+)$/))) add(screens, `Fiches · ${ficheNoms?.cats.get(m[1]) || (Object.hasOwn(FICHES_CATS, m[1]) ? FICHES_CATS[m[1]] : m[1])}`, n);
       else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) add(screens, `Fiche · ${ficheNoms?.fiches.get(`${m[1]}/${m[2]}`) || m[2].replace(/-/g, ' ')}`, n);
       else if (path === '/flashcards-aleatoires') add(screens, 'Flashcards aléatoires', n);
@@ -604,7 +611,8 @@
         visitors: await visitorsP,
       };
     }
-    return { ...raw, r, days: P.days, sum: summarize(raw.hits), prevSum: summarize(raw.prevHits), at: new Date() };
+    // Pas encore de résumé ici : il attend les titres des fiches (lus en parallèle), voir refresh().
+    return { ...raw, r, days: P.days, at: new Date() };
   }
 
   // GoatCounter plafonne /stats/hits à 100 chemins par appel : si « more » est vrai (périodes
@@ -664,7 +672,9 @@
     return counts.some((n) => n != null) ? counts.reduce((s, n) => s + (n || 0), 0) : null;
   }
 
-  async function refresh() {
+  // force (bouton Actualiser, Réessayer) : /stats du Worker relu aussi ; un changement de période ne le relit pas
+  // (il ne dépend pas de la période).
+  async function refresh(force) {
     if (busy) return; busy = true;
     main.classList.add('loading');
     document.querySelector('.refresh')?.classList.add('spin');
@@ -675,9 +685,10 @@
         examCount == null ? countAnnales() : examCount,
         quizCount == null ? countQuizzes() : quizCount,
         ficheNoms == null ? loadFicheNoms() : ficheNoms,
-        DEMO ? null : loadCollectiveStats()]);
+        DEMO || (collectiveData && !force) ? null : loadCollectiveStats()]);
       courseCount = courses; examCount = annales; quizCount = quizzes; ficheNoms = noms;
-      last = result;
+      // Résumé une fois les titres des fiches connus (avant, le premier affichage montrait « Fiche · sujet age »).
+      last = { ...result, sum: summarize(result.hits), prevSum: summarize(result.prevHits) };
       renderDash();
     } catch (e) {
       if (e.auth) { store.del(KEY); renderSetup(e.message); return; }
@@ -861,12 +872,14 @@
       if (!hist.has(x.ue)) hist.set(x.ue, []);
       hist.get(x.ue).push(x);
       if (!days.has(x.day)) continue;
-      const o = rows.get(x.ue) || {sum: 0, n: 0, who: 0};
-      o.sum += x.average * x.attempts; o.n += x.attempts; o.who = Math.max(o.who, x.participants);
+      // Pondération par le nombre de questions (« questions », depuis le 10 déc.) ; avant : 20 par série.
+      const w = x.questions || x.attempts * 20;
+      const o = rows.get(x.ue) || {sum: 0, w: 0, n: 0, who: 0};
+      o.sum += x.average * w; o.w += w; o.n += x.attempts; o.who = Math.max(o.who, x.participants);
       rows.set(x.ue, o);
     }
     const list = [...rows].map(([ue, o]) => {
-      const base = {id: ue, average: o.sum / o.n, participants: o.who, attempts: o.n, n: o.n};
+      const base = {id: ue, average: o.sum / o.w, participants: o.who, attempts: o.n, n: o.n};
       if (ue === 'mix') return {...base, name: 'Quizz mélangés', tag: ['Tout le semestre', 'nf']}; // « Quizz aléatoire S1 » (avant le 10 déc. : toutes les UE, c'est-à-dire le S1)
       const [sem, num] = ue.split('/');
       return {...base, name: `UE ${num}`, meta: sem};
@@ -1139,7 +1152,7 @@
     const vHourly = new Map((data.visitors?.hourly || []).map((x) => [x.hour, x.browsers || 0]));
     const vDaily = new Map((data.visitors?.daily || []).map((x) => [x.day, x.browsers || 0]));
     const main1 = P.days === 1
-      ? Array.from({ length: 24 }, (_, i) => ({ label: `${i} h`, full: `Aujourd'hui, ${i} h – ${i + 1} h`, v: i <= nowH ? curGrid[0][i] : null, p: prevGrid[0][i],
+      ? Array.from({ length: 24 }, (_, i) => ({ label: `${i} h`, full: `Aujourd'hui, ${i} h – ${i + 1} h`, v: i <= nowH ? curGrid[0][i] : null, p: i <= nowH ? prevGrid[0][i] : null, // hier : comparé jusqu'à la même heure
           // Courbe des visites : navigateurs uniques de l'heure (Worker).
           extra: metric === 'visits' && data.visitors && i <= nowH ? uniques(vHourly.get(`${dayKey(cells[0].d)} ${String(i).padStart(2, '0')}`) || 0) : null }))
       : cells.map((c, i) => ({
@@ -1157,7 +1170,7 @@
     // Navigateurs uniques (Worker) sur la période, affichés dans les infobulles des trois graphes.
     // Le Worker numérote les jours de 0 (dimanche) à 6 ; ici, lundi = 0.
     let heatUniques = null;
-    if (data.visitors) {
+    if (data.visitors && metric === 'visits') { // en mode Révisions, « 0 révision · 4 navigateurs » prêtait à confusion
       const vh = new Map((data.visitors.hours || []).map((x) => [x.h, x.browsers || 0]));
       const vw = new Map((data.visitors.weekdays || []).map((x) => [(x.wd + 6) % 7, x.browsers || 0]));
       byHour.forEach((p, i) => { p.tip = [uniques(vh.get(i) || 0)]; });
@@ -1167,6 +1180,8 @@
     }
 
     const pk = peak(byHour), pw = peak(byWd);
+    // Heure de pointe de la ligne « Fréquentation » : toujours sur les écrans vus, quelle que soit la courbe choisie.
+    const pkV = peak(Array.from({ length: 24 }, (_, i) => ({ label: `${i} h`, v: sumArr(vGrid.map((c) => c.hours[i])) })));
     const sparkOf = (g) => (P.days === 1 ? g[0].hours.slice(0, nowH + 1) : g.map((c) => sumArr(c.hours)));
 
     const refreshBtn = h('button', { class: 'icon-btn refresh', title: 'Actualiser', 'aria-label': 'Actualiser', onclick: refresh }, icon(['M21 12a9 9 0 1 1-2.64-6.36', 'M21 3v6h-6']));
@@ -1174,18 +1189,18 @@
 
     const since = P.days === 1 ? 'hier' : 'avant';
     const kpisVisites = [
-      kpi({ key: 'visits', label: 'Visites', value: nf.format(visits), d: delta(visits, prevVisits), sub: `${nf.format(prevVisits)} ${since}`, title: `Comparé ${prevLabel}. Toucher pour l'afficher dans la courbe.`, spark: sparkOf(vGrid) }),
+      kpi({ key: 'visits', label: 'Écrans vus', value: nf.format(visits), d: delta(visits, prevVisits), sub: `${nf.format(prevVisits)} ${since}`, title: `Comparé ${prevLabel}. Toucher pour l'afficher dans la courbe.`, spark: sparkOf(vGrid) }),
       visitorsKpi(data, P, prevLabel),
       visitsPerBrowserKpi(data, P),
       P.days === 1
-        ? kpi({ label: 'Heure de pointe', value: pk ? pk.label : '—', sub: pk ? plural(pk.v, M.unit) : 'Pas encore d\'activité' })
-        : kpi({ label: 'Visites par jour', value: nf1.format(visits / P.days), d: delta(visits / P.days, prevVisits / P.days), sub: 'en moyenne' }),
+        ? kpi({ label: 'Heure de pointe', value: pkV ? pkV.label : '—', sub: pkV ? plural(pkV.v, 'écran') : 'Pas encore d\'activité' })
+        : kpi({ label: 'Écrans vus par jour', value: nf1.format(visits / P.days), d: delta(visits / P.days, prevVisits / P.days), sub: 'en moyenne' }),
     ];
     const s2 = (n, w) => `${nf.format(n)} ${w}${n > 1 ? 's' : ''}`;
     const kpisTravail = [
       kpi({ key: 'revisions', label: 'Révisions', value: nf.format(cur.revTotal), d: delta(cur.revTotal, prev.revTotal), sub: `${nf.format(prev.revTotal)} ${since}`, title: `Séries de flashcards lancées, comparé ${prevLabel}. Toucher pour l'afficher dans la courbe.`, spark: sparkOf(rGrid) }),
       kpi({ label: 'Quiz terminés', value: nf.format(cur.quizTotal), sub: quizCount ? `${cur.quizzes.filter(([n]) => !/^Quizz? aléatoire/.test(n)).length} sur ${quizCount} quiz` : '', d: delta(cur.quizTotal, prev.quizTotal) }),
-      kpi({ label: 'Annales terminées', value: nf.format(cur.examTotal), sub: examCount ? `${cur.exams.length} sur ${examCount} annales` : '', d: delta(cur.examTotal, prev.examTotal) }),
+      kpi({ label: 'Annales terminées', value: nf.format(cur.examTotal), sub: examCount ? `${cur.exams.length} sur ${examCount} annales` : '', d: P.days === 1 ? null : delta(cur.examTotal, prev.examTotal) }), // relevé par jour entier : pas de comparaison « à la même heure »
       kpi({ label: 'Duels 1v1', value: `${nf.format(cur.duelFini)} / ${nf.format(cur.duelDebut)}`, sub: `terminés / débutés\n${s2(cur.duelJoueurs, 'navigateur')} unique${cur.duelJoueurs > 1 ? 's' : ''}`, title: 'Chaque partie (ou revanche) comptée une seule fois ; navigateurs ayant joué au moins un duel sur la période', d: delta(cur.duelFini, prev.duelFini) }),
     ];
     const courbe = h('section', { class: 'card' },
@@ -1257,7 +1272,8 @@
         })(),
         h('details', { class: 'how' }, h('summary', {}, 'Comment les chiffres sont comptés'),
           h('ul', {},
-            h('li', {}, 'Visite : une personne qui ouvre un écran de l\'app. Vos propres visites comptent aussi.'),
+            h('li', {}, 'Écran vu : un écran de l\'app ouvert (accueil, menu, cours, quiz…), d\'après GoatCounter. Vos propres écrans comptent aussi.'),
+            h('li', {}, 'Visite : une ouverture de Mémo, ou un retour après 30 minutes sans activité (relevé du Worker, depuis le 21 novembre 2026). « Visites par navigateur » en fait la moyenne.'),
             h('li', {}, 'Révision : une série de flashcards lancée.'),
             h('li', {}, 'Quiz terminé : une série de QCM menée jusqu\'à la dernière question ; ses auto-évaluations sont comptées à ce moment-là, sans les réponses (relevé depuis le 19 novembre 2026).'),
             h('li', {}, 'Moyennes des quizz par UE : note sur 20 de chaque série terminée, rangée dans son UE (quiz de cours ou quizz aléatoire de l\'UE) ; un quizz aléatoire d\'un semestre (avant le 10 décembre : toutes les UE) va dans « Quizz mélangés » (relevé depuis le 28 novembre 2026).'),

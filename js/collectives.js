@@ -69,10 +69,14 @@
 
     let debounce;
     let lastScore;
+    // Une tentative = une correction affichée : les ajustements d'auto-évaluation qui suivent gardent la même
+    // « revision », et le Worker remplace la note de cette tentative au lieu d'en compter une de plus.
+    let tentative;
     function record() {
       clearTimeout(debounce);
       if (results.hidden) {
         lastScore = undefined;
+        tentative = undefined;
         return;
       }
       debounce = setTimeout(() => {
@@ -82,7 +86,8 @@
         const grade = Math.round(value * 100);
         if (!Number.isFinite(grade) || grade <= 0 || grade > 2000 || grade === lastScore) return;
         lastScore = grade;
-        pending = {score: grade, revision: Math.max(Date.now(), (pending?.revision || 0) + 1)};
+        tentative ??= Math.max(Date.now(), (pending?.revision || 0) + 1);
+        pending = {score: grade, revision: tentative};
         try { localStorage.setItem(pendingKey, JSON.stringify(pending)); } catch {}
         submit(pending);
       }, 300);
@@ -168,12 +173,14 @@
     } catch { /* Nouvel essai au prochain retour du réseau ou à la prochaine visite. */ }
     quizFlushing = false;
   }
-  function shareQuiz(ue, score) {
+  // nq : nombre de questions de la série, pour des moyennes par UE pondérées (une série de 2 questions pèse 2).
+  function shareQuiz(ue, score, nq) {
     if (typeof ue !== 'string' || !Number.isInteger(score) || score < 0 || score > 2000) return;
     try {
       const q = readQuiz();
       const revision = Math.max(Date.now(), ...q.map((x) => x.revision + 1));
-      localStorage.setItem(quizKey, JSON.stringify([...q, {ue, score, revision}].slice(-50)));
+      const n = Number.isInteger(nq) && nq > 0 && nq <= 100 ? {nq} : {};
+      localStorage.setItem(quizKey, JSON.stringify([...q, {ue, score, revision, ...n}].slice(-50)));
     } catch { return; }
     flushQuiz();
   }

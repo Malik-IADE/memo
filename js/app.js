@@ -226,6 +226,10 @@ function trackView() {
     : COLLECTIONS[r.view] ? `/${r.view}${[r.id, r.sub].filter(Boolean).map((s) => `/${s}`).join('')}`
     : r.view === 'deck' ? `/cours/${name(r.id)}`
     : r.view === 'review' ? `/revision/${name(r.id)}`
+    // Avant le 10 déc., ces trois écrans tombaient dans « /accueil » et gonflaient l'accueil.
+    : r.view === 'resultats' ? (r.id === 'quiz' ? '/resultats/reponses' : '/resultats')
+    : r.view === 'recherche' ? '/recherche'
+    : r.view === 'carte' ? '/carte'
     : '/accueil';
   const send = () => window.goatcounter?.count?.({ path, title: path });
   if (window.goatcounter?.count) send();
@@ -244,6 +248,7 @@ window.addEventListener('hashchange', (e) => {
   // Bouton Précédent avec une fenêtre ouverte (terme des fiches, réglages) : elle se ferme avec la page,
   // sinon elle restait par-dessus le nouvel écran, page bloquée derrière.
   if (modal.open) modal.close();
+  confirmClearResults = false; // la confirmation « Effacer mes notes » ne reste pas ouverte à la visite suivante
   window.scrollTo(0, 0); render(); trackView();
 });
 
@@ -339,7 +344,7 @@ function topbarHome(todo = null) {
     <header class="topbar">
       <div class="brand"><img src="icons/icon.svg" alt="" class="logo"><h1>Mémo</h1></div>${today}
       <div class="topbar-actions">
-        <a class="btn ghost" href="#/resultats" title="Mes notes aux annales">${ico.medal}<span class="hide-xs">Mes notes</span></a>
+        <a class="btn ghost" href="#/resultats" title="Mes notes aux quizz et aux annales">${ico.medal}<span class="hide-xs">Mes notes</span></a>
         <button class="icon-btn" data-action="settings" aria-label="Réglages">${ico.gear}</button>
       </div>
     </header>`;
@@ -589,13 +594,16 @@ function renderSearch(q = '') {
   input.setSelectionRange(q.length, q.length);
 }
 
-/* ---------- Mes résultats aux annales ---------- */
+/* ---------- Mes notes aux annales ---------- */
 // Chaque quiz enregistre sa note ici (même origine, donc même stockage que l'app).
 const RESULTATS_KEY = 'memo-resultats';
+// Note sur 20 lue dans le stockage ou une sauvegarde : un vrai nombre, de 0 à 20 (isFinite(null) laissait passer null).
+const noteValide = (n) => Number.isFinite(n) && n >= 0 && n <= 20;
+const ANNALE_HREF = /^annales(?:-nf)?\/S\d+\/\d+\.\d+(?:-\d{4}-\d{4})?\.html$/;
 const lireResultats = () => {
   try {
     return (JSON.parse(localStorage.getItem(RESULTATS_KEY)) || [])
-      .filter((r) => r && typeof r.href === 'string' && /^annales(?:-nf)?\//.test(r.href) && isFinite(r.note));
+      .filter((r) => r && typeof r.href === 'string' && ANNALE_HREF.test(r.href) && noteValide(r.note));
   } catch { return []; }
 };
 const dateCourte = (iso) => {
@@ -606,7 +614,8 @@ const note2 = (n) => n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maxim
 // Notes dans un encadré sobre ; seul le chiffre prend une couleur (demandé le 10 déc.) : rouge sous 8,
 // orange de 8 à moins de 10, couleur du texte de 10 à 15, vert au-dessus de 15.
 const tonNote = (n) => (n < 8 ? ' rouge' : n < 10 ? ' orange' : n > 15 ? ' vert' : '');
-const noteHtml = (n) => `<span class="note${tonNote(n)}">${note2(n)}<small>/20</small></span>`;
+// Couleur décidée sur la note arrondie comme affichée (9,996 s'affiche 10,00 : pas en orange).
+const noteHtml = (n) => { const a = Math.round(n * 100) / 100; return `<span class="note${tonNote(a)}">${note2(a)}<small>/20</small></span>`; };
 
 /* ---------- Mes notes aux quizz ---------- */
 // Chaque série de quiz terminée : sa note sur 20 et, pour la dernière série de chaque quiz seulement,
@@ -615,14 +624,17 @@ const QUIZ_NOTES_KEY = 'memo-quiz-notes-v1';
 const lireNotesQuiz = () => {
   try {
     return (JSON.parse(localStorage.getItem(QUIZ_NOTES_KEY)) || [])
-      .filter((x) => x && typeof x.cle === 'string' && typeof x.id === 'string' && Number.isFinite(x.note));
+      .filter((x) => x && typeof x.cle === 'string' && typeof x.id === 'string' && typeof x.titre === 'string' && noteValide(x.note))
+      .map((x) => (Array.isArray(x.rep) && x.rep.every((e) => Array.isArray(e) && typeof e[0] === 'string') ? x : { ...x, rep: undefined }));
   } catch { return []; }
 };
 function garderNoteQuiz(s, note) {
   const liste = lireNotesQuiz();
   for (const x of liste) if (x.id === s.id) delete x.rep; // les réponses d'avant ne servent plus (taille du stockage)
+  const t = Math.max(Date.now(), ...liste.map((x) => Number(x.cle.split('#').pop()) + 1).filter(Number.isFinite));
   liste.push({
-    cle: `${s.id}#${Date.now()}`, id: s.id, note, date: new Date().toISOString(),
+    cle: `${s.id}#${t}`, id: s.id, note, date: new Date().toISOString(),
+    nq: s.items.length, // nombre de questions : les moyennes par UE en tiennent compte
     titre: isRandom(s.id) ? randomTitle(s.id) : quizTitle(s.id),
     rep: s.items.map((it) => [it.q.key, it.answer || null, it.order]),
   });
@@ -708,8 +720,10 @@ function renderResults() {
     const p = isRandom(x.id) ? x.id.split('/').slice(1) : x.id.split('/').slice(0, 2);
     if (p.length < 2) continue;
     const k = p.join('/');
-    const u = parUe.get(k) || { sem: p[0], ue: p[1], n: 0, somme: 0 };
-    u.n += 1; u.somme += x.note;
+    // Pondérée par le nombre de questions (demandé le 10 déc.) : une fin de tour de 2 questions pèse 2, pas 20.
+    const nq = Number.isInteger(x.nq) && x.nq > 0 ? x.nq : Array.isArray(x.rep) ? x.rep.length || 20 : 20;
+    const u = parUe.get(k) || { sem: p[0], ue: p[1], n: 0, somme: 0, poids: 0 };
+    u.n += 1; u.somme += x.note * nq; u.poids += nq;
     parUe.set(k, u);
   }
   const ueMoyennes = [...parUe.values()].sort((a, b) => byKey(a.sem, b.sem) || byKey(a.ue, b.ue));
@@ -733,7 +747,7 @@ function renderResults() {
         </section>
         ${ueMoyennes.length ? `<p class="section-label">Moyenne par UE</p>
         <ul class="ue-moyennes">${ueMoyennes.map((u) => `
-          <li><span class="ue-m-nom">${esc(ueLabel(u.ue))}</span>${noteHtml(u.somme / u.n)}
+          <li><span class="ue-m-nom">${esc(ueLabel(u.ue))}</span>${noteHtml(u.somme / u.poids)}
             <span class="ue-m-meta">${esc(`${u.sem} · ${plural(u.n, 'série')}`)}</span></li>`).join('')}
         </ul>` : ''}
         <p class="section-label">Touchez un quiz pour le refaire ou revoir vos réponses</p>
@@ -748,12 +762,12 @@ function renderResults() {
                 <button type="button" class="btn ghost small" data-action="clear-results-no">Annuler</button>
               </div>
             </div>`
-    : `<button class="btn ghost wide danger-text" data-action="clear-results">Effacer mes résultats</button>`;
+    : `<button class="btn ghost wide danger-text" data-action="clear-results">Effacer mes notes</button>`;
 
   // Les quiz sont comptés question par question, dès l'auto-évaluation (pas besoin de finir la série).
   const graphe = grapheEvaluations() + grapheEvaluations(quiz.bilan(), 'Mes quizz', 'question');
 
-  $app.innerHTML = `${topbarFolder('#/', 'Mes résultats')}
+  $app.innerHTML = `${topbarFolder('#/', 'Mes notes')}
     <main class="page">
       ${graphe}
       ${blocQuiz}
@@ -802,23 +816,23 @@ function renderRevueQuiz(cle) {
   const x = lireNotesQuiz().find((n) => n.cle === cle);
   if (!x || !Array.isArray(x.rep)) { location.replace('#/resultats'); return; }
   const all = quiz.loadedQuizzes();
-  if (!all) return quizLoading('#/resultats', 'Mes résultats');
+  if (!all) return quizLoading('#/resultats', 'Mes notes');
   const parCle = new Map(all.flatMap((z) => z.questions.map((q) => [q.key, q])));
   const items = x.rep.map(([key, answer, order]) => {
     const q = parCle.get(key);
     if (!q) return null; // question modifiée ou retirée depuis
     const n = q.opts.length;
-    const ordre = Array.isArray(order) && order.length === n && order.every((k) => Number.isInteger(k) && k >= 0 && k < n) ? order : q.opts.map((_, k) => k);
+    const ordre = Array.isArray(order) && order.length === n && new Set(order).size === n && order.every((k) => Number.isInteger(k) && k >= 0 && k < n) ? order : q.opts.map((_, k) => k);
     return { q, order: ordre, answer: Array.isArray(answer) ? answer.filter((k) => Number.isInteger(k) && k >= 0 && k < n) : null };
   }).filter(Boolean);
   const manquent = x.rep.length - items.length;
-  $app.innerHTML = `${topbarFolder('#/resultats', x.titre, 'Mes résultats')}
+  $app.innerHTML = `${topbarFolder('#/resultats', x.titre, 'Mes notes')}
     <main class="page done">
-      ${quizNoteHtml({ id: x.id, items, fini: true }, isRandom(x.id), { revue: `Série du ${dateCourte(x.date)}` })}
+      ${quizNoteHtml({ id: x.id, items, fini: true }, isRandom(x.id), { revue: `Série du ${dateCourte(x.date)}`, note: x.note })}
       ${manquent ? `<p class="hint center">${plural(manquent, 'question')} modifiée${manquent > 1 ? 's' : ''} depuis, non affichée${manquent > 1 ? 's' : ''}.</p>` : ''}
       <div class="stack">
         <a class="btn primary wide" href="${esc(refaireHref(x.id))}">Refaire ce quiz</a>
-        <a class="btn ghost wide" href="#/resultats">Retour à mes résultats</a>
+        <a class="btn ghost wide" href="#/resultats">Retour à mes notes</a>
       </div>
     </main>`;
 }
@@ -1583,12 +1597,13 @@ function avance(s) {
   return s.fini ? `Toutes les questions sont faites : tu repars à 0/${total}` : `${done}/${total} questions faites`;
 }
 /** Fin de série : note sur 20 (sans erreur 1 point, une erreur 0,5, deux ou plus 0) et détail par question. */
-function quizNoteHtml(s, random, { revue = '' } = {}) {
+function quizNoteHtml(s, random, { revue = '', note: noteGardee = null } = {}) {
   const fmt = (x) => String(x).replace('.', ',');
   const rows = s.items.map((it, idx) => ({ it, idx,
     pts: it.answer ? quiz.points(it.q, it.answer) : null, err: it.answer ? quiz.errors(it.q, it.answer) : null }));
   const done = rows.filter((r) => r.pts != null);
-  const note = seriesNote(s);
+  // Revue depuis « Mes notes » : la note gardée à la fin de la série (une question modifiée depuis ne la change pas).
+  const note = noteGardee ?? seriesNote(s);
   const count = (p) => done.filter((r) => r.pts === p).length;
   const cls = (p) => (p === 1 ? 'p1' : p === 0.5 ? 'p05' : 'p0');
   const detail = ({ it, pts, err }) => {
@@ -1684,7 +1699,7 @@ function quizGrade(g) {
       ...s.grades.flatMap((n, k) => Array.from({ length: n }, () => ({ path: `quiz-fini-note-${k}`, title: GRADE_NAMES[k] })))]);
     // Note de la série (Worker des stats) : moyennes des quizz par UE.
     const note = seriesNote(s);
-    if (note != null) window.memoCollectives?.shareQuiz(seriesUe(s.id), Math.round(note * 100));
+    if (note != null) window.memoCollectives?.shareQuiz(seriesUe(s.id), Math.round(note * 100), s.items.length);
     if (note != null) garderNoteQuiz(s, note); // « Mes notes »
   }
   window.scrollTo(0, 0);
@@ -1948,7 +1963,7 @@ function importExtras(text) {
   if (Array.isArray(d.annales)) {
     const parCle = new Map(lireCle(RESULTATS_KEY, []).filter((x) => x && typeof x.cle === 'string').map((x) => [x.cle, x]));
     for (const x of d.annales) {
-      if (!x || typeof x.cle !== 'string' || typeof x.href !== 'string' || !/^annales(?:-nf)?\//.test(x.href) || !Number.isFinite(x.note)) continue;
+      if (!x || typeof x.cle !== 'string' || typeof x.href !== 'string' || !ANNALE_HREF.test(x.href) || !noteValide(x.note)) continue;
       const cur = parCle.get(x.cle);
       if (!cur || String(x.date || '') > String(cur.date || '')) parCle.set(x.cle, x);
     }
@@ -1957,8 +1972,10 @@ function importExtras(text) {
   if (Array.isArray(d.quizNotes)) {
     const parCle = new Map(lireNotesQuiz().map((x) => [x.cle, x]));
     for (const x of d.quizNotes) {
-      if (!x || typeof x.cle !== 'string' || typeof x.id !== 'string' || typeof x.titre !== 'string' || !Number.isFinite(x.note) || parCle.has(x.cle)) continue;
-      parCle.set(x.cle, { cle: x.cle, id: x.id, titre: x.titre, note: x.note, date: String(x.date || ''), ...(Array.isArray(x.rep) ? { rep: x.rep } : {}) });
+      if (!x || typeof x.cle !== 'string' || typeof x.id !== 'string' || typeof x.titre !== 'string' || !noteValide(x.note) || parCle.has(x.cle)) continue;
+      const rep = Array.isArray(x.rep) && x.rep.length <= 100 && x.rep.every((e) => Array.isArray(e) && typeof e[0] === 'string') ? x.rep : null;
+      parCle.set(x.cle, { cle: x.cle, id: x.id, titre: x.titre, note: x.note, date: String(x.date || ''),
+        ...(Number.isInteger(x.nq) && x.nq > 0 && x.nq <= 100 ? { nq: x.nq } : {}), ...(rep ? { rep } : {}) });
     }
     const toutes = [...parCle.values()].sort((a, b) => String(a.date).localeCompare(String(b.date)));
     // Réponses gardées pour la dernière série de chaque quiz seulement, comme sur l'appareil.
