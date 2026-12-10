@@ -135,19 +135,24 @@ function stats(deckId) {
   return { total: cs.length, due, dueAvail, backlog: due - dueAvail, fresh, newAvail, todo: dueAvail + newAvail };
 }
 
-/* « Flashcards aléatoires » : les cartes des cours partagés, tirées au hasard (sans les Schémas).
-   « mix » tire dans toutes les UE ; « mix~S1~3.3 » dans les cours d'une UE (#/review/mix~S1~3.3). */
+/* « Flashcards aléatoires » : les cartes des cours partagés, tirées au hasard (sans Scores ni Schémas).
+   « mix~S1 » tire dans les cours d'un semestre (ligne en haut du semestre, #/review/mix~S1) ;
+   « mix~S1~3.3 » dans ceux d'une UE (en haut de l'UE). « mix » (toutes les UE) ne sert plus qu'aux anciens liens. */
 const MIX = 'mix';
 const MIX_NAME = 'Flashcards aléatoires';
 const isMix = (id) => id === MIX || String(id).startsWith(`${MIX}~`);
-const mixId = (sem, ue) => `${MIX}~${sem}~${ue}`;
-const mixUe = (id) => (id === MIX ? null : id.split('~').slice(1)); // [sem, ue]
-const mixName = (id) => (id === MIX ? MIX_NAME : `${MIX_NAME} ${ueLabel(mixUe(id)[1])}`);
+const mixId = (sem, ue) => (ue ? `${MIX}~${sem}~${ue}` : `${MIX}~${sem}`);
+const mixUe = (id) => (id === MIX ? null : id.split('~').slice(1)); // [sem, ue ou rien]
+const mixName = (id) => {
+  if (id === MIX) return MIX_NAME;
+  const [sem, ue] = mixUe(id);
+  return `${MIX_NAME} ${ue ? ueLabel(ue) : sem}`;
+};
 const inMix = (id, loc, src) => {
   if (!src || isFcCat(loc.sem)) return false;
   if (id === MIX) return true;
   const [sem, ue] = mixUe(id);
-  return loc.sem === sem && loc.ue === ue;
+  return loc.sem === sem && (!ue || loc.ue === ue);
 };
 const mixDecks = (id = MIX) => store.decks().filter((d) => inMix(id, locate(d), d.source));
 function mixStats(precomputed = null, id = MIX) {
@@ -183,14 +188,14 @@ function render() {
   // L'écran d'un cours n'existe plus : ouvrir un cours lance directement sa révision.
   if (r.view === 'deck' && store.deck(r.id)) { location.replace(`#/review/${enc(r.id)}`); return; }
   if (r.view === 'review' && ((isMix(r.id) && mixDecks(r.id).length) || store.deck(r.id))) return renderReview(r.id);
-  if (r.view === 'fc-aleatoire') return renderMixMenu();
+  if (r.view === 'fc-aleatoire') { location.replace('#/fc'); return; } // ancien menu : tirages dans les semestres et les UE
   if (r.view === 'f' && r.id) return r.sub ? renderUE(r.id, r.sub, rubrique(r.item)) : renderFolder(r.id);
   if (r.view === 'fc') return renderFlashcards();
   if (r.view === 'quiz') return r.item && !rubrique(r.item) ? renderQuizSession(`${r.id}/${r.sub}/${r.item}`) : renderQuizMenu(r.id, r.sub, rubrique(r.item));
-  if (r.view === 'quiz-aleatoire') return r.id ? renderQuizSession(randomId(r.id, r.sub)) : renderRandomMenu();
+  if (r.view === 'quiz-aleatoire') { if (r.id) return renderQuizSession(randomId(r.id, r.sub)); location.replace('#/quiz'); return; }
   if (r.view === 'recherche') return renderSearch(searchQuery);
   if (r.view === 'carte' && r.id) return renderCard(r.id);
-  if (r.view === 'resultats') return renderResults();
+  if (r.view === 'resultats') return r.id === 'quiz' && r.sub ? renderRevueQuiz(r.sub) : renderResults();
   if (r.view === 'fiches') return fiches.render(r.id, r.sub, r.item);
   if (r.view === 'annales-menu') return renderAnnalesMenu();
   if (COLLECTIONS[r.view]) {
@@ -255,8 +260,8 @@ function locate(d) {
 }
 // Catégorie à un seul paquet (ex. « Scores ») : l'accueil ouvre directement le paquet.
 const isSingleCategory = (sem) => !/^S\d+$/i.test(sem) && sem !== 'perso' && sem !== 'partages';
-// Catégories rangées tout en haut de « Flashcards » plutôt que sur l'accueil.
-const FC_CATS = ['Schemas'];
+// Catégories rangées tout en haut de « Flashcards » (dans cet ordre) plutôt que sur l'accueil.
+const FC_CATS = ['Scores', 'Schemas'];
 const isFcCat = (sem) => FC_CATS.includes(sem);
 
 // Dossiers en ASCII sur le serveur, nom accentué dans l'app.
@@ -598,8 +603,39 @@ const dateCourte = (iso) => {
   return isNaN(d) ? '' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
 };
 const note2 = (n) => n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-// Vert au-dessus de 14, orange entre 10 et 14, rouge en dessous.
-const tonNote = (n) => (n >= 14 ? 'bon' : n >= 10 ? 'moyen' : 'faible');
+// Notes dans un encadré sobre ; seul le chiffre prend une couleur (demandé le 10 déc.) : rouge sous 8,
+// orange de 8 à moins de 10, couleur du texte de 10 à 15, vert au-dessus de 15.
+const tonNote = (n) => (n < 8 ? ' rouge' : n < 10 ? ' orange' : n > 15 ? ' vert' : '');
+const noteHtml = (n) => `<span class="note${tonNote(n)}">${note2(n)}<small>/20</small></span>`;
+
+/* ---------- Mes notes aux quizz ---------- */
+// Chaque série de quiz terminée : sa note sur 20 et, pour la dernière série de chaque quiz seulement,
+// les réponses cochées (clé de la question, propositions cochées, ordre d'affichage) pour les revoir.
+const QUIZ_NOTES_KEY = 'memo-quiz-notes-v1';
+const lireNotesQuiz = () => {
+  try {
+    return (JSON.parse(localStorage.getItem(QUIZ_NOTES_KEY)) || [])
+      .filter((x) => x && typeof x.cle === 'string' && typeof x.id === 'string' && Number.isFinite(x.note));
+  } catch { return []; }
+};
+function garderNoteQuiz(s, note) {
+  const liste = lireNotesQuiz();
+  for (const x of liste) if (x.id === s.id) delete x.rep; // les réponses d'avant ne servent plus (taille du stockage)
+  liste.push({
+    cle: `${s.id}#${Date.now()}`, id: s.id, note, date: new Date().toISOString(),
+    titre: isRandom(s.id) ? randomTitle(s.id) : quizTitle(s.id),
+    rep: s.items.map((it) => [it.q.key, it.answer || null, it.order]),
+  });
+  try { localStorage.setItem(QUIZ_NOTES_KEY, JSON.stringify(liste.slice(-300))); } catch {}
+}
+/** UE et semestre d'un quiz pour la ligne de « Mes notes » (« UE 2.2 · S1 », « S1 »). */
+const lieuQuiz = (id) => {
+  const p = isRandom(id) ? id.split('/').slice(1) : id.split('/').slice(0, 2);
+  if (!p.length) return 'Toutes les UE';
+  return p[1] ? `${ueLabel(p[1])} · ${p[0]}` : p[0];
+};
+const refaireHref = (id) => (isRandom(id) ? randomHref(id) : `#/quiz/${id.split('/').map(enc).join('/')}`);
+const QUIZ_NOTES_VISIBLES = 4;
 
 /**
  * Bilan des auto-évaluations : une carte compte une seule fois, pour sa dernière note.
@@ -657,12 +693,70 @@ function renderResults() {
   const lignes = [...parQuiz.values()].sort((a, b) => String(b.date).localeCompare(String(a.date)));
   const moyenne = lignes.length ? lignes.reduce((s, r) => s + r.note, 0) / lignes.length : 0;
 
+  // Quizz : une ligne par quiz (dernière note, nombre de séries, record), les plus récents d'abord.
+  const series = lireNotesQuiz().sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const parId = new Map();
+  for (const x of series) {
+    const p = parId.get(x.id) || { essais: 0, meilleure: x.note };
+    parId.set(x.id, { ...x, essais: p.essais + 1, meilleure: Math.max(p.meilleure, x.note) });
+  }
+  const quizLignes = [...parId.values()].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  // Moyenne par UE (pas de moyenne générale : mêler les UE n'a pas de sens, demandé le 10 déc.) : toutes les séries
+  // d'un quiz de cours ou d'un quizz aléatoire de l'UE ; un tirage sur tout un semestre n'entre dans aucune UE.
+  const parUe = new Map();
+  for (const x of series) {
+    const p = isRandom(x.id) ? x.id.split('/').slice(1) : x.id.split('/').slice(0, 2);
+    if (p.length < 2) continue;
+    const k = p.join('/');
+    const u = parUe.get(k) || { sem: p[0], ue: p[1], n: 0, somme: 0 };
+    u.n += 1; u.somme += x.note;
+    parUe.set(k, u);
+  }
+  const ueMoyennes = [...parUe.values()].sort((a, b) => byKey(a.sem, b.sem) || byKey(a.ue, b.ue));
+  const ligneQuiz = (x, i) => `
+            <li${i >= QUIZ_NOTES_VISIBLES ? ' class="en-plus" hidden' : ''}>
+              <button type="button" class="folder-row result-row" data-action="quiz-note" data-id="${esc(x.cle)}">
+                <span class="folder-icon${isRandom(x.id) ? ' ic-grad' : ''}">${isRandom(x.id) ? ico.shuffle : ico.quiz}</span>
+                <span class="folder-text">
+                  <span class="folder-name">${esc(x.titre)}</span>
+                  <span class="folder-meta">${esc([lieuQuiz(x.id), dateCourte(x.date),
+                    x.essais > 1 ? `${plural(x.essais, 'série')} · record ${note2(x.meilleure)}` : ''].filter(Boolean).join(' · '))}</span>
+                </span>
+                ${noteHtml(x.note)}
+                <span class="folder-chev">${ico.chevron}</span>
+              </button>
+            </li>`;
+  const blocQuiz = quizLignes.length ? `
+        <section class="hero">
+          <span class="eyebrow">Quizz terminés</span>
+          <span class="hero-value">${plural(series.length, 'série')}</span>
+        </section>
+        ${ueMoyennes.length ? `<p class="section-label">Moyenne par UE</p>
+        <ul class="ue-moyennes">${ueMoyennes.map((u) => `
+          <li><span class="ue-m-nom">${esc(ueLabel(u.ue))}</span>${noteHtml(u.somme / u.n)}
+            <span class="ue-m-meta">${esc(`${u.sem} · ${plural(u.n, 'série')}`)}</span></li>`).join('')}
+        </ul>` : ''}
+        <p class="section-label">Touchez un quiz pour le refaire ou revoir vos réponses</p>
+        <ul class="folder-list" id="quiz-notes">${quizLignes.map(ligneQuiz).join('')}</ul>
+        ${quizLignes.length > QUIZ_NOTES_VISIBLES ? `<button type="button" class="btn ghost wide" data-action="quiz-notes-plus"
+          aria-expanded="false" aria-controls="quiz-notes">Afficher plus (${quizLignes.length - QUIZ_NOTES_VISIBLES})</button>` : ''}` : '';
+  const effacer = confirmClearResults
+    ? `<div class="quiz-confirm" role="alert">
+              <p><strong>Effacer toutes vos notes de quizz et d'annales ?</strong> Les quizz, les annales et vos auto-évaluations sont conservés.</p>
+              <div class="quiz-confirm-actions">
+                <button type="button" class="btn danger small" data-action="clear-results-yes">Oui, effacer</button>
+                <button type="button" class="btn ghost small" data-action="clear-results-no">Annuler</button>
+              </div>
+            </div>`
+    : `<button class="btn ghost wide danger-text" data-action="clear-results">Effacer mes résultats</button>`;
+
   // Les quiz sont comptés question par question, dès l'auto-évaluation (pas besoin de finir la série).
   const graphe = grapheEvaluations() + grapheEvaluations(quiz.bilan(), 'Mes quizz', 'question');
 
   $app.innerHTML = `${topbarFolder('#/', 'Mes résultats')}
     <main class="page">
       ${graphe}
+      ${blocQuiz}
       ${lignes.length ? `
         <section class="hero">
           <span class="eyebrow">Annales faites</span>
@@ -684,29 +778,48 @@ function renderResults() {
                     r.essais > 1 ? `${r.essais} essais · record ${note2(r.meilleure)}` : '',
                   ].filter(Boolean).join(' · '))}</span>
                 </span>
-                <span class="note ${tonNote(r.note)}">${note2(r.note)}<small>/20</small></span>
+                ${noteHtml(r.note)}
                 <span class="folder-chev">${ico.chevron}</span>
               </a>
             </li>`).join('')}
         </ul>
-        ${confirmClearResults
-          ? `<div class="quiz-confirm" role="alert">
-              <p><strong>Effacer toutes vos notes d'annales ?</strong> Les annales elles-mêmes sont conservées.</p>
-              <div class="quiz-confirm-actions">
-                <button type="button" class="btn danger small" data-action="clear-results-yes">Oui, effacer</button>
-                <button type="button" class="btn ghost small" data-action="clear-results-no">Annuler</button>
-              </div>
-            </div>`
-          : `<button class="btn ghost wide danger-text" data-action="clear-results">Effacer mes résultats</button>`}`
-      : `<section class="empty">
+        ${effacer}`
+      : quizLignes.length ? effacer : `<section class="empty">
           <div class="empty-art">🏅</div>
-          <h2>${graphe ? 'Pas encore d\'annale faite' : 'Pas encore de résultat'}</h2>
-          <p>Faites une annale et validez-la : votre note s'affichera ici, avec un lien pour la refaire.</p>
+          <h2>${graphe ? 'Pas encore de quiz ni d\'annale terminé' : 'Pas encore de résultat'}</h2>
+          <p>Terminez une série de quiz ou validez une annale : votre note s'affichera ici, avec un lien pour la refaire.</p>
           <div class="stack">
             <a class="btn primary wide" href="#/annales">Voir les annales officielles</a>
             <a class="btn soft wide" href="#/annales-nf">Annales non officielles</a>
           </div>
         </section>`}
+    </main>`;
+}
+
+/** Réponses cochées de la dernière série d'un quiz (depuis « Mes notes ») : même détail qu'en fin de série. */
+function renderRevueQuiz(cle) {
+  session = null;
+  const x = lireNotesQuiz().find((n) => n.cle === cle);
+  if (!x || !Array.isArray(x.rep)) { location.replace('#/resultats'); return; }
+  const all = quiz.loadedQuizzes();
+  if (!all) return quizLoading('#/resultats', 'Mes résultats');
+  const parCle = new Map(all.flatMap((z) => z.questions.map((q) => [q.key, q])));
+  const items = x.rep.map(([key, answer, order]) => {
+    const q = parCle.get(key);
+    if (!q) return null; // question modifiée ou retirée depuis
+    const n = q.opts.length;
+    const ordre = Array.isArray(order) && order.length === n && order.every((k) => Number.isInteger(k) && k >= 0 && k < n) ? order : q.opts.map((_, k) => k);
+    return { q, order: ordre, answer: Array.isArray(answer) ? answer.filter((k) => Number.isInteger(k) && k >= 0 && k < n) : null };
+  }).filter(Boolean);
+  const manquent = x.rep.length - items.length;
+  $app.innerHTML = `${topbarFolder('#/resultats', x.titre, 'Mes résultats')}
+    <main class="page done">
+      ${quizNoteHtml({ id: x.id, items, fini: true }, isRandom(x.id), { revue: `Série du ${dateCourte(x.date)}` })}
+      ${manquent ? `<p class="hint center">${plural(manquent, 'question')} modifiée${manquent > 1 ? 's' : ''} depuis, non affichée${manquent > 1 ? 's' : ''}.</p>` : ''}
+      <div class="stack">
+        <a class="btn primary wide" href="${esc(refaireHref(x.id))}">Refaire ce quiz</a>
+        <a class="btn ghost wide" href="#/resultats">Retour à mes résultats</a>
+      </div>
     </main>`;
 }
 
@@ -803,10 +916,10 @@ function renderHome() {
           [`${fcUes.size} UE`, plural(fcRows.length, 'cours')].join(' · '),
           sumTodo(fcRows) + sumTodo(FC_CATS.flatMap((k) => sems.get(k) || [])), ico.cards) : ''}
         ${quizHomeRow()}
-        ${fichesHomeRow()}
         ${annalesRow}
         ${cats.map((k) => catRow(k, sems.get(k))).join('')}
       </ul>
+      ${fichesCta()}
       <a class="duel-cta" href="#/duel">
         <span class="duel-cta-vs" aria-hidden="true">1v1</span>
         <span class="folder-text"><span class="folder-name">DUEL 1 contre 1</span><span class="folder-meta">Affronte quelqu’un en direct sur un quiz</span></span>
@@ -824,7 +937,7 @@ function catRow(k, rs) {
   return folderRow(`#/f/${enc(k)}`, semLabel(k), plural(rs.length, 'paquet'), sumTodo(rs), ico.folder);
 }
 
-/** Flashcards : les catégories rangées ici (ex. « Schémas »), puis un dossier par semestre (+ « Mes paquets »). */
+/** Flashcards : les catégories rangées ici (Scores, Schémas), puis un dossier par semestre (+ « Mes paquets »). */
 function renderFlashcards() {
   session = null;
   const all = allRows();
@@ -839,8 +952,6 @@ function renderFlashcards() {
       ${hero(sumTodo(rows) + sumTodo(catRows))}
       <ul class="folder-list">
         ${FC_CATS.filter((k) => catSems.has(k)).map((k) => catRow(k, catSems.get(k))).join('')}
-        ${(() => { const ms = mixStats(all); return ms.decks > 1 ? folderRow('#/fc-aleatoire', MIX_NAME,
-          'Toutes les UE ou une seule UE', ms.todo, ico.shuffle) : ''; })()}
         ${sortSems(sems.keys()).map((k) => {
           const rs = sems.get(k);
           const ues = new Set(rs.map((r) => r.loc.ue).filter(Boolean));
@@ -852,11 +963,16 @@ function renderFlashcards() {
     </main>`;
 }
 
-/** Ligne « Fiches » de l'accueil, d'après la liste gardée en mémoire. */
-function fichesHomeRow() {
+/** Bouton « Fiches » de l'accueil, entre la liste et le duel, dans le même style que lui (carte à part, logo en
+ *  dégradé), d'après la liste gardée en mémoire. */
+function fichesCta() {
   const { cats, fiches: fs } = fiches.knownList();
   if (!cats.length) return '';
-  return folderRow('#/fiches', 'Fiches', [plural(cats.length, 'catégorie'), plural(fs.length, 'fiche')].join(' · '), 0, ico.fiche);
+  return `<a class="duel-cta" href="#/fiches">
+        <span class="duel-cta-vs" aria-hidden="true">${ico.fiche}</span>
+        <span class="folder-text"><span class="folder-name">Fiches</span><span class="folder-meta">${[plural(cats.length, 'catégorie'), plural(fs.length, 'fiche')].join(' · ')}</span></span>
+        <span class="duel-big-chev">${ico.chevron}</span>
+      </a>`;
 }
 
 /** Annales : le choix entre les sujets officiels et non officiels. */
@@ -951,10 +1067,15 @@ function renderFolder(sem) {
   }
   const loose = rows.filter((r) => !r.loc.ue);
   const back = isSingleCategory(sem) && !isFcCat(sem) ? '#/' : '#/fc';
+  // Semestre : tirage au hasard dans toutes ses UE, en tête (comme « Quizz aléatoire S1 » dans les quiz).
+  const ms = /^S\d+$/i.test(sem) ? mixStats(rows, mixId(sem)) : null;
 
   $app.innerHTML = `${topbarFolder(back, semLabel(sem), isSingleCategory(sem) ? '' : 'Flashcards')}
     <main class="page">
       ${rows.length ? hero(sumTodo(rows)) : ''}
+      ${ms && ms.decks > 1 ? `<ul class="folder-list">
+        ${folderRow(`#/review/${enc(mixId(sem))}`, mixName(mixId(sem)), `Cartes des ${ues.size} UE du semestre`, ms.todo, ico.shuffle, 'ic-grad')}
+      </ul>` : ''}
       ${ues.size ? `
         <ul class="folder-list">
           ${[...ues.keys()].sort(byKey).map((ue) => {
@@ -982,9 +1103,13 @@ function renderUE(sem, ue, group = null) {
   }
   const groups = rubriquesOf(rows, (r) => r.loc.group);
   const loose = rows.filter((r) => !r.loc.group);
+  const ms = mixStats(rows, mixId(sem, ue));
   $app.innerHTML = `${topbarFolder(`#/f/${enc(sem)}`, ueLabel(ue), semLabel(sem))}
     <main class="page">
       ${hero(sumTodo(rows))}
+      ${ms.decks > 1 ? `<ul class="folder-list">
+        ${folderRow(`#/review/${enc(mixId(sem, ue))}`, mixName(mixId(sem, ue)), plural(ms.decks, 'cours'), ms.todo, ico.shuffle, 'ic-grad')}
+      </ul>` : ''}
       ${groups.length ? `<ul class="folder-list">${groups.map((g) => {
         const rs = rows.filter((r) => r.loc.group === g);
         return folderRow(`${ueHref}/~${enc(g)}`, g, plural(rs.length, 'cours'), sumTodo(rs));
@@ -1008,33 +1133,6 @@ function shuffle(a) {
     [a[i], a[j]] = [a[j], a[i]];
   }
   return a;
-}
-
-/** Flashcards aléatoires : toutes les UE en tête, puis une ligne par UE. */
-function renderMixMenu() {
-  session = null;
-  const all = allRows();
-  const ues = [...new Set(all.filter((r) => r.d.source && r.loc.ue && !isFcCat(r.loc.sem)).map((r) => `${r.loc.sem}~${r.loc.ue}`))]
-    .sort((a, b) => byKey(a.split('~')[0], b.split('~')[0]) || byKey(a.split('~')[1], b.split('~')[1]));
-  if (!ues.length) { location.hash = '#/fc'; return; }
-  const sems = new Set(ues.map((k) => k.split('~')[0]));
-  const tout = mixStats(all);
-  $app.innerHTML = `${topbarFolder('#/fc', MIX_NAME, 'Flashcards')}
-    <main class="page">
-      <ul class="folder-list">
-        ${folderRow(`#/review/${MIX}`, 'Flashcards aléatoires toutes les UE', 'Cartes de tous les cours', tout.todo, ico.shuffle)}
-      </ul>
-      <p class="section-label">Par UE</p>
-      <ul class="folder-list">
-        ${ues.map((k) => {
-          const [sem, ue] = k.split('~');
-          const id = mixId(sem, ue);
-          const ms = mixStats(all, id);
-          const label = sems.size > 1 ? `${mixName(id)} · ${semLabel(sem)}` : mixName(id);
-          return folderRow(`#/review/${enc(id)}`, label, plural(ms.decks, 'cours'), ms.todo, ico.shuffle);
-        }).join('')}
-      </ul>
-    </main>`;
 }
 
 function buildSession(deckId) {
@@ -1086,9 +1184,9 @@ function renderReview(id) {
   const mix = isMix(id);
   const d = mix ? { name: mixName(id) } : store.deck(id);
   // En fermant, on revient au menu d'où part la révision (UE, accueil, recherche…).
-  // À défaut (lien direct, rechargement) : « Flashcards » pour les flashcards aléatoires,
-  // l'accueil pour « Scores », le dossier de l'UE pour un cours.
-  const backHref = menuPrecedent || (mix ? '#/fc-aleatoire' : folderHref(d));
+  // À défaut (lien direct, rechargement) : le semestre ou l'UE du tirage pour les flashcards aléatoires,
+  // « Flashcards » pour Scores et Schémas, le dossier de l'UE pour un cours.
+  const backHref = menuPrecedent || (mix ? (id === MIX ? '#/fc' : `#/f/${mixUe(id).map(enc).join('/')}`) : folderHref(d));
   const c = session.queue.length ? store.card(session.queue[0]) : null;
 
   if (!c) {
@@ -1228,20 +1326,25 @@ function grade(g) {
 
 /* ---------- Quizz : QCM et QCU, correction immédiate ---------- */
 
-// Quiz aléatoire : « aleatoire » tire dans toutes les UE (adresse #/quiz-aleatoire/tout),
-// « aleatoire/S1/3.3 » dans les quiz d'une UE (adresse #/quiz-aleatoire/S1/3.3).
+// Quiz aléatoire : « aleatoire/S1 » tire dans les quiz d'un semestre (en tête du semestre, #/quiz-aleatoire/S1),
+// « aleatoire/S1/3.3 » dans ceux d'une UE (en tête de l'UE, #/quiz-aleatoire/S1/3.3).
+// « aleatoire » (toutes les UE, #/quiz-aleatoire/tout) ne sert plus qu'aux anciens liens et aux séries en cours.
 const QUIZ_RANDOM = 'aleatoire';
 const QUIZ_SIZE = 20; // questions par série, quiz de cours ou aléatoire
 const isRandom = (id) => id === QUIZ_RANDOM || id.startsWith(`${QUIZ_RANDOM}/`);
-const randomId = (sem, ue) => (sem === 'tout' || !ue ? QUIZ_RANDOM : `${QUIZ_RANDOM}/${sem}/${ue}`);
+const randomId = (sem, ue) => (sem === 'tout' ? QUIZ_RANDOM : ue ? `${QUIZ_RANDOM}/${sem}/${ue}` : `${QUIZ_RANDOM}/${sem}`);
 const randomHref = (id) => (id === QUIZ_RANDOM ? '#/quiz-aleatoire/tout' : `#/quiz-aleatoire/${id.split('/').slice(1).map(enc).join('/')}`);
-/** Questions où tirer : toutes, ou celles d'une UE. */
+/** Questions où tirer : toutes, celles d'un semestre ou celles d'une UE. */
 const randomPool = (id, all) => {
   if (id === QUIZ_RANDOM) return all.flatMap((z) => z.questions);
   const [, sem, ue] = id.split('/');
-  return all.filter((z) => z.sem === sem && z.ue === ue).flatMap((z) => z.questions);
+  return all.filter((z) => z.sem === sem && (!ue || z.ue === ue)).flatMap((z) => z.questions);
 };
-const randomTitle = (id) => (id === QUIZ_RANDOM ? 'Quiz aléatoire' : `Quizz aléatoire ${ueLabel(id.split('/')[2])}`);
+const randomTitle = (id) => {
+  if (id === QUIZ_RANDOM) return 'Quiz aléatoire';
+  const [, sem, ue] = id.split('/');
+  return `Quizz aléatoire ${ue ? ueLabel(ue) : sem}`;
+};
 const randomMeta = (id, zs) => {
   const run = quiz.runInfo(id);
   if (run) return `En cours : question ${run.i + 1}/${run.n}`;
@@ -1300,7 +1403,6 @@ function renderQuizMenu(sem, ue, group = null) {
       <main class="page">
         <p class="hint center">QCM et QCU corrigés tout de suite, avec la source du cours.</p>
         <ul class="folder-list">
-          ${folderRow('#/quiz-aleatoire', 'Quiz aléatoire', 'Toutes les UE ou une seule UE', 0, ico.shuffle)}
           ${sems.map((s) => {
             const zs = all.filter((z) => z.sem === s);
             const ues = new Set(zs.map((z) => z.ue));
@@ -1317,6 +1419,9 @@ function renderQuizMenu(sem, ue, group = null) {
     const ues = [...new Set(zs.map((z) => z.ue))].sort(byKey);
     $app.innerHTML = `${topbarFolder('#/quiz', semLabel(sem), 'Quizz')}
       <main class="page">
+        <ul class="folder-list">
+          ${folderRow(randomHref(randomId(sem)), randomTitle(randomId(sem)), randomMeta(randomId(sem), zs), 0, ico.shuffle, 'ic-grad')}
+        </ul>
         <ul class="folder-list">
           ${ues.map((u) => {
             const zu = zs.filter((z) => z.ue === u);
@@ -1349,34 +1454,6 @@ function renderQuizMenu(sem, ue, group = null) {
     </main>`;
 }
 
-/** Quiz aléatoire : toutes les UE en tête, puis un tirage par UE. */
-function renderRandomMenu() {
-  qsession = null;
-  const all = quiz.loadedQuizzes();
-  if (!all) return quizLoading('#/quiz', 'Quiz aléatoire');
-  if (!all.length) { location.hash = '#/quiz'; return; }
-  relireQuiz();
-  const ues = [...new Set(all.map((z) => `${z.sem}/${z.ue}`))]
-    .sort((a, b) => byKey(a.split('/')[0], b.split('/')[0]) || byKey(a.split('/')[1], b.split('/')[1]));
-  const sems = new Set(ues.map((k) => k.split('/')[0]));
-  $app.innerHTML = `${topbarFolder('#/quiz', 'Quiz aléatoire', 'Quizz')}
-    <main class="page">
-      <ul class="folder-list">
-        ${folderRow(randomHref(QUIZ_RANDOM), 'Quizz aléatoire toutes les UE', randomMeta(QUIZ_RANDOM, all), 0, ico.shuffle)}
-      </ul>
-      <p class="section-label">Par UE</p>
-      <ul class="folder-list">
-        ${ues.map((k) => {
-          const [sem, ue] = k.split('/');
-          const id = randomId(sem, ue);
-          const zs = all.filter((z) => z.sem === sem && z.ue === ue);
-          const label = sems.size > 1 ? `${randomTitle(id)} · ${semLabel(sem)}` : randomTitle(id);
-          return folderRow(randomHref(id), label, randomMeta(id, zs), 0, ico.shuffle);
-        }).join('')}
-      </ul>
-    </main>`;
-}
-
 /** Une série de 20 questions au plus : celles d'un cours pas encore faites, ou un tirage dans tous les cours ou dans une UE. */
 function buildQuizSession(id, fresh = false) {
   const all = quiz.loadedQuizzes();
@@ -1399,9 +1476,9 @@ function renderQuizSession(id) {
   const all = quiz.loadedQuizzes();
   const random = isRandom(id);
   const back = menuPrecedent && menuPrecedent.startsWith('#/quiz') ? menuPrecedent
-    : random ? '#/quiz-aleatoire' : `#/quiz/${id.split('/').slice(0, 2).map(enc).join('/')}${quizBySlug(id)?.group ? `/~${enc(quizBySlug(id).group)}` : ''}`;
+    : random ? (id === QUIZ_RANDOM ? '#/quiz' : `#/quiz/${id.split('/').slice(1).map(enc).join('/')}`) : `#/quiz/${id.split('/').slice(0, 2).map(enc).join('/')}${quizBySlug(id)?.group ? `/~${enc(quizBySlug(id).group)}` : ''}`;
   if (!all) return quizLoading(back, 'Quizz');
-  if (random ? !randomPool(id, all).length : !quizBySlug(id)) { location.hash = random ? '#/quiz-aleatoire' : '#/quiz'; return; }
+  if (random ? !randomPool(id, all).length : !quizBySlug(id)) { location.hash = '#/quiz'; return; }
   if (!qsession || qsession.id !== id) qsession = buildQuizSession(id);
   const s = qsession;
   const title = random ? randomTitle(id) : quizTitle(id);
@@ -1497,15 +1574,16 @@ function seriesNote(s) {
   const pts = s.items.filter((it) => it.answer).map((it) => quiz.points(it.q, it.answer));
   return pts.length ? Math.round((pts.reduce((a, b) => a + b, 0) / pts.length) * 40) / 2 : null;
 }
-/** UE d'une série pour les statistiques : « S1/3.3 » (quiz de cours ou aléatoire de l'UE), « mix » (aléatoire toutes les UE). */
-const seriesUe = (id) => (id === QUIZ_RANDOM ? 'mix' : (isRandom(id) ? id.split('/').slice(1, 3) : id.split('/').slice(0, 2)).join('/'));
+/** UE d'une série pour les statistiques : « S1/3.3 » (quiz de cours ou aléatoire de l'UE), « mix » pour un tirage
+ *  sur un semestre (ou toutes les UE, anciennes séries). */
+const seriesUe = (id) => (!isRandom(id) ? id.split('/').slice(0, 2).join('/') : id.split('/').length === 3 ? id.split('/').slice(1).join('/') : 'mix');
 /** Avancement affiché en fin de série d'un cours. */
 function avance(s) {
   const { done, total } = quiz.progress(quizBySlug(s.id));
   return s.fini ? `Toutes les questions sont faites : tu repars à 0/${total}` : `${done}/${total} questions faites`;
 }
 /** Fin de série : note sur 20 (sans erreur 1 point, une erreur 0,5, deux ou plus 0) et détail par question. */
-function quizNoteHtml(s, random) {
+function quizNoteHtml(s, random, { revue = '' } = {}) {
   const fmt = (x) => String(x).replace('.', ',');
   const rows = s.items.map((it, idx) => ({ it, idx,
     pts: it.answer ? quiz.points(it.q, it.answer) : null, err: it.answer ? quiz.errors(it.q, it.answer) : null }));
@@ -1535,8 +1613,8 @@ function quizNoteHtml(s, random) {
     <div class="qn-hero">
       <div class="qn-note">${note == null ? '—' : fmt(note)}<small> / 20</small></div>
       <div class="muted">${plural(s.items.length, 'question')}</div>
-      <h2>${random || s.fini ? 'Quiz terminé' : 'Série terminée'}</h2>
-      ${random ? '' : `<p class="qn-avance">${avance(s)}</p>`}
+      <h2>${revue ? esc(revue) : random || s.fini ? 'Quiz terminé' : 'Série terminée'}</h2>
+      ${random || revue ? '' : `<p class="qn-avance">${avance(s)}</p>`}
       <p class="qn-bareme">Barème : sans erreur 1 point · une erreur 0,5 · deux erreurs ou plus 0</p>
     </div>
     <div class="qn-split">
@@ -1607,6 +1685,7 @@ function quizGrade(g) {
     // Note de la série (Worker des stats) : moyennes des quizz par UE.
     const note = seriesNote(s);
     if (note != null) window.memoCollectives?.shareQuiz(seriesUe(s.id), Math.round(note * 100));
+    if (note != null) garderNoteQuiz(s, note); // « Mes notes »
   }
   window.scrollTo(0, 0);
   render();
@@ -1839,7 +1918,7 @@ function settingsModal() {
 /* ---------- Sauvegarde complète : flashcards (store.js), plus quiz et notes d'annales ---------- */
 // Avant, seules les flashcards partaient dans le fichier : la progression des quiz et les notes d'annales
 // étaient perdues en changeant d'appareil.
-const EXTRAS = { quiz: 'memo-quiz-v1', quizTours: 'memo-quiz-tour-v1', annales: RESULTATS_KEY };
+const EXTRAS = { quiz: 'memo-quiz-v1', quizTours: 'memo-quiz-tour-v1', annales: RESULTATS_KEY, quizNotes: QUIZ_NOTES_KEY };
 const lireCle = (cle, vide) => { try { return JSON.parse(localStorage.getItem(cle)) || vide; } catch { return vide; } };
 const cleSure = (k) => typeof k === 'string' && k.length < 300 && !['__proto__', 'constructor', 'prototype'].includes(k);
 function exportComplet() {
@@ -1874,6 +1953,18 @@ function importExtras(text) {
       if (!cur || String(x.date || '') > String(cur.date || '')) parCle.set(x.cle, x);
     }
     ecrire(RESULTATS_KEY, [...parCle.values()].sort((a, b) => String(a.date || '').localeCompare(String(b.date || ''))).slice(-300));
+  }
+  if (Array.isArray(d.quizNotes)) {
+    const parCle = new Map(lireNotesQuiz().map((x) => [x.cle, x]));
+    for (const x of d.quizNotes) {
+      if (!x || typeof x.cle !== 'string' || typeof x.id !== 'string' || typeof x.titre !== 'string' || !Number.isFinite(x.note) || parCle.has(x.cle)) continue;
+      parCle.set(x.cle, { cle: x.cle, id: x.id, titre: x.titre, note: x.note, date: String(x.date || ''), ...(Array.isArray(x.rep) ? { rep: x.rep } : {}) });
+    }
+    const toutes = [...parCle.values()].sort((a, b) => String(a.date).localeCompare(String(b.date)));
+    // Réponses gardées pour la dernière série de chaque quiz seulement, comme sur l'appareil.
+    const derniere = new Map(toutes.map((x) => [x.id, x.cle]));
+    for (const x of toutes) if (derniere.get(x.id) !== x.cle) delete x.rep;
+    ecrire(QUIZ_NOTES_KEY, toutes.slice(-300));
   }
   quiz.relireMemoire();
 }
@@ -1925,9 +2016,34 @@ $app.addEventListener('click', (e) => {
     case 'zoom': return safeSrc(el.dataset.src) && openViewer(el.dataset.src);
     case 'clear-results': { confirmClearResults = true; return render(); }
     case 'clear-results-no': { confirmClearResults = false; return render(); }
+    case 'quiz-notes-plus': {
+      const ouvert = el.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('#quiz-notes .en-plus').forEach((li) => { li.hidden = ouvert; });
+      el.setAttribute('aria-expanded', String(!ouvert));
+      el.textContent = ouvert ? `Afficher plus (${document.querySelectorAll('#quiz-notes .en-plus').length})` : 'Afficher moins';
+      return;
+    }
+    case 'quiz-note': {
+      // Touché dans « Mes notes » : refaire le quiz, ou revoir les réponses cochées de la dernière série.
+      const x = lireNotesQuiz().find((n) => n.cle === id);
+      if (!x) return;
+      openModal(`
+        <h2>${esc(x.titre)}</h2>
+        <p class="muted">Dernière série : ${note2(x.note)}/20 · ${esc(dateCourte(x.date))}</p>
+        <div class="menu">
+          <button class="menu-item" value="refaire">Refaire ce quiz</button>
+          ${x.rep ? '<button class="menu-item" value="revoir">Voir mes réponses cochées</button>' : ''}
+        </div>
+        <div class="modal-actions">${cancelBtn}</div>`,
+      (_, v) => {
+        if (v === 'refaire') location.hash = refaireHref(x.id);
+        if (v === 'revoir') location.hash = `#/resultats/quiz/${enc(x.cle)}`;
+      });
+      return;
+    }
     case 'clear-results-yes': {
       confirmClearResults = false;
-      try { localStorage.removeItem(RESULTATS_KEY); } catch {}
+      try { localStorage.removeItem(RESULTATS_KEY); localStorage.removeItem(QUIZ_NOTES_KEY); } catch {}
       toast('Résultats effacés');
       return render();
     }

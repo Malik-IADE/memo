@@ -851,7 +851,7 @@
 
   /* Moyennes des quizz par UE (Worker : « quizHistory », une ligne par UE et par jour, relevé depuis le 28 nov. 2026).
      Chaque série terminée compte sa note sur 20 telle quelle : un quiz de cours ou un quizz
-     aléatoire d'une UE va dans cette UE ; un quizz aléatoire « toutes les UE » va dans la ligne à
+     aléatoire d'une UE va dans cette UE ; un quizz aléatoire d'un semestre (avant le 10 déc. : « toutes les UE ») va dans la ligne à
      part « Quizz mélangés » (ue = 'mix'). Moyenne des séries terminées sur la période choisie. */
   function quizAveragesCard(P, r) {
     const data = DEMO ? demoQuizAverages() : collectiveData ? {history: collectiveData.quizHistory || []} : null;
@@ -867,7 +867,7 @@
     }
     const list = [...rows].map(([ue, o]) => {
       const base = {id: ue, average: o.sum / o.n, participants: o.who, attempts: o.n, n: o.n};
-      if (ue === 'mix') return {...base, name: 'Quizz mélangés', tag: ['Toutes les UE', 'nf']};
+      if (ue === 'mix') return {...base, name: 'Quizz mélangés', tag: ['Tout le semestre', 'nf']}; // « Quizz aléatoire S1 » (avant le 10 déc. : toutes les UE, c'est-à-dire le S1)
       const [sem, num] = ue.split('/');
       return {...base, name: `UE ${num}`, meta: sem};
     }).sort((a, b) => (a.id === 'mix') - (b.id === 'mix') || a.name.localeCompare(b.name, 'fr', {numeric: true}));
@@ -1260,7 +1260,7 @@
             h('li', {}, 'Visite : une personne qui ouvre un écran de l\'app. Vos propres visites comptent aussi.'),
             h('li', {}, 'Révision : une série de flashcards lancée.'),
             h('li', {}, 'Quiz terminé : une série de QCM menée jusqu\'à la dernière question ; ses auto-évaluations sont comptées à ce moment-là, sans les réponses (relevé depuis le 19 novembre 2026).'),
-            h('li', {}, 'Moyennes des quizz par UE : note sur 20 de chaque série terminée, rangée dans son UE (quiz de cours ou quizz aléatoire de l\'UE) ; un quizz aléatoire toutes les UE va dans « Quizz mélangés » (relevé depuis le 28 novembre 2026).'),
+            h('li', {}, 'Moyennes des quizz par UE : note sur 20 de chaque série terminée, rangée dans son UE (quiz de cours ou quizz aléatoire de l\'UE) ; un quizz aléatoire d\'un semestre (avant le 10 décembre : toutes les UE) va dans « Quizz mélangés » (relevé depuis le 28 novembre 2026).'),
             h('li', {}, 'Annale terminée : une annale corrigée par un navigateur dans la journée, d\'après le relevé des notes (depuis le début ; les notes de 0 ne sont pas envoyées).'),
             h('li', {}, 'Duel : chaque partie ou revanche comptée une seule fois, au départ puis à la fin (relevé depuis le 28 novembre 2026).'),
             h('li', {}, 'Quiz, annales et duels abandonnés en cours de route ne comptent pas comme terminés.'))),
