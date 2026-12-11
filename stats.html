@@ -194,6 +194,7 @@
   .rank .i { width: 18px; color: var(--faint); font-size: .78rem; font-variant-numeric: tabular-nums; }
   .rank .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .rank .num { font-weight: 650; font-variant-numeric: tabular-nums; }
+  .rank .uniq { width: 52px; text-align: right; color: var(--muted); font-size: .78rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .rank .pct { width: 42px; text-align: right; color: var(--muted); font-size: .78rem; font-variant-numeric: tabular-nums; }
   .empty { color: var(--muted); font-size: .88rem; margin: 0; padding: 8px 0; }
   .rank-more { display: block; margin: 8px auto 0; border: 0; background: none; cursor: pointer; font-size: .8rem; font-weight: 650; color: var(--accent-ink); padding: 6px 10px; border-radius: 9px; }
@@ -308,6 +309,7 @@
     .exams { grid-template-columns: minmax(0, 1fr); }
   }
   @media (max-width: 560px) {
+    .rank.avec-uniq .pct { display: none; } /* vues et navigateurs uniques : la part en % passe à la trappe sur mobile */
     .wrap { padding-left: 14px; padding-right: 14px; gap: 14px; }
     .controls { width: 100%; }
     .tabs { margin-left: -14px; margin-right: -14px; padding-left: 14px; padding-right: 14px; }
@@ -507,6 +509,10 @@
     const quizGrades = [0, 0, 0, 0];
     let revTotal = 0, examTotal = 0, quizTotal = 0, duelDebut = 0, duelFini = 0, ficheMenus = 0;
     const duelJoueurs = new Set();
+    // Chemin de chaque ligne de classement (« courses|Patient obèse » → « /cours/Patient obèse ») : sert à retrouver
+    // ses navigateurs uniques dans le relevé du Worker.
+    const chemins = new Map();
+    const src = (kind, label, path) => chemins.set(`${kind}|${label}`, path);
     for (const hit of hits || []) {
       const path = decode(hit.path || ''), n = hit.count || 0;
       let m;
@@ -516,7 +522,7 @@
       // Les annales terminées viennent du Worker (voir render).
       if (hit.event) {
         if ((m = path.match(/^\/?quiz-fini-note-([0-3])$/))) quizGrades[Number(m[1])] += n;
-        else if ((m = path.match(/^\/?quiz-fini\/(.+)$/))) { add(quizzes, m[1], n); quizTotal += n; }
+        else if ((m = path.match(/^\/?quiz-fini\/(.+)$/))) { add(quizzes, m[1], n); quizTotal += n; src('quizzes', m[1], `quiz-fini/${m[1]}`); }
         // Duels 1 contre 1 : chaque manche comptée une fois (voir compterDuel dans js/duel.js).
         else if (/^\/?duel-debut$/.test(path)) duelDebut += n;
         else if (/^\/?duel-fini$/.test(path)) duelFini += n;
@@ -531,7 +537,7 @@
       else if ((m = path.match(/^\/quiz\/(S\d+)\/([^/]+)\/~([^/]+)$/i))) add(screens, `Quizz · UE ${m[2]} · ${m[1]} · ${m[3]}`, n);
       else if ((m = path.match(/^\/(S\d+)\/([^/]+)\/~([^/]+)$/i))) add(screens, `Flashcards · UE ${m[2]} · ${m[1]} · ${m[3]}`, n);
       else if ((m = path.match(/^\/revision\/(.+)$/))) {
-        revisions.set(m[1], (revisions.get(m[1]) || 0) + n); revTotal += n;
+        revisions.set(m[1], (revisions.get(m[1]) || 0) + n); revTotal += n; src('revisions', m[1], path);
         for (const st of hit.stats || []) {
           const arr = revDays.get(st.day) || Array(24).fill(0);
           (st.hourly || []).forEach((v, i) => { arr[i] += v || 0; });
@@ -558,18 +564,21 @@
       // d'un médicament est une fiche consultée (classement à part, comme les cours ouverts).
       else if ((m = path.match(/^\/fiches\/([^/]+)$/))) { add(screens, `Fiches · ${ficheNoms?.cats.get(m[1]) || (Object.hasOwn(FICHES_CATS, m[1]) ? FICHES_CATS[m[1]] : m[1])}`, n); ficheMenus += n; }
       else if ((m = path.match(/^\/fiches\/Pharmacologie\/([^/]+)$/))) { add(screens, `Pharmacologie · ${ficheNom('Pharmacologie', m[1])}`, n); ficheMenus += n; }
-      else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) add(fiches, ficheNom(m[1], m[2]), n);
-      else if ((m = path.match(/^\/fiches\/Pharmacologie\/([^/]+)\/([^/]+)$/))) add(meds, `${ficheNoms?.meds.get(m[2]) || m[2].replace(/-/g, ' ')} · ${ficheNom('Pharmacologie', m[1])}`, n);
+      else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) { add(fiches, ficheNom(m[1], m[2]), n); src('fiches', ficheNom(m[1], m[2]), path); }
+      else if ((m = path.match(/^\/fiches\/Pharmacologie\/([^/]+)\/([^/]+)$/))) {
+        const label = `${ficheNoms?.meds.get(m[2]) || m[2].replace(/-/g, ' ')} · ${ficheNom('Pharmacologie', m[1])}`;
+        add(meds, label, n); src('meds', label, path);
+      }
       else if (path === '/flashcards-aleatoires') add(screens, 'Flashcards aléatoires', n);
       else if (path === '/accueil') add(screens, 'Accueil', n);
       else if ((m = path.match(/^\/duel(?:\/(creer|rejoindre|partie))?$/))) add(screens, { creer: 'Duel · créer', rejoindre: 'Duel · rejoindre', partie: 'Duel · partie' }[m[1]] || 'Duel 1 contre 1', n);
-      else if ((m = path.match(/^\/cours\/(.+)$/))) add(courses, m[1], n);
-      else if ((m = path.match(/^\/(S\d+)\/([^/]+)$/i))) add(ues, `UE ${m[2]} · S${m[1].slice(1)}`, n);
+      else if ((m = path.match(/^\/cours\/(.+)$/))) { add(courses, m[1], n); src('courses', m[1], path); }
+      else if ((m = path.match(/^\/(S\d+)\/([^/]+)$/i))) { add(ues, `UE ${m[2]} · S${m[1].slice(1)}`, n); src('ues', `UE ${m[2]} · S${m[1].slice(1)}`, path); }
       else if ((m = path.match(/^\/(perso|partages|Scores|Schemas)$/i))) add(screens, SCREEN_LABELS[m[1].toLowerCase()], n);
     }
     return { revTotal, revDays, revisions: sorted(revisions), courses: sorted(courses), ues: sorted(ues),
       exams: sorted(exams), examTotal, screens: sorted(screens), quizzes: sorted(quizzes), quizTotal, quizGrades, duelDebut, duelFini, duelJoueurs: duelJoueurs.size,
-      fiches: sorted(fiches), meds: sorted(meds), ficheMenus,
+      fiches: sorted(fiches), meds: sorted(meds), ficheMenus, chemins,
       ficheTotal: sumArr([...fiches.values()]), medTotal: sumArr([...meds.values()]) };
   }
   // Grille jour → 24 heures pour la mesure choisie.
@@ -606,7 +615,12 @@
     const P = PERIODS[period], r = range(P.days);
     const q = (a, b) => ({ start: iso(a), end: iso(b) });
     let raw;
-    if (DEMO) raw = { ...demoData(P.days, r), visitors: demoVisitors(P.days, r) };
+    if (DEMO) {
+      raw = { ...demoData(P.days, r), visitors: demoVisitors(P.days, r) };
+      // Navigateurs uniques fictifs : un peu plus de la moitié des vues de chaque contenu.
+      raw.visitors.contenus = raw.hits.map((x) => ({ path: x.path.replace(/^\//, x.event ? '' : '/'), browsers: Math.ceil((x.count || 0) * .6) }));
+      raw.visitors.annales = demoCollective().exams.map((x) => ({ exam: x.exam, browsers: x.participants }));
+    }
     else {
       const visitorsP = loadVisitors(r); // Worker, en parallèle de GoatCounter
       // Appels un par un : GoatCounter limite le nombre de demandes par seconde.
@@ -624,22 +638,48 @@
 
   // GoatCounter plafonne /stats/hits à 100 chemins par appel : si « more » est vrai (périodes
   // longues avec tous les cours, quiz et annales), on récupère les pages suivantes via exclude_paths.
+  // Les chemins arrivent du plus vu au moins vu : avant le 11 déc., 4 pages (400 chemins) au plus, et sur 30 ou
+  // 90 jours (période + précédente) les contenus peu vus, comme les fiches, disparaissaient. Jusqu'à 20 pages.
   async function loadHits(rangeParams) {
     const all = [], seen = [];
-    for (let page = 0; page < 4; page++) {
+    let tronque = true;
+    for (let page = 0; page < 20; page++) {
       const params = { ...rangeParams, limit: 100 };
       if (seen.length) params.exclude_paths = seen;
       let res;
       try { res = await api('/api/v0/stats/hits', params); }
       catch (e) { if (page === 0) throw e; break; }
       const batch = res.hits || [];
-      if (!batch.length) break;
+      if (!batch.length) { tronque = false; break; }
       all.push(...batch);
       const ids = batch.map((h) => h.path_id).filter((id) => id != null);
-      if (!res.more || !ids.length) break;
+      if (!res.more || !ids.length) { tronque = false; break; }
       seen.push(...ids);
     }
+    // Liste encore tronquée : les fiches et les médicaments (peu vus) sont redemandés par leur chemin.
+    if (tronque) {
+      try {
+        const voulus = (await fichePaths()).filter((x) => !all.some((h) => h.path === x));
+        for (let i = 0; i < voulus.length; i += 40) {
+          const res = await api('/api/v0/stats/hits', { ...rangeParams, limit: 100, path_by_name: true, include_paths: voulus.slice(i, i + 40) });
+          all.push(...(res.hits || []).filter((h) => !all.some((x) => x.path === h.path)));
+        }
+      } catch { /* sans effet : on garde ce qui a été lu */ }
+    }
     return all;
+  }
+  // Chemins des fiches de risques et des pages de médicaments, d'après fiches/liste.txt.
+  async function fichePaths() {
+    const out = [];
+    const slug = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    for (const l of await listLines('fiches/liste.txt')) {
+      const [file, , meds = ''] = l.split('|').map((x) => x.trim());
+      const f = file.match(/^([^/]+)\/([^/]+)\.txt$/);
+      if (!f) continue;
+      if (f[1] !== 'Pharmacologie') out.push(`/fiches/${f[1]}/${f[2]}`);
+      else if (!/^bient[oô]t$/i.test(meds)) for (const m of meds.split(',')) if (slug(m)) out.push(`/fiches/Pharmacologie/${f[2]}/${slug(m)}`);
+    }
+    return out;
   }
 
   // Lignes utiles d'un fichier « liste.txt » (sans les commentaires).
@@ -764,7 +804,8 @@
     const hours = Array.from({ length: 24 }, (_, h) => ({ h, browsers: h < 7 ? 0 : Math.round(b * (0.2 + ((h * 7) % 10) / 25)) }));
     const weekdays = Array.from({ length: 7 }, (_, wd) => ({ wd, browsers: Math.round(b * (0.3 + ((wd * 3) % 7) / 12)) }));
     const cells = weekdays.flatMap(({ wd }) => hours.filter((x) => x.browsers).map(({ h }) => ({ wd, h, browsers: 1 + ((wd + h) % 4) })));
-    return { browsers: b, visits: Math.round(b * 3.4), visitBrowsers: b - 2, hourly, devices, hours, weekdays, cells,
+    const fc = [.12, .21, .41, .26].map((f) => Math.round(f * 60 * days));
+    return { browsers: b, visits: Math.round(b * 3.4), visitBrowsers: b - 2, hourly, devices, hours, weekdays, cells, flashcards: { counts: fc, depuis: null },
       prev: { browsers: Math.round(b * .85), visits: Math.round(b * 2.9), visitBrowsers: Math.round(b * .8) }, daily, since: +r.prevStart };
   }
 
@@ -834,10 +875,15 @@
         : h('p', {class: 'empty'}, 'Aucun quiz terminé sur cette période.'));
   }
 
-  function collectiveCards() {
+  // fc : auto-évaluations données sur la période (Worker, relevé par jour depuis le 11 déc. 2026). Sans ce relevé
+  // (ancien Worker), la dernière note de chaque carte, tous jours confondus.
+  function collectiveCards(fc, P) {
     const data = DEMO ? demoCollective() : collectiveData;
-    const percentages = data?.percentages;
-    const counts = data?.counts;
+    const parPeriode = Array.isArray(fc?.counts);
+    const totalP = parPeriode ? sumArr(fc.counts) : 0;
+    const percentages = parPeriode ? (totalP ? fc.counts.map((n) => 100 * n / totalP) : null) : data?.percentages;
+    const counts = parPeriode ? fc.counts : data?.counts;
+    const depuis = fc?.depuis ? ` · relevé depuis le ${new Date(fc.depuis + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}` : '';
     const highest = percentages ? Math.max(1, ...percentages) : 1;
     const history = (data?.history || []).filter((r) => r.average > 0).sort((a, b) => a.day.localeCompare(b.day));
     const histByExam = new Map();
@@ -855,14 +901,14 @@
       h('section', {class: 'card'},
         h('div', {class: 'card-head'},
           h('div', {}, h('h2', {}, 'Auto-évaluations des flashcards'),
-            h('div', {class: 'sub'}, 'Dernière note de chaque carte · tous les navigateurs'))),
+            h('div', {class: 'sub'}, parPeriode ? `Notes données ${P.days === 1 ? "aujourd'hui" : `sur ${P.label.toLowerCase()}`} · tous les navigateurs${depuis}` : 'Dernière note de chaque carte · tous les navigateurs'))),
         percentages ? h('ul', {class: 'notes-graph'}, gradeLabels.map((label, i) => h('li', {class: 'notes-col', tabindex: '0'},
           counts ? h('span', {class: 'tip notes-tip', role: 'tooltip'}, h('div', {class: 'dim'}, label), h('b', {}, plural(counts[i], 'carte'))) : null,
           h('span', {class: 'notes-n'}, nf1.format(percentages[i]) + ' %'),
           h('span', {class: 'notes-zone', 'aria-hidden': 'true'},
             h('span', {class: 'notes-bar', style: `height:${Math.max(4, 100 * percentages[i] / highest)}%`})),
           h('span', {class: 'notes-l'}, label))))
-          : h('p', {class: 'empty'}, unavailable || 'Aucune contribution reçue.')),
+          : h('p', {class: 'empty'}, unavailable || (parPeriode ? 'Aucune flashcard notée sur cette période.' : 'Aucune contribution reçue.'))),
       averagesCard({key: 'annales', title: 'Moyennes des annales', unit: 'tentative',
         sub: 'Dernière tentative de chaque navigateur · touchez une annale pour son historique',
         empty: unavailable || 'Aucune note partagée pour l’instant.', hist: histByExam,
@@ -971,11 +1017,12 @@
     return h('section', { class: 'card' },
       h('div', { class: 'card-head' }, h('h2', {}, title), sub ? h('span', { class: 'sub' }, sub) : null),
       rows.length
-        ? h('ul', { class: 'rank' }, shown.map(([name, n], i) => h('li', {},
+        ? h('ul', { class: `rank${rows.some((x) => x.length > 2) ? ' avec-uniq' : ''}` }, shown.map(([name, n, b], i) => h('li', {},
             h('span', { class: 'fill', style: `width:${(n / top) * 100}%` }),
             h('span', { class: 'i' }, i + 1),
             h('span', { class: 'name', title: name }, name),
-            h('span', { class: 'num' }, nf.format(n)),
+            h('span', { class: 'num', title: 'Vues (GoatCounter)' }, nf.format(n)),
+            b === undefined ? null : h('span', { class: 'uniq', title: 'Navigateurs uniques sur la période' }, b ? `${nf.format(b)} nav.` : '–'),
             h('span', { class: 'pct' }, total ? `${Math.round((n / total) * 100)} %` : ''))))
         : h('p', { class: 'empty' }, emptyText),
       rows.length > RANK_LIMIT ? h('button', { class: 'rank-more', onclick: () => {
@@ -1146,13 +1193,19 @@
       for (const row of (DEMO ? demoCollective() : collectiveData)?.history || []) {
         if (!set.has(row.day)) continue;
         const info = examInfo(row.exam);
-        add(map, `${info.ue}${info.sem ? ' · ' + info.sem : ''}${info.period ? ' · ' + info.period : ''}${info.nf ? ' (non off.)' : ''}`, row.participants || 0);
+        const label = `${info.ue}${info.sem ? ' · ' + info.sem : ''}${info.period ? ' · ' + info.period : ''}${info.nf ? ' (non off.)' : ''}`;
+        add(map, label, row.participants || 0);
+        cur.chemins.set(`exams|${label}`, `annale:${row.exam}`);
       }
       return sorted(map);
     };
     cur.exams = finished(daysOf(data.r.start, P.days)); cur.examTotal = sumArr(cur.exams.map((x) => x[1]));
     prev.exams = finished(daysOf(data.r.prevStart, P.days)); prev.examTotal = sumArr(prev.exams.map((x) => x[1]));
     const prevLabel = P.days === 1 ? 'à hier, à la même heure' : `aux ${P.days} jours précédents`; // « comparé … »
+    // Navigateurs uniques de chaque contenu (Worker, relevé depuis le 11 déc.) : ajoutés en 3e valeur des lignes.
+    const uniq = data.visitors?.contenus ? new Map([...data.visitors.contenus.map((x) => [x.path, x.browsers]),
+      ...(data.visitors.annales || []).map((x) => [`annale:${x.exam}`, x.browsers])]) : null;
+    const avecUniq = (kind, rows) => (uniq ? rows.map(([name, n]) => [name, n, uniq.get(cur.chemins.get(`${kind}|${name}`)) || 0]) : rows);
 
     const cells = grid(data, metric), prevCells = grid(data, metric, true);
     const curGrid = cells.map((c) => c.hours), prevGrid = prevCells.map((c) => c.hours);
@@ -1255,17 +1308,17 @@
     else if (tab === 'questions') body = [questionsTab()];
     else if (tab === 'contenus') body = [
       h('div', { class: 'grid2' },
-        rank('Cours les plus révisés', cur.revisions, 'Aucune révision sur cette période.'),
-        rank('Cours les plus ouverts', cur.courses, 'Aucun cours ouvert sur cette période.', courseCount ? `${cur.courses.length} sur ${courseCount} cours` : null),
-        rank('Quiz les plus terminés', cur.quizzes, 'Aucun quiz terminé sur cette période.'),
-        rank('Annales les plus terminées', cur.exams, 'Aucune annale terminée sur cette période.'),
-        rank('Fiches de risques les plus consultées', cur.fiches, 'Aucune fiche consultée sur cette période.', ficheNoms?.risques ? `${cur.fiches.length} sur ${ficheNoms.risques} fiches` : null),
-        rank('Médicaments les plus consultés', cur.meds, 'Aucun médicament consulté sur cette période.', ficheNoms?.meds.size ? `${cur.meds.length} sur ${ficheNoms.meds.size} médicaments` : null),
-        rank('UE les plus consultées', cur.ues, 'Aucune UE consultée sur cette période.'),
+        rank('Cours les plus révisés', avecUniq('revisions', cur.revisions), 'Aucune révision sur cette période.'),
+        rank('Cours les plus ouverts', avecUniq('courses', cur.courses), 'Aucun cours ouvert sur cette période.', courseCount ? `${cur.courses.length} sur ${courseCount} cours` : null),
+        rank('Quiz les plus terminés', avecUniq('quizzes', cur.quizzes), 'Aucun quiz terminé sur cette période.'),
+        rank('Annales les plus terminées', avecUniq('exams', cur.exams), 'Aucune annale terminée sur cette période.'),
+        rank('Fiches de risques les plus consultées', avecUniq('fiches', cur.fiches), 'Aucune fiche consultée sur cette période.', ficheNoms?.risques ? `${cur.fiches.length} sur ${ficheNoms.risques} fiches` : null),
+        rank('Médicaments les plus consultés', avecUniq('meds', cur.meds), 'Aucun médicament consulté sur cette période.', ficheNoms?.meds.size ? `${cur.meds.length} sur ${ficheNoms.meds.size} médicaments` : null),
+        rank('UE les plus consultées', avecUniq('ues', cur.ues), 'Aucune UE consultée sur cette période.'),
         rank('Écrans les plus vus', cur.screens, 'Aucun écran de navigation vu sur cette période.')),
     ];
     else {
-      const [notesFlashcards, moyennes] = collectiveCards();
+      const [notesFlashcards, moyennes] = collectiveCards(data.visitors?.flashcards, P);
       body = [h('div', { class: 'grid2' }, notesFlashcards, quizNotesCard(cur.quizGrades)), moyennes, quizAveragesCard(P, data.r)];
     }
 
@@ -1297,6 +1350,8 @@
             h('li', {}, 'Écran vu : un écran de l\'app ouvert (accueil, menu, cours, quiz…), d\'après GoatCounter. Vos propres écrans comptent aussi.'),
             h('li', {}, 'Visite : une ouverture de Mémo, ou un retour après 30 minutes sans activité (relevé du Worker, depuis le 21 novembre 2026). « Visites par navigateur » en fait la moyenne.'),
             h('li', {}, 'Révision : une série de flashcards lancée.'),
+            h('li', {}, 'Auto-évaluations des flashcards : notes données pendant la période, tous les navigateurs (relevé par jour depuis le 11 décembre 2026 ; avant, seule la dernière note de chaque carte était connue).'),
+            h('li', {}, 'Navigateurs uniques d\'un contenu (« nav. » dans les classements) : navigateurs différents qui ont ouvert ce cours, cette fiche, cette UE, ou terminé ce quiz ou cette annale sur la période (relevé du Worker depuis le 11 décembre 2026 ; annales depuis le début). Les vues viennent de GoatCounter.'),
             h('li', {}, 'Quiz terminé : une série de QCM menée jusqu\'à la dernière question ; ses auto-évaluations sont comptées à ce moment-là, sans les réponses (relevé depuis le 19 novembre 2026).'),
             h('li', {}, 'Moyennes des quizz par UE : note sur 20 de chaque série terminée, rangée dans son UE (quiz de cours ou quizz aléatoire de l\'UE) ; un quizz aléatoire d\'un semestre (avant le 10 décembre : toutes les UE) va dans « Quizz mélangés » (relevé depuis le 28 novembre 2026).'),
             h('li', {}, 'Annale terminée : une annale corrigée par un navigateur dans la journée, d\'après le relevé des notes (depuis le début ; les notes de 0 ne sont pas envoyées).'),

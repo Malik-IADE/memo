@@ -232,6 +232,8 @@ function trackView() {
     : r.view === 'recherche' ? '/recherche'
     : r.view === 'carte' ? '/carte'
     : '/accueil';
+  // Contenu (cours, révision, UE, fiche, médicament) : aussi relevé par le Worker, pour ses navigateurs uniques.
+  if (/^\/(cours|revision)\/|^\/S\d+\/\d+\.\d+$|^\/fiches\/(?!Pharmacologie\/[^/]+$)[^/]+\/[^/]+/.test(path)) window.memoCollectives?.consulter(path);
   const send = () => window.goatcounter?.count?.({ path, title: path });
   if (window.goatcounter?.count) send();
   else setTimeout(send, 1500); // le script se charge en différé
@@ -1331,6 +1333,7 @@ function grade(g) {
   store.bumpToday(c.deckId, wasNew ? 'new' : 'rev', { autosave: false });
   if (isMix(session.deckId)) store.bumpToday(session.deckId, wasNew ? 'new' : 'rev', { autosave: false });
   store.save();
+  window.memoCollectives?.noteFlashcard(g); // auto-évaluations du jour, pour les stats par période
   window.memoCollectives?.shareFlashcards();
   session.queue.shift();
   session.reviewed++;
@@ -1696,6 +1699,7 @@ function quizGrade(g) {
   if (s.i >= s.items.length) {
     s.fini = !isRandom(s.id) && quiz.progress(quizBySlug(s.id)).fini;
     const titre = isRandom(s.id) ? randomTitle(s.id) : quizTitle(s.id);
+    window.memoCollectives?.consulter(`quiz-fini/${titre}`); // navigateurs uniques du quiz (Worker)
     statEvents([{ path: `quiz-fini/${titre}`, title: titre },
       ...s.grades.flatMap((n, k) => Array.from({ length: n }, () => ({ path: `quiz-fini-note-${k}`, title: GRADE_NAMES[k] })))]);
     // Note de la série (Worker des stats) : moyennes des quizz par UE.

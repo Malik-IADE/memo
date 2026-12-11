@@ -24,6 +24,21 @@
   // « Trop d'envois » (429), erreur serveur ou réseau : on garde pour plus tard.
   const refused = (err) => err.status >= 400 && err.status < 500 && err.status !== 408 && err.status !== 429;
 
+  // Auto-évaluations données chaque jour (jour de Paris), pour les stats par période : 8 derniers jours gardés.
+  const joursKey = 'memo-fc-jours-v1';
+  const jourParis = (t) => new Date(t).toLocaleDateString('sv-SE', {timeZone: 'Europe/Paris'});
+  const readJours = () => { try { const j = JSON.parse(localStorage.getItem(joursKey)); return j && typeof j === 'object' && !Array.isArray(j) ? j : {}; } catch { return {}; } };
+  function noteFlashcard(grade) {
+    if (!Number.isInteger(grade) || grade < 0 || grade > 3) return;
+    try {
+      const j = readJours(), d = jourParis(Date.now());
+      const g = Array.isArray(j[d]) && j[d].length === 4 ? j[d] : [0, 0, 0, 0];
+      g[grade] = Math.min(5000, (Number(g[grade]) || 0) + 1);
+      j[d] = g;
+      const garder = Object.keys(j).sort().slice(-8);
+      localStorage.setItem(joursKey, JSON.stringify(Object.fromEntries(garder.map((k) => [k, j[k]]))));
+    } catch {}
+  }
   // Au plus un envoi par minute (le décompte remplace le précédent : rien n'est perdu) : une salle
   // de cours partage souvent la même adresse IP, et le Worker limite les envois par adresse.
   let timer, lastSent = 0;
@@ -41,9 +56,12 @@
         }
         const snapshot = JSON.stringify(grades);
         const previous = localStorage.getItem('memo-stats-last-grades');
-        if (snapshot === previous || (!previous && grades.every(n => n === 0))) return;
-        await send('/flashcards', {grades});
+        const jours = readJours(), joursTxt = JSON.stringify(jours);
+        const joursChanges = joursTxt !== localStorage.getItem('memo-stats-last-jours') && Object.keys(jours).length > 0;
+        if ((snapshot === previous && !joursChanges) || (!previous && grades.every(n => n === 0) && !joursChanges)) return;
+        await send('/flashcards', {grades, ...(joursChanges && {jours})});
         localStorage.setItem('memo-stats-last-grades', snapshot);
+        localStorage.setItem('memo-stats-last-jours', joursTxt);
       } catch { /* La progression locale reste disponible hors ligne. */ }
     }, Math.max(750, 60_000 - (Date.now() - lastSent)));
   }
@@ -187,5 +205,49 @@
   flushQuiz();
   window.addEventListener('online', flushQuiz);
 
-  window.memoCollectives = {shareFlashcards, shareQuiz, endpoint};
+  // Contenus consultés (cours, révision, UE, fiche, médicament, quiz terminé) : chaque contenu au plus une fois
+  // par jour et par navigateur, envoyés par paquets (30 au plus) pour compter les navigateurs uniques de chaque
+  // contenu. Hors ligne, ils attendent (100 au plus) ; seul le chemin déjà envoyé à GoatCounter part.
+  const consultKey = 'memo-consultations-v1';
+  const jour = (t) => new Date(t).toLocaleDateString('sv-SE', {timeZone: 'Europe/Paris'});
+  const readConsult = () => {
+    try { const c = JSON.parse(localStorage.getItem(consultKey)); if (c && Array.isArray(c.vus) && Array.isArray(c.attente)) return c; } catch {}
+    return {jour: '', vus: [], attente: []};
+  };
+  let consultTimer, consultFlushing = false;
+  async function flushConsult() {
+    clearTimeout(consultTimer);
+    if (consultFlushing || !navigator.onLine) return;
+    consultFlushing = true;
+    try {
+      for (;;) {
+        const lot = readConsult().attente.slice(0, 30);
+        if (!lot.length) break;
+        try { await send('/consultations', {items: lot}); }
+        catch (err) { if (!refused(err)) throw err; } // refusé pour de bon : retiré de la file
+        const c = readConsult();
+        c.attente = c.attente.filter((x) => !lot.some((y) => y[0] === x[0] && y[1] === x[1]));
+        localStorage.setItem(consultKey, JSON.stringify(c));
+      }
+    } catch { /* Nouvel essai plus tard (réseau, limite d'envois). */ }
+    consultFlushing = false;
+  }
+  function consulter(path) {
+    if (typeof path !== 'string' || !path) return;
+    try {
+      const now = Date.now(), c = readConsult(), j = jour(now);
+      if (c.jour !== j) { c.jour = j; c.vus = []; }
+      if (c.vus.includes(path)) return;
+      c.vus.push(path);
+      c.attente = [...c.attente, [path, now]].slice(-100);
+      localStorage.setItem(consultKey, JSON.stringify(c));
+    } catch { return; }
+    clearTimeout(consultTimer);
+    consultTimer = setTimeout(flushConsult, 20_000); // plusieurs contenus ouverts à la suite : un seul envoi
+  }
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flushConsult(); });
+  window.addEventListener('online', flushConsult);
+  flushConsult();
+
+  window.memoCollectives = {shareFlashcards, noteFlashcard, shareQuiz, consulter, endpoint};
 })();
