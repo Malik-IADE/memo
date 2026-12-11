@@ -1,0 +1,401 @@
+// Source : cours « Les morphiniques et leurs antagonistes » (UE 2.4), PDF avec notes (« p. » = page du PDF = numéro de diapo).
+// Compléments, dans l'ordre : bible de l'IADE (p. 112 à 113 et 131 à 132 imprimées), carnet magique (p. 121 à 123, 130), RCP de la
+// base publique des médicaments ([rcp] : Morphine Aguettant 10 mg/mL, Sufentanil Viatris, Rémifentanil Viatris, Alfentanil Kalceks,
+// Fentanyl Piramal, Naloxone Viatris, Nalbuphine Renaudin). Le cours prime en cas de désaccord.
+// Écartés car contraires au cours : naloxone diluée à 50 µg/mL (carnet ; cours : 40 µg/mL), morphine délai 15 min et durée 2-3 h
+// (carnet ; cours 5-10 min et 3-4 h), sufentanil durée 45-70 min (bible ; cours 30-60 min), nalbuphine contre-indiquée avec tout
+// morphinique fort (rcp ; cours : à éviter pour renforcer l'analgésie, utilisée à faible dose contre le prurit), contre-indications
+// de la bible et du carnet (grossesse, asthme, insuffisance rénale « absolues » ; cours : précautions selon la molécule et la voie).
+// Fentanyl : posologies absentes du cours (peu utilisé en France), prises dans le RCP.
+// Non repris : histoire, neurophysiologie détaillée, oxycodone, méthadone et buprénorphine (traitements à poursuivre, voir la
+// fenêtre « Opioïdes et substitution »), tramadol, pédiatrie, anesthésie sans opioïdes, études.
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Morphiniques et antagonistes
+
+## Choisir selon la chirurgie
+// p. 103, 112
+- Geste court et stimulant, ambulatoire :: {{alfentanil|Alfentanil}} en bolus
+// p. 104, 112
+- Chirurgie réglée de durée moyenne :: {{sufentanil|Sufentanil}} en réinjections
+// p. 105, 112
+- Chirurgie longue, patient stable :: Sufentanil en [[aivoc|AIVOC]]
+// p. 106, 112
+- Chirurgie majeure, instabilité hémodynamique attendue :: {{remifentanil|Rémifentanil}} en AIVOC, relais préparé avant l'arrêt
+// p. 107, 112
+- Estomac plein, urgence :: Rémifentanil ou sufentanil en bolus ; aucun si patient instable
+// p. 109, 112
+- Obésité morbide, SAOS sévère :: Rémifentanil en AIVOC sur la masse maigre ; surveillance prolongée
+// p. 110, 112
+- Patient dépendant ou substitué :: Sufentanil à dose majorée (1,5 à 2 fois) ; jamais de {{nalbuphine|nalbuphine}}
+// p. 111, 112
+- Rachianesthésie, péridurale :: {{morphine|Morphine}} intrathécale ou sufentanil péridural ; surveillance en hospitalisation
+
+## Bien placer les doses
+// p. 100, 113
+- Avant le stimulus :: Faire coïncider le pic d'effet avec le stimulus ; attendre le délai d'action avant de réinjecter
+// p. 101
+- FC ou PA qui monte :: Pas forcément un manque de morphinique : profondeur, ventilation, volémie, vessie, curarisation
+// p. 57, 102
+- Dernier tiers de l'intervention :: Installer l'analgésie postopératoire ; éviter un bolus tardif (réveil retardé)
+// p. 114
+- Les 6 A :: Anticiper, adapter, administrer, attendre, analyser, anticiper le postopératoire
+
+## Effets communs à tous
+// p. 73
+- Dépression respiratoire :: Surveiller d'abord la FR et la sédation ; SpO2 sous O2 = signe tardif ; {{naloxone|naloxone}}
+// p. 74
+- [[rigidite-thoracique|Rigidité thoracique]] :: Bolus rapide à forte dose : injecter lentement ; curariser si ventilation impossible
+// p. 75
+- Bradycardie :: Atropine si symptomatique ; majorée par les bêtabloquants
+// p. 76
+- NVPO, prurit, constipation, rétention urinaire :: Surtout par voie périmédullaire pour le prurit et la rétention
+// p. 83
+- Avec {{benzodiazepines|benzodiazépines}} ou {{propofol|propofol}} :: Dépression respiratoire et hypotension majorées
+
+### Morphine | Chlorhydrate de morphine
++ Mécanisme d'action
+// p. 40, 50
+- Agoniste des [[recepteurs-opioides|récepteurs opioïdes µ]] : bloque le message de la douleur dans la moelle et le cerveau
+// p. 54
+- Peu liposoluble : passe lentement dans le cerveau (délai et pic tardifs) ; puissance de référence (× 1)
+// p. 54
+- Transformée par le foie en M6G (actif, dépresseur respiratoire, éliminé par le rein) et M3G (neuroexcitateur)
++ Indications
+// p. 54, 70
+- Titration de la douleur en SSPI ; pas d'entretien peropératoire (trop lente)
+// p. 106
+- Relais avant l'arrêt du rémifentanil
+// p. 69, 111
+- Voie intrathécale ou péridurale (césarienne, chirurgie abdominale ou pelvienne)
++ Contre-indications et précautions
+// p. 71 ; [rcp]
+- Hypersensibilité ; insuffisance respiratoire décompensée non ventilée ; insuffisance hépatocellulaire sévère
+// p. 71 ; [rcp]
+- Traumatisme crânien avec HTIC non ventilé ; épilepsie non contrôlée ; IMAO non sélectifs (< 15 jours) ; allaitement
+// [rcp] ; p. 87
+- Association à la {{nalbuphine}} (agoniste-antagoniste)
+// p. 93
+- Insuffisance rénale : éviter ou réduire fortement (accumulation du M6G) ; dialyse : autre molécule
+// p. 54, 94
+- Sujet âgé : doses ↓ de 30 à 50 % ; asthmatique, hypovolémique : injection lente (histaminolibération)
++ Posologies (adulte)
+// p. 70 ; [bible] p. 131
+- Titration en SSPI :: 2 à 3 mg IV toutes les 5 à 10 min, jusqu'à la douleur cible (EVA < 3)
+// p. 106
+- Relais du rémifentanil :: 0,1 mg/kg, 30 min avant la fin de l'intervention
+// p. 63, 69, 111
+- Intrathécale :: 100 à 300 µg (souvent 100 µg)
+// p. 63, 111
+- Péridurale :: 2 à 4 mg ; césarienne en urgence : 2 mg en fin de geste
+// [bible] p. 132
+- PCA :: morphine à 1 mg/mL, bolus de 1 mL, période réfractaire de 6 à 7 min
+// p. 91
+- Présentation :: ampoules de 10 mg/1 mL ou 20 mg/1 mL ; diluée à 1 mg/mL pour la titration
++ Délai et durée d'action
+// p. 54, 60
+- Délai (IV) :: 5 à 10 min ; pic vers 20 min
+// p. 54
+- Durée (IV) :: 3 à 4 h
+// p. 69
+- Intrathécale :: installation lente ; 12 à 24 h ; dépression respiratoire retardée jusqu'à 12 à 24 h
++ Effets indésirables
+// p. 73
+- Dépression respiratoire : la FR baisse avant le volume courant ; SpO2 normale sous O2 trompeuse
+// p. 54
+- [[histaminoliberation|Histaminolibération]] (sans allergie) : flush, prurit, hypotension si injection rapide
+// p. 76
+- NVPO, constipation ; rétention urinaire et prurit surtout par voie périmédullaire
+// p. 54
+- Myoclonies, confusion (M3G) ; accumulation en insuffisance rénale (M6G)
+
+### Sufentanil | Sufenta®
++ Mécanisme d'action
+// p. 50, 52
+- Agoniste pur des [[recepteurs-opioides|récepteurs µ]], très puissant (500 à 1 000 fois la morphine)
+// p. 57
+- Liposoluble : agit assez vite pour l'intubation ; métabolisé par le foie (CYP3A4)
+// p. 57, 61
+- [[demi-vie-contextuelle|Demi-vie contextuelle]] assez stable, même après une longue perfusion
++ Indications
+// p. 57, 104
+- Référence de l'anesthésie balancée des chirurgies réglées, de durée moyenne à longue
+// p. 105
+- AIVOC des chirurgies longues, patient stable
+// p. 107, 110
+- Séquence rapide ; patient dépendant aux opioïdes (dose majorée)
+// p. 69, 111
+- Péridurale obstétricale (avec la ropivacaïne) ; intrathécal avec la morphine
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité aux morphiniques ; association aux agonistes-antagonistes ({{nalbuphine}})
+// [rcp] ; p. 95
+- Voie IV pendant l'accouchement ou avant le clampage du cordon (dépression respiratoire du nouveau-né)
+// [rcp]
+- Voie péridurale : troubles de l'hémostase, anticoagulants, choc, sepsis, infection au point de ponction
+// p. 94
+- Sujet âgé : doses ↓ de 30 à 50 %, injection lente ; obèse : pas de dose sur le poids total
+// p. 57, 104
+- Avant chaque réinjection : dose totale, délai depuis le dernier bolus, temps restant
++ Posologies (adulte)
+// p. 63, 104
+- Bolus IV (induction) :: 0,1 à 0,5 µg/kg
+// p. 63, 104
+- Réinjection :: 0,1 à 0,2 µg/kg (5 à 20 µg) toutes les 45 à 60 min, selon la stimulation
+// p. 107
+- Séquence rapide :: 0,3 à 0,5 µg/kg
+// p. 63, 105 ; [bible] p. 112 (réveil)
+- [[aivoc|AIVOC]] (site effet) :: induction 0,3 à 0,5 ng/mL ; entretien 0,1 à 0,5 ng/mL ; réveil 0,1 ng/mL
+// p. 68
+- IVSE (débit fixe) :: pratique ancienne, remplacée par l'AIVOC
+// p. 63, 111
+- Péridurale :: bolus de 5 à 10 µg, puis 0,25 à 0,5 µg/mL avec l'anesthésique local
+// p. 91
+- Présentation :: 5 µg/mL prêt à l'emploi ; ampoules de 10 µg/2 mL (périmédullaire), 50 µg/10 mL (IV)
++ Délai et durée d'action
+// p. 57, 60
+- Délai (IV) :: 2 à 4 min ; pic à 3 à 6 min
+// p. 57
+- Durée d'un bolus :: 30 à 60 min
+// p. 57
+- Élimination :: demi-vie de 2,5 à 3 h
++ Effets indésirables
+// p. 73
+- Dépression respiratoire, majorée par les {{benzodiazepines|benzodiazépines}} et le {{propofol|propofol}}
+// p. 74, 75
+- [[rigidite-thoracique|Rigidité thoracique]] et bradycardie lors d'un bolus rapide
+// p. 57, 104
+- Réveil retardé si bolus important en fin d'intervention ou bolus rapprochés (cumul)
+// p. 76
+- NVPO, prurit, rétention urinaire (voie périmédullaire)
+
+### Rémifentanil | Ultiva®
++ Mécanisme d'action
+// p. 50, 59
+- Agoniste des [[recepteurs-opioides|récepteurs µ]] (100 à 200 fois la morphine)
+// p. 59
+- Détruit par des estérases du sang et des tissus : ni le foie ni le rein n'interviennent
+// p. 59, 61
+- [[demi-vie-contextuelle|Demi-vie contextuelle]] courte quelle que soit la durée : effet « marche-arrêt »
++ Indications
+// p. 106, 112
+- AIVOC des chirurgies majeures ou longues, instabilité hémodynamique attendue
+// p. 108, 109
+- Neurochirurgie avec réveil peropératoire ; obésité morbide, SAOS sévère
+// p. 93
+- Insuffisance rénale ou hépatique sévère
+// p. 107
+- Séquence rapide (bolus)
++ Contre-indications et précautions
+// [rcp]
+- Voie péridurale ou intrathécale (contient de la glycine) ; hypersensibilité aux dérivés du fentanyl
+// [rcp]
+- Seul pour l'induction : toujours avec un hypnotique
+// p. 59, 106
+- Aucun effet résiduel : relais analgésique installé avant l'arrêt
+// p. 64, 94
+- Obèse : modèle de Minto (masse maigre), moins fiable au-delà d'un IMC de 35 chez la femme, 40 chez l'homme
++ Posologies (adulte)
+// p. 63
+- Bolus IV (induction) :: 0,5 à 1 µg/kg (jusqu'à 2 µg/kg)
+// p. 107
+- Séquence rapide :: 1,5 à 2 µg/kg, injectés en 30 s
+// p. 63
+- IVSE :: 0,05 à 0,5 µg/kg/min (0,5 si stimulation forte)
+// p. 63, 106
+- [[aivoc|AIVOC]] (site effet) :: induction 3 à 6 ng/mL (jusqu'à 8) ; entretien 2 à 8 ng/mL selon la stimulation
+// p. 108 ; [bible] p. 112
+- AIVOC, réveil :: coopération (neurochirurgie) 1 à 2 ng/mL ; réveil < 1 ng/mL
+// p. 106
+- Relais avant l'arrêt :: {{morphine}} 0,1 mg/kg, 30 min avant la fin
+// p. 91
+- Préparation :: poudre de 1, 2 ou 5 mg ; 2 mg dans 100 mL = 20 µg/mL ; 5 mg dans 100 mL = 50 µg/mL
++ Délai et durée d'action
+// p. 59, 60
+- Délai :: environ 1 min ; pic vers 1,5 min
+// p. 59
+- À l'arrêt de la perfusion :: effet disparu en 3 à 5 min, quelle que soit la durée
+// p. 59
+- Élimination :: demi-vie de 3 à 10 min
++ Effets indésirables
+// p. 59, 77
+- [[hyperalgesie|Hyperalgésie]] et tolérance aiguë, surtout à forte dose : prévenir par la {{ketamine|kétamine}}
+// p. 74, 75
+- [[rigidite-thoracique|Rigidité thoracique]] et bradycardie lors d'un bolus rapide
+// p. 59
+- Douleur intense au réveil si le relais n'a pas été anticipé
+// p. 73
+- Dépression respiratoire
+
+### Alfentanil | Rapifen®
++ Mécanisme d'action
+// p. 50, 58
+- Agoniste des [[recepteurs-opioides|récepteurs µ]] (10 à 25 fois la morphine)
+// p. 58
+- Surtout non ionisé : passage cérébral très rapide, malgré une liposolubilité moindre
+// p. 58
+- Petit volume de distribution, élimination rapide : effet bref
++ Indications
+// p. 58, 103
+- Gestes brefs et stimulants : intubation, actes courts (arthroscopie, fracture des os du nez), sous ALR
+// p. 103
+- Chirurgie ambulatoire courte, peu à moyennement stimulante
++ Contre-indications et précautions
+// [rcp] ; p. 71
+- Hypersensibilité aux opioïdes ; insuffisance respiratoire décompensée non ventilée ; HTIC non ventilée
+// p. 103
+- Analgésie de sortie à prévoir dès l'induction (paracétamol, AINS, ALR)
+// [rcp]
+- Patient ventilé : dernière dose au plus tard 10 min avant la fin
++ Posologies (adulte)
+// p. 63, 103
+- Bolus IV (induction) :: 20 à 40 µg/kg (10 µg/kg possible)
+// p. 63, 103
+- Réinjection :: 5 à 20 µg/kg toutes les 10 à 15 min, selon la stimulation
+// [rcp]
+- Ventilation spontanée :: 500 µg, injectés en 30 s, puis 250 µg
+// p. 63 ; [bible] p. 112
+- AIVOC :: non utilisé
+// p. 91
+- Présentation :: 500 µg/mL prêt à l'emploi ; ampoules de 1 mg/2 mL (sédation) ou 5 mg/10 mL
++ Délai et durée d'action
+// p. 58, 103
+- Délai :: environ 1 min ; pic vers 1,5 min
+// p. 58
+- Durée d'un bolus :: 10 à 15 min
+// p. 58
+- Élimination :: demi-vie de 1,5 à 2 h
++ Effets indésirables
+// p. 73
+- Dépression respiratoire (classe des morphiniques)
+// p. 74, 75
+- Rigidité thoracique et bradycardie lors d'un bolus rapide
+
+### Fentanyl | Fentanyl®
++ Mécanisme d'action
+// p. 56
+- Agoniste des [[recepteurs-opioides|récepteurs µ]] (100 fois la morphine), très liposoluble
+// p. 56
+- Effet bref d'un bolus par redistribution dans les tissus, alors que l'élimination est lente
+// p. 56, 61
+- S'accumule en perfusion prolongée : [[demi-vie-contextuelle|demi-vie contextuelle]] très allongée
++ Indications
+// p. 56 ; [rcp]
+- Anesthésie balancée ; largement remplacé par le sufentanil en France
+// [rcp]
+- Analgésie péridurale (obstétrique, postopératoire)
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité aux opioïdes ; dépression respiratoire non assistée
+// [rcp]
+- Association aux agonistes-antagonistes ({{nalbuphine}}) ou à la naltrexone
+// p. 83
+- ISRS, IRSNA : syndrome sérotoninergique possible
+// p. 95
+- Avant le clampage du cordon : passage placentaire rapide
++ Posologies (adulte)
+// [rcp]
+- Bolus IV (induction) :: 1 à 7 µg/kg (anesthésie balancée)
+// [rcp]
+- Réinjection :: 1 à 3 µg/kg, selon les besoins
+// [rcp]
+- Péridurale :: 30 à 100 µg (obstétrique, avec l'anesthésique local) ; 50 à 100 µg en postopératoire
+// [rcp]
+- Présentation :: ampoules de 100 µg/2 mL ou 500 µg/10 mL
++ Délai et durée d'action
+// p. 56, 60
+- Délai :: 2 à 3 min ; pic à 3 à 6 min
+// p. 56
+- Durée d'un bolus :: 30 à 60 min
+// p. 56
+- Élimination :: demi-vie de 3 à 4 h ; décroissance très lente après une perfusion
++ Effets indésirables
+// p. 56
+- Accumulation et réveil retardé après une perfusion prolongée
+// p. 73, 74
+- Dépression respiratoire ; rigidité thoracique
+// p. 83
+- Syndrome sérotoninergique avec certains antidépresseurs
+
+### Naloxone | Narcan®, antagoniste
++ Mécanisme d'action
+// p. 85
+- Antagoniste pur : prend la place du morphinique sur les récepteurs opioïdes (surtout µ)
+// p. 85
+- Lève la dépression respiratoire, mais aussi l'analgésie
++ Indications
+// p. 85
+- Dépression respiratoire sévère due à un morphinique : traitement d'urgence, titré
+// p. 76
+- Prurit des morphiniques périmédullaires, à très faible dose
++ Contre-indications et précautions
+// [rcp] ; p. 85
+- Hypersensibilité ; aucune contre-indication en situation vitale
+// p. 85
+- Pas pour accélérer un réveil : renarcotisation, analgésie supprimée
+// p. 85
+- Patient dépendant aux opioïdes : sevrage aigu brutal
+// p. 78
+- Hyperalgésie : la naloxone n'est pas la réponse
++ Posologies (adulte)
+// p. 85 ; [rcp] 1 à 2 µg/kg
+- Bolus IV (titration) :: 40 à 100 µg toutes les 2 à 3 min, jusqu'à une ventilation suffisante (FR)
+// p. 91
+- Préparation :: 1 ampoule de 0,4 mg + 9 mL = 10 mL à 40 µg/mL
+// p. 85
+- IVSE :: relais possible si renarcotisation
++ Délai et durée d'action
+// [carnet] p. 121
+- Délai :: 1 à 2 min
+// p. 85
+- Élimination :: demi-vie de 30 à 80 min, plus courte que celle de la plupart des morphiniques
+// p. 85
+- Surveillance :: prolongée : la dépression respiratoire peut revenir
++ Effets indésirables
+// p. 85
+- Renarcotisation quand elle s'élimine
+// p. 85
+- Réveil brutal sans analgésie : douleur intense, poussée hypertensive, tachycardie, voire OAP
+// p. 85
+- Sevrage aigu chez le patient dépendant
+
+### Nalbuphine | Nubain®
++ Mécanisme d'action
+// p. 52, 87
+- Agoniste des récepteurs κ, antagoniste des récepteurs µ (ou agoniste très partiel)
+// p. 87, 88
+- Effet plafond vers 0,3 à 0,4 mg/kg : au-delà, ni plus d'analgésie, ni plus de dépression respiratoire
+// p. 87
+- Gêne l'action d'un agoniste µ pur donné en même temps
++ Indications
+// p. 87
+- Analgésie postopératoire, douleur modérée à sévère (IV, IM ou SC)
+// p. 87, 88
+- Prurit dû aux morphiniques (surtout périmédullaires), à faible dose
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité ; syndrome abdominal non diagnostiqué ; enfant de moins de 18 mois
+// p. 87 ; [rcp]
+- Avec un agoniste µ pur ({{morphine}}, sufentanil…) : à éviter pour renforcer l'analgésie
+// p. 97, 110
+- Patient dépendant ou sous traitement de substitution : à proscrire (sevrage)
++ Posologies (adulte)
+// p. 88
+- Bolus IV, IM ou SC (analgésie) :: 0,1 à 0,2 mg/kg, toutes les 3 à 6 h
+// p. 88
+- Prurit :: 2,5 à 5 mg IV, à renouveler si besoin
+// p. 88
+- Dose plafond :: 0,3 à 0,4 mg/kg : inutile d'aller au-delà
+// p. 91
+- Préparation :: 1 ampoule de 20 mg/2 mL + 18 mL = 20 mL à 1 mg/mL
++ Délai et durée d'action
+// p. 87
+- Délai (IV) :: 2 à 3 min
+// p. 87
+- Durée :: 3 à 6 h
++ Effets indésirables
+// p. 87
+- Antagonise en partie un agoniste pur (morphine, sufentanil) co-administré
+// p. 87
+- Sevrage chez le patient dépendant aux opioïdes
+
+@ Cours Les morphiniques et leurs antagonistes (UE 2.4) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

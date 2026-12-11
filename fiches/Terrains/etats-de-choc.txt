@@ -9,7 +9,7 @@
 
 ## Respiratoire
 // p. 31 ; ISR [bible]
-- Intubation en urgence, patient [[estomac-plein|à estomac plein]] : inhalation :: [[isr|Séquence rapide]] : rocuronium (Esméron) ou [[succinylcholine|succinylcholine]] (Célocurine)
+- Intubation en urgence, patient [[estomac-plein|à estomac plein]] : inhalation :: [[isr|Séquence rapide]] : {{rocuronium|rocuronium}} (Esméron) ou [[succinylcholine|succinylcholine]] (Célocurine)
 // p. 17, 25 ; intubation pour diminuer la demande [bible]
 - Hypoxémie, épuisement respiratoire (acidose, demande en O2 ↑) :: Préoxygénation FiO2 100 % ; ventilation contrôlée : elle réduit la demande en O2
 // p. 29 ; O2 pur [bible]
@@ -67,7 +67,7 @@
 // diminution des posologies : volume de distribution ↓, fraction libre ↑ [bible]
 - Surdosage : volume de distribution ↓, fraction libre ↑ (protéines diluées) :: Doses réduites et titrées ; besoins en halogénés très faibles
 // p. 31
-- Entretien : agents vasoplégiants et dépresseurs :: Titration des halogénés, des curares et du sufentanil IVSE
+- Entretien : agents vasoplégiants et dépresseurs :: Titration des halogénés, des curares et du {{sufentanil|sufentanil}} IVSE
 
 ## Installation
 // p. 22, 24, 31

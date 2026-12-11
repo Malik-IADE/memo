@@ -29,11 +29,11 @@
 @ Cours Patient obèse (UE 3.3), p. 18 et 19
 > La dose calculée n'est qu'une indication : titrer.
 ## Poids réel
-- Succinylcholine
-- Sufentanil, alfentanil
+- {{succinylcholine|Succinylcholine}}
+- {{sufentanil|Sufentanil}}, {{alfentanil|alfentanil}}
 ## Poids idéal théorique
-- {{etomidate|Étomidate}}, rocuronium
-- Rémifentanil, sugammadex
+- {{etomidate|Étomidate}}, {{rocuronium|rocuronium}}
+- {{remifentanil|Rémifentanil}}, {{sugammadex|sugammadex}}
 ## Poids ajusté
 - {{propofol|Propofol}}, {{ketamine|kétamine}}
 - Autres curares non dépolarisants
@@ -69,7 +69,7 @@
 - Néfopam : à éviter (tachycardisant, seuil épileptogène abaissé, anticholinergique)
 - Tramadol : risque de confusion ; doses réduites, prises espacées
 - AINS : à éviter après 75 ans ; non si clairance < 30 mL/min, anticoagulant curatif ou maladie artérielle sévère
-- Morphine : titration par bolus IV de 2 mg toutes les 5 min (1 mg après 90 ans)
+- {{morphine|Morphine}} : titration par bolus IV de 2 mg toutes les 5 min (1 mg après 90 ans)
 - PCA possible si le patient la comprend ; oxygène et surveillance rapprochée
 - ALR périphérique et infiltrations : douleur à la mobilisation, épargne morphinique
 
@@ -231,7 +231,7 @@
 - Déficit en butyrylcholinestérases
 - Brûlures étendues
 ## Si contre-indiquée
-- Rocuronium 1 à 1,2 mg/kg (poids idéal), sugammadex 16 mg/kg prêt
+- {{rocuronium|Rocuronium}} 1 à 1,2 mg/kg (poids idéal), {{sugammadex|sugammadex}} 16 mg/kg prêt
 
 == extubation | Critères d'extubation
 @ Cours Patient à estomac plein (UE 3.3), p. 9, 94 à 97
@@ -467,7 +467,7 @@
 - L'orientation ne dépend pas du bilan biologique : une tryptase normale n'exclut rien
 - Dossier complet : feuilles d'anesthésie et de SSPI, chronologie des injections
 ## Urgence non explorée
-- Éviction latex, chlorhexidine, gélatines ; ALR ; cisatracurium si le curare est inconnu
+- Éviction latex, chlorhexidine, gélatines ; ALR ; {{cisatracurium|cisatracurium}} si le curare est inconnu
 
 == latex | Allergie au latex
 @ Cours Patient allergique (UE 3.3), p. 10 ; matériel : carnet magique p. 7
@@ -533,8 +533,8 @@
 - Urgence : pas d'objectif de sevrage ; estomac plein, sauf substitué équilibré sous buprénorphine
 - Non substitué : rechercher le manque (sueurs, mydriase, agitation) ; clonidine, bêtabloquant, {{ketamine|kétamine}}
 - ALR si possible : sépare la douleur du besoin de substitution
-- Besoins élevés : sufentanil ou rémifentanil, {{ketamine|kétamine}}, multimodal
-- Éviter naloxone et nalbuphine : sevrage aigu
+- Besoins élevés : {{sufentanil|sufentanil}} ou {{remifentanil|rémifentanil}}, {{ketamine|kétamine}}, multimodal
+- Éviter {{naloxone|naloxone}} et {{nalbuphine|nalbuphine}} : sevrage aigu
 
 == tabac-arret | Arrêt du tabac
 @ Cours Patient addictif (UE 3.3), p. 43 à 52
@@ -675,7 +675,7 @@
 - Antipsychotique, majoré par dropéridol ou métoclopramide ; rigidité « en tuyau de plomb »
 - Arrêt + dantrolène ou bromocriptine ; antiémétique : ondansétron 4 mg
 ## Hyperthermie maligne (peropératoire)
-- Halogénés, succinylcholine ; spasme des masséters, hypercapnie
+- Halogénés, {{succinylcholine|succinylcholine}} ; spasme des masséters, hypercapnie
 - Arrêt + dantrolène
 
 == infirmite-motrice-cerebrale | Infirmité motrice cérébrale
@@ -688,3 +688,173 @@
 - Allergie au latex fréquente
 - Traitements poursuivis : antiépileptiques, antispastiques (baclofène), antireflux
 - Aidant : partenaire pour la coopération et l'évaluation de la douleur
+
+// ---------- Pharmacologie (11 déc.) ----------
+// Sources : cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4) ; Morphiniques (UE 2.4) ; Jonction neuromusculaire
+// et curares (UE 2.2) ; Monitorage de la curarisation et décurarisation (UE 3.1) ; AIVOC (UE 3.1). Pages du PDF.
+
+== gaba-a | Récepteur GABA-A
+@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4), p. 14 à 16 et 78
+> Le principal frein du cerveau : un canal à chlore qui, une fois ouvert, rend le neurone moins excitable.
+- GABA fixé : canal ouvert, entrée de chlore, neurone hyperpolarisé
+- Cible du {{propofol}}, du {{thiopental}}, de l'{{etomidate|étomidate}}, des {{benzodiazepines|benzodiazépines}}, des halogénés et de l'alcool
+## Ouvrir ou moduler
+- {{propofol|Propofol}}, barbituriques : ouvrent le canal, même sans GABA à forte dose : pas d'effet plafond
+- {{benzodiazepines|Benzodiazépines}} : renforcent seulement l'effet du GABA : effet plafond quand elles sont seules
+- Les associer, ou ajouter alcool ou morphinique, supprime le plafond : danger respiratoire
+
+== nmda | Récepteur NMDA
+@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4), p. 14, 19 et 20
+> L'accélérateur du cerveau : le récepteur du glutamate, excitateur.
+- Canal qui laisse entrer sodium et calcium : renforce le potentiel d'action
+- Bouché au repos par un ion magnésium ; activé par le glutamate et la glycine
+- Antagonistes : {{ketamine|kétamine}}, protoxyde d'azote, xénon, magnésium
+## Et la douleur
+- L'entrée de calcium entretient la sensibilisation centrale : [[hyperalgesie|hyperalgésie]]
+- Favorisée par une douleur intense et les morphiniques à forte dose ({{remifentanil|rémifentanil}})
+- La {{ketamine|kétamine}} prévient ce phénomène
+
+== demi-vie-contextuelle | Demi-vie contextuelle
+@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4), p. 28 et 29 ; cours Morphiniques (UE 2.4), p. 59 et 61
+> Temps pour que la concentration baisse de moitié après l'arrêt d'une perfusion : il dépend de la durée de cette perfusion.
+- Plus la perfusion est longue, plus les produits liposolubles s'accumulent dans la graisse
+- Faible et stable : {{propofol}}, {{etomidate|étomidate}} ; presque constante : {{remifentanil|rémifentanil}}
+- Assez stable : {{sufentanil}}, {{alfentanil}}
+- Très allongée : {{thiopental}}, {{midazolam}}, {{diazepam|diazépam}}, {{fentanyl}}
+## À ne pas confondre
+- Fin d'effet d'un bolus : surtout la redistribution ; un produit sans effet n'est pas forcément éliminé
+
+== aivoc | AIVOC (anesthésie intraveineuse à objectif de concentration)
+@ Cours AIVOC (UE 3.1), p. 4, 23 à 28, 34 et 36 ; cours Morphiniques (UE 2.4), p. 64, 65 et 94
+> La pompe calcule seule les débits pour atteindre la concentration choisie au site d'effet (le cerveau).
+- Bolus initial, puis débit diminué peu à peu pour garder une concentration stable
+- Le modèle utilise l'âge, le poids, la taille, le sexe (masse maigre pour Schnider et Minto)
+- Concentration estimée, pas mesurée : elle ne dit pas la profondeur de l'anesthésie
+## Modèles
+- {{propofol|Propofol}} : Schnider (âge, masse maigre) ; Marsh (poids réel, sans l'âge : pas chez le sujet âgé)
+- {{remifentanil|Rémifentanil}} : Minto ; {{sufentanil}} : Gepts
+- Obèse : masse maigre mal calculée au-delà d'un IMC de 35 à 42 selon le sexe et le modèle : risque de surdosage
+## Sécurité
+- Pas de bolus manuel : la pompe le fait déjà quand la cible augmente
+- Renseigner la bonne seringue et la bonne concentration ; extravasation : réinitialiser la pompe
+
+== pris | Syndrome de perfusion du propofol (PRIS)
+@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4), p. 42
+> Complication grave d'une perfusion de {{propofol}} prolongée à forte dose.
+## Facteurs de risque
+- Perfusion de plus de 4 mg/kg/h pendant plus de 48 h
+- Enfant, catécholamines, corticoïdes, jeûne glucidique
+## Signes
+- Acidose métabolique lactique, rhabdomyolyse, hyperkaliémie
+- Hypertriglycéridémie, insuffisance rénale
+- Bradycardie, troubles du rythme, défaillance cardiaque
+- Urines vertes : évocatrices, mais non spécifiques
+## Conduite
+- Arrêt immédiat de la perfusion
+
+== recepteurs-opioides | Récepteurs opioïdes
+@ Cours Morphiniques (UE 2.4), p. 40, 41, 44, 47 et 51
+> Les morphiniques activent les récepteurs des endorphines, mais de façon plus intense, plus longue et plus diffuse.
+- Récepteur activé : canaux calciques fermés, canaux potassiques ouverts, moins de neurotransmetteurs libérés
+- µ : analgésie, mais aussi dépression respiratoire, ralentissement du transit, dépendance
+- κ : analgésie spinale, sédation, dysphorie ; δ : peu d'intérêt en anesthésie
+## Où ils sont, ce qu'ils font
+- Corne dorsale de la moelle, cortex, thalamus : analgésie
+- Bulbe : dépression respiratoire ; area postrema : nausées, vomissements
+- Tube digestif : constipation ; vessie : rétention ; œil : myosis
+- Système limbique : euphorie, dépendance
+
+== rigidite-thoracique | Rigidité thoracique
+@ Cours Morphiniques (UE 2.4), p. 74 et 107
+> Thorax et cordes vocales rigides après un bolus de morphinique : la ventilation au masque devient impossible.
+- Surtout lors de bolus rapides à forte dose ({{sufentanil}}, {{remifentanil|rémifentanil}})
+- Mécanisme central, avec une participation dopaminergique probable
+## Prévenir
+- Injecter lentement le bolus d'induction, surtout chez le sujet âgé ou fragile
+- Séquence rapide : curarisation d'emblée assez profonde
+## Traiter
+- Curarisation rapide
+- {{naloxone|Naloxone}} en dernier recours (elle lève aussi l'analgésie)
+
+== hyperalgesie | Hyperalgésie induite par les opioïdes
+@ Cours Morphiniques (UE 2.4), p. 77 à 79
+> Le patient devient plus sensible à la douleur, au-delà du site opéré : ce n'est ni une tolérance, ni un sous-dosage.
+- Tolérance aiguë : il faut plus de morphinique pour le même effet
+- Hyperalgésie : douleur accrue, parfois allodynie (un simple contact fait mal)
+- Mécanisme : sensibilisation centrale par les récepteurs [[nmda|NMDA]]
+- Facteurs : fortes doses ou pics de {{remifentanil|rémifentanil}}, arrêt brutal d'une perfusion prolongée
+## Repère
+- Douleur qui ne cède pas, voire augmente, malgré l'escalade : chercher d'abord une cause chirurgicale
+- Ne pas répondre par une escalade morphinique ; la {{naloxone|naloxone}} n'est pas la réponse
+## Prise en charge
+- {{ketamine|Kétamine}} : bolus de 0,15 à 0,5 mg/kg, puis 0,1 à 0,2 mg/kg/h si besoin
+- Analgésie multimodale ; alpha-2-agonistes (clonidine, dexmédétomidine)
+
+== jonction-neuromusculaire | Jonction neuromusculaire
+@ Cours Jonction neuromusculaire et curares (UE 2.2), p. 23, 25, 43 et 65
+> La synapse entre le nerf moteur et le muscle : c'est là qu'agissent les curares.
+- Influx nerveux, entrée de calcium, libération d'acétylcholine
+- 2 molécules d'acétylcholine ouvrent un récepteur nicotinique : dépolarisation (25 % des récepteurs suffisent)
+- Potentiel d'action propagé à toute la fibre : contraction
+- L'acétylcholinestérase détruit l'acétylcholine en quelques millisecondes : contraction brève
+## Et les curares
+- Non dépolarisants : bloquent le récepteur, en compétition avec l'acétylcholine ; 75 % bloqués pour paralyser (90 % au diaphragme)
+- Dépolarisant ({{succinylcholine}}) : ouvre le récepteur puis le laisse bloqué
+
+== da95 | DA95 (puissance d'un curare)
+@ Cours Jonction neuromusculaire et curares (UE 2.2), p. 35 et 36 ; cours Décurarisation (UE 3.1), p. 29
+> La dose qui bloque 95 % de la réponse de l'adducteur du pouce.
+- DA95 faible : forte affinité, curare puissant ({{cisatracurium}}) : délai plus long
+- DA95 élevée : curare peu puissant ({{rocuronium}}) : plus de molécules injectées, délai plus court
+## Doses
+- Intubation : 2 à 3 DA95 (les muscles laryngés résistent mieux)
+- Réinjection : environ 35 % de la dose initiale (curares de durée intermédiaire)
+- Perfusion continue : 1 à 2 DA95 par heure
+
+== tof | Monitorage de la curarisation (TOF, PTC)
+@ Cours Monitorage de la curarisation et décurarisation (UE 3.1), p. 25, 26, 30, 38, 44, 45, 57 et 65
+> Stimuler un nerf et compter les réponses du muscle : le seul moyen de connaître le niveau du bloc.
+## Train de quatre (TOF)
+- 4 stimulations à 2 Hz, toutes les 10 à 20 s
+- Curare non dépolarisant : la 4e réponse disparaît d'abord, puis la 3e, la 2e, la 1re ; retour dans l'ordre inverse
+- Rapport T4/T1 : force de la 4e réponse sur celle de la 1re
+- 4 réponses visibles = T4/T1 ≈ 30 à 40 % : l'œil ne suffit pas pour la décurarisation
+## Compte post-tétanique (PTC)
+- Tétanos de 5 s à 50 Hz, puis stimulations simples : explore un bloc profond quand TOF = 0
+- 0 réponse : bloc très profond ; ≤ 5 : bloc profond ; > 5 : la 1re réponse du TOF va revenir
+## Où stimuler
+- Adducteur du pouce (nerf ulnaire, 40 à 50 mA) : la référence, toujours pour la récupération
+- Sourcilier (nerf facial, 25 mA) : suit les muscles laryngés, pour l'intubation
+
+== curarisation-residuelle | Curarisation résiduelle
+@ Cours Monitorage de la curarisation et décurarisation (UE 3.1), p. 23, 56, 58, 61, 63 à 65, 67 et 103
+> T4/T1 < 0,9 à l'adducteur du pouce : les muscles des voies aériennes ne sont pas encore récupérés.
+- Les muscles de la déglutition et des voies aériennes sont les plus sensibles aux curares
+- Risques : réponse à l'hypoxie diminuée, fausses routes, complications respiratoires postopératoires
+- Les signes cliniques (tête levée 5 s, main serrée) ne l'excluent pas
+## Prévenir
+- Monitorer au pouce, avec une mesure chiffrée, jusqu'au réveil
+- TOF = 4 : {{neostigmine|néostigmine}} et atropine ; bloc au {{rocuronium|rocuronium}} : {{sugammadex}}
+- Extubation : T4/T1 ≥ 0,9 et tous les [[extubation|critères d'extubation]] réunis
+
+== pseudocholinesterases | Pseudocholinestérases
+@ Cours Jonction neuromusculaire et curares (UE 2.2), p. 27 et 70
+> Enzymes du plasma, fabriquées par le foie, qui détruisent la {{succinylcholine}} et le {{mivacurium}}.
+- Aussi appelées butyrylcholinestérases ; peu présentes à la jonction neuromusculaire, abondantes dans le plasma
+## Déficit
+- Congénital partiel (3,4 à 4 % des personnes) : curarisation prolongée de 5 min à 1 h
+- Homozygote : plus de 1 h ; forme sévère : plus de 8 h
+- Acquis : grossesse, insuffisance hépatique, cancer, infections
+## Conduite
+- Poursuivre ventilation et sédation jusqu'à récupération complète
+- Ensuite : dosage de l'enzyme et conseil génétique
+
+== histaminoliberation | Histaminolibération
+@ Cours Jonction neuromusculaire et curares (UE 2.2), p. 46, 50, 52, 54 et 60 ; cours Morphiniques (UE 2.4), p. 54
+> Libération d'histamine sans allergie, liée à la dose et à la vitesse d'injection.
+- Signes : rash cutané (fréquent), hypotension (peu fréquente), tachycardie, bronchospasme (rare)
+- Curares : {{atracurium}} (assez forte), {{mivacurium}} (modérée), {{cisatracurium}} (presque nulle) ; pas avec le {{rocuronium|rocuronium}}
+- {{morphine|Morphine}} : flush, prurit, hypotension si l'injection est rapide
+## Prévenir
+- Injecter lentement, à la dose juste ; prudence chez l'asthmatique et l'hypovolémique
+- À distinguer de l'[[anaphylaxie|anaphylaxie]]

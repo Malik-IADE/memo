@@ -5,20 +5,35 @@
 // sédation vigile 2-2,5 mg d'emblée (rcp ; cours 1-2,5 mg), amnésie rétrograde et injection douloureuse (carnet ; cours : antérograde,
 // injection non douloureuse), flumazénil IVSE 0,2-0,8 mg/h (carnet ; cours 0,1-0,4 mg/h), IVSE 2-4 mg/h (carnet ; dose du rcp en mg/kg/h retenue).
 // Non repris : pédiatrie, soins palliatifs, benzodiazépines anxiolytiques per os (sauf le patient traité au long cours), rémimazolam en dose (RCP européen).
-// Format : « ## section » ou « ### Molécule | spécialité », puis « : texte », « * effets », « + rubrique », « - ligne » ou « - voie :: dose ».
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
 # Fiche – Benzodiazépines
 
-## Mécanisme
-// p. 78
-: Modulateurs allostériques positifs du récepteur GABA-A (site entre les sous-unités α et γ) : affinité pour le GABA ↑, ouverture du canal chlore plus fréquente. Sans GABA, pas d'effet.
-// p. 78, 83
-: Effet plafond quand elles sont seules ; il disparaît avec l'alcool, les morphiniques et les hypnotiques : dépression respiratoire et hypotension.
+## Les effets de la famille
 // p. 76
 * Anxiolytique ; Hypnotique ; Anticonvulsivant ; Myorelaxant ; Amnésie antérograde ; Tolérance
+// p. 78, 83
+: Effet plafond quand elles sont seules ; il disparaît avec l'alcool, les morphiniques et les hypnotiques : dépression respiratoire et hypotension.
+
+## Patient traité au long cours
+// p. 93
+- Tolérance : anxiété à l'arrivée au bloc, besoins en {{propofol|propofol}} ↑
+// p. 93
+- Arrêt brutal : sevrage (agitation, tremblements, convulsions, confusion postopératoire) ; poursuivre jusqu'au matin de l'intervention
+
+## Rémimazolam (Byfavo®)
+// p. 92
+: Benzodiazépine porteuse d'un ester, hydrolysée en métabolite inactif : pas d'accumulation. Moins d'hypotension et d'apnées que le {{propofol|propofol}} ; antagonisable par le flumazénil.
+// p. 92
+: En France : sédation procédurale de l'adulte, usage hospitalier.
 
 ### Midazolam | Hypnovel®
-// p. 86, 88
-: Benzodiazépine de l'anesthésie : la plus rapide, mais pas un agent d'induction. IV : effet maximal vers 5 min ; demi-vie ≈ 2 h.
++ Mécanisme d'action
+// p. 78
+- Se fixe sur un site propre du récepteur [[gaba-a|GABA-A]] et renforce l'effet du GABA : canal chlore ouvert plus souvent
+// p. 78
+- Sans GABA, pas d'effet : effet plafond quand il est seul
+// p. 86
+- Hydrosoluble en ampoule, liposoluble dans le sang : passage cérébral rapide ; effet amnésiant marqué
 + Indications
 // p. 86 ; [rcp]
 - Sédation procédurale (sédation vigile)
@@ -39,18 +54,29 @@
 - Grossesse, allaitement : passage placentaire et dans le lait
 + Posologies (adulte)
 // p. 90
-- Bolus IV lent (sédation) :: 1 à 2,5 mg, puis 1 mg toutes les 3 à 5 min ; attendre l'effet maximal avant de réinjecter
+- Bolus IV lent (sédation) :: 1 à 2,5 mg
 // p. 90
-- Bolus IV, sujet âgé, fragile ou avec morphinique :: 0,5 à 1 mg, puis 0,5 mg ; dose totale souvent < 3,5 mg
+- Réinjection :: 1 mg toutes les 3 à 5 min, après l'effet maximal de la dose précédente
+// p. 90
+- Sujet âgé, fragile ou avec morphinique :: 0,5 à 1 mg, puis 0,5 mg ; dose totale souvent < 3,5 mg
 // [rcp]
 - Prémédication :: 1 à 2 mg IV, à renouveler si besoin ; ou 0,07 à 0,1 mg/kg IM
 // [rcp]
 - IVSE (sédation associée) :: 0,03 à 0,1 mg/kg/h ; en réanimation, entretien 0,03 à 0,2 mg/kg/h
 // p. 88
-- Autres voies :: IM (pic ≈ 30 min), orale (≈ 40 %, pic 30 à 60 min), buccale ou intranasale (crise convulsive)
+- Autres voies :: IM, orale, buccale ou intranasale (crise convulsive)
++ Délai et durée d'action
+// p. 88
+- Délai (IV) :: pic plasmatique en 2 à 3 min, effet maximal vers 5 min
+// p. 88
+- Délai (autres voies) :: IM ≈ 30 min ; orale 30 à 60 min ; buccale ou intranasale 10 à 15 min
+// p. 87
+- Dépression respiratoire :: persiste 60 à 120 min
+// p. 88, 89
+- Élimination :: demi-vie ≈ 2 h après un bolus ; × 2 à 4 chez le sujet âgé, jusqu'à × 6 après une perfusion
 + Effets indésirables
 // p. 87 ; [rcp] arrêt respiratoire
-- Dépression respiratoire : Vt et FR ↓, apnée obstructive pendant 60 à 120 min ; majorée par les morphiniques, l'âge, la BPCO, le SAOS
+- Dépression respiratoire : Vt et FR ↓, apnée obstructive ; majorée par les morphiniques, l'âge, la BPCO, le SAOS
 // p. 87
 - Hypotension modérée, majorée par l'hypovolémie et chez l'enfant
 // p. 79 ; [rcp]
@@ -61,8 +87,11 @@
 - Tolérance ; sevrage à l'arrêt brutal après une sédation prolongée
 
 ### Diazépam | Valium®
++ Mécanisme d'action
+// p. 78
+- Comme toutes les benzodiazépines : renforce l'effet du GABA sur le récepteur [[gaba-a|GABA-A]]
 // p. 77, 93
-: Anxiolytique de longue durée : biodisponibilité orale ≈ 100 %, demi-vie ≈ 35 h, métabolites actifs.
+- Effet anxiolytique dominant, anticonvulsivant ; métabolites actifs
 + Indications
 // p. 77 ; [rcp]
 - Crise convulsive, état de mal épileptique
@@ -78,6 +107,11 @@
 - Bolus IV lent ou IM :: 0,1 à 0,2 mg/kg (1 ampoule = 10 mg), dans une grosse veine ; jusqu'à 4 fois par 24 h
 // [rcp]
 - État de mal convulsif :: 2 mg/min IV jusqu'à 20 mg
++ Délai et durée d'action
+// [carnet] p. 126
+- Délai :: effet maximal vers 2 min en IV ; 60 min par voie orale
+// p. 93
+- Élimination :: demi-vie ≈ 35 h, métabolites actifs : effet prolongé
 + Effets indésirables
 // p. 93
 - Sédation prolongée (métabolites actifs) ; sevrage à l'arrêt d'un traitement au long cours
@@ -85,8 +119,11 @@
 - Apnée si injection IV rapide
 
 ### Flumazénil | Anexate®, antagoniste
++ Mécanisme d'action
 // p. 97
-: Antagoniste compétitif du site des benzodiazépines, pro-convulsivant. Délai 1 à 2 min ; demi-vie 40 à 80 min, plus courte que celle des benzodiazépines.
+- Se fixe sur le site des benzodiazépines sans activer le récepteur : les chasse et lève la sédation
+// p. 97
+- Pro-convulsivant ; s'élimine avant les benzodiazépines (resédation)
 + Indications
 // p. 96 ; [rcp]
 - Surdosage en benzodiazépine, sédation trop profonde, dépression respiratoire
@@ -99,6 +136,8 @@
 - Épileptique traité par benzodiazépine ; intoxication aux tricycliques ou polymédicamenteuse
 // p. 96, 98
 - Benzodiazépine au long cours : sevrage aigu
+// p. 133
+- Ventiler d'abord : libérer les voies aériennes, oxygéner, puis antagoniser
 + Posologies (adulte)
 // p. 98 ; [rcp]
 - Bolus IV, titration :: 0,2 mg en 15 s, puis 0,1 mg toutes les 60 s ; dose habituelle 0,3 à 0,6 mg
@@ -108,6 +147,13 @@
 - IVSE (resédation) :: 0,1 à 0,4 mg/h
 // p. 98
 - Préparation :: 1 ampoule de 0,5 mg dans 5 mL : 1 mL = 0,1 mg, toutes les 30 à 60 s
++ Délai et durée d'action
+// p. 97
+- Délai :: 1 à 2 min
+// p. 97
+- Élimination :: demi-vie 40 à 80 min, plus courte que celle des benzodiazépines
+// p. 133
+- Surveillance :: en SSPI, au moins 2 h après la dernière dose
 + Effets indésirables
 // p. 97, 98
 - Resédation quand il s'élimine : surveillance prolongée après la dernière dose
@@ -115,17 +161,5 @@
 - Convulsions ; sevrage aigu (agitation, anxiété) chez le patient dépendant
 // [rcp]
 - Nausées, vomissements (surtout avec des opiacés) ; palpitations, anxiété si injection rapide
-
-## Patient traité au long cours
-// p. 93
-- Tolérance : anxiété à l'arrivée au bloc, besoins en {{propofol|propofol}} ↑
-// p. 93
-- Arrêt brutal : sevrage (agitation, tremblements, convulsions, confusion postopératoire) ; poursuivre jusqu'au matin de l'intervention
-
-## Rémimazolam (Byfavo®)
-// p. 92
-: Benzodiazépine porteuse d'un ester, hydrolysée en métabolite inactif : pas d'accumulation. Moins d'hypotension et d'apnées que le {{propofol|propofol}} ; antagonisable par le flumazénil.
-// p. 92
-: En France : sédation procédurale de l'adulte, usage hospitalier.
 
 @ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

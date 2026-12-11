@@ -1,36 +1,47 @@
-// Source : cours « Hypnotiques, benzodiazépines et neuroleptiques » (UE 2.4), PDF avec notes (pages en commentaire).
-// Compléments, dans l'ordre : carnet magique (p. 123 à 125), RCP de la base publique des médicaments ([rcp] : Propofol Kabi 10 mg/mL,
-// Étomidate Lipuro, Kétamine Panpharma, Thiopental Panpharma). Le cours prime en cas de désaccord.
+// Source : cours « Hypnotiques, benzodiazépines et neuroleptiques » (UE 2.4), PDF avec notes (« p. » = page du PDF) ;
+// cours « AIVOC » (UE 3.1) pour les modèles (« AIVOC p. »).
+// Compléments, dans l'ordre : bible de l'IADE (p. 114 à 117 imprimées), carnet magique (p. 123 à 125), RCP de la base publique
+// des médicaments ([rcp] : Propofol Kabi 10 mg/mL, Étomidate Lipuro, Kétamine G.L. Pharma, Thiopental Panpharma). Le cours prime.
 // Écartés car contraires au cours : propofol contre-indiqué si allergie au soja ou à l'arachide (rcp ; cours Patient allergique : autorisé),
-// kétamine IM 6,5-13 mg/kg (rcp ; cours 5-10), propofol induction 1,5-2,5 mg/kg (rcp ; cours 2-3), contre-indications « absolues » du carnet
-// (épilepsie et sepsis pour l'étomidate, épilepsie et HTIC pour la kétamine ; cours : HTIC discutée, choc septique controversé).
+// kétamine IM 6,5-13 mg/kg (rcp ; cours 5-10), propofol induction 1,5-2,5 mg/kg (rcp ; cours 2-3), étomidate 0,2-0,5 mg/kg (bible ;
+// cours 0,2-0,3), contre-indications « absolues » du carnet et de la bible (épilepsie et sepsis pour l'étomidate, épilepsie, HTIC
+// et grossesse pour la kétamine, grossesse pour le propofol ; cours : HTIC discutée, choc septique controversé).
+// Délais et durées absents du cours (étomidate, kétamine) : bible ; carnet et bible donnent des durées voisines.
 // Non repris : pédiatrie, sédation en réanimation prolongée, analgésie de la douleur chronique, histoire, études.
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
 # Fiche – Hypnotiques intraveineux
-
-## Mécanisme
-// p. 38, 47, 68
-: Propofol, étomidate et thiopental agissent sur le récepteur GABA-A ; la kétamine est un antagoniste non compétitif du récepteur NMDA.
-// p. 38, 47, 56
-: Aucun n'est analgésique, sauf la kétamine : hypnose ≠ analgésie, l'intubation demande un morphinique.
 
 ## Choisir selon le terrain
 // p. 73
-- Choc, hypovolémie :: Étomidate ou kétamine, doses réduites ; éviter propofol et thiopental
+- Choc, hypovolémie :: {{etomidate|Étomidate}} ou {{ketamine|kétamine}}, doses réduites ; éviter propofol et thiopental
 // p. 73
 - Coronarien instable, rétrécissement aortique :: Étomidate ; éviter la kétamine (tachycardie) et le thiopental
 // p. 73
-- Asthme, BPCO :: Propofol ou kétamine ; éviter le thiopental
+- Asthme, BPCO :: {{propofol|Propofol}} ou kétamine ; éviter le thiopental
 // p. 73
 - Ambulatoire ; intubation sans curare :: Propofol (avec un morphinique pour l'intubation)
 // p. 73
-- HTIC, état de mal épileptique :: Propofol ou thiopental ; porphyrie : propofol, jamais le thiopental
+- HTIC, état de mal épileptique :: Propofol ou {{thiopental}} ; porphyrie : propofol, jamais le thiopental
+
+## Hypnose n'est pas analgésie
+// p. 14, 21
+: Deux façons d'endormir : renforcer le frein du cerveau (récepteur [[gaba-a|GABA-A]] : propofol, étomidate, thiopental) ou couper l'accélérateur (récepteur [[nmda|NMDA]] : kétamine).
+// p. 38, 47, 56
+: Seule la kétamine est analgésique : l'intubation et l'incision demandent un morphinique.
 
 ### Propofol | Diprivan®
-// p. 35, 38, 43
-: Hypnotique de référence, induction et entretien. Émulsion lipidique 1 % (10 mg/mL) ou 2 % (20 mg/mL). Délai 30 à 45 s ; bolus efficace 5 à 10 min.
++ Mécanisme d'action
+// p. 15, 16, 38
+- Se fixe sur le récepteur [[gaba-a|GABA-A]] et l'ouvre : le neurone est freiné, perte de conscience rapide
+// p. 16
+- À forte dose, ouvre le canal même sans GABA : pas d'effet plafond, dépression respiratoire possible
+// p. 35, 37
+- Très liposoluble : entre vite dans le cerveau, puis se redistribue ; métabolisé en produits inactifs
+// p. 38
+- Aucun effet analgésique ; amnésiant, anticonvulsivant, ↓ pression intracrânienne
 + Indications
 // p. 43
-- Induction et entretien de l'anesthésie ; agent de choix en ambulatoire
+- Induction et entretien de l'anesthésie ; agent de choix en ambulatoire (réveil de qualité, peu de NVPO)
 // p. 39, 43
 - Asthmatique, BPCO (bronchodilatateur) ; intubation sans curare possible
 // p. 41, 73
@@ -51,12 +62,25 @@
 - Bolus IV (induction) :: 2 à 3 mg/kg, injectés lentement et titrés
 // p. 36, 137
 - Bolus IV, sujet âgé ou fragile :: 1 mg/kg ou moins ; après 80 ans, 0,3 à 0,5 mg/kg titrés
-// p. 36 ; [rcp]
-- IVSE (entretien) :: 4 à 12 mg/kg/h
+// [bible] p. 114
+- Réinjection (entretien en bolus) :: 25 à 50 mg, selon les signes d'allègement
+// p. 36, 137
+- IVSE (entretien) :: 4 à 12 mg/kg/h ; au-delà de 48 h, pas plus de 4 mg/kg/h ([[pris|PRIS]])
 // [rcp]
 - IVSE (sédation) :: 1 à 4 mg/kg/h
-// [carnet] p. 123
-- AIVOC (concentration cible) :: induction 4 à 6 µg/mL ; entretien 3 à 6 µg/mL selon la chirurgie ; réveil 1 à 2 µg/mL
+// [bible] p. 114 ; [carnet] p. 123 (réveil)
+- [[aivoc|AIVOC]] (cible au site effet) :: induction 4 à 6 µg/mL ; entretien 2 à 6 µg/mL ; reprise de la ventilation, réveil 1 à 2 µg/mL
+// AIVOC p. 25, 28
+- Modèle AIVOC :: Schnider (âge, masse maigre ; IMC ≤ 42 chez l'homme, ≤ 35 chez la femme) ; Marsh (sans l'âge : pas chez le sujet âgé)
+// p. 35, 137
+- Présentation :: émulsion 1 % (10 mg/mL) ou 2 % (20 mg/mL), prête à l'emploi
++ Délai et durée d'action
+// p. 38
+- Délai :: 30 à 45 s
+// p. 38
+- Durée d'un bolus :: 5 à 10 min (redistribution)
+// p. 37
+- Après une perfusion :: [[demi-vie-contextuelle|demi-vie contextuelle]] faible, même après plusieurs heures : pas d'accumulation
 + Effets indésirables
 // p. 40, 43
 - Hypotension : vasodilatation artérielle et veineuse, sans tachycardie réflexe
@@ -65,13 +89,20 @@
 // p. 41, 43
 - Douleur à l'injection : grosse veine, lidocaïne IV, morphinique avant
 // p. 42
-- PRIS (> 4 mg/kg/h plus de 48 h) : acidose lactique, rhabdomyolyse, hyperkaliémie, troubles du rythme ; arrêt immédiat
+- [[pris|PRIS]] (> 4 mg/kg/h plus de 48 h) : acidose lactique, rhabdomyolyse, hyperkaliémie, troubles du rythme ; arrêt immédiat
 // p. 38
 - Effet euphorisant : risque d'abus (conservation sécurisée)
 
 ### Étomidate | Hypnomidate®, Étomidate Lipuro®
-// p. 46, 47, 48
-: Hypnotique de l'induction du patient à haut risque hémodynamique : effet hémodynamique minime. Pas d'accumulation, pas de métabolite actif.
++ Mécanisme d'action
+// p. 47
+- Agoniste du récepteur [[gaba-a|GABA-A]] : hypnose sans effet analgésique
+// p. 48
+- Très peu sympatholytique : pression artérielle et débit cardiaque préservés
+// p. 47
+- Hydrolysé par des estérases : pas de métabolite actif, pas d'accumulation
+// p. 47
+- Ne bloque pas la réponse sympathique à l'intubation : associer un morphinique
 + Indications
 // p. 48, 52
 - Induction, notamment en séquence rapide : choc, hypovolémie, coronarien, rétrécissement aortique
@@ -81,28 +112,46 @@
 // p. 46, 50
 - Jamais en entretien ni en sédation (inhibition du cortisol) ; choc septique : usage controversé
 // p. 47
-- Ne bloque pas la réponse sympathique à l'intubation : associer un morphinique, surtout si HTIC
+- HTIC : associer un morphinique pour éviter le pic hypertensif à l'intubation
 + Posologies (adulte)
 // p. 46, 52, 137 ; [rcp]
 - Bolus IV (induction) :: 0,2 à 0,3 mg/kg ; réduire et titrer si grande fragilité ou choc
 // p. 46
-- IVSE, AIVOC :: Non : induction uniquement
+- Réinjection, IVSE, AIVOC :: Non : induction seulement
+// p. 46
+- Présentation :: Étomidate Lipuro® (émulsion blanche, moins douloureuse) ; Hypnomidate® (solution transparente)
++ Délai et durée d'action
+// [bible] p. 114 ; [carnet] p. 125
+- Délai :: environ 30 s
+// [bible] p. 114
+- Durée d'un bolus :: 4 à 6 min
+// p. 50
+- Effet sur la surrénale :: dès une dose, maximal vers 4 h, jusqu'à 24 h
 + Effets indésirables
 // p. 50
-- Inhibition de la 11β-hydroxylase : synthèse du cortisol ↓ dès une dose, jusqu'à 24 h
+- Inhibition de la 11β-hydroxylase : synthèse du cortisol ↓ dès une dose
 // p. 49
 - Douleur à l'injection (le plus douloureux), thrombophlébite
 // p. 49, 52
 - Myoclonies (sujet jeune non prémédiqué) : pas un réveil ; NVPO fréquentes
 
 ### Kétamine | Kétalar®
-// p. 54, 56, 62
-: Anesthésie dissociative, analgésique et anti-hyperalgésique. Ventilation spontanée préservée ; voies IV, IM, intranasale. Eskétamine : doses divisées par 2.
++ Mécanisme d'action
+// p. 19, 56
+- Bloque le récepteur [[nmda|NMDA]] du glutamate, principal accélérateur du cerveau
+// p. 56
+- Anesthésie dissociative : yeux ouverts, nystagmus, réflexes conservés
+// p. 56, 59
+- Analgésique dès les faibles doses ; anti-hyperalgésique (bloque la sensibilisation centrale)
+// p. 58
+- Sympathomimétique (libère de la noradrénaline) : PA, FC et débit cardiaque ↑
+// p. 54
+- Eskétamine (S-kétamine) : 2 fois plus puissante, doses divisées par 2
 + Indications
 // p. 62
 - Induction du patient en choc ou de l'asthmatique ; urgence, patient agité sans voie veineuse (IM)
 // p. 59, 62
-- Analgésie et anti-hyperalgésie peropératoires, avec les morphiniques (surtout après rémifentanil à forte dose)
+- Analgésie et anti-hyperalgésie peropératoires, avec les morphiniques (surtout après {{remifentanil|rémifentanil}} à forte dose)
 + Contre-indications et précautions
 // [rcp]
 - Hypertension artérielle, insuffisance cardiaque sévère
@@ -112,13 +161,22 @@
 - Choc avec réserves épuisées : effet inotrope négatif démasqué, collapsus possible
 + Posologies (adulte)
 // p. 55, 137
-- Bolus IV (induction) :: 1 à 2 mg/kg ; délai 30 à 60 s
+- Bolus IV (induction) :: 1 à 2 mg/kg
 // p. 55, 137
 - IM (induction) :: 5 à 10 mg/kg
-// p. 55, 137 ; [rcp]
-- Bolus IV (analgésie) :: 0,15 à 0,3 mg/kg, maximum 0,5 mg/kg, après l'induction
+// [bible] p. 114
+- Réinjection (anesthésie) :: la moitié de la dose d'induction
+// p. 55, 137
+- Bolus IV (analgésie) :: 0,15 à 0,3 mg/kg, au plus 0,5 mg/kg, après l'induction
 // p. 55, 137 ; arrêt 30 min avant la fin [rcp]
 - IVSE (anti-hyperalgésie) :: 0,125 à 0,25 mg/kg/h ; arrêt en fin d'intervention
++ Délai et durée d'action
+// p. 55
+- Délai (IV) :: 30 à 60 s
+// [bible] p. 114
+- Durée d'un bolus :: 5 à 15 min
+// p. 56
+- Effets psychodysleptiques :: surtout dans l'heure qui suit le réveil
 + Effets indésirables
 // p. 56
 - Effets psychodysleptiques au réveil : hallucinations, dysphorie (réduits par une {{benzodiazepines|benzodiazépine}})
@@ -130,8 +188,13 @@
 - Hypertonie, mouvements tonico-cloniques ; pression intraoculaire ↑
 
 ### Thiopental | Pentothal®
-// p. 66, 67, 72
-: Barbiturique : délai le plus court (20 à 40 s), bolus efficace 5 à 15 min, mais demi-vie de 6 à 11 h. Usage devenu rare.
++ Mécanisme d'action
+// p. 16, 68
+- Barbiturique : agoniste puissant du récepteur [[gaba-a|GABA-A]], qu'il ouvre même sans GABA
+// p. 67
+- Très liposoluble, peu ionisé : le délai d'action le plus court
+// p. 68
+- ↓↓ consommation d'O2 cérébrale, débit sanguin cérébral et PIC ; anticonvulsivant puissant
 + Indications
 // p. 68, 72
 - État de mal épileptique réfractaire, HTIC réfractaire
@@ -143,14 +206,21 @@
 // p. 69
 - Hypovolémie, insuffisance cardiaque, coronarien instable : mal toléré
 // p. 66
-- Solution très alcaline (pH > 10) : jamais dans le Ringer lactate, précipite avec le rocuronium
+- Solution très alcaline (pH > 10) : jamais dans le Ringer lactate, précipite avec le {{rocuronium|rocuronium}}
 + Posologies (adulte)
 // p. 66, 137
 - Bolus IV (induction) :: 5 à 7 mg/kg, sans dépasser 500 mg
+// p. 67
+- Réinjection, IVSE, AIVOC :: Non : accumulation massive, inutilisable en entretien
 // p. 66, 137
 - Préparation :: 500 mg dans 20 mL (2,5 % = 25 mg/mL) ; 24 h au réfrigérateur
++ Délai et durée d'action
 // p. 67
-- IVSE, AIVOC :: Non : accumulation massive, inutilisable en entretien
+- Délai :: 20 à 40 s, pic à 60 s
+// p. 67
+- Durée d'un bolus :: 5 à 15 min (redistribution)
+// p. 67
+- Élimination :: demi-vie de 6 à 11 h : réveil de mauvaise qualité si réinjection
 + Effets indésirables
 // p. 69
 - Hypotension (veinodilatation, inotrope négatif) compensée par une tachycardie, sauf hypovolémie
@@ -161,4 +231,4 @@
 // p. 72
 - Réveil de mauvaise qualité, NVPO
 
-@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4) ; compléments : carnet magique, RCP (base publique des médicaments)
+@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4) et AIVOC (UE 3.1) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

@@ -1,0 +1,376 @@
+// Sources : cours « Physiologie de la jonction neuromusculaire et curares » (UE 2.2), PDF avec notes (« p. » = page du PDF) ;
+// cours « Monitorage de la curarisation et décurarisation » (UE 3.1), PDF avec notes (« D p. » = page du PDF).
+// Compléments, dans l'ordre : bible de l'IADE (p. 122 à 125 imprimées), carnet magique (p. 127 à 130), RCP de la base publique des
+// médicaments ([rcp] : Célocurine, Rocuronium B. Braun, Atracurium Kalceks, Cisatracurium Accord, Mivacron, Sugammadex Aspen,
+// Néostigmine Renaudin). Le cours prime en cas de désaccord.
+// Écartés car contraires au cours : délais et durées du carnet (rocuronium 20-50 min, cisatracurium 40-70 min, mivacurium 8-20 min),
+// néostigmine « dès 2 réponses au TOF » (carnet ; cours : 4 réponses), néostigmine contre-indiquée dans tout asthme (rcp ; cours :
+// asthme sévère ou instable), sugammadex contre-indiqué chez l'insuffisant rénal (carnet ; cours : contre-indication relative, doses habituelles).
+// Désaccord interne au cours de décurarisation, gardé tel quel : sugammadex et insuffisance rénale (D p. 94 et 98).
+// Non repris : pancuronium et vécuronium (plus commercialisés), pédiatrie, histoire, études et chiffres d'incidence.
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Curares et antagonistes
+
+## Choisir un curare
+// D p. 102
+- Estomac plein, urgence :: {{succinylcholine|Succinylcholine}} ; {{rocuronium|rocuronium}} en cas de contre-indication
+// D p. 102
+- Chirurgie de moins de 30 min :: {{mivacurium|Mivacurium}}, ou rocuronium puis {{sugammadex|sugammadex}}
+// D p. 102
+- Chirurgie de plus de 45 min :: {{atracurium|Atracurium}}, {{cisatracurium|cisatracurium}} ou rocuronium
+// p. 98
+- Insuffisance rénale ou hépatique :: Atracurium ou cisatracurium (dégradés dans le plasma) ; dose initiale inchangée
+// p. 89
+- Intubation difficile prévue :: Rocuronium, avec du sugammadex prêt
+// p. 90
+- Masque laryngé :: Pas de curare systématique ; curare si obstruction ou laryngospasme
+
+## Monitorer la curarisation
+// D p. 51, 67
+- Intubation :: [[tof|TOF]] = 0 au sourcilier, ou à l'adducteur du pouce après 2 à 3 [[da95|DA95]]
+// D p. 54
+- Bloc modéré (entretien) :: TOF de 1 à 2 réponses à l'adducteur du pouce
+// D p. 53, 54
+- Bloc profond (entretien) :: PTC ≤ 5 à l'adducteur du pouce, ou TOF ≤ 2 au sourcilier
+// D p. 67
+- Fin d'intervention :: TOF = 4 : {{neostigmine|néostigmine}} possible ; T4/T1 ≥ 0,9 au pouce : extubable
+// D p. 57, 63
+- Récupération :: toujours mesurée à l'adducteur du pouce ; T4/T1 < 0,9 = [[curarisation-residuelle|curarisation résiduelle]]
+
+## Ce qui prolonge la curarisation
+// p. 58
+- Médicaments :: Halogénés, aminosides, anesthésiques locaux, inhibiteurs calciques, magnésium, lithium
+// p. 58
+- Terrain :: Hypothermie, hypermagnésémie, hypocalcémie
+// p. 75
+- Curares entre eux :: Deux curares de familles différentes : effets qui se renforcent
+
+## Allergie aux curares
+// p. 76, 77
+- Fréquence :: Première cause d'[[anaphylaxie|anaphylaxie]] peropératoire (60 %) ; rocuronium et succinylcholine en tête
+// p. 80
+- Réactions croisées :: Fréquentes et imprévisibles : changer de curare ne protège pas ; bilan allergologique
+
+### Succinylcholine | Célocurine®
++ Mécanisme d'action
+// p. 65
+- Curare dépolarisant : agoniste partiel du récepteur de l'acétylcholine de la [[jonction-neuromusculaire|plaque motrice]]
+// p. 65, 67
+- Ouvre le récepteur (fasciculations), puis le laisse bloqué : le muscle ne peut plus se contracter de nouveau
+// p. 65, 67
+- Insensible à l'acétylcholinestérase ; détruit en quelques minutes par les [[pseudocholinesterases|pseudocholinestérases]] du plasma
+// D p. 43
+- Pas de fatigabilité au TOF : les 4 réponses baissent puis reviennent ensemble
++ Indications
+// p. 68
+- Estomac plein ou risque d'inhalation : [[isr|induction en séquence rapide]] ; intubation en urgence
+// p. 68
+- Anesthésie générale de la césarienne ; électroconvulsivothérapie
+// p. 90
+- Laryngospasme : effet rapide, efficace dans tous les cas
+// p. 68
+- Ne sont plus des indications : intubation pour un geste bref, intubation difficile prévisible
++ Contre-indications et précautions
+// p. 72
+- Antécédent personnel ou familial d'hyperthermie maligne ; allergie documentée
+// p. 71, 72
+- Risque d'hyperkaliémie : brûlure étendue, déficit moteur > 48 h, maladie neuromusculaire, immobilisation prolongée, IR sévère
+// p. 72
+- Myopathie (rhabdomyolyse) ; déficit en pseudocholinestérases
+// p. 72
+- Relatives : plaie du globe oculaire, HTIC ; en urgence, le risque d'estomac plein prime
+// p. 73
+- Conservation entre 2 et 8 °C ; jetée si rupture de la chaîne du froid (risque anaphylactique)
++ Posologies (adulte)
+// p. 67, 95
+- Bolus IV (intubation) :: 1 mg/kg ; chez l'obèse, sur le poids réel
+// p. 74
+- Réinjection, IVSE :: Non : bloc de phase II si exposition prolongée (4 à 6 mg/kg)
+// p. 64
+- Présentation :: ampoule de 100 mg/2 mL diluée dans 10 mL (10 mg/mL) ; seringue préremplie de 10 mL à 10 mg/mL
+// p. 73
+- Conservation :: ampoule ouverte : utilisation immédiate ; seringue préremplie : 30 jours
++ Délai et durée d'action
+// p. 67
+- Délai :: 1 à 1,5 min ; paralysie maximale après les fasciculations
+// p. 67
+- Durée :: 6 à 12 min
+// p. 70
+- Déficit en pseudocholinestérases :: partiel : 5 min à 1 h de plus ; homozygote : > 1 h ; forme sévère : > 8 h
++ Effets indésirables
+// p. 69
+- Fasciculations, myalgies ; spasme bref des masséters ; PIC et pression intraoculaire ↑
+// p. 69
+- Kaliémie ↑ de 0,5 mmol/L ; bradycardie ou tachycardie selon la dose
+// p. 69, 71
+- Hyperkaliémie massive sur terrain à risque : troubles du rythme, arrêt cardiaque
+// p. 69
+- Anaphylaxie ; hyperthermie maligne (surtout avec les halogénés)
+// p. 70
+- Curarisation prolongée si déficit en pseudocholinestérases : ventiler et sédater jusqu'à récupération
+
+### Rocuronium | Esmeron®
++ Mécanisme d'action
+// p. 43
+- Curare non dépolarisant (stéroïde) : bloque le récepteur de l'acétylcholine sans l'ouvrir, en compétition avec elle
+// p. 43
+- Il faut bloquer au moins 75 % des récepteurs (90 % au diaphragme) pour empêcher la contraction
+// p. 35, 56
+- Peu puissant ([[da95|DA95]] élevée) : beaucoup de molécules injectées, donc délai court
+// D p. 84, 89
+- Seul curare utilisé encapsulé par le {{sugammadex}} : décurarisation possible même d'un bloc profond
++ Indications
+// p. 93
+- Intubation et curarisation peropératoire (chirurgie abdominale, thoracique, immobilité)
+// p. 56, 88
+- Séquence rapide si contre-indication à la {{succinylcholine}}
+// p. 89, 94 ; D p. 121
+- Intubation difficile prévue, électroconvulsivothérapie (avec sugammadex) ; maladie neuromusculaire
++ Contre-indications et précautions
+// [rcp] ; p. 57, 77
+- Hypersensibilité au rocuronium ; curare non dépolarisant le plus allergisant, réactions croisées
+// p. 57, 98
+- Insuffisance rénale ou hépatique : durée prolongée (élimination hépatique et rénale)
+// p. 97
+- Sujet âgé : délai plus long, élimination plus lente, curarisation prolongée
+// p. 57, 99
+- Myasthénie : doses réduites, titration, monitorage, surveillance de 24 h en SSPI
+// p. 95
+- Obèse : dose sur la masse maigre (en pratique, poids idéal + 20 %)
++ Posologies (adulte)
+// p. 56
+- Bolus IV (intubation) :: 0,6 mg/kg (2 DA95)
+// p. 56
+- Bolus IV (séquence rapide) :: 0,9 à 1,2 mg/kg
+// p. 56
+- Réinjection :: 0,1 à 0,15 mg/kg toutes les 30 min, selon le TOF
+// p. 56
+- IVSE :: 0,3 à 0,5 mg/kg/h
+// p. 55
+- Présentation :: ampoule de 50 mg/5 mL, utilisée pure
++ Délai et durée d'action
+// p. 56
+- Délai :: 1,5 à 2 min ; 60 s à 0,9 à 1,2 mg/kg
+// p. 56
+- Durée :: 30 à 40 min ; plus longue à forte dose
++ Effets indésirables
+// p. 77
+- Anaphylaxie (le plus en cause des curares non dépolarisants)
+// p. 54, 59
+- Effet vagolytique (tachycardie) quasi inexistant ; pas d'histaminolibération
+// D p. 58, 61
+- [[curarisation-residuelle|Curarisation résiduelle]] au réveil : complications respiratoires
+
+### Atracurium | Tracrium®
++ Mécanisme d'action
+// p. 43, 46
+- Curare non dépolarisant (benzylisoquinoline) : bloque le récepteur de l'acétylcholine, en compétition avec elle
+// p. 50
+- Se dégrade seul dans le plasma (voie de Hofmann) et par les estérases : ni le foie ni le rein ne comptent
+// p. 50 ; D p. 76
+- Dégradation dépendante de la température et du pH : curarisation prolongée en hypothermie
++ Indications
+// D p. 102
+- Curarisation des chirurgies de plus de 45 min : intubation et entretien
+// p. 98
+- Insuffisance rénale ou hépatique
++ Contre-indications et précautions
+// [rcp] ; p. 80
+- Hypersensibilité à l'atracurium ou au cisatracurium ; réactions croisées entre curares
+// p. 46, 60
+- [[histaminoliberation|Histaminolibération]] : injection lente, dose juste
+// p. 57, 99
+- Myasthénie : doses réduites, titration, monitorage, surveillance de 24 h en SSPI
+// D p. 89
+- Pas décurarisé par le sugammadex : néostigmine
++ Posologies (adulte)
+// p. 50
+- Bolus IV (intubation) :: 0,5 mg/kg (2 DA95)
+// p. 50
+- Réinjection :: 0,1 à 0,3 mg/kg toutes les 30 min
+// p. 50
+- IVSE :: 0,3 à 0,6 mg/kg/h
+// p. 49
+- Présentation :: ampoule de 50 mg/5 mL, utilisée pure
++ Délai et durée d'action
+// p. 50
+- Délai :: 2 à 3 min
+// p. 50
+- Durée :: 30 à 40 min
++ Effets indésirables
+// p. 50, 60
+- Histaminolibération assez forte : rash fréquent, hypotension, tachycardie, bronchospasme rare
+// p. 77
+- Anaphylaxie
+
+### Cisatracurium | Nimbex®
++ Mécanisme d'action
+// p. 51, 52
+- Forme pure de l'atracurium : même blocage compétitif, même dégradation dans le plasma (voie de Hofmann)
+// p. 35, 52
+- Puissant (3 à 4 [[da95|DA95]] pour intuber) : délai plus long que les autres curares
++ Indications
+// D p. 102
+- Curarisation des chirurgies de plus de 45 min, perfusion des chirurgies longues
+// p. 98
+- Insuffisance rénale ou hépatique
++ Contre-indications et précautions
+// [rcp] ; p. 80
+- Hypersensibilité au cisatracurium ou à l'atracurium ; réactions croisées entre curares
+// p. 52 ; D p. 76
+- Dégradation dépendante de la température et du pH : curarisation prolongée en hypothermie
+// D p. 89
+- Pas décurarisé par le sugammadex : néostigmine
++ Posologies (adulte)
+// p. 52
+- Bolus IV (intubation) :: 0,15 à 0,2 mg/kg (3 à 4 DA95)
+// p. 52
+- Réinjection :: 0,03 à 0,04 mg/kg toutes les 30 min
+// p. 52
+- IVSE :: 0,06 à 0,12 mg/kg/h
+// p. 51
+- Présentation :: ampoules de 10 mg/5 mL ou 20 mg/10 mL ; flacon de 150 mg/30 mL
++ Délai et durée d'action
+// p. 52
+- Délai :: 3 à 5 min
+// p. 52
+- Durée :: 40 à 50 min
++ Effets indésirables
+// p. 52, 60
+- Quasiment pas d'histaminolibération
+// p. 77
+- Anaphylaxie : la plus rare des curares
+
+### Mivacurium | Mivacron®
++ Mécanisme d'action
+// p. 48
+- Curare non dépolarisant (benzylisoquinoline) de durée courte
+// p. 48
+- Détruit dans le plasma par les [[pseudocholinesterases|pseudocholinestérases]], comme la succinylcholine
++ Indications
+// D p. 102
+- Curarisation des chirurgies de moins de 30 min
++ Contre-indications et précautions
+// [rcp] ; p. 81
+- Hypersensibilité ; déficit en pseudocholinestérases ; antécédent de curarisation prolongée
+// p. 48, 57
+- Insuffisance hépatique : moins de pseudocholinestérases, durée prolongée
+// D p. 76
+- Néostigmine à éviter (bloque aussi les pseudocholinestérases) : laisser récupérer sous monitorage
++ Posologies (adulte)
+// p. 48
+- Bolus IV (intubation) :: 0,2 mg/kg (3 DA95)
+// p. 48
+- Réinjection :: 0,05 à 0,1 mg/kg toutes les 15 min
+// p. 48
+- IVSE :: 0,5 à 0,6 mg/kg/h
+// p. 47
+- Présentation :: ampoules de 10 mg/5 mL ou 20 mg/10 mL
++ Délai et durée d'action
+// p. 48
+- Délai :: 2 à 3 min
+// p. 48
+- Durée :: 15 à 20 min
++ Effets indésirables
+// p. 48, 60
+- Histaminolibération modérée
+// p. 48
+- Curarisation prolongée si déficit en pseudocholinestérases
+
+### Sugammadex | Bridion®, antagoniste
++ Mécanisme d'action
+// D p. 83, 84
+- Molécule en couronne qui encapsule le rocuronium (curare stéroïde) et l'empêche d'agir
+// D p. 86, 88
+- Capte le curare du plasma : celui des muscles en ressort et est capté à son tour
+// D p. 89
+- Complexe stable, éliminé dans les urines (80 % en 24 h) ; pas de recurarisation si la dose suffit
+// D p. 89
+- Aucun effet sur la succinylcholine, l'atracurium, le cisatracurium, le mivacurium
++ Indications
+// D p. 90
+- Décurarisation d'un bloc au rocuronium, même profond
+// D p. 93, 98
+- Séquence rapide au rocuronium, intubation et ventilation impossibles : réversion immédiate
+// D p. 98, 99, 100
+- Contre-indication à la néostigmine, maladie neuromusculaire, obèse massif
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité au sugammadex
+// D p. 94, 98
+- Insuffisance rénale sévère (clairance < 30) : contre-indication relative ; si utilisé, doses habituelles
+// D p. 94
+- Contraceptifs hormonaux captés aussi : prévenir les patientes
+// D p. 94
+- Reprise chirurgicale dans les 24 h : curare non stéroïde
++ Posologies (adulte)
+// D p. 92, 93
+- Bloc modéré (TOF ≥ 2) :: 2 mg/kg, sur la masse idéale
+// D p. 93
+- Bloc profond (PTC ≥ 2) :: 4 mg/kg
+// D p. 93
+- Réversion immédiate :: 16 mg/kg après rocuronium 0,9 à 1,2 mg/kg (séquence rapide)
+// D p. 100
+- Obèse massif (IMC ≥ 40) :: sur le poids idéal + 40 %
+// D p. 83
+- Présentation :: flacons de 2 mL et 5 mL à 100 mg/mL
++ Délai et durée d'action
+// [rcp]
+- Délai :: T4/T1 à 0,9 en 2 min environ (2 mg/kg), 3 min (4 mg/kg), 1,5 min (16 mg/kg)
+// D p. 90
+- Comparé à la néostigmine :: 10 fois plus rapide sur les curares stéroïdes
+// D p. 92
+- Après l'injection :: monitorage poursuivi : recurarisation si la dose était insuffisante
++ Effets indésirables
+// D p. 94
+- Allergie, choc anaphylactique ; dysgueusie
+// D p. 92
+- Recurarisation si dose insuffisante
+
+### Néostigmine | Prostigmine®, antagoniste
++ Mécanisme d'action
+// D p. 72
+- Bloque l'acétylcholinestérase : l'acétylcholine s'accumule et chasse le curare non dépolarisant
+// D p. 72, 77
+- Accélère une décurarisation déjà commencée ; sans effet sur un bloc profond
+// D p. 74
+- Agit aussi sur les récepteurs muscariniques (bradycardie) : toujours avec de l'atropine
++ Indications
+// D p. 81
+- Bloc résiduel après un curare non dépolarisant (rocuronium compris), quand le réveil est envisagé
++ Contre-indications et précautions
+// D p. 75
+- Asthme sévère ou instable ; obstruction digestive ou urinaire ; Parkinson ; myotonie, dystrophie musculaire
+// D p. 75
+- Prudence : BAV II ou III, QT long, cardiopathie ischémique instable, bêtabloquants
+// D p. 75, 77
+- TOF < 4 réponses à l'adducteur du pouce : attendre
+// D p. 76, 78
+- Mivacurium : à éviter ; patient déjà décurarisé : effet paradoxal
+// D p. 76
+- Hémiplégie : monitorer du côté sain (fausse impression de décurarisation)
++ Posologies (adulte)
+// D p. 78, 81
+- Bolus IV :: 40 µg/kg (40 à 50 µg/kg au plus, sur la masse idéale)
+// D p. 74, 75, 81
+- Atropine, toujours associée :: 15 à 20 µg/kg, dans une autre seringue
+// D p. 78
+- Bloc résiduel très faible :: dose divisée par 2
+// D p. 74
+- Au-delà de 50 à 60 µg/kg :: crise cholinergique : ne pas augmenter la dose
+// D p. 71
+- Présentation :: ampoules de 0,5 mg/1 mL, 2,5 mg/5 mL, 5 mg/5 mL
++ Délai et durée d'action
+// D p. 73, 81
+- Délai :: 10 à 30 min : 15 à 30 min si TOF = 4 ; 10 à 15 min si T4/T1 > 0,2
+// D p. 73
+- Durée :: 1 à 2 h
+// D p. 77
+- Contrôle :: monitorage jusqu'à T4/T1 ≥ 0,9 à l'adducteur du pouce
++ Effets indésirables
+// D p. 74
+- Bradycardie, troubles de conduction, voire asystolie
+// D p. 74
+- Bronchoconstriction, hypersécrétion bronchique ; hypersalivation, nausées, vomissements
+
+@ Cours Jonction neuromusculaire et curares (UE 2.2) et Monitorage de la curarisation et décurarisation (UE 3.1) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

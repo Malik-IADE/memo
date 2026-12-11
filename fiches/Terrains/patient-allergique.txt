@@ -15,7 +15,7 @@
 // p. 30, 33
 - Intubation sans curare : moins de succès à la 1re tentative, plus de lésions laryngées :: Seulement sans facteur d'[[id|intubation difficile]] ; décision justifiée par écrit
 // p. 29, 33
-- [[isr|Séquence rapide]] si curare coupable inconnu (rocuronium ↔ succinylcholine : 42 %) :: Discuter une intubation vigile sous fibroscope ; « Rémi-crush » au seul sujet jeune sans comorbidité
+- [[isr|Séquence rapide]] si curare coupable inconnu ({{rocuronium|rocuronium}} ↔ {{succinylcholine|succinylcholine}} : 42 %) :: Discuter une intubation vigile sous fibroscope ; « Rémi-crush » au seul sujet jeune sans comorbidité
 
 ## Cardiovasculaire
 // p. 23, 26 ; conduite [bible] p. 96, [carnet] p. 8
@@ -43,11 +43,11 @@
 // p. 30, 31
 - Urgence, antécédent de réaction périopératoire non explorée :: Éviction latex, chlorhexidine, gélatines ; privilégier l'ALR
 // p. 28 à 31
-- AG nécessaire : curares, allergènes à réactions croisées imprévisibles :: Éviter le curare ; sinon autre classe si coupable connu, cisatracurium s'il est inconnu
+- AG nécessaire : curares, allergènes à réactions croisées imprévisibles :: Éviter le curare ; sinon autre classe si coupable connu, {{cisatracurium|cisatracurium}} s'il est inconnu
 // p. 29
-- Allergie connue à l'atracurium (stéréoisomère du cisatracurium, ~50 % de croisement) :: Pas de cisatracurium
+- Allergie connue à l'{{atracurium|atracurium}} (stéréoisomère du {{cisatracurium|cisatracurium}}, ~50 % de croisement) :: Pas de cisatracurium
 // p. 26
-- Atracurium, vancomycine : histaminolibération directe mimant une anaphylaxie :: Atracurium sur 30 s, vancomycine sur 1 h ; diluer, le moins de produits possible
+- {{atracurium|Atracurium}}, vancomycine : histaminolibération directe mimant une anaphylaxie :: Atracurium sur 30 s, vancomycine sur 1 h ; diluer, le moins de produits possible
 // p. 15, 30, 33
 - Allergie aux AL déclarée (souvent passage intravasculaire ou malaise vagal) :: Test SC monitoré : 0,5 à 1 mL d'AL pur non adrénaliné, 30 min ; négatif = AL utilisable
 // p. 10, 14

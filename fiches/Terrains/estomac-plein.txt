@@ -40,11 +40,11 @@
 // p. 74, 75
 - Curare : délai court, durée brève (reprise de la VS si échec) :: [[succinylcholine|Succinylcholine]] 1 mg/kg (poids réel) en première intention
 // p. 75, 76
-- [[succinylcholine|Contre-indication à la succinylcholine]] :: Rocuronium 1 à 1,2 mg/kg (poids idéal) ; sugammadex 16 mg/kg disponible
+- [[succinylcholine|Contre-indication à la succinylcholine]] :: {{rocuronium|Rocuronium}} 1 à 1,2 mg/kg (poids idéal) ; {{sugammadex|sugammadex}} 16 mg/kg disponible
 // p. 31, 32, 80
 - Morphinique avant intubation : SIO relâché, protection pharyngée ↓ :: Classiquement évité ; si besoin, agent de courte durée d'action
 // p. 79
-- Allergie aux curares de la séquence rapide (succinylcholine, rocuronium) :: Séquence rapide réservée aux vraies indications, pas à tous les patients
+- Allergie aux curares de la séquence rapide ({{succinylcholine|succinylcholine}}, {{rocuronium|rocuronium}}) :: Séquence rapide réservée aux vraies indications, pas à tous les patients
 // entretien débuté le plus rapidement possible [carnet]
 - Mémorisation : agents de la séquence rapide brefs, entretien débuté trop tard :: Entretien (hypnotique, morphinique) dès la position de la sonde vérifiée (EtCO2)
 // drogues prêtes [carnet]
