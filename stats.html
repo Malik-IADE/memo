@@ -499,7 +499,7 @@
   const decode = (p) => { try { return decodeURIComponent(p); } catch { return p; } };
   const sorted = (map) => [...map].sort((a, b) => b[1] - a[1]);
   const add = (map, k, n) => map.set(k, (map.get(k) || 0) + n);
-  const FICHES_CATS = { Terrains: 'Risques terrains', Positions: 'Risques positions chirurgicales', Pharmacologie: 'Pharmacologie' };
+  const FICHES_CATS = { Terrains: 'Risques terrains', Positions: 'Risques positions chirurgicales', Chirurgies: 'Risques liés aux chirurgies', Pharmacologie: 'Pharmacologie' };
   function summarize(hits) {
     const revisions = new Map(), courses = new Map(), ues = new Map(), revDays = new Map(),
       exams = new Map(), screens = new Map(), quizzes = new Map();
@@ -555,6 +555,7 @@
       else if ((m = path.match(/^\/(S\d+)$/i))) add(screens, `Flashcards · Semestre ${m[1].slice(1)}`, n);
       else if ((m = path.match(/^\/fiches\/([^/]+)$/))) add(screens, `Fiches · ${ficheNoms?.cats.get(m[1]) || (Object.hasOwn(FICHES_CATS, m[1]) ? FICHES_CATS[m[1]] : m[1])}`, n);
       else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) add(screens, `Fiche · ${ficheNoms?.fiches.get(`${m[1]}/${m[2]}`) || m[2].replace(/-/g, ' ')}`, n);
+      else if ((m = path.match(/^\/fiches\/Pharmacologie\/([^/]+)\/([^/]+)$/))) add(screens, `Médicament · ${ficheNoms?.meds.get(m[2]) || m[2].replace(/-/g, ' ')}`, n);
       else if (path === '/flashcards-aleatoires') add(screens, 'Flashcards aléatoires', n);
       else if (path === '/accueil') add(screens, 'Accueil', n);
       else if ((m = path.match(/^\/duel(?:\/(creer|rejoindre|partie))?$/))) add(screens, { creer: 'Duel · créer', rejoindre: 'Duel · rejoindre', partie: 'Duel · partie' }[m[1]] || 'Duel 1 contre 1', n);
@@ -654,13 +655,16 @@
   // Titres des fiches et libellés des catégories (fiches/liste.txt), pour les écrans « Fiche · … » des classements.
   async function loadFicheNoms() {
     try {
-      const noms = { cats: new Map(), fiches: new Map() };
+      const noms = { cats: new Map(), fiches: new Map(), meds: new Map() };
+      const slug = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       for (const l of await listLines('fiches/liste.txt')) {
         const c = l.match(/^==\s*([^|]+?)\s*\|\s*([^|]+?)\s*(?:\||$)/);
         if (c) { noms.cats.set(c[1], c[2]); continue; }
-        const [file, titre] = l.split('|').map((x) => x.trim());
+        const [file, titre, meds = ''] = l.split('|').map((x) => x.trim());
         const f = file.match(/^([^/]+)\/([^/]+)\.txt$/);
         if (f && titre) noms.fiches.set(`${f[1]}/${f[2]}`, titre);
+        // Pharmacologie : 3e champ = médicaments (« Propofol, Étomidate »), pour les écrans « Médicament · … ».
+        if (f && f[1] === 'Pharmacologie' && !/^bient[oô]t$/i.test(meds)) for (const x of meds.split(',')) if (slug(x)) noms.meds.set(slug(x), x.trim());
       }
       return noms;
     } catch { return null; }

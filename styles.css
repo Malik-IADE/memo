@@ -725,9 +725,13 @@ dialog { overscroll-behavior: contain; }
 .ph-voie { display: block; font-weight: 600; font-size: .92rem; }
 .ph-dose { display: block; }
 @media (min-width: 640px) { .ph-poso li { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 14px; } }
-.ph-flash { animation: ph-flash 1.6s ease-out; }
-@keyframes ph-flash { from { box-shadow: 0 0 0 2px var(--fiche-titre), var(--shadow); } to { box-shadow: var(--shadow); } }
-@media (prefers-reduced-motion: reduce) { .ph-flash { animation: none; } }
+/* Pharmacologie : barre de recherche des familles et des médicaments, familles « Bientôt », spécialité d'un médicament */
+.ph-recherche { margin-bottom: 14px; }
+.fiche-pharma .results-count { margin-top: 0; }
+.ph-avenir { margin-top: 22px; }
+.folder-row.is-off { opacity: .55; cursor: default; }
+.folder-row.is-off:hover, .folder-row.is-off:active { background: none; }
+.ph-spe { margin: 0 4px 12px; color: var(--muted); font-size: .92rem; }
 .fiche-sec { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
 /* Titre de fonction : un vrai titre, sobre, dans la couleur du texte */
 .fiche-h { margin: 0; padding: 16px 16px 6px; font-size: 1.05rem; font-weight: 700; letter-spacing: -.01em; color: var(--fiche-titre); }

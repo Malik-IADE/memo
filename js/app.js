@@ -221,7 +221,8 @@ function trackView() {
       : `/quiz${[r.id, r.sub, r.item].filter(Boolean).map((x) => `/${x}`).join('')}`)
     : r.view === 'quiz-aleatoire' ? `/quiz-aleatoire${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`
     : r.view === 'duel' ? `/duel${r.id ? `/${r.id}` : ''}`
-    : r.view === 'fiches' ? `/fiches${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`
+    // Page d'un médicament (« /fiches/Pharmacologie/<famille>/<médicament> ») ; « ~clé » (fenêtre ouverte) n'en est pas une.
+    : r.view === 'fiches' ? `/fiches${[r.id, r.sub, r.id === 'Pharmacologie' && !r.item?.startsWith('~') && r.item].filter(Boolean).map((x) => `/${x}`).join('')}`
     : r.view === 'annales-menu' ? '/annales-menu'
     : COLLECTIONS[r.view] ? `/${r.view}${[r.id, r.sub].filter(Boolean).map((s) => `/${s}`).join('')}`
     : r.view === 'deck' ? `/cours/${name(r.id)}`
@@ -2147,7 +2148,7 @@ if ('serviceWorker' in navigator) {
 }
 
 duel.init({ $app, esc, nb, rich, ico, toast, plural, topbarFolder, statEvents });
-fiches.init({ $app, esc, nb, ico, toast, plural, topbarFolder, folderRow });
+fiches.init({ $app, esc, nb, ico, toast, plural, topbarFolder, folderRow, fold });
 render();
 trackView();
 flushStats();
