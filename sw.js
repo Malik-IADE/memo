@@ -4,7 +4,7 @@
 // Deux caches : CACHE pour l'app (ASSETS, fichiers du site), remplacé à chaque version ; CONTENU pour
 // les cours, quiz, fiches, annales et images, gardé d'une version à l'autre (avant, une mise à jour
 // effaçait tout le hors-ligne). Changer CONTENU seulement pour tout jeter (format des fichiers changé).
-const CACHE = 'memo-v131';
+const CACHE = 'memo-v132';
 const CONTENU = 'memo-contenu-v1';
 const estContenu = (url) => /\/(paquets|quiz|fiches|annales|annales-nf)\//.test(new URL(url).pathname);
 const ASSETS = [
