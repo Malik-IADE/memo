@@ -3,10 +3,12 @@
 // puis une fiche par ligne « dossier/fichier.txt | titre » (rangées par ordre alphabétique dans l'app).
 // Les fenêtres des termes en bleu sont écrites dans « glossaire.txt ».
 // Catégorie suivie de « | bientôt » : affichée « Bientôt », fermée dans les menus et la recherche, mais ses fiches restent ouvertes par les liens.
-// Pharmacologie : 3e champ = molécules de la famille, cibles des liens {{molécule}} (« midazolam, diazepam »).
+// Pharmacologie : un fichier par famille ; 3e champ = médicaments, tels qu'affichés (« Midazolam, Diazépam »),
+// cibles des liens {{médicament}} ; « bientôt » à la place : famille annoncée, pas encore écrite (pas de fichier).
 == Terrains | Risques terrains
 == Positions | Risques positions chirurgicales
-== Pharmacologie | Pharmacologie | bientôt
+== Chirurgies | Risques liés aux chirurgies
+== Pharmacologie | Pharmacologie
 Terrains/etats-de-choc.txt | États de choc
 Terrains/estomac-plein.txt | Patient à estomac plein
 Terrains/patient-cardiaque.txt | Patient cardiaque
@@ -20,5 +22,19 @@ Terrains/sujet-age.txt | Patient âgé
 Terrains/patient-psychiatrique.txt | Patient psychiatrique, dément ou infirme moteur cérébral
 Terrains/patient-transplante.txt | Patient transplanté
 Terrains/sujet-denutri.txt | Patient dénutri
-Pharmacologie/benzodiazepines.txt | Benzodiazépines | midazolam, diazepam, flumazenil
-Pharmacologie/hypnotiques-iv.txt | Hypnotiques intraveineux | propofol, etomidate, ketamine, thiopental
+Pharmacologie/benzodiazepines.txt | Benzodiazépines | Midazolam, Diazépam, Flumazénil
+Pharmacologie/curares.txt | Curares et antagonistes | Succinylcholine, Rocuronium, Atracurium, Cisatracurium, Mivacurium, Sugammadex, Néostigmine
+Pharmacologie/hypnotiques-iv.txt | Hypnotiques intraveineux | Propofol, Étomidate, Kétamine, Thiopental
+Pharmacologie/morphiniques.txt | Morphiniques et antagonistes | Morphine, Sufentanil, Rémifentanil, Alfentanil, Fentanyl, Naloxone, Nalbuphine
+Pharmacologie/anesthesiques-locaux.txt | Anesthésiques locaux | bientôt
+Pharmacologie/antalgiques.txt | Antalgiques non morphiniques | bientôt
+Pharmacologie/antibioprophylaxie.txt | Antibioprophylaxie | bientôt
+Pharmacologie/anticoagulants.txt | Anticoagulants et antiagrégants | bientôt
+Pharmacologie/antiemetiques.txt | Antiémétiques | bientôt
+Pharmacologie/antihypertenseurs.txt | Antihypertenseurs | bientôt
+Pharmacologie/betabloquants.txt | Bêtabloquants | bientôt
+Pharmacologie/catecholamines.txt | Catécholamines et vasopresseurs | bientôt
+Pharmacologie/diuretiques.txt | Diurétiques | bientôt
+Pharmacologie/halogenes.txt | Halogénés et protoxyde d'azote | bientôt
+Pharmacologie/hemostatiques.txt | Hémostatiques | bientôt
+Pharmacologie/solutes.txt | Solutés de remplissage | bientôt
