@@ -499,12 +499,13 @@
   const decode = (p) => { try { return decodeURIComponent(p); } catch { return p; } };
   const sorted = (map) => [...map].sort((a, b) => b[1] - a[1]);
   const add = (map, k, n) => map.set(k, (map.get(k) || 0) + n);
+  const ficheNom = (dir, f) => ficheNoms?.fiches.get(`${dir}/${f}`) || f.replace(/-/g, ' ');
   const FICHES_CATS = { Terrains: 'Risques terrains', Positions: 'Risques positions chirurgicales', Chirurgies: 'Risques liés aux chirurgies', Pharmacologie: 'Pharmacologie' };
   function summarize(hits) {
     const revisions = new Map(), courses = new Map(), ues = new Map(), revDays = new Map(),
-      exams = new Map(), screens = new Map(), quizzes = new Map();
+      exams = new Map(), screens = new Map(), quizzes = new Map(), fiches = new Map(), meds = new Map();
     const quizGrades = [0, 0, 0, 0];
-    let revTotal = 0, examTotal = 0, quizTotal = 0, duelDebut = 0, duelFini = 0;
+    let revTotal = 0, examTotal = 0, quizTotal = 0, duelDebut = 0, duelFini = 0, ficheMenus = 0;
     const duelJoueurs = new Set();
     for (const hit of hits || []) {
       const path = decode(hit.path || ''), n = hit.count || 0;
@@ -547,15 +548,18 @@
       else if (path === '/annales-nf') add(screens, 'Annales non officielles', n);
       else if (path === '/flashcards') add(screens, 'Flashcards', n);
       else if (path === '/annales-menu') add(screens, 'Annales', n);
-      else if (path === '/fiches') add(screens, 'Fiches', n);
+      else if (path === '/fiches') { add(screens, 'Fiches', n); ficheMenus += n; }
       else if (path === '/resultats') add(screens, 'Mes notes', n);
       else if (path === '/resultats/reponses') add(screens, 'Mes notes · réponses d\'un quiz', n);
       else if (path === '/recherche') add(screens, 'Recherche', n);
       else if (path === '/carte') add(screens, 'Carte seule (depuis la recherche)', n);
       else if ((m = path.match(/^\/(S\d+)$/i))) add(screens, `Flashcards · Semestre ${m[1].slice(1)}`, n);
-      else if ((m = path.match(/^\/fiches\/([^/]+)$/))) add(screens, `Fiches · ${ficheNoms?.cats.get(m[1]) || (Object.hasOwn(FICHES_CATS, m[1]) ? FICHES_CATS[m[1]] : m[1])}`, n);
-      else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) add(screens, `Fiche · ${ficheNoms?.fiches.get(`${m[1]}/${m[2]}`) || m[2].replace(/-/g, ' ')}`, n);
-      else if ((m = path.match(/^\/fiches\/Pharmacologie\/([^/]+)\/([^/]+)$/))) add(screens, `Médicament · ${ficheNoms?.meds.get(m[2]) || m[2].replace(/-/g, ' ')}`, n);
+      // Fiches : les menus (catégories, familles de pharmacologie) sont des écrans ; une fiche de risques ou la page
+      // d'un médicament est une fiche consultée (classement à part, comme les cours ouverts).
+      else if ((m = path.match(/^\/fiches\/([^/]+)$/))) { add(screens, `Fiches · ${ficheNoms?.cats.get(m[1]) || (Object.hasOwn(FICHES_CATS, m[1]) ? FICHES_CATS[m[1]] : m[1])}`, n); ficheMenus += n; }
+      else if ((m = path.match(/^\/fiches\/Pharmacologie\/([^/]+)$/))) { add(screens, `Pharmacologie · ${ficheNom('Pharmacologie', m[1])}`, n); ficheMenus += n; }
+      else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) add(fiches, ficheNom(m[1], m[2]), n);
+      else if ((m = path.match(/^\/fiches\/Pharmacologie\/([^/]+)\/([^/]+)$/))) add(meds, `${ficheNoms?.meds.get(m[2]) || m[2].replace(/-/g, ' ')} · ${ficheNom('Pharmacologie', m[1])}`, n);
       else if (path === '/flashcards-aleatoires') add(screens, 'Flashcards aléatoires', n);
       else if (path === '/accueil') add(screens, 'Accueil', n);
       else if ((m = path.match(/^\/duel(?:\/(creer|rejoindre|partie))?$/))) add(screens, { creer: 'Duel · créer', rejoindre: 'Duel · rejoindre', partie: 'Duel · partie' }[m[1]] || 'Duel 1 contre 1', n);
@@ -564,7 +568,9 @@
       else if ((m = path.match(/^\/(perso|partages|Scores|Schemas)$/i))) add(screens, SCREEN_LABELS[m[1].toLowerCase()], n);
     }
     return { revTotal, revDays, revisions: sorted(revisions), courses: sorted(courses), ues: sorted(ues),
-      exams: sorted(exams), examTotal, screens: sorted(screens), quizzes: sorted(quizzes), quizTotal, quizGrades, duelDebut, duelFini, duelJoueurs: duelJoueurs.size };
+      exams: sorted(exams), examTotal, screens: sorted(screens), quizzes: sorted(quizzes), quizTotal, quizGrades, duelDebut, duelFini, duelJoueurs: duelJoueurs.size,
+      fiches: sorted(fiches), meds: sorted(meds), ficheMenus,
+      ficheTotal: sumArr([...fiches.values()]), medTotal: sumArr([...meds.values()]) };
   }
   // Grille jour → 24 heures pour la mesure choisie.
   function grid(data, which, prev) {
@@ -655,7 +661,7 @@
   // Titres des fiches et libellés des catégories (fiches/liste.txt), pour les écrans « Fiche · … » des classements.
   async function loadFicheNoms() {
     try {
-      const noms = { cats: new Map(), fiches: new Map(), meds: new Map() };
+      const noms = { cats: new Map(), fiches: new Map(), meds: new Map(), risques: 0 };
       const slug = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       for (const l of await listLines('fiches/liste.txt')) {
         const c = l.match(/^==\s*([^|]+?)\s*\|\s*([^|]+?)\s*(?:\||$)/);
@@ -663,6 +669,7 @@
         const [file, titre, meds = ''] = l.split('|').map((x) => x.trim());
         const f = file.match(/^([^/]+)\/([^/]+)\.txt$/);
         if (f && titre) noms.fiches.set(`${f[1]}/${f[2]}`, titre);
+        if (f && f[1] !== 'Pharmacologie') noms.risques += 1; // fiches de risques écrites (terrains, positions…)
         // Pharmacologie : 3e champ = médicaments (« Propofol, Étomidate »), pour les écrans « Médicament · … ».
         if (f && f[1] === 'Pharmacologie' && !/^bient[oô]t$/i.test(meds)) for (const x of meds.split(',')) if (slug(x)) noms.meds.set(slug(x), x.trim());
       }
@@ -1207,6 +1214,13 @@
       kpi({ label: 'Annales terminées', value: nf.format(cur.examTotal), sub: examCount ? `${cur.exams.length} sur ${examCount} annales` : '', d: P.days === 1 ? null : delta(cur.examTotal, prev.examTotal) }), // relevé par jour entier : pas de comparaison « à la même heure »
       kpi({ label: 'Duels 1v1', value: `${nf.format(cur.duelFini)} / ${nf.format(cur.duelDebut)}`, sub: `terminés / débutés\n${s2(cur.duelJoueurs, 'navigateur')} unique${cur.duelJoueurs > 1 ? 's' : ''}`, title: 'Chaque partie (ou revanche) comptée une seule fois ; navigateurs ayant joué au moins un duel sur la période', d: delta(cur.duelFini, prev.duelFini) }),
     ];
+    const parts = (a, b) => (b ? `${nf.format(Math.round((a / b) * 100))} %` : '—');
+    const kpisFiches = [
+      kpi({ label: 'Fiches consultées', value: nf.format(cur.ficheTotal + cur.medTotal), d: delta(cur.ficheTotal + cur.medTotal, prev.ficheTotal + prev.medTotal), sub: `${nf.format(prev.ficheTotal + prev.medTotal)} ${since}`, title: `Fiches de risques et pages de médicaments ouvertes, comparé ${prevLabel}` }),
+      kpi({ label: 'Fiches de risques', value: nf.format(cur.ficheTotal), d: delta(cur.ficheTotal, prev.ficheTotal), sub: ficheNoms?.risques ? `${cur.fiches.length} sur ${ficheNoms.risques} fiches` : '' }),
+      kpi({ label: 'Médicaments', value: nf.format(cur.medTotal), d: delta(cur.medTotal, prev.medTotal), sub: ficheNoms?.meds.size ? `${cur.meds.length} sur ${ficheNoms.meds.size} médicaments` : '' }),
+      kpi({ label: 'Part des écrans vus', value: parts(cur.ficheTotal + cur.medTotal + cur.ficheMenus, visits), sub: 'dans les Fiches (menus compris)', title: 'Écrans des Fiches (menus, fiches, médicaments) sur l\'ensemble des écrans vus' }),
+    ];
     const courbe = h('section', { class: 'card' },
       h('div', { class: 'card-head' },
         h('div', {}, h('h2', {}, `${M.label} ${P.days === 1 ? 'par heure' : 'par jour'}`), h('div', { class: 'sub' }, `${plural(total1, M.unit)} sur la période`)),
@@ -1221,6 +1235,8 @@
       h('section', { class: 'kpis' }, kpisVisites),
       h('h2', { class: 'group-title' }, 'Révisions et entraînement'),
       h('section', { class: 'kpis' }, kpisTravail),
+      h('h2', { class: 'group-title' }, 'Fiches'),
+      h('section', { class: 'kpis' }, kpisFiches),
       courbe,
     ];
     else if (tab === 'activite') body = [
@@ -1243,6 +1259,8 @@
         rank('Cours les plus ouverts', cur.courses, 'Aucun cours ouvert sur cette période.', courseCount ? `${cur.courses.length} sur ${courseCount} cours` : null),
         rank('Quiz les plus terminés', cur.quizzes, 'Aucun quiz terminé sur cette période.'),
         rank('Annales les plus terminées', cur.exams, 'Aucune annale terminée sur cette période.'),
+        rank('Fiches de risques les plus consultées', cur.fiches, 'Aucune fiche consultée sur cette période.', ficheNoms?.risques ? `${cur.fiches.length} sur ${ficheNoms.risques} fiches` : null),
+        rank('Médicaments les plus consultés', cur.meds, 'Aucun médicament consulté sur cette période.', ficheNoms?.meds.size ? `${cur.meds.length} sur ${ficheNoms.meds.size} médicaments` : null),
         rank('UE les plus consultées', cur.ues, 'Aucune UE consultée sur cette période.'),
         rank('Écrans les plus vus', cur.screens, 'Aucun écran de navigation vu sur cette période.')),
     ];
@@ -1283,6 +1301,7 @@
             h('li', {}, 'Moyennes des quizz par UE : note sur 20 de chaque série terminée, rangée dans son UE (quiz de cours ou quizz aléatoire de l\'UE) ; un quizz aléatoire d\'un semestre (avant le 10 décembre : toutes les UE) va dans « Quizz mélangés » (relevé depuis le 28 novembre 2026).'),
             h('li', {}, 'Annale terminée : une annale corrigée par un navigateur dans la journée, d\'après le relevé des notes (depuis le début ; les notes de 0 ne sont pas envoyées).'),
             h('li', {}, 'Duel : chaque partie ou revanche comptée une seule fois, au départ puis à la fin (relevé depuis le 28 novembre 2026).'),
+            h('li', {}, 'Fiche consultée : une fiche de risques (terrains…) ou la page d\'un médicament ouverte, d\'après GoatCounter (pages des médicaments depuis le 11 décembre 2026). Les menus des Fiches et des familles de pharmacologie comptent parmi les écrans ; les fenêtres des termes en bleu ne sont pas relevées.'),
             h('li', {}, 'Quiz, annales et duels abandonnés en cours de route ne comptent pas comme terminés.'))),
       ),
     );
@@ -1523,6 +1542,9 @@
       { path: 'duel-debut', event: true, count: Math.round(tot(st) * .05) }, { path: 'duel-fini', event: true, count: Math.round(tot(st) * .04) },
       ...Array.from({ length: Math.max(2, Math.round(tot(st) * .03)) }, (_, i) => ({ path: 'duel-joueur/' + (0x1000000 + i * 7919).toString(16).padStart(8, '0'), event: true, count: 1 })), { path: '/quiz', count: Math.round(tot(st) * .2) }, { path: '/quiz/S1/3.3', count: Math.round(tot(st) * .08) },
       ...[.6, 1.1, 1.9, 1].map((f, g) => ({ path: 'quiz-fini-note-' + g, event: true, count: Math.round(tot(st) * f * .4) })),
+      ...[['/fiches', .042], ['/fiches/Terrains', .028], ['/fiches/Pharmacologie', .025], ['/fiches/Pharmacologie/curares', .01], ['/fiches/Pharmacologie/hypnotiques-iv', .007]].map(([p, f]) => ({ path: p, count: Math.round(tot(st) * f) })),
+      ...[['estomac-plein', .021], ['sujet-age', .014], ['patient-obese', .01], ['patient-cardiaque', .007], ['etats-de-choc', .005]].map(([f, x]) => ({ path: '/fiches/Terrains/' + f, count: Math.round(tot(st) * x) })),
+      ...[['curares/rocuronium', .014], ['hypnotiques-iv/propofol', .012], ['morphiniques/remifentanil', .009], ['curares/sugammadex', .007], ['hypnotiques-iv/ketamine', .005], ['morphiniques/naloxone', .003]].map(([f, x]) => ({ path: '/fiches/Pharmacologie/' + f, count: Math.round(tot(st) * x) })),
       { path: '/cours/Scores', count: Math.round(tot(st) * .12) },
       { path: '/Schemas', count: Math.round(tot(st) * .1) },
       { path: '/cours/Schémas', count: Math.round(tot(st) * .08) },
