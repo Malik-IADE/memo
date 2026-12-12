@@ -27,14 +27,13 @@ Pharmacologie/curares.txt | Curares et antagonistes | Succinylcholine, Rocuroniu
 Pharmacologie/hypnotiques-iv.txt | Hypnotiques intraveineux | Propofol, Étomidate, Kétamine, Thiopental
 Pharmacologie/morphiniques.txt | Morphiniques et antagonistes | Morphine, Sufentanil, Rémifentanil, Alfentanil, Fentanyl, Naloxone, Nalbuphine
 Pharmacologie/anesthesiques-locaux.txt | Anesthésiques locaux | bientôt
-Pharmacologie/antalgiques.txt | Antalgiques non morphiniques | bientôt
+Pharmacologie/antalgiques.txt | Antalgiques non morphiniques | Paracétamol, Kétoprofène, Néfopam, Tramadol, Lidocaïne IV, MEOPA, Dexaméthasone
 Pharmacologie/antibioprophylaxie.txt | Antibioprophylaxie | bientôt
 Pharmacologie/anticoagulants.txt | Anticoagulants et antiagrégants | bientôt
 Pharmacologie/antiemetiques.txt | Antiémétiques | bientôt
-Pharmacologie/antihypertenseurs.txt | Antihypertenseurs | bientôt
-Pharmacologie/betabloquants.txt | Bêtabloquants | bientôt
-Pharmacologie/catecholamines.txt | Catécholamines et vasopresseurs | bientôt
+Pharmacologie/antihypertenseurs.txt | Antihypertenseurs | Nicardipine, Urapidil, Esmolol, Labétalol, Clonidine, Dérivés nitrés, IEC, ARA2, Bêtabloquants, Inhibiteurs calciques, Diurétiques, Alphabloquants
+Pharmacologie/catecholamines.txt | Catécholamines et vasopresseurs | Éphédrine, Phényléphrine, Noradrénaline, Adrénaline, Dobutamine, Isoprénaline
 Pharmacologie/diuretiques.txt | Diurétiques | bientôt
 Pharmacologie/halogenes.txt | Halogénés et protoxyde d'azote | bientôt
 Pharmacologie/hemostatiques.txt | Hémostatiques | bientôt
-Pharmacologie/solutes.txt | Solutés de remplissage | bientôt
+Pharmacologie/solutes.txt | Solutés de remplissage | Sérum physiologique, Ringer lactate, Plasmalyte, Isofundine, Sérum salé hypertonique, Albumine, Gélatines, Hydroxyéthylamidons
