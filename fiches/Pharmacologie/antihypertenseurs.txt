@@ -1,0 +1,602 @@
+// Source : cours « Patient hypertendu » (UE 3.3), PDF avec notes (« p. » = page du PDF ; tableaux d'arrêt et de poursuite p. 81 à 84
+// en image, relus à l'œil).
+// Autres cours : Patient cardiaque (« Cardiaque p. »), transplanté (« Transplanté p. »), Chirurgie digestive (« Digestive p. »), UE 3.3 ;
+// Physiologie rénale (« Rénale p. »), UE 2.2.
+// Compléments, dans l'ordre : bible de l'IADE (p. 32, 39, 40, 42, 114 et 124 imprimées), carnet magique (p. 138 à 140), RCP de la base
+// publique des médicaments ([rcp] : Loxen 10 mg/10 mL, Eupressyl 50 mg, Brevibloc 100 mg/10 mL, Labétalol Stragen, Catapressan
+// 150 µg/mL, Isosorbide Medisol, Nitronal, et pour les classes orales Ramipril, Candésartan, Amlodipine, Bisoprolol, Furosémide).
+// Le cours prime en cas de désaccord.
+// Écartés car contraires au cours : IEC et ARA2 arrêtés 2 jours avant pour tous (carnet ; cours : plus de 12 h), diurétiques arrêtés
+// la veille (bible ; cours : prise du matin omise).
+// Désaccord entre sources : nicardipine en bolus (bible ; le RCP ne prévoit que la perfusion continue) : les deux sont donnés.
+// Désaccord entre cours : IEC et ARA2, poursuite ou arrêt 48 h possibles (Digestive p. 30) ; règle du cours Patient hypertendu retenue.
+// Classes orales : une page par classe, avec la conduite avant le bloc en premier ; les doses de fond ne sont pas données.
+// Non repris : pédiatrie, urgence hypertensive hors bloc, statines et antiarythmiques, aténolol IV, vasodilatateurs directs.
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Antihypertenseurs
+
+## Traitement habituel : arrêter ou poursuivre avant le bloc ?
+// p. 63, 81
+- {{betabloquants|Bêtabloquants}} :: Poursuivre, prise du matin (rebond si arrêt)
+// p. 67, 81
+- {{inhibiteurs-calciques|Inhibiteurs calciques}} :: Poursuivre, prise du matin
+// p. 65, 82
+- {{clonidine|Clonidine}} et autres centraux :: Poursuivre (rebond si arrêt)
+// p. 64, 82
+- {{alphabloquants|Alphabloquants}} :: Poursuivre
+// p. 84
+- {{derives-nitres|Dérivés nitrés}} :: Poursuivre
+// p. 73, 75, 81, 82 ; Cardiaque p. 34
+- {{iec|IEC}} et {{ara2|ARA2}} pour une HTA :: Arrêter plus de 12 h avant
+// p. 73, 75 ; Cardiaque p. 34
+- IEC et ARA2 pour une insuffisance cardiaque :: Poursuivre
+// p. 69 à 71, 83
+- {{diuretiques|Diurétiques}} :: Ne pas donner le matin ; avis si insuffisance cardiaque ou rénale
+// p. 77
+- Inhibiteur direct de la rénine (aliskirène) :: Arrêter jusqu'à 5 jours avant
+
+## Pourquoi ces choix
+// p. 63, 82
+: Certaines classes exposent au rebond si on les arrête : tachycardie, poussée d'HTA, ischémie myocardique. On les poursuit.
+// p. 72, 73
+: D'autres bloquent le dernier système qui soutient la pression quand l'anesthésie éteint le sympathique : hypotension profonde. On les arrête.
+// p. 81 à 83
+: Consigne oubliée ? L'intervention n'est pas annulée pour autant : prévenir l'équipe et préparer les vasopresseurs.
+
+## Poussée d'HTA au bloc : avant de traiter
+// p. 92 à 94, 113, 114
+- Chercher la cause :: Anesthésie ou analgésie insuffisante, hypercapnie, globe vésical, frissons, garrot
+// p. 94, 95
+- Penser à la suite :: La PA redescend quand le stimulus cesse : titrer, préférer une durée courte
+// [bible] p. 41
+- Objectif :: PA à ± 20 % de la valeur habituelle
+
+## Choisir l'antihypertenseur IV
+// p. 95
+- HTA isolée :: {{nicardipine|Nicardipine}} ou {{urapidil|urapidil}}
+// p. 95 ; [bible] p. 39 ; [rcp]
+- HTA avec tachycardie, coronarien :: {{esmolol|Esmolol}} (très court)
+// [bible] p. 124
+- Pré-éclampsie :: Nicardipine, puis {{labetalol|labétalol}}
+// [carnet] p. 140
+- HTA avec frissons au réveil :: {{clonidine|Clonidine}}
+// [carnet] p. 138 ; [rcp]
+- OAP ou ischémie myocardique :: {{derives-nitres|Dérivés nitrés}}
+// [rcp] ; [carnet] p. 139
+- Asthme, bradycardie, BAV :: Ni esmolol ni labétalol ; nicardipine ou urapidil
+
+### Nicardipine | Loxen® (inhibiteur calcique IV)
++ Mécanisme d'action
+// p. 66
+- Bloque l'entrée du calcium dans le muscle des artères : vasodilatation artérielle
+// p. 67
+- La baisse de pression accélère le cœur : tachycardie réflexe
++ Indications
+// p. 95, 114 ; [rcp]
+- Poussée d'HTA per ou postopératoire
+// [bible] p. 124
+- Pré-éclampsie sévère, en première intention
+// [rcp]
+- Urgence hypertensive ; dissection aortique avec un bêtabloquant
++ Contre-indications et précautions
+// [rcp]
+- Rétrécissement aortique sévère ; angor instable ; infarctus de moins de 8 jours
+// [rcp]
+- Insuffisance hépatique ou rénale, sujet âgé : débit de départ plus faible (1 à 5 mg/h)
+// Transplanté p. 22
+- Patient sous tacrolimus : fait monter son taux
++ Posologies (adulte)
+// [bible] p. 42, 124
+- Bolus IV titré :: 0,5 à 1 mg, usage d'anesthésie (le RCP ne prévoit que la perfusion continue)
+// [rcp]
+- IVSE (départ) :: 3 à 5 mg/h pendant 15 min, puis + 0,5 à 1 mg/h toutes les 15 min
+// [rcp]
+- IVSE (entretien) :: 2 à 4 mg/h ; maximum 15 mg/h
+// [bible] p. 124
+- Pré-éclampsie :: 0,5 à 1 mg, puis 1 à 6 mg/h
+// [rcp]
+- Présentation :: ampoule de 10 mg/10 mL (1 mg/mL) ; sur voie périphérique, diluer à 0,1 ou 0,2 mg/mL
++ Délai et durée d'action
+// [carnet] p. 138
+- Délai :: environ 5 min
+// [carnet] p. 138
+- Durée :: jusqu'à 3 h : risque d'hypotension quand le stimulus cesse
++ Effets indésirables
+// p. 67 ; [rcp]
+- Tachycardie, palpitations, hypotension
+// [rcp]
+- Céphalées (très fréquentes), bouffées de chaleur, nausées
+// [rcp]
+- Veinite au point de perfusion : changer de site, diluer
+
+### Urapidil | Eupressyl® (alphabloquant IV)
++ Mécanisme d'action
+// p. 64
+- Bloque les [[recepteurs-adrenergiques|récepteurs α1]] des vaisseaux : les résistances baissent
+// p. 64
+- Action centrale en plus : pas de tachycardie réflexe, débit cardiaque conservé
++ Indications
+// p. 95, 114 ; [rcp]
+- HTA per et postopératoire ; hypotension contrôlée
+// [rcp]
+- Urgence hypertensive, OAP, dissection aortique
+// [rcp] ; [carnet] p. 139
+- Alternative quand un bêtabloquant est contre-indiqué (asthme, BAV)
++ Contre-indications et précautions
+// [rcp]
+- Sténose de l'isthme de l'aorte ; shunt artérioveineux (sauf fistule de dialyse)
+// [rcp]
+- Insuffisance hépatique sévère ou rénale : doses réduites
++ Posologies (adulte)
+// [rcp]
+- Bolus IV :: 25 mg en 20 s ; si besoin 25 mg après 5 min, puis 50 mg après 5 min
+// [rcp]
+- IVSE (entretien) :: 9 à 60 mg/h
+// [rcp]
+- Sans bolus :: 120 mg/h jusqu'à la PA voulue, puis dose d'entretien
+// [bible] p. 42 ; [rcp]
+- Présentation :: ampoule de 50 mg/10 mL (5 mg/mL)
++ Délai et durée d'action
+// [carnet] p. 139 ; [rcp]
+- Délai :: environ 5 min
+// [carnet] p. 139
+- Durée :: 1 à 3 h
+// [rcp]
+- Élimination :: demi-vie de 2,7 h
++ Effets indésirables
+// [rcp]
+- Hypotension, surtout orthostatique
+// [rcp] ; [carnet] p. 139
+- Vertiges, céphalées, agitation, nausées
+// [rcp]
+- Palpitations, tachycardie ou bradycardie
+
+### Esmolol | Brevibloc® (bêtabloquant IV)
++ Mécanisme d'action
+// p. 62 ; [carnet] p. 139
+- Bêtabloquant cardiosélectif : bloque les [[recepteurs-adrenergiques|récepteurs β1]] du cœur
+// p. 62
+- FC, contractilité et conduction ↓ : le cœur consomme moins d'O2
+// [rcp]
+- Détruit par les estérases des globules rouges : effet bref, indépendant du foie et du rein
++ Indications
+// p. 95 ; [rcp]
+- Tachycardie et HTA à l'intubation, pendant l'opération ou au réveil
+// [rcp]
+- Contrôle rapide de la FC : fibrillation ou flutter auriculaire
+// [bible] p. 39
+- Coronarien dont la FC reste au-dessus de 70/min
++ Contre-indications et précautions
+// [rcp]
+- Bradycardie (< 50/min), BAV 2 ou 3, maladie du sinus
+// [rcp]
+- Choc cardiogénique, hypotension sévère, insuffisance cardiaque décompensée
+// [rcp] ; [carnet] p. 139
+- Crise d'asthme ; asthme et BPCO : à éviter
+// [rcp]
+- Vérapamil reçu depuis moins de 48 h ; phéochromocytome non traité
+// p. 63
+- Tachycardie : éliminer d'abord une hypovolémie ou une douleur
++ Posologies (adulte)
+// [carnet] p. 139 ; [bible] p. 39, 42 ; [rcp]
+- Bolus IV :: 0,5 mg/kg en 1 min, à répéter selon la FC et la PA
+// [rcp]
+- Besoin immédiat :: 80 mg en 15 à 30 s, puis 150 µg/kg/min
+// [carnet] p. 139 ; [rcp]
+- IVSE :: 50 à 300 µg/kg/min
+// [rcp]
+- Présentation :: flacon de 100 mg/10 mL (10 mg/mL), prêt à l'emploi
++ Délai et durée d'action
+// [carnet] p. 138
+- Délai :: 1 à 5 min
+// [carnet] p. 138
+- Durée :: 10 à 20 min
+// [rcp]
+- Élimination :: demi-vie de 9 min
++ Effets indésirables
+// [rcp]
+- Hypotension (la plus fréquente), bradycardie
+// [rcp]
+- Bronchospasme, BAV, décompensation cardiaque
+// [rcp]
+- Extravasation : irritation, nécrose cutanée
+
+### Labétalol | Trandate® (alpha et bêtabloquant IV)
++ Mécanisme d'action
+// [rcp]
+- Bloque les [[recepteurs-adrenergiques|récepteurs α]] des artérioles : les résistances baissent
+// [rcp]
+- Bloque en même temps les récepteurs β : pas de tachycardie réflexe
++ Indications
+// [bible] p. 124
+- Pré-éclampsie sévère, en deuxième intention après la nicardipine
+// [rcp]
+- HTA sévère ; hypotension contrôlée pendant l'anesthésie
++ Contre-indications et précautions
+// [rcp]
+- Asthme, BPCO
+// [rcp]
+- BAV 2 ou 3, maladie du sinus, bradycardie sévère
+// [rcp]
+- Choc cardiogénique, insuffisance cardiaque non contrôlée ; phéochromocytome non traité
+// [rcp]
+- Insuffisance hépatique : effet majoré
++ Posologies (adulte)
+// [rcp]
+- Bolus IV, pendant l'anesthésie :: 10 à 20 mg, puis 5 à 10 mg toutes les 5 min
+// [rcp]
+- Bolus IV, HTA sévère :: 50 mg en 1 min, à répéter toutes les 5 min, sans dépasser 200 mg
+// [bible] p. 124 ; [rcp] (grossesse : départ à 20 mg/h)
+- IVSE, pré-éclampsie :: 5 à 20 mg/h au départ, à augmenter selon la PA
+// [rcp]
+- Présentation :: ampoule de 100 mg/20 mL (5 mg/mL) ; à diluer à 1 mg/mL pour la perfusion
++ Délai et durée d'action
+// [rcp]
+- Délai :: effet maximal en 5 min
+// [rcp]
+- Durée :: 50 min après 20 à 25 mg ; environ 6 h après 50 mg (jusqu'à 18 h)
+// [rcp]
+- Élimination :: demi-vie de 4 h
++ Effets indésirables
+// [rcp]
+- Hypotension au lever : rester allongé 3 h après l'injection
+// [rcp]
+- Bradycardie, BAV, bronchospasme, décompensation cardiaque
+// [rcp]
+- Congestion nasale ; atteinte hépatique (rare)
+
+### Clonidine | Catapressan® (antihypertenseur central)
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 65, 82
+- Traitement habituel :: Poursuivre, prise du matin : l'arrêt brutal expose à un rebond d'HTA
+// p. 82
+- PA basse le matin :: Réduire ou sauter la dose si PAS < 120 mmHg
+// p. 65
+- Au bloc :: Hypotension majorée par l'anesthésie : titrer les hypnotiques
++ Mécanisme d'action
+// p. 65 ; [rcp]
+- Stimule les [[recepteurs-adrenergiques|récepteurs α2]] du cerveau : le sympathique est freiné, PA et FC baissent
+// [carnet] p. 140
+- Sédative et analgésique : potentialise l'anesthésie ; calme les frissons
+// [rcp]
+- Injectée vite : brève poussée d'HTA avant la baisse
++ Indications
+// p. 95, 114
+- HTA per ou postopératoire
+// [carnet] p. 140
+- Frissons au réveil ; adjuvant de l'anesthésie
+// [rcp]
+- Urgence hypertensive ; pré-éclampsie en deuxième intention
++ Contre-indications et précautions
+// [rcp]
+- FC < 60/min, BAV 2 ou 3, maladie du sinus
+// [rcp]
+- État dépressif
+// [rcp]
+- Insuffisance rénale : effet prolongé
++ Posologies (adulte)
+// [rcp]
+- IV lente :: 150 µg dans 10 mL, en 7 à 10 min, à répéter toutes les 4 h si besoin
+// [rcp]
+- IVSE :: 1,2 à 7,2 µg/min
+// [rcp]
+- Présentation :: ampoule de 150 µg/1 mL
++ Délai et durée d'action
+// [carnet] p. 140
+- Délai :: long, jusqu'à 60 min : pas pour une urgence immédiate
+// [carnet] p. 140 ; [rcp] 5 à 25,5 h
+- Élimination :: demi-vie de 8 h en moyenne, plus longue en insuffisance rénale
++ Effets indésirables
+// [rcp]
+- Bradycardie, hypotension (orthostatique surtout)
+// [rcp] ; [carnet] p. 138
+- Somnolence, bouche sèche
+// [rcp] ; [carnet] p. 140
+- Rebond à l'arrêt : HTA, tachycardie
+
+### Dérivés nitrés | Risordan® (isosorbide), Nitronal® (trinitrine), Natispray®
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 84
+- Traitement habituel (comprimé, patch) :: Poursuivre, prise du matin
++ Mécanisme d'action
+// [rcp] ; [carnet] p. 138
+- Libèrent du monoxyde d'azote (NO) : le muscle des vaisseaux se relâche
+// [rcp]
+- Dilatent d'abord les veines (précharge ↓), puis les coronaires, et les artères à forte dose
++ Indications
+// [rcp] ; [carnet] p. 138
+- OAP cardiogénique ; ischémie myocardique, spasme coronaire
+// [carnet] p. 138
+- HTA avec OAP ou syndrome coronarien
+// [bible] p. 114
+- Trinitrine : relâcher l'utérus en urgence (rétention de tête, inversion utérine)
++ Contre-indications et précautions
+// [rcp]
+- Sildénafil, tadalafil ou vardénafil depuis moins de 24 h : effondrement de la PA
+// [rcp]
+- Hypotension, hypovolémie ; infarctus du ventricule droit
+// [rcp]
+- Cardiomyopathie obstructive, tamponnade ; HTIC
++ Posologies (adulte)
+// [rcp]
+- Isosorbide, IV directe :: 2 mg au plus, en 2 min (OAP)
+// [rcp]
+- Isosorbide, IVSE :: 2 à 4 mg/h au départ, par paliers de 1 mg/h (jusqu'à 15 mg/h)
+// [rcp]
+- Trinitrine, IVSE :: 5 µg/min au départ, à augmenter toutes les 5 min (5 à 200 µg/min)
+// [bible] p. 114
+- Trinitrine, relâchement de l'utérus :: 100 µg en IV directe, 300 µg au plus ; vasopresseur prêt
+// [rcp]
+- Présentation :: isosorbide 10 mg/10 mL ; trinitrine 1 mg/mL
++ Délai et durée d'action
+// [carnet] p. 138
+- Délai :: 2 à 5 min
+// [carnet] p. 138
+- Durée :: environ 10 min après une prise unique
+// [rcp]
+- Élimination :: trinitrine, demi-vie de 2,5 à 4,4 min ; isosorbide, environ 1 h
++ Effets indésirables
+// [rcp] ; [carnet] p. 138
+- Hypotension, tachycardie réflexe, surtout si hypovolémie
+// [rcp]
+- Céphalées ; bouffées de chaleur
+// [rcp] ; [carnet] p. 140
+- Perte d'effet après quelques jours de perfusion ; méthémoglobinémie (rare)
+
+### IEC | Ramipril (Triatec®), périndopril (Coversyl®), énalapril (Rénitec®)
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 73, 81 ; Cardiaque p. 34
+- Prescrit pour une HTA :: Arrêter plus de 12 h avant : pas de prise le matin
+// p. 81 (image : 24-48 h)
+- Trandolapril, périndopril :: Durée d'action longue : arrêt 24 à 48 h avant, à discuter
+// p. 73 ; Cardiaque p. 34
+- Prescrit pour une insuffisance cardiaque :: Poursuivre
+// p. 81
+- Comprimé pris le matin par erreur :: On opère, vasopresseurs prêts
+// p. 81
+- Reprise :: PA et volémie normales, idéalement à 48 h
+// Digestive p. 30
+- Autres pratiques :: Poursuivre expose à plus d'hypotension, sans plus de complications : suivre le protocole du service
++ Mécanisme d'action
+// p. 72
+- Bloquent l'enzyme qui fabrique l'angiotensine II ([[sraa|système rénine-angiotensine]])
+// p. 72 ; Rénale p. 135
+- Moins de vasoconstriction et moins d'aldostérone : PA ↓, potassium ↑
+// p. 72, 73
+- Sous anesthésie, le sympathique est déjà éteint : plus rien ne soutient la pression
++ Indications
+// [rcp] ; [carnet] p. 138
+- HTA ; insuffisance cardiaque ; après un infarctus ; néphropathie du diabétique
++ Contre-indications et précautions
+// [rcp] ; [carnet] p. 138
+- Grossesse ; sténose des deux artères rénales ; antécédent d'angio-œdème
+// Rénale p. 136
+- Déshydratation, {{ketoprofene|AINS}} ou apport de potassium : insuffisance rénale et hyperkaliémie
++ Posologies (adulte)
+// p. 73 ; [rcp]
+- Voie orale :: traitement de fond, dose augmentée par paliers ; pas de forme IV utilisée au bloc
+// p. 75 ; Cardiaque p. 34 ; fiche Patient hypertendu
+- Hypotension au bloc :: remplissage titré, {{ephedrine|éphédrine}} ou {{phenylephrine|phényléphrine}}, puis {{noradrenaline|noradrénaline}} si elle résiste
++ Délai et durée d'action
+// [rcp]
+- Délai (ramipril) :: effet maximal du métabolite actif 2 à 4 h après la prise
+// p. 73, 115
+- Durée :: environ 24 h (une prise par jour) : hypotension possible jusqu'en postopératoire
++ Effets indésirables
+// p. 73, 81
+- Hypotension à l'induction, parfois réfractaire
+// Rénale p. 135 ; [carnet] p. 138
+- Hyperkaliémie ; insuffisance rénale aiguë si hypovolémie
+// [carnet] p. 138 ; [rcp]
+- Toux sèche ; angio-œdème (rare, voies aériennes menacées)
+
+### ARA2 | Sartans : candésartan (Atacand®), irbésartan (Aprovel®), valsartan (Tareg®)
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 75, 82 ; Cardiaque p. 34
+- Prescrit pour une HTA :: Arrêter plus de 12 h avant : pas de prise le matin
+// p. 75 ; Cardiaque p. 34
+- Prescrit pour une insuffisance cardiaque :: Poursuivre
+// p. 82 (image)
+- Sacubitril-valsartan (Entresto®) :: Pas de prise le matin ; avis médical avant (insuffisance cardiaque)
+// p. 82
+- Comprimé pris le matin par erreur :: On opère, vasopresseurs prêts
+// p. 82
+- Reprise :: PA et volémie normales, idéalement à 48 h
++ Mécanisme d'action
+// p. 72, 74
+- Empêchent l'angiotensine II de se fixer sur son récepteur ([[sraa|système rénine-angiotensine]])
+// p. 72
+- Même résultat que les IEC : moins de vasoconstriction, moins d'aldostérone
++ Indications
+// [rcp]
+- HTA ; insuffisance cardiaque, surtout si un IEC n'est pas toléré (toux)
++ Contre-indications et précautions
+// [rcp] ; [carnet] p. 138
+- Grossesse ; sténose des artères rénales ; insuffisance hépatique sévère
+// Rénale p. 135, 136
+- Déshydratation, {{ketoprofene|AINS}} ou apport de potassium : insuffisance rénale et hyperkaliémie
++ Posologies (adulte)
+// p. 75 ; [rcp]
+- Voie orale :: traitement de fond ; pas de forme IV
+// p. 75 ; fiche Patient hypertendu
+- Hypotension au bloc :: remplissage titré, {{ephedrine|éphédrine}} ou {{phenylephrine|phényléphrine}}, puis {{noradrenaline|noradrénaline}} si elle résiste
++ Délai et durée d'action
+// [rcp]
+- Délai (candésartan) :: concentration maximale 3 à 4 h après la prise
+// p. 75, 115
+- Durée :: environ 24 h (une prise par jour) : hypotension possible jusqu'en postopératoire
++ Effets indésirables
+// p. 75, 82 ; [rcp]
+- Hypotension sous anesthésie, parfois sévère
+// Rénale p. 135
+- Hyperkaliémie ; insuffisance rénale aiguë si hypovolémie
+
+### Bêtabloquants | Bisoprolol, nébivolol, aténolol (Ténormine®), propranolol
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 63, 81 ; Cardiaque p. 32
+- Traitement habituel :: Poursuivre, prise du matin
+// p. 63, 81
+- Pourquoi :: L'arrêt brutal donne un rebond : tachycardie, HTA, ischémie myocardique
+// p. 81
+- PA ou FC basse le matin :: Dose réduite, à discuter
+// p. 62, 63
+- Patient non traité :: Ne pas en débuter un juste avant l'opération
+// p. 63, 81
+- Reprise :: Sans délai après l'opération ; relais IV si la voie orale est impossible
++ Mécanisme d'action
+// p. 62
+- Bloquent les [[recepteurs-adrenergiques|récepteurs β1]] : FC, contractilité et conduction ↓
+// p. 62
+- Le cœur bat moins vite : diastole plus longue, coronaires mieux perfusées
+// p. 62 ; [carnet] p. 138
+- Les non sélectifs bloquent aussi β2 : bronches et vaisseaux se contractent
++ Indications
+// [rcp] ; [carnet] p. 138
+- HTA, angor, insuffisance cardiaque stable, troubles du rythme
+// [carnet] p. 138
+- Varices œsophagiennes, migraine, tremblement, glaucome (collyre)
++ Contre-indications et précautions
+// [rcp] ; [carnet] p. 138
+- Asthme sévère ; BAV 2 ou 3, bradycardie ; insuffisance cardiaque décompensée, choc cardiogénique
+// p. 63
+- Au bloc, une FC normale n'exclut pas une hypovolémie : la tachycardie est bloquée
+// [carnet] p. 8 ; [bible] p. 91
+- Anaphylaxie : l'{{adrenaline|adrénaline}} agit moins ; glucagon 1 à 2 mg IV si échec
++ Posologies (adulte)
+// p. 63
+- Voie orale :: traitement de fond ; existe aussi en collyre (effet général possible)
+// p. 95
+- Voie IV :: {{esmolol}} ou {{labetalol|labétalol}}
+// p. 63, 91 ; fiche Patient hypertendu
+- Hypotension avec bradycardie :: {{ephedrine|éphédrine}} ou atropine
++ Délai et durée d'action
+// [rcp]
+- Bisoprolol :: demi-vie de 10 à 12 h, effet de 24 h
++ Effets indésirables
+// p. 62, 63
+- Bradycardie, hypotension mal compensée
+// [carnet] p. 138
+- Bronchospasme, syndrome de Raynaud, cauchemars, impuissance
+
+### Inhibiteurs calciques | Amlodipine, lercanidipine, vérapamil (Isoptine®), diltiazem
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 67, 81
+- Traitement habituel :: Poursuivre, donné avec la prémédication
+// p. 81
+- PA basse le matin :: Réduire ou sauter la dose si PAS < 120 mmHg
+// p. 66, 67
+- Au bloc :: Vasodilatation ajoutée à celle des agents d'anesthésie : titrer
+// [carnet] p. 140
+- Arrêt accidentel :: Pas d'effet rebond
++ Mécanisme d'action
+// p. 66
+- Bloquent l'entrée du calcium dans le muscle des vaisseaux : vasodilatation
+// p. 66 ; [carnet] p. 140
+- Vérapamil et diltiazem ralentissent aussi le cœur (FC, conduction, contractilité ↓)
+// p. 67
+- Amlodipine, {{nicardipine|nicardipine}} : agissent surtout sur les artères, tachycardie réflexe
++ Indications
+// [rcp] ; [carnet] p. 138
+- HTA, angor ; troubles du rythme supraventriculaire (vérapamil, diltiazem)
++ Contre-indications et précautions
+// [rcp]
+- Hypotension sévère, choc ; rétrécissement aortique serré
+// [carnet] p. 138
+- Vérapamil, diltiazem : insuffisance cardiaque, troubles de conduction
+// [rcp] (esmolol)
+- Vérapamil avec un bêtabloquant IV : jamais (bradycardie, arrêt sinusal)
+// Transplanté p. 22
+- Transplanté : font monter le taux de tacrolimus et de ciclosporine
++ Posologies (adulte)
+// p. 67
+- Voie orale :: traitement de fond
+// p. 67, 95
+- Voie IV :: {{nicardipine}}
++ Délai et durée d'action
+// [rcp]
+- Amlodipine :: effet maximal en 6 à 12 h ; demi-vie de 35 à 50 h
++ Effets indésirables
+// p. 67 ; [rcp]
+- Hypotension, tachycardie réflexe, céphalées, œdèmes des jambes
+// [carnet] p. 140
+- Vérapamil, diltiazem : bradycardie, BAV
+
+### Diurétiques | Furosémide (Lasilix®), hydrochlorothiazide (Esidrex®), spironolactone (Aldactone®)
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 69 à 71, 83
+- Prescrit pour une HTA :: Pas de prise le matin (hypovolémie ajoutée à celle du jeûne)
+// p. 83, 85
+- Insuffisance cardiaque ou rénale :: Avis médical : peut être poursuivi
+// p. 83
+- Pris le matin par erreur :: On opère ; volémie et kaliémie à contrôler
+// p. 83 (image)
+- Supplément de potassium :: Arrêté avec le diurétique, donné si le diurétique est donné
++ Mécanisme d'action
+// p. 68
+- Font perdre du sel et de l'eau par le rein : volémie et PA ↓
+// p. 68
+- De l'anse (furosémide) : les plus puissants ; thiazidiques : tube distal
+// p. 68
+- Épargneurs de potassium (spironolactone) : bloquent l'aldostérone
++ Indications
+// p. 68, 71 ; [carnet] p. 138
+- HTA, insuffisance cardiaque, OAP, ascite du cirrhotique (spironolactone)
++ Contre-indications et précautions
+// p. 69, 70, 71
+- Vérifier le potassium : bas avec l'anse et les thiazidiques, haut avec la spironolactone
+// [rcp]
+- Furosémide : hypovolémie, hypokaliémie ou hyponatrémie sévère
+// p. 35 (cours Analgésiques non morphiniques)
+- Avec un {{ketoprofene|AINS}} : insuffisance rénale
++ Posologies (adulte)
+// p. 69
+- Voie orale :: traitement de fond
+// p. 69 ; [rcp]
+- Voie IV :: furosémide seulement, sur prescription (OAP, surcharge)
++ Délai et durée d'action
+// [rcp]
+- Furosémide IV :: durée d'environ 3 h
+// [carnet] p. 140
+- Furosémide oral :: délai de 1 h, demi-vie de 6 h
++ Effets indésirables
+// p. 69 à 71
+- Hypovolémie, hypotension à l'induction
+// p. 69, 70
+- Anse et thiazidiques : hypokaliémie, troubles du rythme
+// p. 71
+- Spironolactone : hyperkaliémie, troubles du rythme
+
+### Alphabloquants | Prazosine (Alpress®), doxazosine (Zoxan®)
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 64, 82
+- Traitement habituel :: Poursuivre, prise du matin
+// p. 82
+- Pourquoi :: L'arrêt brutal expose à une poussée d'HTA et à une rétention d'urine
+// p. 82
+- PA basse le matin :: Réduire ou sauter la dose si PAS < 120 mmHg
++ Mécanisme d'action
+// p. 64
+- Bloquent les [[recepteurs-adrenergiques|récepteurs α1]] des vaisseaux : résistances et PA ↓, débit conservé
+// [carnet] p. 139
+- Relâchent aussi le sphincter de la vessie
++ Indications
+// p. 64
+- HTA, souvent associés à d'autres antihypertenseurs
+// p. 82
+- Troubles urinaires liés à la prostate
++ Contre-indications et précautions
+// p. 64 ; [rcp] (noradrénaline)
+- Au bloc : vasodilatation ajoutée à celle de l'anesthésie ; la {{noradrenaline|noradrénaline}} peut agir moins
++ Posologies (adulte)
+// p. 64
+- Voie orale :: traitement de fond
+// p. 64, 95
+- Voie IV :: {{urapidil}}
++ Délai et durée d'action
+// p. 64, 82
+- Effet :: durable avec les formes orales : penser à l'hypotension jusqu'en SSPI
++ Effets indésirables
+// p. 64 ; [carnet] p. 139
+- Hypotension, surtout au lever ; vertiges, céphalées
+
+@ Cours Patient hypertendu et Patient cardiaque (UE 3.3), Physiologie rénale (UE 2.2) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

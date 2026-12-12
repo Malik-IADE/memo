@@ -1,0 +1,359 @@
+// Source : cours « Les solutés de remplissage » (UE 2.4), PDF avec notes (« p. » = page du PDF).
+// Autres cours (UE 3.3) : Chirurgie digestive (« Digestive p. »), urologique (« Uro p. »), Patient insuffisant hépatique
+// (« Hépatique p. »), Patient allergique (« Allergique p. »), États de choc (« Choc p. »).
+// Compléments, dans l'ordre : bible de l'IADE (2e partie, p. 53, 97 et 98 imprimées), carnet magique (p. 134), RCP de la base publique
+// des médicaments ([rcp] : Chlorure de sodium B. Braun, Ringer lactate Fresenius, Plasmalyte Viaflo, Isofundine, Vialebex 40 et
+// 200 g/L, Plasmion, Gelofusine, Voluven). Le cours prime en cas de désaccord.
+// Écartés car contraires au cours : Ringer lactate contre-indiqué en cas d'hyperkaliémie (rcp ; cours p. 71 : non contre-indiqué par
+// la kaliémie) ; Plasmalyte et Isofundine, même contre-indication (rcp) : signalée, non commentée par le cours.
+// Composition du Ringer lactate : le cours donne deux séries de valeurs (p. 71 et 73) ; celles de la p. 71, proches du RCP, sont gardées.
+// Hydroxyéthylamidons : autorisation du Voluven abrogée le 28 juillet 2023 (base publique des médicaments ; retrait cité dans Digestive p. 54).
+// Non repris : mannitol, solutés glucosés, bicarbonate, Hémosol, dextrans, produits sanguins, pédiatrie, études.
+// Format : « ## repère de la famille », « ### Soluté | nom usuel », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Solutés de remplissage
+
+## Trois questions avant d'ouvrir une poche
+// p. 2, 5, 16, 17
+- Pourquoi ? :: Augmenter le retour veineux, donc le débit et l'apport d'O2 ; une hypotension n'est pas toujours une hypovolémie
+// p. 33, 85 ; [bible] 2e partie p. 97
+- Est-ce que ça marche ? :: Épreuve de 250 mL : continuer seulement si le VES augmente ([[precharge-dependance|précharge-dépendance]])
+// p. 43, 81
+- Avec quoi ? :: Un cristalloïde balancé en première intention
+
+## Choisir selon la situation
+// p. 81
+- Anesthésie courante, choc septique :: {{ringer-lactate|Ringer lactate}}, {{plasmalyte|Plasmalyte}} ou {{isofundine|Isofundine}} (balancés)
+// p. 81, 71
+- Cérébrolésé, HTIC :: {{serum-physiologique|NaCl 0,9 %}} ou Plasmalyte ; pas de Ringer lactate (osmolarité basse)
+// p. 81 ; Choc p. 27
+- Choc hémorragique :: Cristalloïdes, vasopresseur et transfusion tôt
+// p. 81 ; Allergique p. 30
+- Choc anaphylactique :: Cristalloïdes ; jamais de gélatine
+// Uro p. 41
+- Transplantation rénale :: Soluté balancé plutôt que NaCl 0,9 %
+// Hépatique p. 109, 133
+- Cirrhotique :: {{albumine|Albumine}} dans des indications précises, cristalloïdes sinon
+// p. 84
+- Césarienne sous rachianesthésie :: 1 à 2 L pendant l'installation, avec {{phenylephrine|phényléphrine}} ; pas de remplissage avant
+
+## Repères de volume
+// Digestive p. 54
+- Entretien au bloc :: 1 à 4 mL/kg/h de cristalloïde balancé, selon la chirurgie
+// p. 83 ; [bible] 2e partie p. 98
+- Chirurgie mineure (< 2 h) :: 15 à 30 mL/kg : moins de NVPO
+// Digestive p. 117
+- Choc septique :: Environ 30 mL/kg au départ, puis selon la réponse
+// p. 44
+- Effet sur la volémie :: 100 mL perfusés en gardent 20 à 25 mL (cristalloïde), 80 mL (albumine 4 %)
+
+## Trop remplir est dangereux
+// p. 26, 27 ; [bible] 2e partie p. 97
+: Œdème des poumons, du rein, du cerveau et de l'intestin, saignement, hypothermie, troubles ioniques, réveil et mobilisation plus lents.
+// Digestive p. 54
+: Trop restreindre l'est aussi (insuffisance rénale aiguë) : viser un bilan légèrement positif en fin d'intervention.
+
+### Sérum physiologique | NaCl 0,9 % (cristalloïde non balancé)
++ Mécanisme d'action
+// p. 66
+- 9 g de sel par litre : 154 mmol/L de sodium et autant de chlorure ; 308 mOsm/L, pH 5,6
+// p. 44, 56
+- Se répartit dans tout le secteur extracellulaire : un quart du volume seulement reste dans les vaisseaux
+// p. 66, 67
+- Pas si « physiologique » : moitié plus de chlorure que le plasma (100 mmol/L)
++ Indications
+// p. 81
+- Cérébrolésé ; choc hémorragique
+// [rcp]
+- Hypovolémie, déshydratation extracellulaire ; dilution des médicaments
+// p. 81
+- Remplissage courant : préférer un soluté balancé
++ Contre-indications et précautions
+// [rcp]
+- Hypernatrémie, hyperchlorémie
+// [rcp]
+- Rétention d'eau et de sel : insuffisance cardiaque décompensée, ascite, pré-éclampsie
+// p. 67, 73
+- Gros volumes : passer à un soluté balancé, surveiller chlorémie et pH
++ Posologies (adulte)
+// p. 33
+- Épreuve de remplissage :: 250 mL, puis réévaluer
+// [rcp]
+- Déshydratation :: 500 mL à 3 L par 24 h
+// [rcp]
+- Présentation :: poches de 50 mL à 1 L
++ Délai et durée d'action
+// p. 44
+- Pouvoir d'expansion :: 25 mL pour 100 mL perfusés
+// p. 44
+- Durée :: 30 min
++ Effets indésirables
+// p. 64, 67
+- [[acidose-hyperchloremique|Acidose hyperchlorémique]] si gros volumes, avec sortie de potassium des cellules
+// p. 67
+- Effet défavorable sur le rein
+// p. 26, 27 ; [carnet] p. 134
+- Œdème interstitiel, surtout au-delà de 3 à 4 L
+
+### Ringer lactate | Cristalloïde balancé
++ Mécanisme d'action
+// p. 70, 71
+- Une partie du chlorure est remplacée par du lactate : moins d'acidose qu'avec le NaCl
+// p. 71
+- Sodium 130, potassium 5,3, calcium 1,8, chlorure 112, lactate 28 mmol/L ; 279 mOsm/L
+// p. 71
+- Le foie transforme le lactate en bicarbonate
++ Indications
+// p. 81
+- Remplissage courant au bloc ; choc septique
+// [rcp]
+- Hypovolémie, pertes périopératoires, brûlures
+// Hépatique p. 129
+- Utilisé aussi après chirurgie hépatique
++ Contre-indications et précautions
+// p. 71, 81
+- Cérébrolésé, HTIC : non recommandé (hypotonique : l'eau entre dans les cellules du cerveau)
+// p. 71, 72
+- Hyperkaliémie : pas une contre-indication, il en apporte très peu et n'acidifie pas
+// [bible] 2e partie p. 98 ; [rcp]
+- Insuffisance hépatique sévère : le lactate est mal transformé ; acidose lactique, alcalose
+// [rcp]
+- Contient du calcium : hypercalcémie, traitement par digitalique
+// [rcp] hypnotiques (Thiopental) ; cours Hypnotiques p. 66
+- Pas sur la même ligne que le {{thiopental|thiopental}} (précipite)
++ Posologies (adulte)
+// p. 33
+- Épreuve de remplissage :: 250 mL, puis réévaluer
+// Digestive p. 54
+- Entretien au bloc :: 1 à 4 mL/kg/h
+// Digestive p. 117
+- Choc septique :: environ 30 mL/kg au départ
++ Délai et durée d'action
+// p. 44
+- Pouvoir d'expansion :: 20 mL pour 100 mL perfusés
+// p. 44
+- Durée :: 30 min
++ Effets indésirables
+// p. 71 ; [rcp]
+- Hyponatrémie, œdème cérébral chez le cérébrolésé
+// [rcp]
+- Surcharge, alcalose métabolique si excès
+// p. 87
+- Ne traite pas une hyperkaliémie
+
+### Plasmalyte | Plasmalyte Viaflo® (cristalloïde balancé)
++ Mécanisme d'action
+// p. 70, 73
+- Le chlorure en trop est remplacé par de l'acétate et du gluconate
+// p. 73
+- Très proche du plasma : sodium 140, potassium 5, chlorure 98 mmol/L ; 295 mOsm/L, pH 7,4
+// [rcp]
+- L'acétate est transformé en bicarbonate par les muscles, sans le foie ; pas de calcium
++ Indications
+// p. 73, 81
+- Remplissage important au bloc ; choc septique ou hémorragique
+// p. 81, 87 ; [rcp]
+- Cérébrolésé (osmolarité proche du plasma) ; traumatisme crânien
+// [rcp]
+- Compatible avec la transfusion sur la même ligne
++ Contre-indications et précautions
+// [rcp]
+- Selon le RCP : hyperkaliémie, insuffisance rénale, bloc cardiaque, alcalose
+// p. 26, 27
+- Surcharge volémique, OAP
++ Posologies (adulte)
+// p. 33
+- Épreuve de remplissage :: 250 mL, puis réévaluer
+// Digestive p. 54
+- Entretien au bloc :: 1 à 4 mL/kg/h
+// [rcp]
+- Compensation de pertes au bloc :: jusqu'à environ 15 mL/kg/h
++ Délai et durée d'action
+// p. 44 (valeurs des cristalloïdes)
+- Pouvoir d'expansion et durée :: ceux des cristalloïdes : 20 à 25 mL pour 100 mL, environ 30 min
++ Effets indésirables
+// [rcp]
+- Surcharge, hyponatrémie
+// [rcp]
+- Réactions à la perfusion (urticaire, frissons, hypotension), veinite
+
+### Isofundine | Isofundine® (cristalloïde balancé)
++ Mécanisme d'action
+// [rcp] ; [carnet] p. 134
+- Le chlorure en trop est remplacé par de l'acétate et du malate, transformés en bicarbonate
+// [rcp]
+- Sodium 145, potassium 4, calcium 2,5, chlorure 127 mmol/L ; 309 mOsm/L
+// [carnet] p. 134
+- Neutre sur l'équilibre acido-basique ; n'augmente pas la PIC
++ Indications
+// p. 81 ; [rcp]
+- Remplissage et compensation de pertes, surtout si une acidose menace
+// p. 81 ; [carnet] p. 134
+- Cérébrolésé : possible (n'est pas hypotonique)
++ Contre-indications et précautions
+// [rcp]
+- Surcharge, insuffisance cardiaque sévère, insuffisance rénale avec oligurie
+// [rcp]
+- Selon le RCP : hyperkaliémie, hypercalcémie, alcalose métabolique
++ Posologies (adulte)
+// p. 33
+- Épreuve de remplissage :: 250 mL, puis réévaluer
+// [rcp]
+- Dose usuelle :: 500 mL à 3 L par 24 h
++ Délai et durée d'action
+// [carnet] p. 134
+- Pouvoir d'expansion et durée :: 25 mL pour 100 mL perfusés ; moins de 1 h
++ Effets indésirables
+// [rcp]
+- Surcharge ; réaction ou veinite au point de perfusion
+// p. 26, 27
+- Œdème interstitiel si gros volumes
+
+### Sérum salé hypertonique | NaCl 3 %, 7,5 % ou 20 %
++ Mécanisme d'action
+// p. 57
+- Beaucoup plus concentré que le plasma : attire l'eau des cellules vers les vaisseaux
+// p. 57 ; [bible] 2e partie p. 53
+- La volémie monte et le cerveau dégonfle : PIC ↓
++ Indications
+// [bible] 2e partie p. 53 ; [carnet] p. 134
+- HTIC, engagement
+// Uro p. 56
+- Hyponatrémie avec convulsions ou troubles de conscience (dont TURP syndrome)
+// p. 81
+- Choc hémorragique : pas de bénéfice démontré, pas un soluté de remplissage courant
++ Contre-indications et précautions
+// p. 57
+- Hypernatrémie, déshydratation
+// Uro p. 56
+- Natrémie : ne pas la corriger de plus de 10 mmol/L en 24 h
+// [bible] 2e partie p. 53
+- Insuffisance cardiaque : risque d'OAP
++ Posologies (adulte)
+// Uro p. 56
+- Hyponatrémie sévère :: NaCl 3 %, 150 mL en 20 min, à répéter jusqu'à 2 fois selon la natrémie
+// [carnet] p. 134
+- NaCl 7,5 % :: 4 mL/kg au plus
+// [bible] 2e partie p. 53
+- NaCl 20 % (HTIC) :: sur 30 min au moins, dose selon prescription
++ Délai et durée d'action
+// [carnet] p. 134
+- Pouvoir d'expansion :: 4 fois le volume perfusé (NaCl 7,5 %)
+// [carnet] p. 134
+- Durée :: environ 6 h
++ Effets indésirables
+// [bible] 2e partie p. 53
+- OAP, hémolyse
+// [bible] 2e partie p. 53 ; Uro p. 56
+- Correction trop rapide du sodium : myélinolyse (lésions du tronc cérébral)
+
+### Albumine | Vialebex®, Albunorm® (colloïde naturel)
++ Mécanisme d'action
+// p. 75
+- Protéine du plasma humain, fabriquée par le foie
+// p. 21, 78
+- Attire et retient l'eau dans les vaisseaux (pression oncotique)
+// p. 75 ; p. 42
+- Deux concentrations : 4 % (remplissage) et 20 % (concentrée, fait revenir l'eau des tissus)
++ Indications
+// p. 76
+- Pas de bénéfice démontré sur les cristalloïdes : pas en remplissage courant
+// Hépatique p. 109, 133
+- Cirrhotique : infection du liquide d'ascite, ponction d'ascite de plus de 4 L, syndrome hépatorénal
+// p. 76
+- Choc septique très réfractaire : à discuter
++ Contre-indications et précautions
+// p. 76
+- Allergie à l'albumine ; surcharge, insuffisance cardiaque décompensée
+// p. 75
+- Produit d'origine humaine : traçabilité obligatoire (lot)
++ Posologies (adulte)
+// Hépatique p. 133
+- Infection du liquide d'ascite :: 1,5 g/kg à J1, puis 1 g/kg à J3
+// Hépatique p. 133
+- Syndrome hépatorénal (suspicion) :: 1 g/kg pendant 48 h, avec un vasoconstricteur
+// [rcp]
+- Présentation :: 4 % (40 g/L) : 4 g dans 100 mL ; 20 % (200 g/L) : 20 g dans 100 mL
++ Délai et durée d'action
+// p. 44
+- Albumine 4 % :: 80 mL pour 100 mL perfusés ; 6 à 8 h
+// [carnet] p. 134
+- Albumine 20 % :: 3 à 4 fois le volume perfusé ; moins de 12 h
++ Effets indésirables
+// p. 76 ; [rcp]
+- Surcharge, OAP (surtout 20 %)
+// [rcp]
+- Frissons, urticaire ; choc anaphylactique (rare)
+// p. 76
+- Transmission d'agents infectieux : risque théorique
+
+### Gélatines | Plasmion®, Gelofusine® (colloïde de synthèse)
++ Mécanisme d'action
+// p. 79
+- Grosses molécules issues du collagène de bœuf : retiennent l'eau dans les vaisseaux
+// p. 79
+- Plasmion : sodium 150, potassium 5, chlorure 100, lactate 30 mmol/L ; 320 mOsm/L
++ Indications
+// p. 42, 80
+- Largement sorties de l'usage courant
+// [bible] 2e partie p. 98 ; [rcp]
+- Hémorragie grave, seulement si les cristalloïdes ne suffisent pas
++ Contre-indications et précautions
+// p. 80
+- Allergie aux gélatines ; fin de grossesse
+// [rcp] ; Allergique p. 10
+- Allergie à la viande de mammifère (alpha-gal) : poser la question
+// Allergique p. 30
+- Urgence chez un allergique non exploré : éviction systématique
+// p. 80
+- Hyperkaliémie, alcalose métabolique (Plasmion)
++ Posologies (adulte)
+// [rcp]
+- IV :: 500 mL, jusqu'à 1 L, selon l'hémodynamique
+// [rcp]
+- Au-delà de 1,5 L de pertes :: la transfusion est habituellement nécessaire
++ Délai et durée d'action
+// p. 44
+- Pouvoir d'expansion :: 80 à 100 mL pour 100 mL perfusés
+// p. 44
+- Durée :: 3 à 4 h
++ Effets indésirables
+// p. 80
+- Anaphylaxie
+// p. 80
+- Troubles de la coagulation et atteinte rénale, communs aux colloïdes de synthèse
+// [rcp]
+- Frissons, fièvre, hypotension
+
+### Hydroxyéthylamidons | HEA, Voluven® (retirés du marché)
++ Mécanisme d'action
+// p. 79
+- Polysaccharides (maïs, pomme de terre) : grosses molécules qui retiennent l'eau dans les vaisseaux
+// p. 79
+- Voluven : 154 mmol/L de sodium et de chlorure ; 308 mOsm/L
++ Indications
+// Digestive p. 54 ; [rcp] autorisation abrogée le 28-07-2023
+- Plus aucune : retirés du marché, autorisation du Voluven abrogée en 2023
+// p. 80
+- Cités ici comme repère historique
++ Contre-indications et précautions
+// p. 80
+- Sepsis, insuffisance rénale, coagulopathie sévère, fin de grossesse, allergie
+// [rcp]
+- Brûlés, patients de réanimation, hémorragie cérébrale, insuffisance hépatique sévère
++ Posologies (adulte)
+// p. 80 ; [rcp]
+- Autrefois :: 30 mL/kg/j au plus, 24 h au plus
++ Délai et durée d'action
+// p. 44
+- Pouvoir d'expansion :: 100 à 140 mL pour 100 mL perfusés
+// p. 44
+- Durée :: 4 à 8 h
++ Effets indésirables
+// p. 80
+- Insuffisance rénale
+// p. 80 ; [rcp]
+- Coagulopathie (baisse du facteur Willebrand), anaphylaxie
+// [rcp]
+- Prurit prolongé ; amylase ↑ sans pancréatite
+
+@ Cours Les solutés de remplissage (UE 2.4), Chirurgie digestive et urologique, Patient insuffisant hépatique et allergique (UE 3.3) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

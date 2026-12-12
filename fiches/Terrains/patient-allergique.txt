@@ -19,13 +19,13 @@
 
 ## Cardiovasculaire
 // p. 23, 26 ; conduite [bible] p. 96, [carnet] p. 8
-- [[anaphylaxie|Anaphylaxie]] peropératoire : de l'urticaire généralisée à l'arrêt cardio-respiratoire :: Arrêter le produit, appel à l'aide, O2 pur, Trendelenburg, remplissage ; adrénaline selon le grade
+- [[anaphylaxie|Anaphylaxie]] peropératoire : de l'urticaire généralisée à l'arrêt cardio-respiratoire :: Arrêter le produit, appel à l'aide, O2 pur, Trendelenburg, remplissage ; {{adrenaline|adrénaline}} selon le grade
 // bêtabloquant : adrénaline augmentée, glucagon [carnet] p. 8, [bible] p. 96
-- Anaphylaxie sous bêtabloquant : adrénaline peu efficace :: Augmenter les doses d'adrénaline ; glucagon si échec
+- Anaphylaxie sous {{betabloquants|bêtabloquant}} : {{adrenaline|adrénaline}} peu efficace :: Augmenter les doses d'adrénaline ; glucagon si échec
 // femme enceinte : éphédrine, décubitus latéral gauche, extraction [carnet] p. 8, [bible] p. 96 ; p. 15
-- Anaphylaxie chez la femme enceinte :: Éphédrine d'abord, décubitus latéral gauche ; adrénaline si inefficace ; envisager l'extraction
+- Anaphylaxie chez la femme enceinte :: {{ephedrine|Éphédrine}} d'abord, décubitus latéral gauche ; {{adrenaline|adrénaline}} si inefficace ; envisager l'extraction
 // p. 10, 11, 30
-- Gélatines : allergène (alpha-gal, réaction peropératoire non explorée) :: Pas de gélatine fluide injectable en urgence chez ces patients
+- {{gelatines|Gélatines}} : allergène (alpha-gal, réaction peropératoire non explorée) :: Pas de gélatine fluide injectable en urgence chez ces patients
 
 ## Hématologique
 // p. 10, 11
@@ -41,7 +41,7 @@
 // p. 33 ; inefficace sur choc constitué [carnet] p. 8
 - Prémédication antihistaminique pour prévenir l'anaphylaxie :: Inefficace, non recommandée (exception : produits de contraste iodés)
 // p. 30, 31
-- Urgence, antécédent de réaction périopératoire non explorée :: Éviction latex, chlorhexidine, gélatines ; privilégier l'ALR
+- Urgence, antécédent de réaction périopératoire non explorée :: Éviction latex, chlorhexidine, {{gelatines|gélatines}} ; privilégier l'ALR
 // p. 28 à 31
 - AG nécessaire : curares, allergènes à réactions croisées imprévisibles :: Éviter le curare ; sinon autre classe si coupable connu, {{cisatracurium|cisatracurium}} s'il est inconnu
 // p. 29
@@ -62,7 +62,7 @@
 - [[latex|Allergie au latex]], syndrome latex-fruit (avocat, banane, kiwi, papaye, châtaigne) :: Bloc sans latex, 1re position au programme ; risque inscrit dans le dossier
 
 // drogues d'urgence, solutés, atropine et éphédrine prêtes [carnet] p. 7
-- Réaction grave sans traitement prêt :: Adrénaline, salbutamol, solutés de remplissage en salle ; atropine et éphédrine prêtes
+- Réaction grave sans traitement prêt :: {{adrenaline|Adrénaline}}, salbutamol, solutés de remplissage en salle ; atropine et {{ephedrine|éphédrine}} prêtes
 
 ## Postopératoire
 // p. 6, 11, 23 ; surveillance en soins intensifs 24 h [carnet] p. 8

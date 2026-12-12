@@ -1,0 +1,386 @@
+// Source : cours « Analgésiques non morphiniques » (UE 2.4), PDF avec notes (« p. » = page du PDF ; tableaux en image relus à l'œil).
+// Autres cours : Patient insuffisant hépatique (« Hépatique p. »), transplanté (« Transplanté p. »), âgé (« Âgé p. »), psychiatrique
+// (« Psy p. »), Chirurgie digestive (« Digestive p. »), tous UE 3.3.
+// Compléments, dans l'ordre : bible de l'IADE (p. 53 imprimée, et 2e partie p. 14, 30, 128, 129 et 139), carnet magique (p. 15, 144 et 146), RCP de la base publique
+// des médicaments ([rcp] : Paracétamol Aguettant 10 mg/mL, Kétoprofène Aguettant 100 mg, Néfopam Medisol, Tramadol Arrow,
+// Xylocard 20 mg/mL, Entonox, Dexaméthasone Medisol). Le cours prime en cas de désaccord.
+// Écartés car contraires au cours : paracétamol IV, pic 60-120 min (bible ; cours 30 min) ; kétoprofène IV, délai 5 min et durée 6-8 h
+// (bible ; cours 10-15 min et 4-5 h) ; néfopam, pic 30-60 min (bible ; cours 60-90 min) et 40 mg en première dose (bible ; cours 20 mg) ;
+// lidocaïne IV contre l'iléus (cours Digestive : pas d'effet).
+// Tramadol : opioïde faible, rangé ici parce qu'il figure dans le même cours et s'emploie avec ces antalgiques.
+// Kétamine : déjà écrite (famille Hypnotiques intraveineux). Non repris : anesthésiques locaux en ALR (famille à part), douleur
+// chronique, pédiatrie, AINS par voie orale au long cours, corticothérapie prolongée, études.
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Antalgiques non morphiniques
+
+## Associer plutôt qu'augmenter
+// p. 60, 62
+: Analgésie multimodale : des médicaments aux cibles différentes, à doses plus faibles, pour épargner la {{morphine|morphine}} (moins de NVPO, de sédation et d'iléus).
+// p. 58
+: Compter le délai, pas seulement la dose : un antalgique IV donné au réveil n'agit pleinement qu'après 30 min ou plus. L'injecter avant la fin de l'intervention.
+// p. 46, 60
+: Ne pas associer un AINS et un corticoïde sans y réfléchir : les risques digestifs se cumulent.
+
+## Choisir selon la douleur
+// p. 16, 58
+- Douleur faible à modérée :: {{paracetamol|Paracétamol}}, base de l'association
+// p. 20, 38
+- Douleur inflammatoire, traumatique ou osseuse :: AINS ({{ketoprofene|kétoprofène}}), cure courte
+// p. 50
+- Douleur modérée à sévère :: {{nefopam|Néfopam}} ou {{tramadol|tramadol}}, selon le terrain
+// p. 56, 57
+- Hyperalgésie, forte dose de morphinique :: {{ketamine|Kétamine}} à faible dose
+// p. 60
+- Chirurgie abdominale majeure sans ALR :: {{lidocaine-iv|Lidocaïne IV}}, sous ECG continu
+// p. 38, 52
+- Douleur provoquée par un soin :: {{meopa|MEOPA}}, anesthésique local
+
+## Choisir selon le terrain
+// Hépatique p. 123, 125
+- Cirrhotique :: Paracétamol 2 à 3 g/j, néfopam ; jamais de tramadol (encéphalopathie)
+// p. 32, 35
+- Insuffisant rénal, hypovolémique, sous {{iec|IEC}} ou {{diuretiques|diurétique}} :: Pas d'AINS
+// Transplanté p. 63
+- Transplanté sous ciclosporine ou tacrolimus :: Pas d'AINS ; paracétamol et ALR
+// p. 50 ; Âgé p. 53 ; [carnet] p. 15
+- Coronarien :: Pas de néfopam (tachycardie) ; pas d'AINS (risque thrombotique)
+// Âgé p. 53 ; Psy p. 37
+- Sujet âgé ou dément :: Paracétamol tôt, ALR ; éviter néfopam et tramadol (confusion)
+// p. 50 ; [rcp]
+- Épileptique :: Ni néfopam ni tramadol (seuil épileptogène abaissé)
+
+### Paracétamol | Perfalgan®, Doliprane®
++ Mécanisme d'action
+// p. 16
+- Antalgique et antipyrétique, sans effet anti-inflammatoire
+// p. 16 (image : AM404)
+- Transformé dans le cerveau en un métabolite actif (AM404) : renforce les freins de la douleur qui descendent vers la moelle
+// p. 17
+- Métabolisé par le foie, métabolites éliminés par le rein
++ Indications
+// p. 16, 60
+- Douleur faible à modérée ; base de l'analgésie multimodale postopératoire
+// [rcp]
+- Voie IV quand la voie orale est impossible ou la douleur urgente à traiter ; fièvre
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité ; insuffisance hépatocellulaire sévère
+// Hépatique p. 123
+- Cirrhose : pas une contre-indication, mais dose limitée à 2 à 3 g/j
+// p. 18
+- Sujet âgé, alcoolique ou dénutri : pas plus de 3 g/j (réserves de glutathion basses)
+// p. 18
+- Chercher les autres médicaments qui en contiennent avant de prescrire
++ Posologies (adulte)
+// p. 18 ; [rcp] perfusion de 15 min, 1 g si plus de 50 kg
+- IV :: 1 g en perfusion de 15 min, toutes les 6 h (4 h au minimum entre deux doses)
+// p. 18
+- Dose maximale :: 3 g/j en pratique ; 4 g/j sans facteur de risque hépatique
+// [rcp]
+- Moins de 50 kg :: 15 mg/kg par prise, sans dépasser 60 mg/kg/j ni 3 g/j
+// p. 18
+- Insuffisance rénale sévère :: dose de moitié, toutes les 8 h (clairance < 15 mL/min)
+// [rcp]
+- Présentation :: poche ou flacon de 1 g/100 mL (10 mg/mL) ; ne pas confondre mg et mL
++ Délai et durée d'action
+// p. 17, 58
+- IV :: délai 10 à 15 min ; effet maximal à 30 min ; durée 4 à 5 h
+// p. 58 (image)
+- Voie orale :: effet maximal à 1 à 2 h ; aussi efficace que la voie IV
+// p. 17
+- Voie rectale :: 2 à 3 h, absorption imprévisible : à éviter
++ Effets indésirables
+// p. 18
+- Surdosage (dès 10 g en une prise) : nécrose du foie ; antidote : N-acétylcystéine, au mieux dans les 8 h
+// [bible] p. 128
+- Hypotension si perfusion trop rapide
+// p. 18
+- PA à surveiller chez l'hypertendu ou le coronarien ; effet des AVK majoré si traitement prolongé
+
+### Kétoprofène | Profénid® (AINS)
++ Mécanisme d'action
+// p. 20, 23
+- Bloque les cyclo-oxygénases ([[cox|COX-1 et COX-2]]) : moins de prostaglandines, donc moins d'inflammation et de douleur
+// p. 20
+- Antalgique, anti-inflammatoire et antipyrétique
+// p. 23, 24
+- Les prostaglandines protègent aussi l'estomac et le rein, et le thromboxane aide les plaquettes : d'où les effets indésirables
++ Indications
+// p. 37, 60 ; [rcp]
+- Douleur postopératoire, avec le paracétamol : épargne morphinique ; colique néphrétique
+// p. 37
+- Douleur traumatique, articulaire ou inflammatoire
++ Contre-indications et précautions
+// [rcp] ; p. 32
+- Ulcère évolutif, antécédent d'ulcère ou d'hémorragie digestive ; saignement en cours
+// Âgé p. 12, 54 (30 mL/min) ; [bible] 2e partie p. 129 (50 mL/min) ; [rcp]
+- Insuffisance rénale (jamais si clairance < 30 mL/min, à éviter dès < 50), hépatique ou cardiaque sévère
+// p. 32 ; [rcp]
+- Allergie aux AINS ou à l'aspirine, asthme déclenché par ces médicaments
+// p. 33
+- Grossesse dès 24 SA : interdit (coxibs et aspirine à plus de 500 mg/j aussi)
+// p. 35
+- Avec un anticoagulant ou l'aspirine (saignement), un {{iec|IEC}} ou un {{diuretiques|diurétique}} (rein), le lithium, un corticoïde
+// p. 32, 33
+- Hypovolémie, infection sévère, plus de 65 ans : à éviter ; sinon petite dose et cure brève
++ Posologies (adulte)
+// [bible] p. 129 ; [rcp] perfusion d'environ 20 min
+- IV :: 50 mg toutes les 6 h ou 100 mg toutes les 8 h, en perfusion de 20 min
+// [rcp]
+- Dose maximale :: 200 mg/j ; 300 mg/j seulement dans la colique néphrétique
+// [bible] p. 129
+- Durée :: 48 h en IV, 5 jours en tout ; relais oral dès que possible
+// p. 37
+- Effet plafond :: augmenter la dose n'augmente pas l'analgésie, mais les effets indésirables
+// [rcp]
+- Présentation :: 100 mg pour perfusion
++ Délai et durée d'action
+// p. 58
+- IV :: délai 10 à 15 min ; effet maximal à 30 min ; durée 4 à 5 h
+// p. 58
+- Voie orale :: délai 30 min ; effet maximal à 1 h ; durée 6 h
+// [rcp]
+- Élimination :: demi-vie de 2 h
++ Effets indésirables
+// p. 32
+- Rein : insuffisance rénale fonctionnelle, rétention hydrosodée, hyperkaliémie
+// p. 32
+- Digestif : gastralgies, ulcère, perforation, hémorragie
+// p. 23, 32
+- Saignement (fonction plaquettaire ↓) ; risque thrombotique artériel
+// p. 32
+- Bronchospasme, œdème de Quincke ; réactions cutanées graves (rares)
+// p. 34
+- Masque les signes d'une infection
+
+### Néfopam | Acupan®
++ Mécanisme d'action
+// p. 50
+- Antalgique central non morphinique : empêche la recapture de la noradrénaline et de la sérotonine
+// p. 50
+- Ni anti-inflammatoire, ni antipyrétique
+// [bible] p. 129
+- Pas de dépression respiratoire
++ Indications
+// p. 50
+- Douleur aiguë modérée à sévère, en per et postopératoire
+// Hépatique p. 125
+- Utilisable chez le cirrhotique
++ Contre-indications et précautions
+// p. 50
+- Épilepsie ou antécédent de convulsions
+// p. 50
+- Glaucome par fermeture de l'angle ; obstacle prostatique (rétention urinaire) ; moins de 15 ans
+// Âgé p. 53 ; [carnet] p. 15
+- Coronarien : à éviter (tachycardie, consommation d'O2 ↑)
+// p. 50 ; Âgé p. 53
+- Sujet âgé (anticholinergique, confusion), insuffisance rénale ou hépatique : prudence
++ Posologies (adulte)
+// p. 50 ; [rcp] plus de 15 min
+- IV lente :: 20 mg en perfusion de plus de 15 min, toutes les 4 à 6 h, patient allongé
+// [bible] p. 128
+- IVSE :: 80 à 120 mg par 24 h
+// p. 50
+- Dose maximale :: 120 mg par 24 h
+// p. 50
+- IM :: 20 mg, toutes les 4 à 6 h
+// p. 50 ; [rcp]
+- Présentation :: ampoule de 20 mg/2 mL ; ne pas mélanger dans la même seringue
++ Délai et durée d'action
+// p. 58
+- IV :: délai 15 min ; effet maximal à 60 à 90 min ; durée 4 à 6 h
+// [rcp]
+- Élimination :: demi-vie de 4 h
++ Effets indésirables
+// p. 50
+- Tachycardie, palpitations ; nausées, sueurs et vertiges surtout si injection rapide
+// p. 50
+- Effets atropiniques : bouche sèche, rétention urinaire, mydriase, confusion
+// p. 50
+- Surdosage : convulsions, hallucinations, tachycardie
+
+### Tramadol | Topalgic®, Contramal® (opioïde faible)
++ Mécanisme d'action
+// p. 13
+- Action mixte : agoniste faible des [[recepteurs-opioides|récepteurs µ]] et renforcement des freins de la douleur
+// [rcp]
+- Son effet opioïde vient surtout d'un métabolite produit par le foie (CYP2D6) : réponse variable d'un patient à l'autre
++ Indications
+// [rcp]
+- Douleur modérée à intense, notamment postopératoire
++ Contre-indications et précautions
+// Psy p. 16 ; [rcp]
+- IMAO, en cours ou arrêtés depuis moins de 14 jours : jamais ([[syndrome-malin|syndrome sérotoninergique]])
+// Psy p. 16
+- ISRS, IRSNA : à éviter (même risque), de même avec l'ondansétron
+// [rcp]
+- Épilepsie non contrôlée ; insuffisance respiratoire sévère ; intoxication aiguë (alcool, hypnotiques, opioïdes)
+// Hépatique p. 125
+- Cirrhose : à proscrire (encéphalopathie hépatique)
+// Âgé p. 53 ; Psy p. 37
+- Sujet âgé ou dément : à éviter (confusion) ; sinon doses réduites et espacées
++ Posologies (adulte)
+// [rcp]
+- IV :: 50 ou 100 mg en perfusion ou en IV lente (2 à 3 min), toutes les 4 à 6 h
+// [rcp]
+- Douleur intense :: 100 mg, puis 50 mg toutes les 10 à 20 min, sans dépasser 250 mg la première heure
+// [rcp]
+- Dose maximale :: 400 mg par 24 h
+// [bible] p. 53
+- Insuffisance rénale :: espacer les doses toutes les 12 h
+// [rcp]
+- Présentation :: ampoule de 100 mg/2 mL
++ Délai et durée d'action
+// p. 58
+- IV :: délai 10 à 30 min ; effet maximal à 1 h ; durée 6 h
+// p. 58
+- Voie orale :: délai 30 à 60 min ; effet maximal à 1 h ; durée 6 h
+// [rcp]
+- Élimination :: demi-vie de 5 à 7 h, environ 12 h en insuffisance rénale
++ Effets indésirables
+// [rcp]
+- Nausées, vomissements, vertiges (très fréquents) ; somnolence, céphalées
+// [rcp] ; Âgé p. 53
+- Convulsions, confusion, hypoglycémie
+// Psy p. 16
+- Syndrome sérotoninergique avec les antidépresseurs
+// [rcp]
+- Dépendance, sevrage à l'arrêt
+
+### Lidocaïne IV | Xylocard®
++ Mécanisme d'action
+// p. 53
+- Anesthésique local : bloque les canaux sodiques, le message de la douleur ne se propage plus
+// p. 60
+- Par voie IV : antalgique et épargne morphinique pendant l'opération
+// Transplanté p. 64 ; [rcp]
+- Métabolisée par le foie : s'accumule si le débit ou la fonction hépatique baisse
++ Indications
+// p. 60
+- Chirurgie majeure sans ALR possible ; AMM en chirurgie abdominale
+// Digestive p. 48
+- En laparotomie, la péridurale reste la référence ; pas d'effet démontré sur l'iléus
+// [rcp]
+- Troubles du rythme ventriculaire
++ Contre-indications et précautions
+// [rcp]
+- Allergie aux anesthésiques locaux à fonction amide ; porphyrie aiguë
+// [rcp]
+- Bloc auriculoventriculaire non appareillé ; épilepsie non contrôlée
+// Transplanté p. 64
+- Résection hépatique, transplanté cardiaque : à éviter
+// Digestive p. 48
+- Jamais en plus d'une autre dose d'anesthésique local (péridurale, bloc, infiltration) sans calculer la dose totale
+// [carnet] p. 144, 146 ; [bible] 2e partie p. 139
+- Intralipide 20 % (antidote) à portée de main avant de commencer
++ Posologies (adulte)
+// [rcp]
+- Bolus IV :: 1,5 mg/kg avant l'incision
+// [rcp] ; [bible] 2e partie p. 14 (1,5 mg/kg/h)
+- IVSE :: 1,5 à 2 mg/kg/h pendant l'intervention
+// p. 60 ; [rcp]
+- Après l'opération :: arrêt, ou 24 h au plus sous ECG continu (SSPI, surveillance continue)
+// [rcp]
+- Trouble du rythme ventriculaire :: 1 à 1,5 mg/kg en bolus
+// [rcp]
+- Présentation :: Xylocard 20 mg/mL (IV directe) ; 50 mg/mL : à diluer, jamais en direct
++ Délai et durée d'action
+// [rcp]
+- Délai :: moins de 30 s
+// [rcp]
+- Durée d'un bolus :: 20 à 30 min
++ Effets indésirables
+// [rcp] ; voir la fenêtre « Toxicité des anesthésiques locaux »
+- [[toxicite-al|Toxicité des anesthésiques locaux]], d'abord neurologique : agitation, bourdonnements d'oreille, puis convulsions
+// [rcp]
+- Cœur, à dose plus forte : troubles du rythme, collapsus, arrêt cardiaque
+
+### MEOPA | Kalinox®, Entonox®
++ Mécanisme d'action
+// p. 52
+- Mélange fixe de 50 % d'O2 et 50 % de protoxyde d'azote
+// p. 52
+- Le protoxyde d'azote bloque le récepteur [[nmda|NMDA]], stimule les opioïdes endogènes et diminue l'anxiété
+// [rcp]
+- Sédation consciente : le patient reste éveillé et garde le contact
++ Indications
+// p. 52 ; [rcp]
+- Soin douloureux et bref : ponction, pansement, réduction de fracture simple
+// p. 52
+- Utile aussi chez le sujet âgé, même dément
+// p. 52
+- Ni une induction, ni un agent d'anesthésie
++ Contre-indications et précautions
+// [rcp]
+- Air enfermé qui se dilate : pneumothorax, bulles d'emphysème, distension digestive, embolie gazeuse, accident de plongée
+// [rcp]
+- Chirurgie de l'œil avec gaz (3 mois au moins), de l'oreille moyenne ou des sinus
+// [rcp]
+- HTIC, traumatisme crânien ou facial, conscience altérée ; besoin d'O2 pur ; insuffisance cardiaque sévère
+// [rcp]
+- Déficit en vitamine B12 ou en folates non traité
+// [rcp]
+- Avec un morphinique ou une {{benzodiazepines|benzodiazépine}} : sédation, désaturation, vomissements majorés
++ Posologies (adulte)
+// p. 52 ; [rcp]
+- Inhalation :: masque tenu par le patient, débit réglé sur sa ventilation (ballon gonflé) ou valve à la demande
+// p. 52
+- Avant le geste :: 3 min d'inhalation, puis pendant tout le soin
+// p. 52 ; [rcp]
+- Durée maximale :: 60 min en continu ; 15 jours de suite
+// p. 52 ; [rcp]
+- Conditions :: professionnel formé, pièce ventilée, contact verbal gardé (sinon retirer le masque)
++ Délai et durée d'action
+// p. 52
+- Délai :: 3 min
+// p. 52 ; [rcp]
+- Durée :: le temps de l'inhalation ; retour rapide à l'état initial
++ Effets indésirables
+// [rcp]
+- Nausées, vomissements ; vertiges, euphorie, agitation, sédation excessive
+// [rcp]
+- Expositions répétées : carence en vitamine B12 (neuropathie, anémie), dépendance
+// p. 52
+- Pollution et exposition des soignants
+
+### Dexaméthasone | Corticoïde
++ Mécanisme d'action
+// p. 44
+- Corticoïde : bloque la phospholipase A2, plus haut que les AINS, et donc toute la cascade de l'inflammation
+// p. 40
+- Peu antalgique par elle-même : agit en réduisant l'inflammation et l'œdème
+// p. 42
+- Très puissante : 0,75 mg équivaut à 5 mg de prednisone ou 20 mg d'hydrocortisone
++ Indications
+// p. 60
+- Prévention des NVPO, donnée à l'induction ; adjuvant de l'analgésie multimodale
+// Digestive p. 48
+- Avec la {{ketamine|kétamine}} à faible dose, l'ALR et le paracétamol en chirurgie digestive
++ Contre-indications et précautions
+// [rcp]
+- Dose unique : peu de contre-indications ; infection non contrôlée, état psychotique non traité, hypersensibilité
+// [bible] 2e partie p. 30 ; p. 45
+- Diabète : à éviter ou surveiller la glycémie
+// p. 46
+- Ne pas associer à un AINS sans peser le risque digestif
+// Transplanté p. 62
+- Inutile si le patient reçoit déjà de l'hydrocortisone de stress
++ Posologies (adulte)
+// [bible] 2e partie p. 30
+- IV :: 8 mg à l'induction
+// p. 60
+- Moment :: au début de l'anesthésie (effet long à venir), pas au réveil
+// [rcp]
+- Présentation :: ampoules de 4 mg/1 mL ou 20 mg/5 mL
++ Délai et durée d'action
+// p. 42 (image)
+- Durée :: demi-vie biologique de 36 à 54 h : une seule dose suffit
++ Effets indésirables
+// p. 45
+- Hyperglycémie, surtout chez le diabétique et le sujet âgé
+// p. 46
+- Excitation, insomnie ; globules blancs ↑ après l'injection, sans infection
+// p. 45, 46
+- Traitement prolongé : infection, hypokaliémie, rétention hydrosodée, ostéoporose, insuffisance surrénale à l'arrêt
+
+@ Cours Analgésiques non morphiniques (UE 2.4), Patient insuffisant hépatique, transplanté, âgé, psychiatrique, Chirurgie digestive (UE 3.3) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

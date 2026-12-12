@@ -22,11 +22,11 @@
 // p. 36 ; sympathique inhibé par l'anesthésie [bible]
 - Insuffisance cardiaque : chute brutale du débit quand l'anesthésie inhibe le sympathique :: Induction titrée ({{etomidate|étomidate}} ou AIVOC) ; vasopresseur prêt ; Doppler œsophagien selon la chirurgie
 // p. 39 ; éphédrine, atropine prêtes [carnet]
-- Hypotension à l'induction, période la plus à risque : IDM, AVC, décès :: PAM > 65 mmHg ; éphédrine, atropine prêtes ; KTA posé avant l'induction si à risque
+- Hypotension à l'induction, période la plus à risque : IDM, AVC, décès :: PAM > 65 mmHg ; {{ephedrine|éphédrine}}, atropine prêtes ; KTA posé avant l'induction si à risque
 // p. 17, 31, 49, 51
 - [[valvulopathies|Rétrécissement aortique ou mitral]] : tachycardie mal tolérée :: RA : plein, régulier, fermé, PAM > 80 mmHg ; RM : normovolémique, lent, fermé
 // p. 50, 52 ; phényléphrine évitée dans l'IA [bible]
-- [[valvulopathies|Insuffisance aortique ou mitrale]] : la bradycardie ↑ la fuite :: Plein, fréquence normale à ↑, vasodilatation systémique ; phényléphrine évitée (IA)
+- [[valvulopathies|Insuffisance aortique ou mitrale]] : la bradycardie ↑ la fuite :: Plein, fréquence normale à ↑, vasodilatation systémique ; {{phenylephrine|phényléphrine}} évitée (IA)
 
 ## Thromboembolique
 // p. 30, 33
@@ -43,7 +43,7 @@
 
 ## Thermique
 // p. 39, 45 ; clonidine [carnet]
-- Hypothermie : frissons et tachycardie au réveil, comme une épreuve d'effort :: Température surveillée, réchauffement ; clonidine contre les frissons
+- Hypothermie : frissons et tachycardie au réveil, comme une épreuve d'effort :: Température surveillée, réchauffement ; {{clonidine|clonidine}} contre les frissons
 
 ## Infectieux
 // p. 65 ; antibioprophylaxie, prévention de l'endocardite [carnet]
@@ -51,7 +51,7 @@
 
 ## Pharmacologie
 // p. 32
-- Arrêt du bêtabloquant : tachycardie dès l'arrivée au bloc :: Poursuivre bêtabloquants et statines ; vérifier la prise
+- Arrêt du bêtabloquant : tachycardie dès l'arrivée au bloc :: Poursuivre {{betabloquants|bêtabloquants}} et statines ; vérifier la prise
 // p. 34 ; IEC maintenu si insuffisance cardiaque [carnet]
 - [[antihypertenseurs|IEC ou ARA2]] pris pour une HTA : hypotension à l'induction :: Arrêt au moins 12 h avant si HTA ; maintenus si insuffisance cardiaque
 // curarisation résiduelle [carnet] ; néostigmine et atropine à éviter [bible]
@@ -59,7 +59,7 @@
 // p. 39, 46, 47, 53
 - {{propofol|Propofol}} et sévoflurane vasodilatateurs ; {{ketamine|kétamine}} tachycardisante :: {{etomidate|Étomidate}} peu hémodynamique ; titrer, AIVOC ; BIS 40-60 (< 45 : complications ↑)
 // p. 54
-- Noradrénaline diluée : nécrose si diffusion, bolus si la ligne est manipulée :: Protocole de service, ligne dédiée (Octopus) étiquetée, débutée avec l'induction
+- {{noradrenaline|Noradrénaline}} diluée : nécrose si diffusion, bolus si la ligne est manipulée :: Protocole de service, ligne dédiée (Octopus) étiquetée, débutée avec l'induction
 // p. 43, 44, 68
 - Rachianesthésie, péridurale : hypotension ; bloc T4 : FC et contractilité ↓ :: ALR périphérique échoguidée de préférence ; anticiper le soutien tensionnel
 

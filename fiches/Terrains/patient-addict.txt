@@ -25,7 +25,7 @@
 
 ## Cardiovasculaire
 // p. 14, 58, 67, 68 ; éviter kétamine, éphédrine, adrénaline [bible]
-- Cocaïne : HTA, tachycardie, spasme coronaire, troubles du rythme, AVC :: ECG ; AG profonde contre les « hyper » ; éviter {{ketamine|kétamine}}, éphédrine, adrénaline
+- Cocaïne : HTA, tachycardie, spasme coronaire, troubles du rythme, AVC :: ECG ; AG profonde contre les « hyper » ; éviter {{ketamine|kétamine}}, {{ephedrine|éphédrine}}, {{adrenaline|adrénaline}}
 // p. 24, 29, 35 ; remplissage préalable [bible] ; surcharge mal tolérée [carnet]
 - Alcool : cardiomyopathie dilatée, FA ; intoxication aiguë : vasodilatation, hypotension :: ECG ; remplissage préalable prudent ; tachycardie réflexe mal tolérée si cardiomyopathie
 // p. 14, 75
@@ -41,13 +41,13 @@
 // p. 22, 34, 37, 61
 - Carence en B1 (Gayet-Wernicke après apport glucosé), hématome sous-dural :: Supplémenter en B1 ; signe neurologique inhabituel : ne pas l'attribuer à l'ivresse, TDM
 // p. 57, 64
-- Sevrage aux opiacés : dès 4 h (héroïne) à 12 h (méthadone), maximal à 24-72 h :: Poursuivre la [[opioides-substitution|substitution]] ; non substitué : clonidine, bêtabloquant, {{ketamine|kétamine}}
+- Sevrage aux opiacés : dès 4 h (héroïne) à 12 h (méthadone), maximal à 24-72 h :: Poursuivre la [[opioides-substitution|substitution]] ; non substitué : {{clonidine|clonidine}}, {{betabloquants|bêtabloquant}}, {{ketamine|kétamine}}
 // p. 35, 57
-- Sevrage des {{benzodiazepines|benzodiazépines}} au long cours : état de mal convulsif, risque vital :: Reprendre le traitement habituel ; antécédent convulsif : prudence avec néfopam, tramadol
+- Sevrage des {{benzodiazepines|benzodiazépines}} au long cours : état de mal convulsif, risque vital :: Reprendre le traitement habituel ; antécédent convulsif : prudence avec {{nefopam|néfopam}}, {{tramadol|tramadol}}
 
 ## Hématologique
 // p. 27, 34, 35 ; ALR selon l'hémostase et la polynévrite [bible]
-- Alcool, cirrhose : thrombopénie, thrombopathie, déficit en facteurs :: Bilan d'hémostase avant ALR ; pas d'AINS si cirrhose (hémostase, rein)
+- Alcool, cirrhose : thrombopénie, thrombopathie, déficit en facteurs :: Bilan d'hémostase avant ALR ; pas d'{{ketoprofene|AINS}} si cirrhose (hémostase, rein)
 // p. 61, 68
 - Cocaïne : thrombopénie, parfois sans saignement apparent :: Plaquettes avant toute anesthésie périmédullaire
 
@@ -80,7 +80,7 @@
 // p. 65
 - {{naloxone|Naloxone}}, {{nalbuphine|nalbuphine}} chez le dépendant aux opioïdes : sevrage aigu :: À éviter ; dépression respiratoire : antagoniser pour ventiler, pas pour un réveil brutal
 // p. 72
-- Cannabis (intoxication aiguë) : besoins en {{propofol|propofol}} accrus de 50 à 100 % :: Titrer, monitorage ; éviter {{ketamine|kétamine}}, atropine, éphédrine, adrénaline
+- Cannabis (intoxication aiguë) : besoins en {{propofol|propofol}} accrus de 50 à 100 % :: Titrer, monitorage ; éviter {{ketamine|kétamine}}, atropine, {{ephedrine|éphédrine}}, {{adrenaline|adrénaline}}
 // p. 73, 74
 - Protoxyde d'azote récréatif : vitamine B12 inactivée, myélopathie, anémie :: N2O contre-indiqué ; NFS, B12, homocystéine ; B12 et méthionine si signes
 

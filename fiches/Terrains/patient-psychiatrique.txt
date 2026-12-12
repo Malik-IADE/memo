@@ -26,7 +26,7 @@
 // p. 14, 17, 18
 - Antipsychotiques : hypotension à l'induction (effet alpha-bloquant), QT long :: Induction titrée ; ECG, K+ et Mg2+ ; prudence avec dropéridol et ondansétron
 // p. 16
-- Éphédrine sous IMAO ou tricycliques : crise hypertensive (inefficace au long cours) :: Vasopresseur direct titré, noradrénaline sous IMAO ; ECG sous tricycliques (QT, arythmies)
+- {{ephedrine|Éphédrine}} sous IMAO ou tricycliques : crise hypertensive (inefficace au long cours) :: Vasopresseur direct titré, {{noradrenaline|noradrénaline}} sous IMAO ; ECG sous tricycliques (QT, arythmies)
 // p. 49, 51, 55
 - Infirmité motrice cérébrale : hypotension, 1re complication peropératoire :: Titrer les anesthésiques ; épargne sanguine, remplissage si hypovolémie
 // p. 39
@@ -59,13 +59,13 @@
 // p. 12, 14, 16, 17, 20
 - [[psychotropes|Psychotropes]] : rechute, sevrage ou décompensation à l'arrêt :: Poursuivis, prise possible à H−2 avec de l'eau ; sauf IMAO et lithium (chirurgie majeure)
 // p. 14, 17
-- Lithium : curares prolongés, besoins anesthésiques ↓, accumulation (élimination rénale) :: Lithémie, ionogramme, ECG ; TOF ; pas d'AINS ; arrêt 72 h avant si chirurgie majeure
+- Lithium : curares prolongés, besoins anesthésiques ↓, accumulation (élimination rénale) :: Lithémie, ionogramme, ECG ; TOF ; pas d'{{ketoprofene|AINS}} ; arrêt 72 h avant si chirurgie majeure
 // p. 16, 18 ; tramadol moins efficace sous antidépresseur sérotoninergique [bible]
-- ISRS ou IMAO + tramadol, péthidine : [[syndrome-malin|syndrome sérotoninergique]] :: Pas de tramadol ni de péthidine sous IMAO ; tramadol évité sous ISRS (moins efficace)
+- ISRS ou IMAO + {{tramadol|tramadol}}, péthidine : [[syndrome-malin|syndrome sérotoninergique]] :: Pas de tramadol ni de péthidine sous IMAO ; tramadol évité sous ISRS (moins efficace)
 // p. 33, 40, 64
 - Anticholinestérasiques : [[succinylcholine]] prolongée, non dépolarisants moins efficaces :: {{atracurium|Atracurium}}, {{cisatracurium|cisatracurium}} ou {{rocuronium|rocuronium}} + {{sugammadex|sugammadex}} ; TOF ; {{neostigmine|néostigmine}} incertaine
 // p. 37, 38, 39
-- Dément : sensibilité ↑ aux agents ; {{benzodiazepines|benzodiazépines}} et anticholinergiques confusogènes :: Titration, agents courts, AIVOC + BIS ; {{propofol|propofol}} plutôt que {{benzodiazepines|benzodiazépines}} ; ni tramadol ni hydroxyzine
+- Dément : sensibilité ↑ aux agents ; {{benzodiazepines|benzodiazépines}} et anticholinergiques confusogènes :: Titration, agents courts, AIVOC + BIS ; {{propofol|propofol}} plutôt que {{benzodiazepines|benzodiazépines}} ; ni {{tramadol|tramadol}} ni hydroxyzine
 // p. 54, 56, 60
 - Infirmité motrice cérébrale : CAM ↓, sensible à la {{succinylcholine|succinylcholine}}, résiste au {{rocuronium|rocuronium}} :: Titrer les halogénés ; doses de curares adaptées ; monitorage de la curarisation
 
@@ -79,7 +79,7 @@
 // p. 19
 - Schizophrène : douleur peu exprimée, complication masquée (perforation, IDM) :: Examen clinique systématique en SSPI (palpation abdominale), pas seulement l'interrogatoire
 // p. 37, 43, 50, 57
-- Douleur mal exprimée (dément, infirmité motrice cérébrale) : sous-traitée, délire :: Aidant dès le réveil, [[douleur-agee|échelles comportementales]] ; ALR, multimodal ; ni néfopam ni hydroxyzine
+- Douleur mal exprimée (dément, infirmité motrice cérébrale) : sous-traitée, délire :: Aidant dès le réveil, [[douleur-agee|échelles comportementales]] ; ALR, multimodal ; ni {{nefopam|néfopam}} ni hydroxyzine
 // p. 19, 43
 - Agitation dangereuse en SSPI :: Dialogue, désescalade verbale ; puis loxapine (psychiatrie) ou halopéridol 0,5 mg IV titré (dément)
 // p. 45

@@ -65,10 +65,10 @@
 
 == analgesie-agee | Analgésie du patient âgé
 @ Cours Patient âgé (UE 3.3), p. 53 à 55
-- Paracétamol : délai d'action long, à donner tôt
-- Néfopam : à éviter (tachycardisant, seuil épileptogène abaissé, anticholinergique)
-- Tramadol : risque de confusion ; doses réduites, prises espacées
-- AINS : à éviter après 75 ans ; non si clairance < 30 mL/min, anticoagulant curatif ou maladie artérielle sévère
+- {{paracetamol|Paracétamol}} : délai d'action long, à donner tôt
+- {{nefopam|Néfopam}} : à éviter (tachycardisant, seuil épileptogène abaissé, anticholinergique)
+- {{tramadol|Tramadol}} : risque de confusion ; doses réduites, prises espacées
+- {{ketoprofene|AINS}} : à éviter après 75 ans ; non si clairance < 30 mL/min, anticoagulant curatif ou maladie artérielle sévère
 - {{morphine|Morphine}} : titration par bolus IV de 2 mg toutes les 5 min (1 mg après 90 ans)
 - PCA possible si le patient la comprend ; oxygène et surveillance rapprochée
 - ALR périphérique et infiltrations : douleur à la mobilisation, épargne morphinique
@@ -297,7 +297,7 @@
 - IMC < 18,5 kg/m², perte de poids récente de 5 à 10 %
 - Ingesta ↓ de 50 à 75 %, ou jeûne prolongé
 - Hypokaliémie, hypophosphatémie, hypomagnésémie avant la renutrition
-- Cancer, alcoolisme chronique, malabsorption, anorexie ; diurétiques, IPP, insuline
+- Cancer, alcoolisme chronique, malabsorption, anorexie ; {{diuretiques|diurétiques}}, IPP, insuline
 ## Manifestations
 - Arythmie, insuffisance cardiaque, insuffisance respiratoire
 - Encéphalopathie, convulsions, rhabdomyolyse, hémolyse
@@ -363,7 +363,7 @@
 - Aspirine : arrêt à J−3 si le geste l'impose
 - Clopidogrel, ticagrélor : arrêt à J−5
 - Reprise dès que l'hémostase le permet
-- Bêtabloquants et statines : poursuivis
+- {{betabloquants|Bêtabloquants}} et statines : poursuivis
 
 == pacemaker | Pacemaker et défibrillateur implantable (DAI)
 @ Cours Patient cardiaque (UE 3.3), p. 61 à 67
@@ -400,16 +400,16 @@
 == antihypertenseurs | Antihypertenseurs avant l'anesthésie
 @ Cours Patient hypertendu (UE 3.3), p. 63 à 85 (tableaux p. 81 et 82)
 ## Poursuivis, prise du matin
-- Bêtabloquants, clonidine : arrêt = rebond (tachycardie, ischémie, HTA)
-- Inhibiteurs calciques, alphabloquants
-- Clonidine, alphabloquant : dose réduite si PA basse ; pas de prise si PAS < 120 mmHg le matin
+- {{betabloquants|Bêtabloquants}}, {{clonidine|clonidine}} : arrêt = rebond (tachycardie, ischémie, HTA)
+- Inhibiteurs calciques, {{alphabloquants|alphabloquants}}
+- {{clonidine|Clonidine}}, {{alphabloquants|alphabloquant}} : dose réduite si PA basse ; pas de prise si PAS < 120 mmHg le matin
 ## Arrêtés
-- IEC, ARA2 pour une HTA isolée : arrêt plus de 12 h avant (hypotension parfois réfractaire)
-- Diurétiques : prise du matin omise (hypovolémie)
+- {{iec|IEC}}, {{ara2|ARA2}} pour une HTA isolée : arrêt plus de 12 h avant (hypotension parfois réfractaire)
+- {{diuretiques|Diurétiques}} : prise du matin omise (hypovolémie)
 ## Poursuivis malgré tout
-- IEC, ARA2 en cas d'insuffisance cardiaque
+- {{iec|IEC}}, {{ara2|ARA2}} en cas d'insuffisance cardiaque
 ## Après
-- IEC, ARA2 repris quand PA et volémie sont normalisées, idéalement vers 48 h
+- {{iec|IEC}}, {{ara2|ARA2}} repris quand PA et volémie sont normalisées, idéalement vers 48 h
 
 
 // ---------- États de choc ----------
@@ -420,8 +420,8 @@
 ## Selon la cause
 - Hémorragique : stopper le saignement ; transfusion 1/1, fibrinogène, Exacyl, calcium
 - Septique : antibiotique en urgence, contrôle du foyer
-- [[anaphylaxie|Anaphylactique]] : éviction, adrénaline, voies aériennes
-- Cardiogénique : noradrénaline + inotrope, remplissage prudent
+- [[anaphylaxie|Anaphylactique]] : éviction, {{adrenaline|adrénaline}}, voies aériennes
+- Cardiogénique : {{noradrenaline|noradrénaline}} + inotrope, remplissage prudent
 ## 4 indicateurs, mesures répétées
 - Marbrures, diurèse, temps de recoloration, lactates
 
@@ -429,7 +429,7 @@
 @ Cours États de choc (UE 3.3), p. 22 à 25
 ## 4 moyens
 - Remplissage
-- Vasopresseur : noradrénaline en premier
+- Vasopresseur : {{noradrenaline|noradrénaline}} en premier
 - Transfusion de CGR
 - Sédation (réduit la demande en O2)
 ## 4 objectifs
@@ -446,7 +446,7 @@
 @ Cours États de choc (UE 3.3), p. 29 ; cours Patient allergique (UE 3.3), p. 5, 6 et 31 ; grades : carnet magique p. 8
 ## Conduite
 - Arrêter le produit suspect (antibiotique en cours…), appeler à l'aide, O2 pur
-- Adrénaline (seringue à 0,1 mg/mL), titrée selon le grade
+- {{adrenaline|Adrénaline}} (seringue à 0,1 mg/mL), titrée selon le grade
 - Voies aériennes : contrôle précoce si atteinte haute (œdème qui progresse)
 - Prélèvements datés, puis consultation d'allergologie (même si tryptase normale)
 ## Grades (carnet magique)
@@ -467,7 +467,7 @@
 - L'orientation ne dépend pas du bilan biologique : une tryptase normale n'exclut rien
 - Dossier complet : feuilles d'anesthésie et de SSPI, chronologie des injections
 ## Urgence non explorée
-- Éviction latex, chlorhexidine, gélatines ; ALR ; {{cisatracurium|cisatracurium}} si le curare est inconnu
+- Éviction latex, chlorhexidine, {{gelatines|gélatines}} ; ALR ; {{cisatracurium|cisatracurium}} si le curare est inconnu
 
 == latex | Allergie au latex
 @ Cours Patient allergique (UE 3.3), p. 10 ; matériel : carnet magique p. 7
@@ -486,9 +486,9 @@
 - Troubles de conduction et FA fréquents
 ## Médicaments
 - Atropine, anticholinestérasiques : aucun effet
-- Éphédrine (indirecte) : effet émoussé
-- Adrénaline, noradrénaline (directes) : effet exagéré, titrer
-- Inotropes (dobutamine) : effet conservé
+- {{ephedrine|Éphédrine}} (indirecte) : effet émoussé
+- {{adrenaline|Adrénaline}}, {{noradrenaline|noradrénaline}} (directes) : effet exagéré, titrer
+- Inotropes ({{dobutamine|dobutamine}}) : effet conservé
 ## Au bloc
 - Volémie maintenue, pas de vasodilatation brutale ; pas de rachianesthésie ni de péridurale
 
@@ -531,7 +531,7 @@
 @ Cours Patient addictif (UE 3.3), p. 57, 62 à 66
 - Méthadone (agoniste pur), buprénorphine (agoniste-antagoniste) : poursuivies avant et après
 - Urgence : pas d'objectif de sevrage ; estomac plein, sauf substitué équilibré sous buprénorphine
-- Non substitué : rechercher le manque (sueurs, mydriase, agitation) ; clonidine, bêtabloquant, {{ketamine|kétamine}}
+- Non substitué : rechercher le manque (sueurs, mydriase, agitation) ; {{clonidine|clonidine}}, {{betabloquants|bêtabloquant}}, {{ketamine|kétamine}}
 - ALR si possible : sépare la douleur du besoin de substitution
 - Besoins élevés : {{sufentanil|sufentanil}} ou {{remifentanil|rémifentanil}}, {{ketamine|kétamine}}, multimodal
 - Éviter {{naloxone|naloxone}} et {{nalbuphine|nalbuphine}} : sevrage aigu
@@ -558,7 +558,7 @@
 - Approfondir : sévoflurane, {{propofol|propofol}}, {{ketamine|kétamine}} 1 mg/kg si instable ; morphinique ; curare si lutte
 - FiO2 100 %, ventilation manuelle douce (pressions < 50 cmH2O), expiration allongée, FR ↓
 - Salbutamol 10 à 15 bouffées (chambre d'inhalation), puis IV 0,1 à 0,5 µg/kg/min
-- Adrénaline : bolus titrés de 0,1 mg puis 0,1 µg/kg/min, d'emblée si choc
+- {{adrenaline|Adrénaline}} : bolus titrés de 0,1 mg puis 0,1 µg/kg/min, d'emblée si choc
 - Arrêter la stimulation chirurgicale ; gazométrie pour surveiller
 
 == efr | Exploration fonctionnelle respiratoire (EFR)
@@ -596,7 +596,7 @@
 - Hospitalisation en réanimation, surtout récente
 - Observance : Ventoline sur soi, traitement pris matin et soir
 ## Triade de Widal
-- Asthme, polypose naso-sinusienne, intolérance aux AINS
+- Asthme, polypose naso-sinusienne, intolérance aux {{ketoprofene|AINS}}
 ## Le jour de l'intervention
 - Sibilants ou désaturation : hors urgence, différer ; aérosols
 
@@ -632,7 +632,7 @@
 - Ralentissement, astérixis, confusion, coma
 ## Déclencheurs
 - Infection, hémorragie digestive, chirurgie
-- {{benzodiazepines|Benzodiazépines}} (à proscrire), tramadol (à bannir)
+- {{benzodiazepines|Benzodiazépines}} (à proscrire), {{tramadol|tramadol}} (à bannir)
 ## Conduite
 - Surveillance neurologique, dépistage des hypoglycémies
 - Agents de demi-vie courte, titrés
@@ -654,22 +654,22 @@
 @ Cours Patient psychiatrique, dément ou infirme moteur cérébral (UE 3.3), p. 12, 14, 16, 17, 40 ; bible de l'IADE p. 277
 > En règle générale, poursuivis, prise possible à H−2 avec de l'eau : l'arrêt expose à la rechute ou au sevrage.
 ## Poursuivis
-- ISRS, IRSNa : saignement ↑ (avec AINS, anticoagulants) ; syndrome sérotoninergique (tramadol, ondansétron)
-- Tricycliques : QT long, arythmies ; pas d'éphédrine
+- ISRS, IRSNa : saignement ↑ (avec {{ketoprofene|AINS}}, anticoagulants) ; syndrome sérotoninergique ({{tramadol|tramadol}}, ondansétron)
+- Tricycliques : QT long, arythmies ; pas d'{{ephedrine|éphédrine}}
 - Antipsychotiques : QT long, hypotension, hypothermie
 - {{benzodiazepines|Benzodiazépines}} : arrêt brutal → convulsions ; CAM ↑ au long cours
 - Valproate (saignement), carbamazépine (curares à doses ↑)
 - Donépézil, avec monitorage de la curarisation
 ## À discuter avec le psychiatre
-- Lithium : arrêt 72 h avant une chirurgie majeure ; curares prolongés, CAM ↓, pas d'AINS
-- IMAO : arrêt 2 semaines avant (relais) ; ni éphédrine, ni tramadol, ni péthidine
+- Lithium : arrêt 72 h avant une chirurgie majeure ; curares prolongés, CAM ↓, pas d'{{ketoprofene|AINS}}
+- IMAO : arrêt 2 semaines avant (relais) ; ni {{ephedrine|éphédrine}}, ni {{tramadol|tramadol}}, ni péthidine
 - Galantamine, rivastigmine : arrêt à J−1 si curarisation
 
 == syndrome-malin | Hyperthermie sous psychotropes : trois syndromes
 @ Cours Patient psychiatrique, dément ou infirme moteur cérébral (UE 3.3), p. 14, 18
 > Hyperthermie (39-40 °C) et rigidité chez un patient sous psychotropes : penser à son traitement.
 ## Syndrome sérotoninergique (SSPI, < 12 h)
-- ISRS, IMAO + tramadol ; clonus, hyperréflexie, diarrhée, sueurs, tachycardie
+- ISRS, IMAO + {{tramadol|tramadol}} ; clonus, hyperréflexie, diarrhée, sueurs, tachycardie
 - Arrêt + cyproheptadine
 ## Syndrome malin des neuroleptiques (1 à 14 jours)
 - Antipsychotique, majoré par dropéridol ou métoclopramide ; rigidité « en tuyau de plomb »
@@ -788,7 +788,7 @@
 - Ne pas répondre par une escalade morphinique ; la {{naloxone|naloxone}} n'est pas la réponse
 ## Prise en charge
 - {{ketamine|Kétamine}} : bolus de 0,15 à 0,5 mg/kg, puis 0,1 à 0,2 mg/kg/h si besoin
-- Analgésie multimodale ; alpha-2-agonistes (clonidine, dexmédétomidine)
+- Analgésie multimodale ; alpha-2-agonistes ({{clonidine|clonidine}}, dexmédétomidine)
 
 == jonction-neuromusculaire | Jonction neuromusculaire
 @ Cours Jonction neuromusculaire et curares (UE 2.2), p. 23, 25, 43 et 65
@@ -858,3 +858,82 @@
 ## Prévenir
 - Injecter lentement, à la dose juste ; prudence chez l'asthmatique et l'hypovolémique
 - À distinguer de l'[[anaphylaxie|anaphylaxie]]
+
+// ---------- Pharmacologie (12 déc.) : antalgiques, antihypertenseurs, solutés, catécholamines ----------
+
+== cox | Cyclo-oxygénases (COX-1 et COX-2)
+@ Cours Analgésiques non morphiniques (UE 2.4), p. 22 à 24, 32 et 44
+> Deux enzymes qui fabriquent les prostaglandines et le thromboxane ; les {{ketoprofene|AINS}} les bloquent.
+- COX-1 : présente en permanence, protège l'estomac et fait agir les plaquettes
+- COX-2 : surtout produite par l'inflammation, responsable de la douleur et de la fièvre
+## Ce que cela explique
+- {{ketoprofene|AINS}} classiques (COX-1 et COX-2) : antalgiques, mais ulcère, saignement et atteinte du rein
+- Coxibs (COX-2) : le risque digestif, rénal et cardiovasculaire reste présent
+- Corticoïdes : bloquent la cascade plus haut (phospholipase A2) ; avec un {{ketoprofene|AINS}}, les risques digestifs s'ajoutent
+
+== toxicite-al | Toxicité des anesthésiques locaux
+@ Bible de l'IADE (2e partie) p. 138 à 140 ; carnet magique p. 142 et 145 ; RCP Xylocard (base publique des médicaments) ; cours Chirurgie digestive, p. 48, et Patient transplanté, p. 64 (UE 3.3)
+> Trop d'anesthésique local dans le sang : le cerveau souffre d'abord, le cœur ensuite.
+## Signes, dans l'ordre
+- Goût métallique, bourdonnements d'oreille, agitation, paroles confuses
+- Tremblements, convulsions, puis coma et apnée
+- Troubles du rythme, bradycardie, collapsus, arrêt cardiaque
+## Prévenir
+- Additionner toutes les doses : péridurale, bloc, infiltration et lidocaïne IV
+- ECG continu ; prudence si foie ou débit cardiaque défaillant
+- Intralipide vérifié avant toute ALR ou lidocaïne IV
+- Sous AG, les premiers signes sont masqués : surveiller le rythme
+## Conduite
+- Arrêter l'injection et la chirurgie, appeler à l'aide, O2 et ventilation
+- Antidote dès les signes neurologiques : Intralipide 20 %
+- Plus de 70 kg : 100 mL en 2 à 3 min, puis 250 mL en 15 à 20 min
+- Moins de 70 kg : 1,5 mL/kg, puis 0,25 mL/kg/min
+- Bolus à répéter après 5 min si instable (3 au plus)
+- {{adrenaline|Adrénaline}} à petites doses ; pas d'amiodarone
+- Convulsions : {{benzodiazepines|benzodiazépine}}
+
+== recepteurs-adrenergiques | Récepteurs adrénergiques (α et β)
+@ Cours Physiologie cardiaque (UE 2.2), p. 128 à 137 et 150 ; carnet magique p. 119
+> Les récepteurs du système sympathique : savoir lesquels un médicament stimule ou bloque suffit à prévoir son effet.
+- α1 : vaisseaux → vasoconstriction, la PA monte
+- α2 : cerveau → le sympathique est freiné ({{clonidine|clonidine}}) : PA et FC ↓
+- β1 : cœur → FC, force et conduction ↑
+- β2 : bronches et vaisseaux → dilatation ; utérus relâché
+## Les stimuler
+- α1 : {{phenylephrine|phényléphrine}}, {{noradrenaline|noradrénaline}} ; β1 : {{dobutamine|dobutamine}}, {{isoprenaline|isoprénaline}}
+- α et β : {{adrenaline|adrénaline}}, {{ephedrine|éphédrine}}
+## Les bloquer
+- α1 : {{urapidil|urapidil}}, prazosine ; β1 : {{esmolol|esmolol}}, bisoprolol ; α et β : {{labetalol|labétalol}}
+
+== sraa | Système rénine-angiotensine-aldostérone
+@ Cours Physiologie cardiaque (UE 2.2), p. 106 à 108 ; Physiologie rénale (UE 2.2), p. 33 et 34 ; Patient hypertendu (UE 3.3), p. 72 à 76
+> Le système hormonal qui remonte la pression, plus lentement que le sympathique.
+- Rein mal perfusé → rénine → angiotensine I
+- Enzyme de conversion → angiotensine II
+- Angiotensine II → vasoconstriction et aldostérone (le rein garde le sel et l'eau)
+## Où agissent les médicaments
+- {{iec|IEC}} : bloquent l'enzyme de conversion
+- {{ara2|ARA2}} : bloquent le récepteur de l'angiotensine II
+- Spironolactone : bloque l'aldostérone
+## Au bloc
+- L'anesthésie éteint le sympathique : si ce système est bloqué aussi, la PA peut s'effondrer
+
+== precharge-dependance | Précharge-dépendance et épreuve de remplissage
+@ Cours Les solutés de remplissage (UE 2.4), p. 12, 13, 33 à 38 et 85 ; bible de l'IADE (2e partie) p. 97
+> Le patient est précharge-dépendant si le cœur éjecte plus quand on le remplit plus.
+## Épreuve de remplissage
+- 250 mL, puis mesure du VES (Doppler œsophagien)
+- VES ↑ de plus de 10 % : le remplissage est utile, réévaluer avant de continuer
+- VES stable : arrêter, remplir davantage est nocif
+## Variation de la pression pulsée (ΔPP)
+- > 12-13 % : le débit devrait augmenter avec le remplissage
+- < 9 % : remplir ne sert à rien
+- Fiable seulement si : patient ventilé sans effort, rythme sinusal, volume courant > 7 mL/kg, thorax fermé
+
+== acidose-hyperchloremique | Acidose hyperchlorémique
+@ Cours Les solutés de remplissage (UE 2.4), p. 62 à 68, 72 et 87
+> Trop de NaCl 0,9 % : le chlorure monte, les bicarbonates baissent, le pH aussi.
+- Acidose métabolique à trou anionique normal
+- L'acidose fait sortir le potassium des cellules : la kaliémie peut monter, alors que le soluté n'en contient pas
+- Prévention : soluté balancé (Ringer lactate, {{plasmalyte|Plasmalyte}}, {{isofundine|Isofundine}}) dès que le volume est important
+- À évoquer devant un pH bas sans hausse des lactates après un gros remplissage

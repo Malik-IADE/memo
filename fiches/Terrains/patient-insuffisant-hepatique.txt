@@ -25,7 +25,7 @@
 
 ## Cardiovasculaire
 // p. 103, 104, 109
-- Circulation hyperdynamique, RVS effondrées : hypotension, noradrénaline peu efficace :: Monitorer le débit cardiaque ; inotrope (dobutamine) plus volontiers si besoin
+- Circulation hyperdynamique, RVS effondrées : hypotension, {{noradrenaline|noradrénaline}} peu efficace :: Monitorer le débit cardiaque ; inotrope ({{dobutamine|dobutamine}}) plus volontiers si besoin
 // p. 83, 103 ; troubles du rythme, hypokaliémie [carnet]
 - Cardiomyopathie : QT long, troubles du rythme, insuffisance chronotrope :: ECG ; éviter les médicaments qui allongent le QT ; kaliémie surveillée
 // p. 100, 101, 129, 133, 142 ; OAP, œdème cérébral [bible]
@@ -33,7 +33,7 @@
 
 ## Neurologique
 // p. 28, 43, 46, 125
-- [[encephalopathie-hepatique|Encéphalopathie hépatique]] (shunts porto-caves) :: Éviter ses déclencheurs : {{benzodiazepines|benzodiazépines}}, tramadol, infection, hémorragie digestive
+- [[encephalopathie-hepatique|Encéphalopathie hépatique]] (shunts porto-caves) :: Éviter ses déclencheurs : {{benzodiazepines|benzodiazépines}}, {{tramadol|tramadol}}, infection, hémorragie digestive
 // p. 28, 112, 133 ; retard de réveil [carnet, bible]
 - Confusion ou retard de réveil : encéphalopathie ou accumulation des agents :: Agents de demi-vie courte, BIS ; glycémie ; surveillance neurologique au réveil
 
@@ -42,7 +42,7 @@
 
 ## Rénal et urinaire
 // p. 43, 105, 133 ; surveillance de la diurèse [carnet]
-- IRA, syndrome hépatorénal ; créatinine qui sous-estime la gravité :: Éviter hypotension prolongée et néphrotoxiques (AINS) ; surveiller la diurèse
+- IRA, syndrome hépatorénal ; créatinine qui sous-estime la gravité :: Éviter hypotension prolongée et néphrotoxiques ({{ketoprofene|AINS}}) ; surveiller la diurèse
 // p. 129 ; hyponatrémie, hypokaliémie [carnet] ; ionogramme, sonde vésicale, bilan entrées-sorties [bible]
 - Rétention hydrosodée, hyponatrémie, hypokaliémie :: Ionogramme avant et après ; restriction hydrosodée ; sonde urinaire, bilan entrées-sorties
 
@@ -76,7 +76,7 @@
 // p. 30, 113 ; curares stéroïdiens évités [bible]
 - Curarisation prolongée : [[succinylcholine]] (cholinestérases ↓), vécuronium :: {{atracurium|Atracurium}} ou {{cisatracurium|cisatracurium}} ; monitorer la curarisation
 // p. 29, 113, 125
-- Opioïdes : demi-vie prolongée ; tramadol et codéine à bannir :: {{remifentanil|Rémifentanil}} (sans métabolisme hépatique) ; {{morphine|morphine}} titrée, doses ↓, intervalles ↑
+- Opioïdes : demi-vie prolongée ; {{tramadol|tramadol}} et codéine à bannir :: {{remifentanil|Rémifentanil}} (sans métabolisme hépatique) ; {{morphine|morphine}} titrée, doses ↓, intervalles ↑
 
 ## Installation
 // p. 3 ; deux VVP de gros calibre, accélérateur-réchauffeur [bible]
@@ -90,6 +90,6 @@
 // p. 99, 118, 120, 129
 - Hypercoagulabilité : TVP et EP multipliées par 1,7 à 2 :: Thromboprophylaxie (HBPM dès H+6) ; elle ne majore pas le saignement
 // p. 123, 125, 129
-- Analgésie : paracétamol non contre-indiqué ; AINS seulement sans insuffisance rénale :: Paracétamol 2 à 3 g/j, néfopam, TAP block, infiltration, {{morphine|morphine}} titrée
+- Analgésie : {{paracetamol|paracétamol}} non contre-indiqué ; {{ketoprofene|AINS}} seulement sans insuffisance rénale :: Paracétamol 2 à 3 g/j, {{nefopam|néfopam}}, TAP block, infiltration, {{morphine|morphine}} titrée
 
 @ Cours Patient insuffisant hépatique et cirrhotique (UE 3.3) ; compléments : carnet magique, bible de l'IADE

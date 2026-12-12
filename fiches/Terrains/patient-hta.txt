@@ -10,7 +10,7 @@
 // p. 19, 38, 97, 120 ; hypovolémie démasquée, PA toutes les 2 min, AIVOC [carnet] ; agents dépresseurs [bible]
 - Hypotension à l'induction : hypovolémie relative démasquée, baroréflexe altéré :: Hypnotiques titrés (AIVOC) ; PA toutes les 2 min ; vasopresseur prêt ; éviter {{thiopental|thiopental}}, desflurane
 // p. 63, 146 ; absence de tachycardie compensatrice [carnet]
-- Sous bêtabloquant : pas de tachycardie compensatrice, chute de PA plus profonde :: Une FC basse n'exclut pas une hypovolémie ; éphédrine ou atropine si bradycardie
+- Sous {{betabloquants|bêtabloquant}} : pas de tachycardie compensatrice, chute de PA plus profonde :: Une FC basse n'exclut pas une hypovolémie ; {{ephedrine|éphédrine}} ou atropine si bradycardie
 // p. 37, 40, 54, 88, 122, 144 ; organes hypoperfusés [carnet] [bible]
 - Hypotension peropératoire, même brève : cœur, rein, cerveau, intestin hypoperfusés :: PAM > 90 % de l'habituelle ou > 70 mmHg ; PAS à ± 20 % de la base ; traiter dès le début
 // p. 17, 19, 51, 92, 93 ; IOT, incision, réveil, frissons [carnet] ; analgésie avant les stimulations [bible]
@@ -46,9 +46,9 @@
 
 ## Métabolique
 // p. 69, 70 ; kaliémie si diurétique [carnet]
-- Diurétique de l'anse ou thiazidique : hypokaliémie, troubles du rythme :: Vérifier la kaliémie ; surveillance du scope
+- {{diuretiques|Diurétique}} de l'anse ou thiazidique : hypokaliémie, troubles du rythme :: Vérifier la kaliémie ; surveillance du scope
 // p. 71 ; kaliémie si diurétique [carnet]
-- Épargneur de potassium (spironolactone) : hyperkaliémie, troubles du rythme :: Vérifier la kaliémie ; le sens du trouble dépend de la classe de diurétique
+- Épargneur de potassium (spironolactone) : hyperkaliémie, troubles du rythme :: Vérifier la kaliémie ; le sens du trouble dépend de la classe de {{diuretiques|diurétique}}
 
 ## Thermique
 // p. 113 ; réchauffement, Warm air en salle [carnet] ; T > 36,5 °C [bible]
@@ -56,17 +56,17 @@
 
 ## Pharmacologie
 // p. 73, 75, 77, 78, 85
-- [[antihypertenseurs|IEC, ARA2]] : hypotension sévère sous anesthésie, parfois réfractaire :: HTA isolée : arrêt > 12 h ; insuffisance cardiaque : poursuivis ; noradrénaline si réfractaire
+- [[antihypertenseurs|IEC, ARA2]] : hypotension sévère sous anesthésie, parfois réfractaire :: HTA isolée : arrêt > 12 h ; insuffisance cardiaque : poursuivis ; {{noradrenaline|noradrénaline}} si réfractaire
 // p. 63, 65, 81, 82, 144, 146
-- Arrêt d'un bêtabloquant ou de la clonidine : rebond (tachycardie, ischémie, HTA) :: Poursuivis, prise du matin ; clonidine : majore l'hypotension sous anesthésie
+- Arrêt d'un {{betabloquants|bêtabloquant}} ou de la {{clonidine|clonidine}} : rebond (tachycardie, ischémie, HTA) :: Poursuivis, prise du matin ; clonidine : majore l'hypotension sous anesthésie
 // p. 64, 66, 67, 82
-- Inhibiteur calcique, alphabloquant : vasodilatation (tachycardie réflexe des IC) :: Poursuivis, donnés avec la prémédication ; effet additif aux agents d'anesthésie
+- Inhibiteur calcique, {{alphabloquants|alphabloquant}} : vasodilatation (tachycardie réflexe des IC) :: Poursuivis, donnés avec la prémédication ; effet additif aux agents d'anesthésie
 // p. 69 à 71, 83, 85, 97
-- Diurétique : hypovolémie majorée par le jeûne et l'anesthésie :: Prise du matin omise en l'absence d'insuffisance cardiaque ou rénale
+- {{diuretiques|Diurétique}} : hypovolémie majorée par le jeûne et l'anesthésie :: Prise du matin omise en l'absence d'insuffisance cardiaque ou rénale
 // p. 91, 111, 112 ; éphédrine, néosynéphrine, noradrénaline [bible]
-- Vasopresseur : relever la PA sans effondrer le débit (PA = Q × R) :: Bradycardie : éphédrine ; sinon noradrénaline, qui préserve mieux le débit que la phényléphrine
+- Vasopresseur : relever la PA sans effondrer le débit (PA = Q × R) :: Bradycardie : {{ephedrine|éphédrine}} ; sinon {{noradrenaline|noradrénaline}}, qui préserve mieux le débit que la {{phenylephrine|phényléphrine}}
 // p. 94, 95, 114
-- Antihypertenseur IV (nicardipine, urapidil, clonidine, esmolol) après un stimulus bref :: Titrer, en pensant à la durée d'action : la PA redescend quand le stimulus cesse
+- Antihypertenseur IV ({{nicardipine|nicardipine}}, {{urapidil|urapidil}}, {{clonidine|clonidine}}, {{esmolol|esmolol}}) après un stimulus bref :: Titrer, en pensant à la durée d'action : la PA redescend quand le stimulus cesse
 
 ## Installation
 // p. 8, 57, 116, 120 ; constantes de référence [carnet]
@@ -74,14 +74,14 @@
 // p. 10, 55, 89, 90 ; ECG 5 branches, ST [carnet] ; brassard adapté, alarmes [bible]
 - Variations brutales de PA et ischémie non vues :: ECG 5 branches avec ST ; brassard adapté ; PA continue selon le niveau de risque
 // p. 120 ; VVP, drogues prêtes, constantes de référence [carnet] ; inclinaison de la table [bible]
-- Chute de PA sans moyen prêt :: VVP > 18 G, éphédrine et atropine prêtes, noradrénaline à disposition ; PA de référence notée
+- Chute de PA sans moyen prêt :: VVP > 18 G, {{ephedrine|éphédrine}} et atropine prêtes, {{noradrenaline|noradrénaline}} à disposition ; PA de référence notée
 
 ## Postopératoire
 // p. 113, 114, 146 ; douleur, hypothermie, globe, NVPO [carnet]
 - HTA en SSPI : douleur, frissons, NVPO, hypercapnie, globe, confusion, hypoxémie :: Traiter la cause d'abord ; puis antihypertenseur IV titré et relais
 // p. 47, 115, 121
-- Hypotension postopératoire (IEC, péridurale, hypovolémie) jusqu'à J3 :: Chercher la cause ; transmettre la cible de PA, surveillance poursuivie en service
+- Hypotension postopératoire ({{iec|IEC}}, péridurale, hypovolémie) jusqu'à J3 :: Chercher la cause ; transmettre la cible de PA, surveillance poursuivie en service
 // p. 63, 81, 82 (tableau en image : « idéalement 48 h ») ; reprise précoce des traitements [bible]
-- Reprise des traitements : rebond si bêtabloquant oublié, hypotension si IEC trop tôt :: Bêtabloquant repris sans délai ; IEC, ARA2 quand PA et volémie normalisées (vers 48 h)
+- Reprise des traitements : rebond si {{betabloquants|bêtabloquant}} oublié, hypotension si {{iec|IEC}} trop tôt :: Bêtabloquant repris sans délai ; IEC, {{ara2|ARA2}} quand PA et volémie normalisées (vers 48 h)
 
 @ Cours Patient hypertendu (UE 3.3) ; compléments : carnet magique, bible de l'IADE

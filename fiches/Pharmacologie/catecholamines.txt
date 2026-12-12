@@ -1,0 +1,341 @@
+// Source : cours « Physiologie cardiaque » (UE 2.2), drogues vasoactives, PDF avec notes (« p. » = page du PDF ; tableaux p. 136 et 137 en image).
+// Autres cours (UE 3.3) : Patient hypertendu (« HTA p. », algorithme p. 112 en image), États de choc (« Choc p. »), Patient cardiaque
+// (« Cardiaque p. »), transplanté (« Transplanté p. »), psychiatrique (« Psy p. »), insuffisant respiratoire (« Respiratoire p. »),
+// Chirurgie digestive (« Digestive p. ») ; Solutés de remplissage (UE 2.4, « Solutés p. »).
+// Compléments, dans l'ordre : bible de l'IADE (p. 7, 35, 42, 45, 90, 91, 102 et 113 imprimées), carnet magique (p. 8, 82 et 119), RCP de la
+// base publique des médicaments ([rcp] : Éphédrine Aguettant 30 mg/10 mL, Phényléphrine Aguettant 50 µg/mL, Noradrénaline tartrate
+// Aguettant 2 mg/mL, Adrénaline Aguettant 1 mg/mL, Dobutamine Viatris, Isuprel). Le cours prime en cas de désaccord.
+// Écartés car contraires au cours : isoprénaline « inotrope au premier plan » (p. 133, diapo) alors que l'effet décrit est la hausse de la FC.
+// Arrêt cardiaque : adrénaline 1 mg toutes les 3 à 5 min (rcp) ; 1 à 2 min puis 5 mg (bible), 2 min (carnet) écartés.
+// Isoprénaline : débits en µg/kg/min du carnet (le RCP ne donne que 0,2 à 10 mg par 24 h).
+// Éphédrine : délai et durée d'un bolus absents des sources, non chiffrés.
+// Non repris : dopamine, dopexamine, milrinone, lévosimendan, vasopressine et terlipressine (cités sans posologie dans les cours), atropine,
+// salbutamol, pédiatrie, hémorragies digestives, études.
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Catécholamines et vasopresseurs
+
+## Hypotension au bloc : chercher la cause d'abord
+// Digestive p. 57 ; p. 131
+- Anesthésie trop profonde (BIS < 45) :: Alléger
+// Digestive p. 57
+- Bradycardie vagale (FC < 40/min) :: Faire arrêter la stimulation chirurgicale, atropine
+// Digestive p. 57 ; Solutés p. 33
+- Hypovolémie, saignement :: Épreuve de 250 mL ([[precharge-dependance|précharge-dépendance]]), transfusion si besoin
+// Digestive p. 57
+- Vasodilatation (VES normal) :: Vasopresseur
+// Digestive p. 57
+- Défaillance cardiaque (VES bas malgré le remplissage) :: Inotrope
+
+## Choisir le vasopresseur
+// HTA p. 112 (image : FC > 60 / < 60)
+- FC basse (< 60/min) :: {{ephedrine|Éphédrine}}
+// HTA p. 111, 112
+- FC normale ou rapide :: {{noradrenaline|Noradrénaline}} diluée, qui garde mieux le débit que la {{phenylephrine|phényléphrine}}
+// HTA p. 112
+- Hypotension qui persiste :: Noradrénaline en continu
+// Choc p. 25 ; Digestive p. 116
+- Choc septique ou hémorragique :: Noradrénaline en premier
+// Choc p. 29
+- Anaphylaxie, arrêt cardiaque :: {{adrenaline|Adrénaline}}
+// Choc p. 30 ; p. 132
+- Choc cardiogénique :: Noradrénaline, puis {{dobutamine|dobutamine}}
+// p. 133
+- Bloc auriculoventriculaire :: {{isoprenaline|Isoprénaline}}, en attendant le pacemaker
+
+## Terrains qui changent le choix
+// Psy p. 16
+- IMAO :: Jamais d'éphédrine (crise hypertensive) ; noradrénaline à petite dose titrée
+// Psy p. 16
+- Antidépresseur tricyclique :: Pas d'éphédrine ; noradrénaline titrée
+// Transplanté p. 41
+- Transplanté cardiaque :: Éphédrine et atropine sans effet ; adrénaline et noradrénaline très actives : titrer
+// [bible] p. 35
+- Insuffisance aortique :: Éviter la phényléphrine (bradycardie)
+// Solutés p. 84 ; [bible] p. 113
+- Césarienne sous rachianesthésie :: Phényléphrine ou noradrénaline diluée dès l'injection
+
+## Qui agit sur quoi
+// p. 136, 137 (tableaux) ; [carnet] p. 119 (éphédrine, isoprénaline)
+- Phényléphrine :: α1 seul : PA ↑, FC ↓, débit ↓
+// p. 134 ; [carnet] p. 119
+- Éphédrine :: α et β : PA ↑, FC ↑
+// p. 136, 137
+- Noradrénaline :: α1 surtout, un peu β1 : PA ↑↑, débit conservé
+// p. 136, 137
+- Adrénaline :: β puis α selon la dose : PA, FC et débit ↑
+// p. 136, 137
+- Dobutamine :: β1 et β2 : débit ↑, PA stable ou ↓
+// p. 133 ; [carnet] p. 119
+- Isoprénaline :: β1 et β2 : FC ↑↑
+
+### Éphédrine | Sympathomimétique indirect
++ Mécanisme d'action
+// p. 134
+- Agit surtout indirectement : libère les réserves de noradrénaline de l'organisme
+// p. 134 ; [carnet] p. 119
+- Stimule aussi directement les [[recepteurs-adrenergiques|récepteurs α et β]] : PA et FC ↑
+// p. 134
+- Les réserves s'épuisent : chaque nouvelle dose agit moins (tachyphylaxie)
++ Indications
+// HTA p. 112 ; [rcp]
+- Hypotension sous AG, rachianesthésie ou péridurale, surtout si la FC est basse
+// Solutés p. 84
+- Péridurale du travail : traitement de base de l'hypotension
+// [carnet] p. 8 ; [bible] p. 91
+- Anaphylaxie de la femme enceinte : en premier, puis adrénaline si échec
++ Contre-indications et précautions
+// Psy p. 16 ; [rcp]
+- IMAO, même arrêtés depuis moins de 15 jours : jamais (crise hypertensive)
+// Psy p. 16
+- Antidépresseur tricyclique : à éviter (crise hypertensive, ou effet nul au long cours)
+// Transplanté p. 41
+- Transplanté cardiaque : effet presque nul
+// HTA p. 112 ; [rcp]
+- Tachycardie, coronarien : préférer la noradrénaline
+// [bible] p. 102 ; Solutés p. 84
+- Femme enceinte : rester sous 20 à 30 mg (acidose du fœtus)
++ Posologies (adulte)
+// [bible] p. 42 ; [rcp] 3 à 6 mg
+- Bolus IV titré :: 3 à 9 mg, à répéter toutes les 5 à 10 min
+// p. 134 ; HTA p. 106 (image : max 60 mg)
+- Si l'effet s'épuise :: ne pas insister : passer à la noradrénaline (60 mg au plus dans un protocole du cours)
+// [rcp]
+- Dose maximale :: 150 mg par 24 h
+// [carnet] p. 8
+- Anaphylaxie, femme enceinte :: 10 mg toutes les 1 à 2 min
+// [rcp]
+- Présentation :: 30 mg/10 mL (3 mg/mL), prête à l'emploi ; ampoule de 30 mg/1 mL à diluer
++ Délai et durée d'action
+// [rcp]
+- Entre deux bolus :: attendre 5 à 10 min avant de juger l'effet
+// [rcp]
+- Élimination :: par le rein, demi-vie de 3 à 6 h
++ Effets indésirables
+// [rcp]
+- Tachycardie, palpitations, poussée d'HTA
+// p. 134 ; [bible] p. 102
+- Tachyphylaxie
+// [rcp]
+- Agitation, tremblements ; rétention urinaire ; glaucome aigu
+
+### Phényléphrine | Néosynéphrine®
++ Mécanisme d'action
+// p. 135, 136
+- Stimule directement et presque seulement les [[recepteurs-adrenergiques|récepteurs α1]] : vasoconstriction puissante
+// p. 135 ; HTA p. 111
+- La PA monte, mais la FC et le débit cardiaque baissent : le chiffre s'améliore plus que la perfusion
++ Indications
+// [rcp]
+- Hypotension sous AG, rachianesthésie ou péridurale, avec FC normale ou rapide
+// Solutés p. 84
+- Césarienne sous rachianesthésie, avec un remplissage simultané
++ Contre-indications et précautions
+// [rcp]
+- IMAO non sélectifs, même arrêtés depuis moins de 2 semaines
+// [rcp]
+- HTA sévère, artériopathie périphérique, hyperthyroïdie sévère
+// [bible] p. 35
+- Insuffisance aortique ; bradycardie
+// [rcp]
+- Insuffisance cardiaque : peut l'aggraver (postcharge ↑)
++ Posologies (adulte)
+// [rcp] ; [bible] p. 42
+- Bolus IV :: 50 à 100 µg, à répéter selon la PA (100 µg au plus par bolus)
+// [rcp]
+- IVSE :: 25 à 50 µg/min au départ, jusqu'à 100 µg/min
+// [rcp]
+- Présentation :: 50 ou 100 µg/mL, prête à l'emploi : vérifier la concentration
++ Délai et durée d'action
+// HTA p. 111 (courbes en image)
+- Délai :: environ 1 min
+// [rcp]
+- Durée :: 20 min
++ Effets indésirables
+// [carnet] p. 119 ; [rcp]
+- Bradycardie réflexe
+// p. 135
+- Débit cardiaque ↓
+// [rcp]
+- Poussée d'HTA, céphalées, nausées ; nécrose si extravasation
+
+### Noradrénaline | Noradrénaline® (tartrate)
++ Mécanisme d'action
+// p. 131, 136
+- Stimule surtout les [[recepteurs-adrenergiques|récepteurs α]] : vasoconstriction proportionnelle à la dose
+// p. 136 ; HTA p. 111
+- Un peu d'effet β1 : la contraction du cœur est soutenue, le débit est conservé
++ Indications
+// Choc p. 25, 30
+- État de choc : vasopresseur de première intention
+// HTA p. 111, 112 ; Cardiaque p. 54
+- Hypotension au bloc, en version diluée, surtout chez l'hypertendu ou le cardiaque
+// fiche Patient hypertendu, HTA p. 75
+- Hypotension qui résiste sous {{iec|IEC}} ou {{ara2|ARA2}}
++ Contre-indications et précautions
+// p. 131
+- Hypovolémie : à corriger en même temps ; chercher la cause de l'hypotension
+// Cardiaque p. 54
+- Voie périphérique : version diluée seulement, protocole de service, seringue étiquetée, voie surveillée et dédiée
+// Cardiaque p. 54
+- Attention au bolus accidentel (purge, autre perfusion sur la même ligne)
+// [rcp] ; Psy p. 16 ; Transplanté p. 41
+- Effet majoré avec les tricycliques, les IMAO, et chez le transplanté cardiaque : petites doses
++ Posologies (adulte)
+// HTA p. 112 (image : 4-8 µg)
+- Bolus IV (version diluée) :: 4 à 8 µg, à répéter
+// HTA p. 106 ; [bible] p. 113
+- Dilution pour voie périphérique :: 10 µg/mL, selon le protocole du service
+// HTA p. 112 (image : 0,1 µg/kg/min) ; [rcp] 0,1 à 0,3
+- IVSE :: 0,1 µg/kg/min au départ, à adapter à la PAM
+// [carnet] p. 119
+- IVSE, choc :: 0,05 à 1 µg/kg/min ; voie centrale
+// [rcp]
+- Présentation :: ampoules de 8 mg/4 mL ou 16 mg/8 mL de tartrate ; 2 mg de tartrate = 1 mg de noradrénaline base
++ Délai et durée d'action
+// [rcp]
+- Élimination :: demi-vie de 2 à 3 min : effet rapide, et chute de PA si la seringue s'arrête
+// [rcp] (demi-vie de 2 à 3 min)
+- Relais de seringue :: à préparer avant la fin : toute interruption fait chuter la PA
++ Effets indésirables
+// Cardiaque p. 54 ; [rcp]
+- Extravasation : nécrose de la peau
+// [rcp]
+- HTA, bradycardie réflexe, troubles du rythme
+// [rcp]
+- Ischémie des doigts, de l'intestin ou du rein à forte dose
+
+### Adrénaline | Adrénaline®
++ Mécanisme d'action
+// p. 130
+- Hormone du stress : stimule tous les [[recepteurs-adrenergiques|récepteurs α et β]]
+// p. 130
+- Sous 0,5 µg/kg/min : surtout β (débit ↑) ; au-dessus : surtout α (résistances ↑)
+// p. 130
+- Effet β2 : dilate les bronches
++ Indications
+// p. 130 ; Choc p. 29
+- [[anaphylaxie|Anaphylaxie]] ; arrêt cardiaque
+// Respiratoire p. 107
+- Bronchospasme avec choc, ou qui résiste au salbutamol
+// Choc p. 30
+- Choc cardiogénique : inotrope possible avec la noradrénaline
++ Contre-indications et précautions
+// [rcp]
+- Aucune en urgence vitale
+// [rcp]
+- Prudence : coronarien, troubles du rythme ventriculaire, cardiomyopathie obstructive
+// [bible] p. 91 ; [carnet] p. 8
+- Patient sous {{betabloquants|bêtabloquant}} : effet réduit ; augmenter les doses, glucagon 1 à 2 mg si échec
+// Transplanté p. 41
+- Transplanté cardiaque : effet exagéré, titrer
++ Posologies (adulte)
+// [bible] p. 91
+- Anaphylaxie, grade II :: bolus de 10 à 20 µg, toutes les 1 à 2 min
+// [bible] p. 91 ; [carnet] p. 8, 119
+- Anaphylaxie, grade III :: bolus de 100 à 200 µg, toutes les 1 à 2 min
+// [bible] p. 91
+- Anaphylaxie, relais IVSE :: 0,05 à 0,1 µg/kg/min
+// [rcp]
+- Arrêt cardiaque :: 1 mg IV toutes les 3 à 5 min
+// [rcp]
+- Sans voie veineuse (choc anaphylactique) :: 0,5 mg en IM, à répéter après 5 min
+// Respiratoire p. 107
+- Bronchospasme sévère :: bolus de 100 µg, puis 0,1 µg/kg/min
+// Choc p. 29 ; [carnet] p. 119
+- Préparation :: 1 mg + 9 mL = 10 mL à 0,1 mg/mL (1 mL = 100 µg) ; grade II : diluer encore 10 fois
++ Délai et durée d'action
+// [rcp]
+- Élimination :: demi-vie de 2 à 3 min : effet immédiat et bref, répéter ou passer en continu
++ Effets indésirables
+// p. 137
+- Troubles du rythme ventriculaire, tachycardie
+// p. 130 ; [rcp]
+- Consommation d'O2 du cœur ↑ : ischémie myocardique
+// [rcp]
+- Poussée d'HTA ; hyperglycémie, hypokaliémie, lactates et acidose
+
+### Dobutamine | Dobutrex®
++ Mécanisme d'action
+// p. 132, 136
+- Stimule les [[recepteurs-adrenergiques|récepteurs β1]] : le cœur se contracte plus fort, le débit monte
+// p. 132
+- Effet β2 : dilate les vaisseaux ; à forte dose, la PA peut baisser
++ Indications
+// p. 132 ; Choc p. 30
+- Choc cardiogénique, une fois la pression soutenue par la noradrénaline
+// [rcp] ; Digestive p. 57
+- Bas débit après remplissage ; choc septique avec cœur défaillant
+// Transplanté p. 41
+- Transplanté cardiaque : effet conservé
++ Contre-indications et précautions
+// [rcp] ; Cardiaque p. 25
+- Obstacle à l'éjection : cardiomyopathie obstructive, rétrécissement aortique serré
+// p. 132
+- PA basse : mettre la noradrénaline d'abord
+// p. 132
+- Pas d'effet ? Ne pas augmenter sans fin : refaire le point (échographie)
+// [rcp]
+- Contient un sulfite : allergie, bronchospasme possibles
++ Posologies (adulte)
+// [rcp]
+- IVSE :: 2,5 à 10 µg/kg/min, par paliers
+// [carnet] p. 119
+- Dose extrême :: jusqu'à 20 µg/kg/min
+// [rcp]
+- Bolus IV :: non
+// [rcp]
+- Présentation :: 250 mg/20 mL, à diluer dans 50 mL au moins
++ Délai et durée d'action
+// [rcp]
+- Délai :: 1 à 2 min ; plein effet en 10 min
+// [rcp]
+- Élimination :: demi-vie inférieure à 3 min
++ Effets indésirables
+// [rcp] ; p. 137
+- Tachycardie, extrasystoles, accélération d'une fibrillation auriculaire
+// p. 132
+- Hypotension à forte dose
+// [rcp]
+- Angor ; hypokaliémie
+
+### Isoprénaline | Isuprel®
++ Mécanisme d'action
+// p. 133 ; [carnet] p. 119
+- Stimule les [[recepteurs-adrenergiques|récepteurs β1 et β2]], sans effet α
+// p. 133
+- Accélère surtout la FC et la conduction
+// [rcp]
+- Dilate les vaisseaux et les bronches : la PA peut baisser
++ Indications
+// p. 133 ; [rcp]
+- BAV du 3e degré, bradycardie extrême, en attendant un pacemaker
+// [rcp] ; [carnet] p. 119
+- Torsades de pointes, avec correction du potassium
+// Cardiaque p. 64
+- À avoir prête chez le porteur d'un [[pacemaker|pacemaker]]
++ Contre-indications et précautions
+// [rcp]
+- Tachycardie > 130/min, hyperexcitabilité ventriculaire ; intoxication digitalique
+// [rcp]
+- Infarctus aigu, insuffisance coronaire aiguë (sauf BAV avec bradycardie extrême)
+// [rcp]
+- Déconseillée avec les halogénés
++ Posologies (adulte)
+// [carnet] p. 119
+- IVSE, BAV 3 :: 0,05 à 0,1 µg/kg/min
+// [carnet] p. 119
+- IVSE, torsades de pointes :: 0,02 à 0,1 µg/kg/min
+// [rcp]
+- Arrêter ou réduire :: si la FC atteint 130/min
+// [rcp]
+- Présentation :: ampoule de 0,2 mg/1 mL, à diluer ; seringue à l'abri de la lumière
++ Délai et durée d'action
+// [rcp]
+- Élimination :: demi-vie d'environ 1 min en IV rapide, 2 à 5 min (distribution) en IV lente
++ Effets indésirables
+// [rcp]
+- Tachycardie, troubles du rythme ventriculaire, angor
+// [rcp]
+- Hypotension, bouffées de chaleur ; céphalées, tremblements
+
+@ Cours Physiologie cardiaque (UE 2.2), Patient hypertendu, États de choc, Patient cardiaque, transplanté et psychiatrique, Chirurgie digestive (UE 3.3), Solutés de remplissage (UE 2.4) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)
