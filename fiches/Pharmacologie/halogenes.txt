@@ -1,0 +1,245 @@
+// Source : cours « Anesthésiques inhalés » (UE 2.4), PDF avec notes (« p. » = page du PDF).
+// Autres cours : Hypnotiques (« Hypno p. »), Curarisation et décurarisation (« D p. »), BIS (« BIS p. »), Chirurgie ambulatoire
+// (« Ambu p. »), Patient psychiatrique (« Psy p. »), addictif (« Addict p. »), âgé (« Âgé p. »), insuffisant hépatique (« Hépat p. »).
+// Compléments, dans l'ordre : bible de l'IADE (p. 118 à 121 imprimées), carnet magique (p. 27, 80, 131 à 133), RCP de la base publique
+// des médicaments ([rcp] : Sévorane, Suprane, Isoflurane Belamont, Protoxyde d'azote médicinal Air Liquide). Le cours prime.
+// Écartés car contraires au cours : « plus le gaz est liposoluble, moins il est rapide » (carnet ; cours p. 9 à 11, 35 : la vitesse dépend de
+// la solubilité dans le sang), ventilation minute augmentée (bible ; cours p. 55 : elle baisse), isoflurane à éviter si bronches réactives
+// (rcp ; cours p. 52 : il baisse les résistances ; le sévoflurane reste préféré).
+// Porphyrie : contre-indication des halogénés citée par la bible et le carnet, absente du cours et des RCP : non reprise.
+// Protoxyde d'azote et gaz dans l'œil : cours p. 72 (tant que la bulle persiste) et RCP (au moins 3 mois) : les deux sont donnés.
+// Non repris : pédiatrie (sauf choix de l'agent), halothane, xénon, histoire, calculs de λ, effets expérimentaux.
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Halogénés et protoxyde d'azote
+
+## Choisir selon le terrain
+// p. 51, 52 ; [bible] p. 118
+- Asthme, BPCO, bronchospasme :: {{sevoflurane|Sévoflurane}} ; éviter le {{desflurane|desflurane}}, irritant
+// p. 56, 57
+- Induction au masque :: Sévoflurane, le seul non irritant
+// [carnet] p. 133
+- Estomac plein :: Pas d'induction au masque : [[isr|séquence rapide]] IV
+// [bible] p. 118
+- Coronarien :: Sévoflurane : la fréquence cardiaque reste stable
+// p. 43 ; Âgé p. 38
+- Sujet âgé :: Concentration réduite : la [[mac|MAC]] baisse d'environ 6 % par décennie
+// [carnet] p. 132 ; [bible] p. 118
+- Hypertension intracrânienne :: Préférer le {{propofol|propofol}} ; au-delà de 1 MAC, la pression intracrânienne monte
+// [rcp] ; Hypno p. 41
+- Antécédent ou risque d'[[hyperthermie-maligne|hyperthermie maligne]] :: Aucun halogéné ; {{propofol|propofol}}
+// [carnet] p. 80, 81
+- Césarienne sous AG :: Moins de 1 MAC, arrêt après l'extraction : ils relâchent l'utérus
+// p. 71, 72
+- Cavité remplie de gaz (pneumothorax, occlusion, œil) :: Pas de {{protoxyde-d-azote|protoxyde d'azote}}
+
+## Comparer les agents
+// p. 9, 11
+: Deux chiffres suffisent. La solubilité dans le sang donne la vitesse : peu soluble = endormissement et réveil rapides. La MAC donne la puissance : MAC basse = agent puissant.
+// p. 16, 42
+- MAC (vers 40 ans) :: Isoflurane 1,17 % ; sévoflurane 1,8 % (≈ 2 %) ; desflurane 6,6 % ; N2O 104 %
+// p. 16, 35
+- Du plus rapide au plus lent :: Desflurane, sévoflurane, isoflurane
+// p. 59
+- Part transformée par le foie :: Sévoflurane 2 à 5 % ; isoflurane 0,2 % ; desflurane 0,02 % ; le reste est expiré
+
+## Conduire l'anesthésie inhalée
+// p. 25, 75
+- Régler :: On règle l'évaporateur, on pilote sur la fraction expirée (FE) : 0,7 à 1,3 MAC
+// p. 24, 26, 65
+- [[gaz-frais|Débit de gaz frais]] :: Haut pour changer vite, bas pour entretenir
+// p. 47
+- Éviter la mémorisation :: Alarme basse de FE réglée, évaporateur jamais vide
+// p. 65
+- Déconnexion brève (intubation, aspiration) :: Fonction pause : le circuit ne se vide pas
+// p. 65, 66, 69
+- Réveiller :: Viser ≈ 0,8 MAC en fin de geste, puis fermer l'évaporateur, monter les gaz frais, maintenir la ventilation
+// p. 67, 68
+- Après une longue anesthésie :: Muscle et graisse relarguent l'agent : hypoventilation = le patient se rendort ; surveiller en SSPI
+
+### Sévoflurane | Sévorane®
++ Mécanisme d'action
+// p. 12
+- Renforce les freins du système nerveux : récepteur [[gaba-a|GABA-A]] dans le cerveau, glycine dans la moelle
+// p. 44, 45
+- Dans l'ordre quand la dose monte : amnésie, perte de conscience, immobilité (effet sur la moelle)
+// p. 9, 16
+- Liquide volatil peu soluble dans le sang (0,65) : rapide, et non irritant
++ Indications
+// [rcp] ; p. 57
+- Induction et entretien de l'AG, dont l'induction au masque
+// p. 51 ; [bible] p. 118
+- Asthme, BPCO, bronchospasme : c'est le plus bronchodilatateur
+// Hépat p. 112
+- Utilisable chez l'insuffisant hépatique
++ Contre-indications et précautions
+// [rcp]
+- [[hyperthermie-maligne|Hyperthermie maligne]] (antécédent personnel ou familial, myopathie à risque)
+// [rcp]
+- Allergie aux halogénés ; ictère, fièvre ou atteinte du foie inexpliqués après un halogéné
+// [rcp] ; [carnet] p. 133
+- Prudence : hypovolémie, HTIC, épilepsie, insuffisance rénale
+// p. 60
+- [[chaux-sodee|Composé A]] à très bas débit avec une chaux contenant KOH ou NaOH
+// D p. 8, 76
+- Prolonge les curares : monitorage du [[tof|TOF]]
++ Posologies (adulte)
+// [rcp]
+- Induction au masque :: jusqu'à 8 % inspirés ; réduire après la perte de conscience
+// [rcp] ; p. 75
+- Entretien :: 0,5 à 3 % inspirés ; viser une FE de 0,7 à 1,3 MAC
+// p. 42, 43
+- [[mac|MAC]] :: 1,8 % vers 40 ans (≈ 2 % en pratique) ; moins chez le sujet âgé et avec un morphinique
+// [rcp]
+- Avec 65 % de N2O :: MAC presque divisée par deux : 1,1 % au lieu de 2,1 % à 40 ans
+// p. 18 ; [rcp]
+- Présentation :: flacon de 250 mL ; évaporateur spécifique, jaune
++ Délai et durée d'action
+// [rcp]
+- Délai (au masque, à 8 %) :: moins de 2 min
+// p. 37
+- Équilibre avec le cerveau :: environ 10 min
+// p. 66, 67
+- Réveil :: rapide, plus long après une anesthésie de plusieurs heures
++ Effets indésirables
+// [rcp] ; p. 55
+- Hypotension ; ventilation superficielle, la PaCO2 monte
+// Ambu p. 50, 55 ; [rcp]
+- Nausées et vomissements ; agitation au réveil, surtout chez l'enfant
+// p. 56
+- Laryngospasme si stimulation sous anesthésie trop légère (induction, réveil)
+// [rcp]
+- Rares : hyperthermie maligne, convulsions, hépatite, QT allongé
+
+### Desflurane | Suprane®
++ Mécanisme d'action
+// p. 12
+- Renforce les freins du système nerveux : récepteur [[gaba-a|GABA-A]] dans le cerveau, glycine dans la moelle
+// p. 9
+- Le moins soluble dans le sang des halogénés (0,42) : le plus rapide, mais le moins puissant
++ Indications
+// p. 7, 28
+- Interdit dans l'Union européenne depuis le 1er janvier 2026, sauf nécessité médicale (gaz à fort effet de serre)
+// p. 67 ; [bible] p. 118
+- Intérêt : réveil très rapide, même après une longue anesthésie (obèse, chirurgie ambulatoire)
++ Contre-indications et précautions
+// [rcp]
+- [[hyperthermie-maligne|Hyperthermie maligne]] ; atteinte du foie, ictère ou fièvre inexpliqués après un halogéné
+// p. 51, 52, 56
+- Irritant : jamais d'induction au masque ; à éviter si asthme ou bronchospasme
+// [rcp]
+- Coronarien : pas d'augmentation rapide de la concentration ; HTIC menaçante : non recommandé
+// p. 61, 62
+- [[chaux-sodee|Chaux desséchée]] : produit du monoxyde de carbone, plus que les autres
++ Posologies (adulte)
+// [rcp]
+- Entretien avec N2O :: 2 à 6 %
+// [rcp]
+- Entretien sans N2O :: jusqu'à 8,5 %
+// p. 42 ; [rcp]
+- [[mac|MAC]] :: 6,6 % vers 40 ans ; 5,2 % à 70 ans
+// [rcp]
+- Insuffisance rénale ou hépatique :: pas d'adaptation
+// p. 9, 18 ; [rcp]
+- Présentation :: flacon de 240 mL ; il bout vers 23 °C : évaporateur bleu, chauffé et pressurisé
++ Délai et durée d'action
+// p. 67
+- Réveil :: 5 à 6 min, que l'anesthésie ait duré 30 min ou 4 h
++ Effets indésirables
+// [rcp]
+- Tachycardie et HTA si la concentration monte vite (environ 4 min)
+// p. 50, 56 ; [rcp]
+- Toux, apnée, laryngospasme, sécrétions
+// [rcp]
+- Hypotension, dépression respiratoire, nausées et vomissements
+
+### Isoflurane | Isoflurane (générique)
++ Mécanisme d'action
+// p. 12
+- Renforce les freins du système nerveux : récepteur [[gaba-a|GABA-A]] dans le cerveau, glycine dans la moelle
+// p. 9, 16
+- Le plus soluble dans le sang des halogénés actuels (1,46) : plus lent, mais le plus puissant
++ Indications
+// [rcp]
+- Entretien de l'AG après une induction IV
+// p. 22
+- En réanimation, avec un dispositif dédié (AnaConDa®)
++ Contre-indications et précautions
+// [rcp]
+- [[hyperthermie-maligne|Hyperthermie maligne]] ; atteinte du foie, ictère ou fièvre inexpliqués après un halogéné ; IMAO non sélectif
+// p. 16 ; [rcp]
+- Odeur âcre : pas d'induction au masque
+// [rcp]
+- Coronarien : vasodilatateur puissant, risque de vol coronaire ; maintenir la PA
+// [rcp] ; D p. 8
+- Prolonge nettement les curares : monitorage du [[tof|TOF]]
++ Posologies (adulte)
+// [rcp]
+- Entretien avec N2O :: 0,5 à 1,5 %
+// [rcp]
+- Entretien sans N2O :: 0,75 à 2,0 %
+// p. 42 ; [rcp]
+- [[mac|MAC]] :: 1,17 % vers 40 ans ; 1,05 % vers 64 ans
+// p. 18
+- Présentation :: évaporateur spécifique, violet
++ Délai et durée d'action
+// p. 67
+- Réveil :: environ 9 min après 30 min d'anesthésie ; plus de 20 min après 4 h
++ Effets indésirables
+// [rcp]
+- Hypotension, tachycardie, dépression respiratoire
+// [rcp]
+- Nausées, vomissements, frissons ; saignement utérin possible
+// p. 53
+- Ralentit les cils des bronches : encombrement
+
+### Protoxyde d'azote | N2O, gaz médicinal
++ Mécanisme d'action
+// p. 12
+- Bloque surtout le récepteur [[nmda|NMDA]] : analgésie, et effet hypnotique faible
+// p. 42
+- MAC de 104 % : impossible d'endormir avec lui seul
+// p. 41, 74
+- S'additionne à l'halogéné (moins d'halogéné à donner) et accélère sa montée : effet deuxième gaz
++ Indications
+// p. 42 ; [rcp]
+- Adjuvant de l'AG, avec un hypnotique IV ou un halogéné
+// [rcp]
+- Adjuvant de l'analgésie au bloc ou en salle de travail ; ailleurs, seulement en mélange fixe ({{meopa|MEOPA}})
++ Contre-indications et précautions
+// p. 71 ; [rcp]
+- [[n2o-cavites|Cavité remplie de gaz]] : pneumothorax, emphysème bulleux, occlusion, embolie gazeuse, oreille moyenne, pneumencéphale
+// p. 72 ; [rcp]
+- Gaz dans l'œil après chirurgie de la rétine : tant que la bulle persiste, et au moins 3 mois
+// [rcp] ; [bible] p. 120
+- HTIC, traumatisme crânien avec trouble de conscience ; patient qui a besoin de 100 % d'O2
+// Addict p. 73, 74 ; [rcp]
+- Consommation répétée de N2O, carence en vitamine B12 ou en folates
+// [carnet] p. 133
+- Risque élevé de nausées et vomissements ; chirurgie au laser des voies aériennes (comburant)
++ Posologies (adulte)
+// [rcp]
+- Inhalation :: 50 à 70 %, avec l'oxygène
+// [rcp]
+- Femme enceinte :: 50 %
+// [rcp]
+- Durée maximale :: 24 h
+// [rcp] ; [bible] p. 120
+- À l'arrêt :: FiO2 à 100 % quelques minutes (hypoxie de diffusion)
++ Délai et durée d'action
+// [rcp]
+- Délai :: équilibre en moins de 5 min
+// [rcp]
+- Élimination :: quelques minutes, par les poumons, sans métabolisme
++ Effets indésirables
+// [rcp] ; [bible] p. 120
+- Nausées et vomissements ; hypoxie à l'arrêt si l'oxygène n'est pas augmenté
+// p. 71 ; [rcp]
+- Le ballonnet de la sonde gonfle : surveiller sa pression
+// BIS p. 105
+- BIS faussé : il monte sans réveil
+// Addict p. 73 ; [rcp]
+- Usage prolongé ou répété : vitamine B12 inactivée, anémie, atteinte neurologique
+// p. 28
+- Gaz à effet de serre
+
+@ Cours Anesthésiques inhalés (UE 2.4), Curarisation (UE 3.1) et cours de terrains (UE 3.3) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

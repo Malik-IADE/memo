@@ -52,7 +52,7 @@
 // p. 43, 100, 109
 - Thrombopénie (hypersplénisme), fibrinogène bas :: Plaquettes > 30 000/mm³ (geste à bas risque), > 50 000 (haut risque) ; fibrinogène > 1 g/L
 // p. 79, 100, 109, 133 ; carte de groupe et RAI [carnet, bible]
-- Saignement actif :: PPSB plutôt que PFC ; Exacyl seulement s'il saigne ; transfusion restrictive ; carte de groupe, RAI
+- Saignement actif :: {{ppsb|PPSB}} plutôt que PFC ; Exacyl seulement s'il saigne ; transfusion restrictive ; carte de groupe, RAI
 // p. 113, 132
 - ALR, péridurale et hémostase :: Possibles en Child A (voire B) sans trouble de l'hémostase ; plaquettes et fibrinogène vérifiés
 
@@ -72,7 +72,7 @@
 // p. 27, 110, 111
 - Volume de distribution ↑, fraction libre ↑ (hypoalbuminémie), clairance ↓ :: Dose initiale réduite, titration, BIS et curamètre, réévaluation
 // p. 28, 112
-- {{benzodiazepines|Benzodiazépines}} ({{midazolam|midazolam}}) : effets prolongés, encéphalopathie masquée :: Pas de {{benzodiazepines|benzodiazépines}}, même en prémédication ; {{propofol|propofol}}, sévoflurane ou desflurane
+- {{benzodiazepines|Benzodiazépines}} ({{midazolam|midazolam}}) : effets prolongés, encéphalopathie masquée :: Pas de {{benzodiazepines|benzodiazépines}}, même en prémédication ; {{propofol|propofol}}, {{sevoflurane|sévoflurane}} ou {{desflurane|desflurane}}
 // p. 30, 113 ; curares stéroïdiens évités [bible]
 - Curarisation prolongée : [[succinylcholine]] (cholinestérases ↓), vécuronium :: {{atracurium|Atracurium}} ou {{cisatracurium|cisatracurium}} ; monitorer la curarisation
 // p. 29, 113, 125
@@ -88,7 +88,7 @@
 // p. 115, 118, 119, 143
 - Décompensation différée : ascite, hémorragie digestive, encéphalopathie, SHR, ACLF :: USC ou réanimation, anticipée ; guetter infection et ascite ; adresser aux hépatologues
 // p. 99, 118, 120, 129
-- Hypercoagulabilité : TVP et EP multipliées par 1,7 à 2 :: Thromboprophylaxie (HBPM dès H+6) ; elle ne majore pas le saignement
+- Hypercoagulabilité : TVP et EP multipliées par 1,7 à 2 :: Thromboprophylaxie ({{hbpm|HBPM}} dès H+6) ; elle ne majore pas le saignement
 // p. 123, 125, 129
 - Analgésie : {{paracetamol|paracétamol}} non contre-indiqué ; {{ketoprofene|AINS}} seulement sans insuffisance rénale :: Paracétamol 2 à 3 g/j, {{nefopam|néfopam}}, TAP block, infiltration, {{morphine|morphine}} titrée
 

@@ -39,7 +39,7 @@
 
 ## Ce qui prolonge la curarisation
 // p. 58
-- Médicaments :: Halogénés, aminosides, anesthésiques locaux, inhibiteurs calciques, magnésium, lithium
+- Médicaments :: {{halogenes|Halogénés}}, aminosides, anesthésiques locaux, inhibiteurs calciques, magnésium, lithium
 // p. 58
 - Terrain :: Hypothermie, hypermagnésémie, hypocalcémie
 // p. 75
@@ -105,7 +105,7 @@
 // p. 69, 71
 - Hyperkaliémie massive sur terrain à risque : troubles du rythme, arrêt cardiaque
 // p. 69
-- Anaphylaxie ; hyperthermie maligne (surtout avec les halogénés)
+- Anaphylaxie ; hyperthermie maligne (surtout avec les {{halogenes|halogénés}})
 // p. 70
 - Curarisation prolongée si déficit en pseudocholinestérases : ventiler et sédater jusqu'à récupération
 

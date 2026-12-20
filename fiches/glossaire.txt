@@ -357,11 +357,13 @@
 - Vasodilatation systémique : favoriser le débit vers l'avant
 
 == antiagregants | Antiagrégants plaquettaires avant chirurgie
-@ Cours Patient cardiaque (UE 3.3), p. 30, 32 et 33
+@ Cours Patient cardiaque (UE 3.3), p. 30, 32 et 33 ; recommandations françaises 2018 (prasugrel)
 > Balance entre risque hémorragique du geste et risque thrombotique de l'arrêt : décision avec le chirurgien.
 - Risque thrombotique élevé : stent récent, syndrome coronarien aigu de moins d'un an
-- Aspirine : arrêt à J−3 si le geste l'impose
-- Clopidogrel, ticagrélor : arrêt à J−5
+- {{aspirine|Aspirine}} : le plus souvent poursuivie ; dernière prise à J−3 si le geste l'impose
+- {{clopidogrel|Clopidogrel}}, {{ticagrelor|ticagrélor}} : dernière prise à J−5
+- {{prasugrel|Prasugrel}} : dernière prise à J−7
+- Neurochirurgie intracrânienne : 2 jours de plus
 - Reprise dès que l'hémostase le permet
 - {{betabloquants|Bêtabloquants}} et statines : poursuivis
 
@@ -555,7 +557,7 @@
 - Sibilants ; silence auscultatoire = gravité (penser à l'[[anaphylaxie]])
 - Éliminer d'abord sonde coudée, bouchée ou sélective, et pneumothorax
 ## Conduite à tenir (mesures simultanées)
-- Approfondir : sévoflurane, {{propofol|propofol}}, {{ketamine|kétamine}} 1 mg/kg si instable ; morphinique ; curare si lutte
+- Approfondir : {{sevoflurane|sévoflurane}}, {{propofol|propofol}}, {{ketamine|kétamine}} 1 mg/kg si instable ; morphinique ; curare si lutte
 - FiO2 100 %, ventilation manuelle douce (pressions < 50 cmH2O), expiration allongée, FR ↓
 - Salbutamol 10 à 15 bouffées (chambre d'inhalation), puis IV 0,1 à 0,5 µg/kg/min
 - {{adrenaline|Adrénaline}} : bolus titrés de 0,1 mg puis 0,1 µg/kg/min, d'emblée si choc
@@ -644,7 +646,7 @@
 - Ni PFC ni facteurs prophylactiques : le PFC fait monter la pression portale
 - Plaquettes > 30 000/mm³ (bas risque), > 50 000/mm³ (haut risque, rachianesthésie, péridurale)
 - Fibrinogène > 1 g/L pour un geste à haut risque
-- Saignement actif : PPSB plutôt que PFC ; Exacyl seulement s'il saigne
+- Saignement actif : {{ppsb|PPSB}} plutôt que PFC ; Exacyl seulement s'il saigne
 - TEG/ROTEM aide à cibler les apports
 
 
@@ -675,8 +677,8 @@
 - Antipsychotique, majoré par dropéridol ou métoclopramide ; rigidité « en tuyau de plomb »
 - Arrêt + dantrolène ou bromocriptine ; antiémétique : ondansétron 4 mg
 ## Hyperthermie maligne (peropératoire)
-- Halogénés, {{succinylcholine|succinylcholine}} ; spasme des masséters, hypercapnie
-- Arrêt + dantrolène
+- {{halogenes|Halogénés}}, {{succinylcholine|succinylcholine}} ; spasme des masséters, hypercapnie
+- Arrêt + dantrolène : voir [[hyperthermie-maligne|hyperthermie maligne]]
 
 == infirmite-motrice-cerebrale | Infirmité motrice cérébrale
 @ Cours Patient psychiatrique, dément ou infirme moteur cérébral (UE 3.3), p. 48 à 54
@@ -697,7 +699,7 @@
 @ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4), p. 14 à 16 et 78
 > Le principal frein du cerveau : un canal à chlore qui, une fois ouvert, rend le neurone moins excitable.
 - GABA fixé : canal ouvert, entrée de chlore, neurone hyperpolarisé
-- Cible du {{propofol}}, du {{thiopental}}, de l'{{etomidate|étomidate}}, des {{benzodiazepines|benzodiazépines}}, des halogénés et de l'alcool
+- Cible du {{propofol}}, du {{thiopental}}, de l'{{etomidate|étomidate}}, des {{benzodiazepines|benzodiazépines}}, des {{halogenes|halogénés}} et de l'alcool
 ## Ouvrir ou moduler
 - {{propofol|Propofol}}, barbituriques : ouvrent le canal, même sans GABA à forte dose : pas d'effet plafond
 - {{benzodiazepines|Benzodiazépines}} : renforcent seulement l'effet du GABA : effet plafond quand elles sont seules
@@ -708,7 +710,7 @@
 > L'accélérateur du cerveau : le récepteur du glutamate, excitateur.
 - Canal qui laisse entrer sodium et calcium : renforce le potentiel d'action
 - Bouché au repos par un ion magnésium ; activé par le glutamate et la glycine
-- Antagonistes : {{ketamine|kétamine}}, protoxyde d'azote, xénon, magnésium
+- Antagonistes : {{ketamine|kétamine}}, {{protoxyde-d-azote|protoxyde d'azote}}, xénon, magnésium
 ## Et la douleur
 - L'entrée de calcium entretient la sensibilisation centrale : [[hyperalgesie|hyperalgésie]]
 - Favorisée par une douleur intense et les morphiniques à forte dose ({{remifentanil|rémifentanil}})
@@ -937,3 +939,121 @@
 - L'acidose fait sortir le potassium des cellules : la kaliémie peut monter, alors que le soluté n'en contient pas
 - Prévention : soluté balancé (Ringer lactate, {{plasmalyte|Plasmalyte}}, {{isofundine|Isofundine}}) dès que le volume est important
 - À évoquer devant un pH bas sans hausse des lactates après un gros remplissage
+
+// ---------- Pharmacologie : anesthésiques inhalés (20 déc.) ----------
+
+== mac | MAC ou CAM (concentration alvéolaire minimale)
+@ Cours Anesthésiques inhalés (UE 2.4), p. 41 à 48 ; Patient psychiatrique (UE 3.3), p. 17 et 56
+> Concentration d'un gaz dans les alvéoles qui empêche 1 patient sur 2 de bouger à l'incision.
+- MAC basse = agent puissant
+- Elle mesure l'immobilité (moelle), pas la conscience (cerveau)
+- Les MAC s'additionnent : 0,5 MAC de {{sevoflurane|sévoflurane}} + 0,5 MAC de N2O ≈ 1 MAC
+## Quel effet à quelle dose ?
+- 0,25 MAC : amnésie
+- 0,3 à 0,5 MAC : perte de conscience
+- 1 MAC : immobilité chez 50 % des patients ; 1,3 MAC : chez 95 %
+- 1,5 MAC : plus de tachycardie ni d'HTA à l'incision
+## Besoins diminués
+- Âge (environ 6 % par décennie), hypothermie, grossesse, alcool aigu
+- Morphiniques, {{benzodiazepines|benzodiazépines}}, {{ketamine|kétamine}}, {{clonidine|clonidine}}, lithium
+## Besoins augmentés
+- Nourrisson, hyperthermie, alcoolisme chronique, cocaïne ou amphétamines en aigu
+
+== hyperthermie-maligne | Hyperthermie maligne
+@ Cours Patient psychiatrique (UE 3.3), p. 18 ; carnet magique p. 27 ; RCP du sévoflurane
+> Maladie génétique du muscle, muette en dehors de l'anesthésie : un {{halogenes|halogéné}} ou la {{succinylcholine|succinylcholine}} la déclenche, en quelques minutes à quelques heures.
+## Reconnaître
+- EtCO2 qui monte, spasme des masséters : les deux signes d'alerte
+- Tachycardie, rigidité, acidose, température qui monte
+- Hyperkaliémie, troubles du rythme, myoglobinurie
+## Traiter
+- Appeler à l'aide, arrêter l'{{halogenes|halogéné}}, relais par hypnotique IV
+- Hyperventiler en O2 pur, circuit ouvert, débit de gaz frais élevé
+- Dantrolène IV 2,5 mg/kg, à répéter jusqu'à 10 mg/kg
+- Refroidir, remplir, traiter l'hyperkaliémie, puis réanimation
+## Patient à risque
+- Ni {{halogenes|halogéné}} ni {{succinylcholine|succinylcholine}} ; {{propofol|propofol}} possible
+- Premier du programme, circuit purgé à l'O2, stock de dantrolène vérifié
+
+== gaz-frais | Débit de gaz frais (DGF)
+@ Cours Anesthésiques inhalés (UE 2.4), p. 21 à 28, 64 et 75
+> Les gaz neufs (O2, air ou N2O) qui entrent dans le circuit en traversant l'évaporateur ; à ne pas confondre avec la ventilation minute.
+- 4 L/min ou plus : changer vite (induction, réveil, purge)
+- 1 L/min : bas débit d'entretien ; 0,5 L/min : débit minimal
+- À 6 L/min, le circuit suit le réglage en 3 min ; à 0,5 L/min, en 36 min
+- À bas débit, l'évaporateur affiche plus que ce que le patient inspire : se fier à la FE
+## Pourquoi rester bas ?
+- Environ 5 fois moins d'{{halogenes|halogéné}} consommé, moins de gaz à effet de serre
+- Gaz plus chauds et plus humides
+## Surveiller
+- FiO2, FI et FE de l'{{halogenes|halogéné}}, EtCO2
+
+== chaux-sodee | Chaux sodée : composé A et monoxyde de carbone
+@ Cours Anesthésiques inhalés (UE 2.4), p. 60 à 62
+> L'absorbeur de CO2 peut dégrader les {{halogenes|halogénés}} : deux produits, deux situations.
+## Monoxyde de carbone
+- Chaux desséchée + {{halogenes|halogéné}}, surtout {{desflurane|desflurane}}, puis {{isoflurane|isoflurane}}
+- Le lundi matin : gaz frais laissés ouverts tout le week-end
+- La SpO2 ne le voit pas
+- Couper les gaz en fin de programme, changer la chaux au moindre doute
+## Composé A
+- {{sevoflurane|Sévoflurane}} + chaux contenant KOH ou NaOH, à bas débit et forte concentration
+- Toxique pour le rein du rat, jamais démontré chez l'homme
+- Chaux modernes sans KOH ni NaOH : le bas débit est possible
+
+== n2o-cavites | Protoxyde d'azote et cavités gazeuses
+@ Cours Anesthésiques inhalés (UE 2.4), p. 71 à 73 ; RCP du protoxyde d'azote
+> Le N2O entre dans une cavité pleine d'air bien plus vite que l'azote n'en sort : elle gonfle, ou sa pression monte.
+## Paroi souple : le volume augmente
+- Pneumothorax, anse intestinale, embolie gazeuse
+- Volume × 2 à 50 % de N2O, × 4 à 75 %
+## Paroi rigide : la pression augmente
+- Oreille moyenne, pneumencéphale, bulle de gaz dans l'œil (risque d'ischémie de la rétine)
+- Ballonnet de la sonde d'intubation : surveiller sa pression
+
+// ---------- Pharmacologie : anticoagulants et antiagrégants (20 déc.) ----------
+
+== risque-hemorragique | Risque hémorragique d'une opération
+@ Recommandations françaises 2026 sur les anticoagulants, p. 13, 17, 80, 101, 112 ; RCP de la warfarine
+> Il est fixé par le geste, avec l'opérateur : c'est lui qui décide si l'on arrête l'anticoagulant, et combien de jours.
+## Faible : saignement rare ou facile à contrôler
+- Cataracte, chirurgie cutanée simple, certains soins dentaires
+- Endoscopie diagnostique avec ou sans biopsie
+- Blocs superficiels : axillaire, fémoral, sciatique poplité
+## Élevé : l'anticoagulant est arrêté
+- Chirurgie digestive, de la hanche, du genou, du rachis
+- Polypectomie, sphinctérotomie
+- Blocs profonds : paravertébral, infraclaviculaire, plexus lombaire
+## Très élevé : délai allongé
+- Neurochirurgie intracrânienne
+- Rachianesthésie, péridurale, ponction lombaire
+
+== relais-avk | Relais des AVK par héparine
+@ Recommandations françaises 2026 sur les anticoagulants, p. 26, 31, 34, 48 et 63
+> L'exception : il augmente le saignement sans protéger la plupart des patients.
+## Pour qui ?
+- Valve cardiaque mécanique
+- Fibrillation atriale avec antécédent d'AVC, d'AIT ou d'embolie
+- EP ou TVP proximale de moins de 3 mois
+## Avant l'opération
+- {{hbpm|HBPM}} curative : première injection le soir de J−3, dernière le matin de J−1
+- DFG < 30 mL/min : {{heparine|héparine}} IVSE dès le soir de J−3, arrêtée 6 h avant
+- INR la veille, opération le matin de préférence
+## Après
+- {{avk|AVK}} repris dans les 24 h : souvent pas de relais
+- Valve mécanique : {{hbpm|HBPM}} curative entre 48 et 72 h, arrêtée dès le premier INR ≥ 2 (sauf valve aortique à double ailette à faible risque)
+
+== tih | Thrombopénie induite par l'héparine (TIH)
+@ RCP de l'héparine sodique, de l'énoxaparine et du danaparoïde (base publique des médicaments)
+> Allergie particulière : des anticorps activent les plaquettes. Elles chutent, et pourtant le patient fait des thromboses.
+## Y penser
+- Entre le 5e et le 21e jour, pic vers le 10e ; plus tôt si {{heparine|héparine}} récente
+- Plaquettes < 100 000/mm³, ou baisse de 30 à 50 %
+- Toute thrombose sous {{heparine|héparine}} ou {{hbpm|HBPM}}
+## Faire
+- Contrôler les plaquettes, score des 4T, avis spécialisé en urgence
+- Arrêter toute {{heparine|héparine}}, sans attendre les anticorps
+- Autre anticoagulant : danaparoïde (Orgaran®) ou argatroban
+- Pas d'{{avk|AVK}} tant que les plaquettes sont basses
+## Au bloc
+- Le demander avant toute injection : un antécédent contre-indique l'{{heparine|héparine}} comme les {{hbpm|HBPM}}

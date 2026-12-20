@@ -1,0 +1,787 @@
+// Pas de cours dédié : les cours ne donnent que des repères (« Cardiaque p. » 32 à 35 et 43, « Uro p. » 17 et 18, « Digestive p. » 36 et 37,
+// « Ortho p. » 165, « Âgé p. » 54, « Hépat p. » 129, « Allergique p. » 10, UE 3.3 ; « Processus p. » 19 et 25, UE 3.1 ; « AINS p. » 3 et 5 du
+// polycopié Analgésiques non morphiniques, UE 2.4). Diapo Cardiaque p. 33 relue à l'œil (aspirine J-3, clopidogrel J-5, ticagrélor J-5).
+// Délais d'arrêt des anticoagulants : [rfe] = recommandations françaises d'avril 2026 « Gestion des anticoagulants pour une procédure
+// invasive programmée » (GIHP-SFAR, PDF publié par la Société française de cardiologie, pages du PDF), citées par la HAS en juillet 2026 [has].
+// Délais d'arrêt des antiagrégants : cours Cardiaque, puis [gihp18] = propositions GIHP-GFHT-SFAR de 2018 (résumé : aspirine 3 j, clopidogrel 5 j,
+// ticagrélor 5 j, prasugrel 7 j) et [revue] = La Revue du Praticien, février 2019 (neurochirurgie : aspirine J-5, clopidogrel et ticagrélor J-7,
+// prasugrel J-9 ; rachianesthésie possible sous aspirine seule). Texte intégral de 2018 non lu.
+// Molécules : RCP de la base publique des médicaments ([rcp] : Héparine Choay, Calciparine, Lovenox, Innohep, Coumadine, Préviscan, Sintrom,
+// Kardégic 75 mg, Protamine Choay, Vitamine K1 Cheplapharm, Octaplex, Confidex ; génériques Arrow pour rivaroxaban, apixaban, clopidogrel,
+// prasugrel, ticagrélor, Biogaran pour dabigatran ; RCP européens d'Arixtra et de Praxbind). Compléments : bible (p. 106 à 111 imprimées), carnet (p. 141).
+// Écartés, remplacés par les recommandations de 2026 : AOD arrêtés à J-1 ou J-5 selon le risque (carnet), AVK tous à J-5 (carnet, bible), dabigatran à J-4
+// (2015), relais systématique des AVK (carnet). Écarté car contraire au cours : ticagrélor 3 jours (bible ; cours J-5).
+// Délais du RCP différents : clopidogrel 7 jours (cours : J-5), rivaroxaban « au moins 24 h », apixaban 24 à 48 h, dabigatran 1 à 4 jours, warfarine 4 à 5 jours :
+// trop courts ou moins précis que les recommandations de 2026, non repris.
+// Non repris : edoxaban (non commercialisé en France), cangrélor et autres antiagrégants IV, argatroban, pédiatrie, grossesse, urgence (hors antidotes).
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Anticoagulants et antiagrégants
+
+## Chirurgie programmée à risque hémorragique élevé : dernière prise
+// [has] p. 4
+: J0 = jour de l'intervention. « Dernière prise à J−3 » : le patient prend encore son médicament trois jours avant, puis plus rien. Les jours d'arrêt sont prescrits, jamais décidés seul.
+// [rfe] p. 17, 53, 62
+- {{rivaroxaban|Rivaroxaban}}, {{apixaban|apixaban}} :: J−3 ; J−5 si DFG < 30 mL/min
+// [rfe] p. 17, 53, 62
+- {{dabigatran|Dabigatran}} :: J−3 ; J−5 si DFG entre 30 et 49 mL/min
+// [rfe] p. 17, 18
+- {{avk|AVK}} :: Warfarine J−6, fluindione J−5, acénocoumarol J−4 ; INR la veille, ≤ 1,5
+// [rfe] p. 20
+- {{hbpm|HBPM}} à dose curative :: 24 h avant
+// [rfe] p. 20
+- {{heparine|Héparine}} à dose curative :: 6 h avant en IVSE ; 24 h avant en sous-cutané
+// [rfe] p. 20
+- {{fondaparinux|Fondaparinux}} à dose curative :: J−4
+// Cardiaque p. 33 ; [gihp18] ; [bible] p. 106, 107
+- {{aspirine|Aspirine}} :: Le plus souvent poursuivie ; J−3 si le geste l'impose
+// Cardiaque p. 33 ; [gihp18]
+- {{clopidogrel|Clopidogrel}}, {{ticagrelor|ticagrélor}} :: J−5
+// [gihp18] ; [bible] p. 106 ; [rcp]
+- {{prasugrel|Prasugrel}} :: J−7
+
+## Rachianesthésie, péridurale, neurochirurgie intracrânienne : plus long
+// [rfe] p. 17, 19
+- AOD (rivaroxaban, apixaban, dabigatran) :: J−5
+// [rfe] p. 17, 18
+- AVK :: Mêmes jours d'arrêt, mais INR ≤ 1,2
+// Uro p. 18 ; [rcp]
+- HBPM :: 12 h après une dose préventive, 24 h après une dose curative (le double si DFG entre 15 et 30)
+// [revue]
+- Antiagrégants, rachianesthésie ou péridurale :: Possible sous aspirine seule
+// [revue]
+- Antiagrégants, neurochirurgie intracrânienne :: Aspirine J−5 ; clopidogrel, ticagrélor J−7 ; prasugrel J−9
+// Uro p. 18 ; [rfe] p. 80
+- Retrait du cathéter péridural :: 12 h après l'HBPM préventive, la suivante 4 h après ; pas de dose curative avant 24 h
+
+## Risque hémorragique faible : souvent sans arrêt
+// [rfe] p. 13, 80, 81 ; [rcp] ; [has] p. 4
+- [[risque-hemorragique|Exemples]] :: Cataracte, chirurgie cutanée, blocs superficiels, endoscopie diagnostique
+// [rfe] p. 15
+- AVK :: Poursuivis ; INR dans la semaine avant pour écarter un surdosage
+// [rfe] p. 15, 62
+- AOD :: Pas de prise la veille au soir ni le matin ; reprise au moins 6 h après
+// Cardiaque p. 33
+- Antiagrégants :: Poursuivis
+
+## Relais et reprise
+// [rfe] p. 26, 62 ; Cardiaque p. 35
+- AOD :: Jamais de relais par héparine en routine
+// [rfe] p. 26, 31, 34, 63
+- AVK :: [[relais-avk|Relais]] réservé : valve mécanique, FA avec AVC ou embolie, EP ou TVP proximale de moins de 3 mois
+// [revue] ; Cardiaque p. 33
+- Antiagrégants :: Pas de relais par héparine ni {{ketoprofene|AINS}} ; garder l'aspirine si possible
+// [rfe] p. 22, 63
+- Reprise des AVK :: Dans les 24 h, dose habituelle, sans dose de charge
+// [rfe] p. 22, 62
+- Reprise des AOD :: 48 à 72 h après un geste à risque élevé ; en attendant, thromboprophylaxie si indiquée
+// Cardiaque p. 33 ; [bible] p. 106
+- Reprise des antiagrégants :: Dès que l'hémostase le permet, J1 ou J2
+
+## Au bloc : vérifier
+// [has] p. 4
+- À l'arrivée et à la check-list :: Date et heure de la dernière prise, relais éventuel, INR et DFG
+// Cardiaque p. 33 ; SSPI p. 43
+- Stent ou syndrome coronarien de moins d'un an :: Risque d'infarctus à l'arrêt : avis du cardiologue, report si possible
+// [has] p. 2 ; AINS p. 5
+- En SSPI :: Jamais deux anticoagulants ensemble ; pas d'{{ketoprofene|AINS}} avec un anticoagulant curatif
+// [has] p. 4
+- Ordonnance :: Écrire « dernière prise le » et « reprise le », pas « arrêt à J−2 »
+
+## Saignement ou urgence : les antidotes
+// [rcp]
+- Héparine :: {{protamine|Protamine}} : neutralise l'héparine, en partie seulement les HBPM
+// [rcp] ; [bible] p. 109
+- AVK :: {{ppsb|PPSB}} et {{vitamine-k|vitamine K}}
+// [rcp]
+- Dabigatran :: {{idarucizumab|Idarucizumab}}
+// [rcp] ; [bible] p. 107, 108
+- Rivaroxaban, apixaban :: PPSB
+// [rcp] ; [bible] p. 106
+- Aspirine, clopidogrel, prasugrel :: Transfusion de plaquettes ; peu efficace sous ticagrélor
+// [rcp]
+- Fondaparinux :: Aucun antidote
+
+### Héparine | HNF : héparine sodique (Choay®) IV, héparine calcique (Calciparine®) SC
++ Avant le bloc : arrêter ou poursuivre ?
+// [rfe] p. 20
+- IVSE à dose curative :: Arrêt 6 h avant
+// [rfe] p. 20
+- Sous-cutanée à dose curative :: Arrêt 24 h avant
+// [rcp]
+- Rachianesthésie, péridurale :: Jamais pendant un traitement curatif
+// [rfe] p. 22
+- Reprise curative :: 48 à 72 h après un geste à risque élevé
++ Mécanisme d'action
+// [rcp] ; [bible] p. 110
+- Active l'antithrombine, qui bloque la thrombine (IIa) et le facteur Xa : effet immédiat en IV
+// [rfe] p. 51
+- Peu éliminée par le rein : utilisable dans l'insuffisance rénale sévère
++ Indications
+// [rcp]
+- Traitement de la TVP et de l'EP, syndrome coronarien, embolie artérielle
+// [rcp] ; [carnet] p. 110, 111
+- Chirurgie vasculaire (avant clampage), circulation extracorporelle, dialyse
+// [rfe] p. 48
+- [[relais-avk|Relais des AVK]] si DFG < 30 mL/min
++ Contre-indications et précautions
+// [rcp]
+- Antécédent de [[tih|thrombopénie induite par l'héparine]] ; saignement, trouble de l'hémostase
+// [rcp]
+- Plaquettes avant le traitement, puis deux fois par semaine
+// [rcp]
+- Prescrire en UI : les concentrations varient d'un flacon à l'autre
++ Posologies (adulte)
+// [rcp]
+- Bolus IV :: 50 UI/kg
+// [rcp]
+- IVSE (curatif) :: 20 UI/kg/h au départ (soit environ 500 UI/kg/j), puis selon l'anti-Xa ou le TCA
+// [rcp]
+- SC (curatif) :: 500 UI/kg/j, en 2 ou 3 injections
+// [rcp] ; [rfe] p. 49
+- SC (préventif) :: 5 000 UI toutes les 12 h
+// [rcp]
+- Surveillance :: 6 h après le début, 4 à 6 h après chaque changement ; anti-Xa 0,2 à 0,6 UI/mL, TCA 1,5 à 3 fois le témoin
+// [rcp]
+- Présentation :: flacons de 5 000 UI/mL (IV) ; seringues à 25 000 UI/mL (SC)
++ Délai et durée d'action
+// [rcp]
+- Délai :: immédiat en IV ; pic 2 h à 2 h 30 après l'injection SC
+// [rcp] ; [bible] p. 110
+- Demi-vie :: 1 à 2 h en IV, environ 4 h en SC
+// [rcp]
+- Antidote :: {{protamine|protamine}}
++ Effets indésirables
+// [rcp]
+- Hémorragie
+// [rcp]
+- [[tih|TIH]] ; hyperkaliémie si traitement prolongé
+
+### HBPM | Énoxaparine (Lovenox®), tinzaparine (Innohep®)
++ Avant le bloc : arrêter ou poursuivre ?
+// [rfe] p. 20
+- Dose curative :: Dernière injection au moins 24 h avant
+// [rcp] ; Uro p. 18
+- Dose préventive :: Dernière injection au moins 12 h avant
+// [rcp]
+- DFG entre 15 et 30, avant une rachianesthésie :: Délais doublés : 24 h (préventif), 48 h (curatif)
+// Uro p. 18
+- Après la ponction ou le retrait du cathéter :: Injection suivante au moins 4 h après
+// [rfe] p. 62
+- Prévention après l'opération :: Entre H12 et H24 ; dès H6 à H12 si risque veineux élevé
++ Mécanisme d'action
+// [rcp] ; [bible] p. 110
+- Activent l'antithrombine, qui bloque surtout le facteur Xa
+// [rcp] ; [rfe] p. 54
+- Éliminées par le rein : elles s'accumulent dans l'insuffisance rénale (la tinzaparine moins que l'énoxaparine)
++ Indications
+// [rcp] ; Uro p. 17, 18
+- Prévention de la TVP et de l'EP après chirurgie ; traitement de la TVP et de l'EP
+// Digestive p. 36, 37 ; Uro p. 18
+- Chirurgie majeure d'un cancer abdominal ou pelvien : prévention pendant 4 semaines
+// [rcp]
+- Syndrome coronarien aigu (énoxaparine)
+// [rfe] p. 26, 31
+- [[relais-avk|Relais des AVK]]
++ Contre-indications et précautions
+// [rcp]
+- [[tih|TIH]] ; saignement actif ; rachianesthésie ou péridurale dans les 24 h après une dose curative
+// [rcp] ; Processus p. 19
+- Vérifier créatinine et plaquettes ; énoxaparine non recommandée si DFG < 15 mL/min
+// [rcp]
+- Jamais en intramusculaire
++ Posologies (adulte)
+// [rcp] ; Hépat p. 129
+- SC (préventif) :: énoxaparine 4 000 UI (40 mg) une fois par jour ; 2 000 UI si risque modéré ou DFG entre 15 et 30
+// [rcp]
+- SC (curatif, énoxaparine) :: 100 UI/kg (1 mg/kg) toutes les 12 h ; une seule fois par jour si DFG entre 15 et 30
+// [rcp]
+- SC (curatif, tinzaparine) :: 175 UI/kg une fois par jour
+// [rcp]
+- Présentation :: seringues préremplies ; énoxaparine : 1 mg = 100 UI
++ Délai et durée d'action
+// [rcp]
+- Délai :: pic 3 à 5 h après l'injection
+// [rcp]
+- Demi-vie (énoxaparine) :: 5 h, puis 7 h après plusieurs injections
+// [rcp]
+- Antidote :: {{protamine|protamine}}, effet partiel (60 % au maximum)
++ Effets indésirables
+// [rcp]
+- Hémorragie ; hématome au point d'injection
+// [rcp]
+- Hématome périmédullaire après rachianesthésie ou péridurale : douleur du dos, déficit des jambes = alerte
+// [rcp] ; [rfe] p. 53
+- TIH, moins fréquente qu'avec l'héparine
+
+### Fondaparinux | Arixtra®
++ Avant le bloc : arrêter ou poursuivre ?
+// [rfe] p. 20
+- Dose curative :: Dernière injection à J−4, plus tôt si insuffisance rénale
+// [rfe] p. 59
+- Relais avant une opération :: Non : sa demi-vie est trop longue
+// [rcp]
+- Dose préventive :: Se commence après l'opération, pas avant
++ Mécanisme d'action
+// [rcp] ; [bible] p. 111
+- Produit de synthèse : bloque le seul facteur Xa, par l'antithrombine
+// [rcp] ; [bible] p. 111
+- Éliminé par le rein, sans transformation
++ Indications
+// [rcp]
+- Prévention après chirurgie orthopédique majeure (hanche, genou) ou abdominale à haut risque
+// [rcp]
+- Traitement de la TVP, de l'EP et de certains syndromes coronariens
+// Digestive p. 36
+- Alternative aux HBPM
++ Contre-indications et précautions
+// [rcp]
+- Saignement actif ; endocardite bactérienne aiguë ; préventif : DFG < 20 mL/min
+// [rcp] ; [bible] p. 111
+- Prudence : plus de 75 ans, moins de 50 kg, insuffisance rénale
+// [rcp]
+- Hématome périmédullaire possible après rachianesthésie ou péridurale
++ Posologies (adulte)
+// [rcp]
+- SC (préventif) :: 2,5 mg une fois par jour, au plus tôt 6 h après la fin de l'opération
+// [rcp] ; [bible] p. 111
+- SC (curatif) :: une fois par jour : 5 mg si moins de 50 kg, 7,5 mg de 50 à 100 kg, 10 mg au-delà
+// [rcp]
+- Présentation :: seringues préremplies
++ Délai et durée d'action
+// [rcp]
+- Délai :: pic 2 h après l'injection
+// [rcp]
+- Demi-vie :: 17 h chez le sujet jeune, 21 h chez le sujet âgé, jusqu'à 72 h dans l'insuffisance rénale sévère
+// [rcp]
+- Antidote :: aucun
++ Effets indésirables
+// [rcp]
+- Hémorragie, anémie
+// [rcp]
+- TIH exceptionnelle
+
+### AVK | Warfarine (Coumadine®), fluindione (Préviscan®), acénocoumarol (Sintrom®)
++ Avant le bloc : arrêter ou poursuivre ?
+// [rfe] p. 17, 18
+- Risque élevé, warfarine :: Dernière prise à J−6
+// [rfe] p. 17, 18
+- Risque élevé, fluindione :: Dernière prise à J−5
+// [rfe] p. 17, 18
+- Risque élevé, acénocoumarol :: Dernière prise à J−4
+// [rfe] p. 17, 18
+- INR la veille :: ≤ 1,5 ; ≤ 1,2 pour une rachianesthésie, une péridurale ou une neurochirurgie intracrânienne
+// [rfe] p. 17
+- INR trop haut la veille :: {{vitamine-k|Vitamine K}} 2 à 5 mg par voie orale, INR contrôlé le lendemain matin
+// [rfe] p. 15
+- Risque faible :: Poursuivre, INR dans la semaine avant
+// [rfe] p. 26, 31, 34
+- Relais par héparine :: [[relais-avk|Réservé aux patients à haut risque]]
+// [rfe] p. 22
+- Reprise :: Dans les 24 h, dose habituelle, sans dose de charge
++ Mécanisme d'action
+// [rcp] ; [bible] p. 108
+- Bloquent le recyclage de la vitamine K : le foie ne fabrique plus de facteurs II, VII, IX et X actifs
+// [rcp] ; [rfe] p. 17
+- Effet lent à venir et lent à partir : il faut attendre la disparition, puis le retour des facteurs
++ Indications
+// [rcp] ; [rfe] p. 31
+- Valve cardiaque mécanique : seuls anticoagulants oraux possibles
+// [rcp] ; [bible] p. 108
+- Fibrillation atriale, TVP, EP
++ Contre-indications et précautions
+// [rcp]
+- Insuffisance hépatique sévère ; grossesse (sauf valve mécanique) ; millepertuis ; aspirine à dose antalgique
+// [rcp]
+- Nombreuses interactions, par exemple : amiodarone, antibiotiques, {{paracetamol|paracétamol}} à 4 g/j
+// [rcp]
+- Fluindione : réactions immunoallergiques ; plus de nouvelle prescription
+// [rcp]
+- Pas d'injection intramusculaire
++ Posologies (adulte)
+// [rcp] ; [bible] p. 108
+- Voie orale :: une prise par jour, le soir, dose adaptée à l'INR
+// [rcp] ; [bible] p. 108
+- INR cible :: 2 à 3 ; plus haut pour certaines valves mécaniques (2,5 à 3,5 ou davantage)
+// [rcp]
+- INR > 10 sans saignement (cible 2 à 3) :: arrêt, vitamine K 5 mg par voie orale
+// [rcp] ; [bible] p. 109
+- Hémorragie grave :: arrêt, {{ppsb|PPSB}} et vitamine K 10 mg
++ Délai et durée d'action
+// [rcp]
+- Délai :: 36 à 72 h ; équilibre en plusieurs jours
+// [rfe] p. 18
+- Demi-vie :: acénocoumarol 8 à 11 h ; fluindione 31 h ; warfarine 35 à 45 h
+// [rcp]
+- Durée après l'arrêt :: 2 à 4 jours, davantage chez le sujet âgé
++ Effets indésirables
+// [rcp]
+- Hémorragie, surtout si INR trop haut
+// [rcp]
+- Nécrose cutanée (rare, début du traitement)
+
+### Rivaroxaban | Xarelto® (AOD, anti-Xa)
++ Avant le bloc : arrêter ou poursuivre ?
+// [rfe] p. 17, 53
+- Risque élevé :: Dernière prise à J−3 ; J−5 si DFG < 30 mL/min
+// [rfe] p. 17
+- Rachianesthésie, péridurale, neurochirurgie intracrânienne :: Dernière prise à J−5
+// [rfe] p. 15
+- Risque faible :: Pas de prise la veille au soir ni le matin ; reprise au moins 6 h après
+// [rfe] p. 26, 62
+- Relais et dosage :: Ni l'un ni l'autre en routine
+// [rfe] p. 22
+- Reprise :: 48 à 72 h après un geste à risque élevé
++ Mécanisme d'action
+// [rcp]
+- Bloque directement le facteur Xa, sans passer par l'antithrombine
+// [rfe] p. 52
+- Éliminé pour un tiers par le rein
++ Indications
+// [rcp]
+- Fibrillation atriale sans valve mécanique ; traitement de la TVP et de l'EP
+// [rcp]
+- Prévention après prothèse de hanche ou de genou
++ Contre-indications et précautions
+// [rcp]
+- Saignement actif ; cirrhose Child-Pugh B ou C ; autre anticoagulant ; grossesse
+// [rcp]
+- Non recommandé si clairance < 15 mL/min
+// Âgé p. 54 ; AINS p. 5
+- Pas d'{{ketoprofene|AINS}} associé
++ Posologies (adulte)
+// [rcp] ; [rfe] p. 52
+- Fibrillation atriale :: 20 mg une fois par jour, au repas ; 15 mg si clairance entre 15 et 49 mL/min
+// [rcp]
+- TVP, EP :: 15 mg deux fois par jour pendant 3 semaines, puis 20 mg une fois par jour
+// [rcp]
+- Prévention (hanche, genou) :: 10 mg une fois par jour, dès 6 à 10 h après l'opération
+// [rcp]
+- Présentation :: comprimés de 2,5, 10, 15 et 20 mg
++ Délai et durée d'action
+// [rcp]
+- Délai :: pic 2 à 4 h après la prise
+// [rcp]
+- Demi-vie :: 5 à 9 h chez le sujet jeune, 11 à 13 h chez le sujet âgé
+// [rcp] ; [bible] p. 107, 108
+- Hémorragie grave :: {{ppsb|PPSB}}
++ Effets indésirables
+// [rcp]
+- Hémorragie, anémie
+
+### Apixaban | Eliquis® (AOD, anti-Xa)
++ Avant le bloc : arrêter ou poursuivre ?
+// [rfe] p. 17, 53
+- Risque élevé :: Dernière prise à J−3 ; J−5 si DFG < 30 mL/min
+// [rfe] p. 17
+- Rachianesthésie, péridurale, neurochirurgie intracrânienne :: Dernière prise à J−5
+// [rfe] p. 15
+- Risque faible :: Pas de prise la veille au soir ni le matin ; reprise au moins 6 h après
+// [rfe] p. 26, 62
+- Relais et dosage :: Ni l'un ni l'autre en routine
+// [rfe] p. 22
+- Reprise :: 48 à 72 h après un geste à risque élevé
++ Mécanisme d'action
+// [rcp]
+- Bloque directement le facteur Xa, sans passer par l'antithrombine
+// [rcp] ; [rfe] p. 52
+- L'AOD le moins éliminé par le rein (environ un quart)
++ Indications
+// [rcp]
+- Fibrillation atriale sans valve mécanique ; traitement de la TVP et de l'EP
+// [rcp]
+- Prévention après prothèse de hanche ou de genou (2,5 mg)
++ Contre-indications et précautions
+// [rcp]
+- Saignement actif ; maladie du foie avec trouble de la coagulation ; autre anticoagulant
+// [rcp]
+- Non recommandé si clairance < 15 mL/min
+// Âgé p. 54 ; AINS p. 5
+- Pas d'{{ketoprofene|AINS}} associé
++ Posologies (adulte)
+// [rcp]
+- Fibrillation atriale :: 5 mg deux fois par jour
+// [rcp]
+- Dose réduite :: 2,5 mg deux fois par jour si 2 critères : 80 ans ou plus, 60 kg ou moins, créatinine ≥ 133 µmol/L
+// [rcp]
+- TVP, EP :: 10 mg deux fois par jour pendant 7 jours, puis 5 mg deux fois par jour
+// [rcp]
+- Présentation :: comprimés de 2,5 et 5 mg
++ Délai et durée d'action
+// [rcp]
+- Délai :: pic 3 à 4 h après la prise
+// [rcp]
+- Demi-vie :: environ 12 h
+// [rcp] ; [bible] p. 107, 108
+- Hémorragie grave :: {{ppsb|PPSB}}
++ Effets indésirables
+// [rcp]
+- Hémorragie, anémie
+
+### Dabigatran | Pradaxa® (AOD, anti-thrombine)
++ Avant le bloc : arrêter ou poursuivre ?
+// [rfe] p. 17, 53
+- Risque élevé :: Dernière prise à J−3 ; J−5 si DFG entre 30 et 49 mL/min
+// [rfe] p. 17
+- Rachianesthésie, péridurale, neurochirurgie intracrânienne :: Dernière prise à J−5
+// [rfe] p. 15
+- Risque faible :: Pas de prise la veille au soir ni le matin ; reprise au moins 6 h après
+// [rfe] p. 26, 62
+- Relais et dosage :: Ni l'un ni l'autre en routine
+// [rfe] p. 22
+- Reprise :: 48 à 72 h après un geste à risque élevé
++ Mécanisme d'action
+// [rcp]
+- Bloque directement la thrombine (facteur IIa)
+// [rfe] p. 52 ; [rcp]
+- Éliminé à plus de 85 % par le rein : l'AOD qui s'accumule le plus si la fonction rénale baisse
++ Indications
+// [rcp]
+- Fibrillation atriale sans valve mécanique ; traitement de la TVP et de l'EP
++ Contre-indications et précautions
+// [rcp]
+- Clairance < 30 mL/min ; valve mécanique ; saignement actif ; autre anticoagulant
+// [rcp]
+- Ciclosporine (transplanté), dronédarone : associations contre-indiquées
+// Âgé p. 54 ; AINS p. 5
+- Pas d'{{ketoprofene|AINS}} associé
++ Posologies (adulte)
+// [rcp]
+- Voie orale :: 150 mg deux fois par jour
+// [rcp]
+- Dose réduite :: 110 mg deux fois par jour dès 80 ans ou avec le vérapamil
+// [rcp]
+- Présentation :: gélules de 75, 110 et 150 mg, à ne pas ouvrir
++ Délai et durée d'action
+// [rcp]
+- Délai :: pic 30 min à 2 h après la prise
+// [rcp]
+- Demi-vie :: 12 à 14 h ; environ 18 h si clairance entre 30 et 50 mL/min
+// [rcp]
+- Antidote :: {{idarucizumab|idarucizumab}} ; la dialyse l'élimine aussi
++ Effets indésirables
+// [rcp]
+- Hémorragie, surtout digestive ; troubles digestifs
+
+### Aspirine | Kardégic® (antiagrégant)
++ Avant le bloc : arrêter ou poursuivre ?
+// [bible] p. 106, 107 ; [revue]
+- La plupart des opérations :: Poursuivre
+// Cardiaque p. 33 ; [gihp18]
+- Geste qui ne tolère pas le saignement :: Dernière prise à J−3
+// [revue]
+- Neurochirurgie intracrânienne :: Dernière prise à J−5
+// [revue]
+- Rachianesthésie, péridurale :: Possibles sous aspirine seule
+// Cardiaque p. 33 ; [bible] p. 106
+- Reprise :: Dès que l'hémostase le permet, J1 ou J2
++ Mécanisme d'action
+// AINS p. 3 ; [rcp]
+- Bloque définitivement la [[cox|COX-1]] des plaquettes : plus de thromboxane A2, agrégation diminuée
+// [rcp] ; AINS p. 3
+- L'effet dure jusqu'au renouvellement des plaquettes, pas jusqu'à l'élimination du médicament
++ Indications
+// [rcp]
+- Prévention après infarctus, AVC ischémique, artérite, stent ou pontage
++ Contre-indications et précautions
+// [rcp]
+- Allergie ou asthme aux {{ketoprofene|AINS}} ; ulcère en évolution ; maladie hémorragique
+// [rcp]
+- Insuffisance rénale, hépatique ou cardiaque sévère
+// Cardiaque p. 33 ; SSPI p. 43
+- Arrêt chez un coronarien : risque d'infarctus et de thrombose de stent
++ Posologies (adulte)
+// [rcp]
+- Voie orale (entretien) :: 75 mg une fois par jour
+// [rcp]
+- Dose de charge (syndrome coronarien) :: 150 à 300 mg
+// [rcp]
+- Présentation :: sachets de 75, 160 et 300 mg
++ Délai et durée d'action
+// [rcp]
+- Délai :: rapide à forte dose ; 48 à 72 h à faible dose
+// [rcp]
+- Durée après l'arrêt :: 4 à 8 jours
+// [bible] p. 106
+- Hémorragie grave :: transfusion de plaquettes
++ Effets indésirables
+// [rcp]
+- Saignement, hémorragie digestive
+// [rcp]
+- Bronchospasme chez l'asthmatique sensible
+
+### Clopidogrel | Plavix® (antiagrégant)
++ Avant le bloc : arrêter ou poursuivre ?
+// Cardiaque p. 33 ; [gihp18]
+- Risque élevé :: Dernière prise à J−5
+// [revue]
+- Neurochirurgie intracrânienne :: Dernière prise à J−7
+// [revue]
+- Rachianesthésie, péridurale :: Pas sous clopidogrel ; possibles sous aspirine seule
+// [revue]
+- Pris seul :: Remplacement par l'aspirine 75 mg/j à discuter, plus de 7 jours avant
+// Cardiaque p. 33
+- Stent ou syndrome coronarien de moins d'un an :: Retarder le geste si possible ; garder l'aspirine
++ Mécanisme d'action
+// [rcp] ; [bible] p. 106
+- Bloque définitivement le récepteur P2Y12 des plaquettes : l'ADP ne les active plus
+// [rcp]
+- Doit être transformé par le foie : effet variable d'un patient à l'autre
++ Indications
+// [rcp]
+- Syndrome coronarien et stent, avec l'aspirine ; après infarctus, AVC ischémique, artérite
++ Contre-indications et précautions
+// [rcp]
+- Saignement évolutif ; insuffisance hépatique sévère
+// [rcp]
+- Oméprazole, ésoméprazole : diminuent son effet
++ Posologies (adulte)
+// [rcp]
+- Voie orale (entretien) :: 75 mg une fois par jour
+// [rcp]
+- Dose de charge :: 300 ou 600 mg
+// [rcp]
+- Présentation :: comprimés de 75 et 300 mg
++ Délai et durée d'action
+// [rcp]
+- Délai :: dès le premier jour, maximal entre le 3e et le 7e jour sans dose de charge
+// [rcp]
+- Durée après l'arrêt :: environ 5 jours ; une plaquette touchée l'est pour toute sa vie (7 à 10 jours)
+// [rcp] ; [bible] p. 106
+- Hémorragie grave :: transfusion de plaquettes
++ Effets indésirables
+// [rcp]
+- Saignement, hématome, hémorragie digestive
+
+### Prasugrel | Efient® (antiagrégant)
++ Avant le bloc : arrêter ou poursuivre ?
+// [gihp18] ; [bible] p. 106 ; [rcp]
+- Risque élevé :: Dernière prise à J−7
+// [revue]
+- Neurochirurgie intracrânienne :: Dernière prise à J−9
+// [revue]
+- Rachianesthésie, péridurale :: Pas sous prasugrel ; possibles sous aspirine seule
+// Cardiaque p. 33
+- Stent ou syndrome coronarien de moins d'un an :: Retarder le geste si possible ; garder l'aspirine
++ Mécanisme d'action
+// [rcp]
+- Bloque définitivement le récepteur P2Y12 des plaquettes, comme le clopidogrel
+// [bible] p. 106
+- Plus puissant, plus rapide et plus régulier que le clopidogrel : il fait davantage saigner
++ Indications
+// [rcp]
+- Syndrome coronarien traité par angioplastie, avec l'aspirine
++ Contre-indications et précautions
+// [rcp]
+- Antécédent d'AVC ou d'AIT ; saignement actif ; insuffisance hépatique sévère
+// [rcp]
+- Déconseillé dès 75 ans
++ Posologies (adulte)
+// [rcp]
+- Dose de charge :: 60 mg
+// [rcp]
+- Voie orale (entretien) :: 10 mg une fois par jour ; 5 mg dès 75 ans ou si moins de 60 kg
+// [rcp]
+- Présentation :: comprimés de 10 mg
++ Délai et durée d'action
+// [rcp]
+- Délai :: 15 à 30 min après la dose de charge
+// [rcp]
+- Durée après l'arrêt :: au moins 7 jours
+// [rcp] ; [bible] p. 106
+- Hémorragie grave :: transfusion de plaquettes
++ Effets indésirables
+// [rcp] ; [bible] p. 106
+- Saignement, plus fréquent qu'avec le clopidogrel
+
+### Ticagrélor | Brilique® (antiagrégant)
++ Avant le bloc : arrêter ou poursuivre ?
+// Cardiaque p. 33 ; [gihp18] ; [rcp]
+- Risque élevé :: Dernière prise à J−5
+// [revue]
+- Neurochirurgie intracrânienne :: Dernière prise à J−7
+// [revue]
+- Rachianesthésie, péridurale :: Pas sous ticagrélor ; possibles sous aspirine seule
+// Cardiaque p. 33
+- Stent ou syndrome coronarien de moins d'un an :: Retarder le geste si possible ; garder l'aspirine
++ Mécanisme d'action
+// [rcp]
+- Bloque le récepteur P2Y12 des plaquettes de façon réversible, sans transformation par le foie
+// [bible] p. 106
+- Effet plus fort et plus constant que le clopidogrel
++ Indications
+// [rcp]
+- Syndrome coronarien, avec l'aspirine ; après un infarctus chez un patient à haut risque
++ Contre-indications et précautions
+// [rcp]
+- Antécédent d'hémorragie intracrânienne ; saignement actif ; insuffisance hépatique sévère
+// [rcp]
+- Prudence : asthme, BPCO, bradycardie
++ Posologies (adulte)
+// [rcp]
+- Dose de charge :: 180 mg
+// [rcp]
+- Voie orale (entretien) :: 90 mg deux fois par jour pendant 12 mois ; 60 mg deux fois par jour au-delà
+// [rcp]
+- Présentation :: comprimés de 90 mg
++ Délai et durée d'action
+// [rcp]
+- Délai :: 30 min ; effet maximal 2 à 4 h après la dose de charge
+// [rcp]
+- Demi-vie :: 7 h, et 8,5 h pour son dérivé actif
+// [rcp] ; [bible] p. 106
+- Hémorragie grave :: pas d'antidote ; les plaquettes transfusées sont bloquées à leur tour
++ Effets indésirables
+// [rcp]
+- Saignement ; essoufflement fréquent, sans atteinte du poumon
+// [rcp]
+- Bradycardie, pauses
+
+### Protamine | Protamine Choay® (antidote de l'héparine)
++ Mécanisme d'action
+// [rcp]
+- Se lie à l'héparine et forme un complexe inactif : neutralisation immédiate
+// [rcp]
+- Seule, ou en excès, elle est elle-même anticoagulante
++ Indications
+// [rcp]
+- Hémorragie ou fin de geste sous {{heparine|héparine}}
+// [rcp]
+- Surdosage en {{hbpm|HBPM}} : effet partiel (50 à 60 % de l'activité anti-Xa)
++ Contre-indications et précautions
+// [rcp]
+- Allergie à la protamine, y compris celle de l'insuline NPH ; moyens de réanimation prêts
+// Allergique p. 10 ; [rcp]
+- Allergie au poisson : protamine autorisée ; le RCP appelle à la vigilance
+// [rcp]
+- Sans effet sur le fondaparinux et les AOD
++ Posologies (adulte)
+// [rcp]
+- IV lente :: sur 10 min
+// [rcp]
+- Dose :: 1 mL (1 000 UAH) neutralise 1 000 UI d'héparine ; tenir compte du temps écoulé depuis l'injection
+// [rcp]
+- Maximum par injection :: 5 000 UAH (50 mg, soit 5 mL)
+// [rcp]
+- Après l'énoxaparine :: 1 mg pour 100 UI si moins de 8 h ; 0,5 mg au-delà ; inutile après 12 h
+// [rcp]
+- Présentation :: 1 000 UAH/mL
++ Délai et durée d'action
+// [rcp]
+- Délai :: immédiat ; contrôler la coagulation
++ Effets indésirables
+// [rcp]
+- Hypotension et bradycardie, surtout si injection rapide
+// [rcp]
+- Choc anaphylactique ; hypertension pulmonaire aiguë ; œdème pulmonaire
+
+### Vitamine K | Vitamine K1 Cheplapharm® (antidote des AVK)
++ Mécanisme d'action
+// [rcp]
+- Permet au foie de fabriquer de nouveau les facteurs II, VII, IX et X
+// [rcp]
+- Pas d'effet immédiat, même en IV : en urgence, associer le {{ppsb|PPSB}}
++ Indications
+// [rcp] ; [rfe] p. 17
+- Surdosage en {{avk|AVK}} ; INR trop haut la veille d'une opération
+// [rcp]
+- Carence en vitamine K (malabsorption, nutrition parentérale, antibiothérapie prolongée)
++ Contre-indications et précautions
+// [rcp]
+- Allergie au produit, à l'arachide ou au soja
+// [rcp]
+- Dose trop forte : AVK inefficaces pendant plusieurs jours ensuite
+// [rcp]
+- Pas d'intramusculaire chez un patient sous AVK (hématome)
++ Posologies (adulte)
+// [rfe] p. 17
+- Veille d'une opération programmée :: 2 à 5 mg par voie orale
+// [rcp]
+- INR entre 6 et 10, sans saignement :: 1 à 2 mg par voie orale (cible 2 à 3)
+// [rcp]
+- INR ≥ 10, sans saignement :: 5 mg par voie orale
+// [rcp]
+- Hémorragie grave :: 10 mg par voie orale ou IV lente (1 h), avec le PPSB
+// [rcp]
+- Opération urgente :: 5 mg avec le PPSB
+// [rcp]
+- Présentation :: ampoule de 10 mg/1 mL, buvable et injectable
++ Délai et durée d'action
+// [rcp]
+- Délai :: 4 à 6 h
+// [bible] p. 109
+- Retour dans la zone voulue :: environ 24 h
++ Effets indésirables
+// [rcp]
+- Réaction anaphylactique, rare, surtout en IV
+
+### PPSB | Octaplex®, Confidex®, Kanokad® (concentré de complexe prothrombinique)
++ Mécanisme d'action
+// [rcp] ; [bible] p. 109
+- Apporte directement les facteurs II, VII, IX et X : correction en quelques minutes
+// [rcp]
+- Effet limité dans le temps : toujours avec la {{vitamine-k|vitamine K}} chez un patient sous AVK
++ Indications
+// [rcp]
+- Hémorragie grave ou opération urgente sous {{avk|AVK}}
+// [rcp] ; [bible] p. 107, 108
+- Hémorragie grave sous {{rivaroxaban|rivaroxaban}} ou {{apixaban|apixaban}}
++ Contre-indications et précautions
+// [rcp]
+- Octaplex, Confidex : antécédent de [[tih|TIH]] (ils contiennent de l'héparine)
+// [rcp]
+- Risque de thrombose
+// [rcp]
+- Médicament dérivé du sang : noter le nom et le numéro de lot
++ Posologies (adulte)
+// [rcp]
+- INR de 2 à 4 :: 25 UI/kg
+// [rcp]
+- INR de 4 à 6 :: 35 UI/kg
+// [rcp]
+- INR > 6 :: 50 UI/kg
+// [rcp]
+- Au-delà de 100 kg :: garder la dose de 100 kg
+// [rcp] ; [bible] p. 109
+- Contrôle :: INR à 30 min (complément si > 1,5), puis à 6 à 8 h
++ Délai et durée d'action
+// [rcp] ; [bible] p. 109
+- Délai :: 15 à 30 min
+// [rcp]
+- Durée :: 6 à 8 h
++ Effets indésirables
+// [rcp]
+- Thrombose, embolie pulmonaire
+// [rcp]
+- Réaction allergique
+
+### Idarucizumab | Praxbind® (antidote du dabigatran)
++ Mécanisme d'action
+// [rcp]
+- Fragment d'anticorps qui capte le {{dabigatran|dabigatran}} et lui seul
++ Indications
+// [rcp]
+- Patient sous dabigatran : opération urgente, ou hémorragie qui menace la vie
++ Contre-indications et précautions
+// [rcp]
+- Aucune contre-indication ; sans effet sur les autres anticoagulants
+// [rcp]
+- Intolérance au fructose : contient 4 g de sorbitol
+// [rcp]
+- Le risque de thrombose de la maladie de fond revient : reprendre un anticoagulant dès que possible
++ Posologies (adulte)
+// [rcp]
+- IV :: 5 g, soit 2 flacons de 2,5 g/50 mL, en 2 perfusions de 5 à 10 min ou en bolus
+// [rcp]
+- Insuffisance rénale :: pas d'adaptation
+// [rcp]
+- Reprise :: dabigatran 24 h après ; HBPM à tout moment si l'hémostase est bonne
++ Délai et durée d'action
+// [rcp]
+- Délai :: immédiat, dès la fin de la perfusion
+// [rcp]
+- Durée :: un rebond est possible dans les 24 h : seconde dose de 5 g si le saignement reprend
++ Effets indésirables
+// [rcp]
+- Réaction allergique possible
+
+@ Cours Patient cardiaque, Chirurgie urologique et Chirurgie digestive (UE 3.3) ; recommandations françaises 2026 (anticoagulants) et 2018 (antiagrégants) ; RCP (base publique des médicaments) ; bible de l'IADE
