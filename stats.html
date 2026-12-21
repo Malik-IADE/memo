@@ -732,12 +732,14 @@
     try {
       // Tout part en même temps ; la page ne s'affiche qu'une fois, quand tout est prêt.
       const [result, courses, annales, quizzes, noms] = await Promise.all([load(),
-        courseCount == null ? countCourses() : courseCount,
-        examCount == null ? countAnnales() : examCount,
-        quizCount == null ? countQuizzes() : quizCount,
-        ficheNoms == null ? loadFicheNoms() : ficheNoms,
+        // Relus aussi par « Actualiser » : une page laissée ouverte gardait l'ancien nombre d'annales, de cours ou de quiz.
+        // Lecture ratée : l'ancienne valeur reste.
+        courseCount == null || force ? countCourses() : courseCount,
+        examCount == null || force ? countAnnales() : examCount,
+        quizCount == null || force ? countQuizzes() : quizCount,
+        ficheNoms == null || force ? loadFicheNoms() : ficheNoms,
         DEMO || (collectiveData && !force) ? null : loadCollectiveStats()]);
-      courseCount = courses; examCount = annales; quizCount = quizzes; ficheNoms = noms;
+      courseCount = courses ?? courseCount; examCount = annales ?? examCount; quizCount = quizzes ?? quizCount; ficheNoms = noms ?? ficheNoms;
       // Résumé une fois les titres des fiches connus (avant, le premier affichage montrait « Fiche · sujet age »).
       last = { ...result, sum: summarize(result.hits), prevSum: summarize(result.prevHits) };
       renderDash();
@@ -812,7 +814,7 @@
   // Données collectives fictives pour ?demo (mêmes formes que la réponse du Worker).
   function demoCollective() {
     const list = [['annales/S1/2.1.html', 10.2], ['annales-nf/S1/2.2-2020-2022.html', 7.1], ['annales/S1/2.2-2013-2015.html', 13.4], ['annales/S1/3.3.html', 11.2], ['annales/S1/2.4.html', 15.8],
-      ['annales-nf/S1/2.3-2017-2019.html', 8.6], ['annales-nf/S1/3.1-2021-2023.html', 12.1], ['annales/S2/3.3-2022-2024.html', 9.4]];
+      ['annales-nf/S1/2.3-2017-2019.html', 8.6], ['annales-nf/S1/3.1-2021-2023.html', 12.1], ['annales/S2/3.3-2022-2024.html', 9.4], ['annales/S1/3.3-2023-2025.html', 12.6]];
     const exams = [], history = [];
     list.forEach(([exam, avg], k) => {
       let n = 0;
@@ -1587,7 +1589,7 @@
       ...names.map((n, i) => { const s2 = share(st, .3 / (1 + i * .35)); return { path: '/revision/' + n, count: tot(s2), stats: s2 }; }),
       ...names.map((n, i) => ({ path: '/cours/' + n, count: Math.round(tot(st) * .09 / (1 + i * .3)) })),
       ...[['3.1', .32], ['3.3', .22], ['2.2', .17], ['2.4', .09], ['2.3', .05], ['4.4', .04]].map(([u, f]) => ({ path: '/S1/' + u, count: Math.round(tot(st) * f) })),
-      ...[['S1/3.3-2022-2024', .08], ['S1/3.1-2013-2015', .06], ['S1/3.1-2022-2024', .05],
+      ...[['S1/3.3-2022-2024', .08], ['S1/3.3-2023-2025', .06], ['S1/3.1-2013-2015', .06], ['S1/3.1-2022-2024', .05],
         ['S1/2.2-2013-2015', .04], ['S2/3.3-2022-2024', .02]].map(([u, f]) => ({ path: '/annales/' + u, count: Math.round(tot(st) * f) })),
       ...[['S1/2.3-2017-2019', .05], ['S1/3.1-2021-2023', .04]].map(([u, f]) => ({ path: '/annales-nf/' + u, count: Math.round(tot(st) * f) })),
       ...[['/accueil', .9], ['/flashcards', .4], ['/annales', .3], ['/annales/S1', .22],
