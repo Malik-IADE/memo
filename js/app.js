@@ -308,12 +308,19 @@ const COLLECTIONS = {
 const readList = (key) => { try { return JSON.parse(localStorage.getItem(key)) || []; } catch { return []; } };
 const lists = Object.fromEntries(Object.entries(COLLECTIONS).map(([k, c]) => [k, readList(c.key)]));
 const annalesIn = (kind) => lists[kind] || [];
+// Collections dont la liste a été demandée au serveur (reçue ou non). Avant, une liste vide ou incomplète ne prouve
+// rien : à la toute première visite par un lien direct, l'écran attend au lieu de renvoyer vers l'accueil.
+const annalesLues = new Set();
+function attendreAnnales(titre) {
+  $app.innerHTML = `${topbarFolder('#/', titre)}<main class="page"><p class="hint center pad">Chargement…</p></main>`;
+}
 const annalesOf = (sem, ue, kind = 'annales') => annalesIn(kind).filter((a) => a.sem === sem && a.ue === ue);
 async function loadAnnales() {
   for (const [kind, c] of Object.entries(COLLECTIONS)) {
+    let changed = false;
     try {
       const res = await fetch(`${c.dir}/liste.txt`, { cache: 'no-cache' });
-      if (!res.ok) continue;
+      if (!res.ok) throw new Error(`liste ${res.status}`);
       const list = (await res.text()).split(/\r?\n/).map((l) => l.trim())
         .filter((l) => l && !l.startsWith('//'))
         .map((l) => {
@@ -322,12 +329,16 @@ async function loadAnnales() {
           return m ? { sem: m[1], ue: m[2], href: `${c.dir}/${file}`, label: label || `Annales de l'UE ${m[2]}` } : null;
         })
         .filter(Boolean);
-      const changed = JSON.stringify(list) !== JSON.stringify(lists[kind]);
+      changed = JSON.stringify(list) !== JSON.stringify(lists[kind]);
       lists[kind] = list;
       try { localStorage.setItem(c.key, JSON.stringify(list)); } catch {}
-      const v = route().view;
-      if (changed && (v === 'home' || COLLECTIONS[v]) && !modal.open) render();
     } catch { /* hors ligne : on garde la dernière liste connue */ }
+    annalesLues.add(kind);
+    // Écran en attente (« Chargement… ») : redessiné même si la liste n'est pas arrivée.
+    const v = route().view, attend = v === kind || v === 'annales-menu';
+    if ((changed && (v === 'home' || COLLECTIONS[v] || attend)) || (attend && !$app.querySelector('.folder-list'))) {
+      if (!modal.open) render();
+    }
   }
 }
 // Années couvertes, lues dans le titre : « Annales 2013-2015 UE 3.3 » → « 2013-2015 ».
@@ -996,7 +1007,7 @@ function fichesCta() {
 function renderAnnalesMenu() {
   session = null;
   const kinds = Object.keys(COLLECTIONS).filter((k) => annalesIn(k).length);
-  if (!kinds.length) { location.hash = '#/'; return; }
+  if (!kinds.length) { if (annalesLues.size < Object.keys(COLLECTIONS).length) attendreAnnales('Annales'); else location.hash = '#/'; return; }
   $app.innerHTML = `${topbarFolder('#/', 'Annales')}
     <main class="page">
       <ul class="folder-list">
@@ -1013,7 +1024,7 @@ function renderAnnalesMenu() {
 function renderAnnales(kind) {
   session = null;
   const all = annalesIn(kind);
-  if (!all.length) { location.hash = '#/'; return; }
+  if (!all.length) { if (!annalesLues.has(kind)) attendreAnnales(COLLECTIONS[kind].label); else location.hash = '#/'; return; }
   const c = COLLECTIONS[kind];
   const sems = [...new Set(all.map((a) => a.sem))].sort(byKey);
 
@@ -1035,7 +1046,7 @@ function renderAnnales(kind) {
 function renderAnnalesSem(sem, kind) {
   session = null;
   const as = annalesIn(kind).filter((a) => a.sem === sem);
-  if (!as.length) { location.hash = `#/${kind}`; return; }
+  if (!as.length) { if (!annalesLues.has(kind)) attendreAnnales(semLabel(sem)); else location.hash = `#/${kind}`; return; }
   const c = COLLECTIONS[kind];
   const ues = [...new Set(as.map((a) => a.ue))].sort(byKey);
 
@@ -1052,7 +1063,7 @@ function renderAnnalesSem(sem, kind) {
 function renderAnnalesUE(sem, ue, kind) {
   session = null;
   const as = annalesOf(sem, ue, kind);
-  if (!as.length) { location.hash = `#/${kind}/${enc(sem)}`; return; }
+  if (!as.length) { if (!annalesLues.has(kind)) attendreAnnales(ueLabel(ue)); else location.hash = `#/${kind}/${enc(sem)}`; return; }
   const c = COLLECTIONS[kind];
   // Tentative interrompue (gardée par js/reprise-annale.js dans chaque annale).
   let enCours = {};
