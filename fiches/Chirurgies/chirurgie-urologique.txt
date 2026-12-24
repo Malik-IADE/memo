@@ -1,0 +1,111 @@
+// Source : cours « Chirurgie urologique » (UE 3.3), PDF avec notes (« p. » = page du PDF).
+// Autre cours : Positions chirurgicales (« Positions p. »), UE 3.1. Compléments : carnet magique p. 99 à 107 ([carnet]), bible p. 26-31 (2e partie, [bible]).
+// Écartés car contraires au cours : antibioprophylaxie de la RTUV et ECBU avant toute chirurgie (carnet, bible) ; pas de dexaméthasone chez le diabétique (bible) ;
+// azathioprine et ciclosporine (bible) ; remplissage de 6 à 10 mL/kg/h (carnet).
+// Non repris : épidémiologie, techniques de l'adénome, molécules et doses d'antibiotiques, économie du robot, RAAC en service.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire.
+# Fiche – Chirurgie urologique
+
+## Respiratoire
+// p. 25
+- Lombotomie : poumon du dessous comprimé, atélectasies :: PEP, SpO2, pressions suivies après la cassure de la table
+// p. 65, 93, 94, 96
+- Prostate au robot, tête en bas : hypercapnie, larynx gonflé :: Pente de 20° au plus, sonde recontrôlée, extubation prudente
+
+## Cardiovasculaire
+// p. 22 ; [carnet] p. 100
+- Jambes levées : surcharge ; jambes baissées : PA qui chute :: Une jambe à la fois, PA contrôlée entre les deux
+// p. 25 ; Positions p. 43
+- Billot de lombotomie : veine cave comprimée :: Monter doucement ; si la PA chute, redescendre
+// p. 50, 57
+- Irrigation absorbée, même du sérum physiologique : surcharge, OAP :: Entrées et sorties comparées ; alerte à 1 L d'écart
+
+## Thromboembolique
+// p. 16 à 18
+- Cystectomie, curage, rein à ciel ouvert : thrombose (jusqu'à 4 %) :: Compression pneumatique et {{hbpm|HBPM}}, 4 semaines si cancer
+// p. 36, 38
+- Tumeur dans la veine rénale ou la veine cave : embolie :: Manipulation annoncée ; EtCO2, SpO2 et PA surveillées
+// p. 18
+- {{hbpm|HBPM}} et péridurale : hématome :: 12 h entre l'HBPM et la ponction ou le retrait ; 4 h avant de reprendre
+
+## Neurologique
+// p. 49, 53, 55
+- Bâillements, agitation, vision trouble pendant la résection :: Penser [[turp|TURP syndrome]] : faire arrêter, oxygène, natrémie
+// p. 53, 56
+- Convulsions ou coma sur sodium effondré :: NaCl 3 %, 150 mL en 20 min ; +10 mmol/L au plus en 24 h
+
+## Rénal et urinaire
+// p. 31
+- Dialysé : potassium, volémie, fistule :: Kaliémie récente ; ni brassard ni perfusion sur le bras de la fistule
+// p. 31, 37, 41
+- Rein unique ou greffon : aggravé par l'hypotension et les {{ketoprofene|AINS}} :: PA maintenue, pas de produit toxique pour le rein, diurèse suivie
+// p. 48
+- Caillots dans la sonde après une résection :: Lavage continu ; urines claires mais débit faible = sonde bouchée
+// p. 49, 67 ; [carnet] p. 99
+- Vessie perforée : douleur d'épaule ou du ventre :: Faire arrêter l'irrigation ; sous rachianesthésie, le patient peut le signaler
+// [carnet] p. 105
+- Obstacle levé : flot d'urines, hypovolémie :: Diurèse horaire, ions et pertes compensés
+
+## Hématologique
+// p. 14, 36, 61, 62
+- Rein (20 % du débit cardiaque), prostate ouverte (jusqu'à 2 L) :: 2 voies, hémoglobine, groupage, accélérateur-réchauffeur
+// p. 14, 48
+- Sang dilué dans l'irrigation : pertes sous-estimées :: Couleur du liquide, PA, fréquence, hémoglobine répétée
+
+## Thermique
+// p. 46, 52
+- Litres d'irrigation froide :: Liquides et patient réchauffés, température suivie
+
+## Infectieux
+// p. 10 à 12
+- Urines colonisées : bactériémie pendant la résection :: Résultat de l'ECBU vérifié ; antibiotique commencé 48 h avant
+// p. 9, 79 ; [carnet] p. 105
+- Urines infectées sous pression (pyélonéphrite obstructive) :: Drainer en urgence ; antibiotique, vasopresseur prêt, [[types-de-choc|choc septique]]
+// p. 88
+- Irrigation sous pression dans le rein : sepsis après le geste :: Fièvre, frissons, PA et fréquence suivis en SSPI
+
+## Pharmacologie
+// p. 62
+- Bleu de méthylène : SpO2 faussement basse :: Moment de l'injection noté ; regarder le patient et la courbe
+// p. 85
+- Laser dans l'uretère : un mouvement perce la paroi :: Immobilité complète pendant le tir
+
+## Peau et squelette
+// p. 23
+- Jambières plus de 2 h : [[syndrome-loges|syndrome des loges]], nerfs étirés :: Appuis larges, flexion modérée, durée surveillée
+// p. 26, 27
+- Lombotomie : hanche, côtes, nerf fibulaire, [[plexus-brachial|plexus brachial]] :: Gel sous les appuis ; bras du dessus sans traction
+
+## Installation
+// p. 95, 96
+- Robot : bras cachés, aucune réinstallation possible :: 2 voies avec prolongateurs, matelas antiglisse sans drap, yeux protégés
+// p. 28, 63
+- Table cassée, bassin en avant : sang dans les jambes, racines étirées :: PA et pressions suivies après l'installation ; bras et appuis vérifiés
+
+## Postopératoire
+// p. 48
+- Sonde vésicale : envie d'uriner, spasmes :: Vérifier d'abord que la sonde coule ; expliquer, soulager
+// p. 45, 74
+- Cystectomie, prostate ouverte : douleur, saignement, diurèse :: Péridurale ou {{morphine|morphine}} intrathécale ; surveillance rapprochée 24 h
+
+## Selon l'intervention
+// p. 46 à 57
+- Résection de prostate (RTUP) : irrigation, saignement caché :: Rachianesthésie utile pour parler au patient ; règle des « 3 × 60 »
+// p. 67
+- Résection de vessie (RTUV) : geste court, patient fragile :: Perforation et saignement à guetter ; opérations souvent répétées
+// p. 70, 71, 74
+- Cystectomie : 4 h ou plus, saigne puis reconstruit :: Cathéter artériel, 2 voies, réchauffement, voie centrale selon les suites
+// p. 34, 37
+- Rein partiel : plus de complications que le rein entier (20 %) :: Saignement prévu au bloc et après ; diurèse et créatinine
+// p. 38
+- Tumeur dans la veine cave : hémorragie majeure :: Cathéters artériel et central, transfusion rapide, réanimation
+// p. 41
+- Greffe de rein : greffon fragile au déclampage :: Volémie et PA correctes avant de déclamper ; solutés balancés
+// p. 9
+- Torsion du testicule : risque de le perdre après 6 h :: Anesthésie générale sans délai
+// p. 84
+- Calcul du rein par la peau, à plat ventre : saignement, sepsis :: Intubation, 2 voies ; colonisation des urines traitée avant
+// p. 76
+- Lithotripsie : ondes douloureuses, colique néphrétique après :: Sédation légère surveillée ; ondes calées sur l'ECG
+
+@ Cours Chirurgie urologique (UE 3.3) ; complément : carnet magique

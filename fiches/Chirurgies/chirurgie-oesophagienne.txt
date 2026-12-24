@@ -1,0 +1,72 @@
+// Source : cours « Chirurgie œsophagienne » (UE 3.3), PDF sans notes (« p. » = page du PDF ; p. 27, 28 et 34 en image, relues à l'œil).
+// Autre cours : Chirurgie digestive, partie œsophage (« Dig p. »), UE 3.3. Complément : carnet magique p. 96-97, chirurgie thoracique ([carnet]).
+// Écartés : CPAP du poumon exclu sans chiffre (5 cmH2O ici, 2 dans le cours Digestive) ; PEP de 5 retenue (Digestive : 5 à 10).
+// Non repris : épidémiologie, évaluation et préhabilitation en consultation, nutrition en service.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire.
+# Fiche – Chirurgie œsophagienne
+
+## Respiratoire
+// p. 32 à 34
+- [[vup|Un seul poumon ventilé]] : hypoxie, poumon agressé :: 4 à 5 mL/kg, PEP 5 cmH2O, FiO2 la plus basse pour SpO2 > 92 %
+// Dig p. 111 ; [carnet] p. 97
+- Sonde à double lumière déplacée au changement de position :: Position contrôlée au fibroscope après la pose et le retournement
+// p. 11, 40, 41, 45
+- Complications pulmonaires : 30 % des opérés :: Extuber au bloc si possible, VNI et kinésithérapie dès le jour même
+// p. 39
+- Plèvre ouverte : pneumothorax :: Pressions, SpO2 et auscultation suivies ; drain
+
+## Digestif
+// p. 49, 50
+- Méga-œsophage : œsophage plein malgré le jeûne, inhalation :: Vidange par sonde avant ; [[isr|séquence rapide]] dans tous les cas
+// p. 53
+- Reflux opéré (Nissen) : inhalation :: Jeûne respecté, anti-H2, séquence rapide
+// p. 55
+- Zenker : poche pleine, percée par une sonde :: Pas de sonde gastrique ; séquence rapide au {{rocuronium|rocuronium}}
+// p. 26, 27, 41
+- Tube gastrique mal irrigué à son extrémité : fistule (10 %) :: Pas d'hypotension, surtout quand la péridurale se met en charge
+
+## Cardiovasculaire
+// p. 12, 39
+- Cœur et veine cave comprimés par le chirurgien : PA ↓, extrasystoles :: Volémie correcte avant ce temps ; prévenir le chirurgien
+// p. 35 à 37
+- Surcharge en perfusions : pneumopathie, fistule :: Moins de 30 mL/kg, prise de poids nulle au bloc ; soluté balancé
+// p. 26
+- Débit à surveiller sans Doppler œsophagien ni ETO (impossibles) :: Cathéter artériel : variations de pression pulsée et du VES
+// p. 42 ; Dig p. 56
+- Péridurale : vasodilatation, hypotension :: Vasopresseur plutôt que remplissage répété
+// p. 12
+- Nerf vague lésé : tachycardie, troubles du rythme :: Rythme surveillé au bloc, en SSPI et en réanimation
+
+## Hématologique
+// p. 9, 39
+- Saignement de 500 à 800 mL, transfusion fréquente :: Groupage à jour, voies de bon calibre, accélérateur-réchauffeur
+
+## Thermique
+// Dig p. 110
+- Opération de 6 à 8 h, thorax et ventre ouverts :: Réchauffement et température en continu ; trop froid = pas d'extubation
+
+## Infectieux
+// p. 25
+- Chirurgie de plus de 4 h : antibiotique épuisé :: Heure de l'injection notée, réinjection à 4 h
+// p. 56, 58
+- Œsophage perforé : sepsis, mortalité de 40 à 50 % :: Traiter comme un [[types-de-choc|état de choc]] ; garder les deux poumons ventilés
+
+## Pharmacologie
+// p. 29
+- Toux ou mouvement pendant la dissection :: Curarisation profonde mesurée, profondeur suivie au BIS
+
+## Installation
+// Dig p. 106, 108
+- Position changée en cours d'opération (ventre, puis thorax) :: Sonde, voies et appuis revérifiés à [[mobilisation|chaque mouvement]]
+
+## Postopératoire
+// p. 30, 38, 42
+- Douleur : pas de toux, pas d'extubation :: Péridurale thoracique ou bloc paravertébral ; 1 péridurale sur 5 échoue
+// p. 43
+- Reflux dans les poumons :: Proclive à 45°, sonde gastrique en aspiration 48 h
+// p. 11, 55
+- Nerf récurrent lésé : voix rauque, fausses routes :: Voix, toux et déglutition vérifiées avant de donner à boire
+// p. 12 ; Dig p. 112
+- Drain laiteux : canal thoracique blessé :: Alerter ; pertes d'eau importantes à compenser
+
+@ Cours Chirurgie œsophagienne et digestive (UE 3.3) ; complément : carnet magique

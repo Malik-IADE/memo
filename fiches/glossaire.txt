@@ -1169,3 +1169,243 @@
 - 1 ou 2 facteurs : deux antiémétiques de classes différentes
 - 3 ou 4 facteurs : trois à quatre antiémétiques
 - Dans tous les cas : épargne morphinique, pas de protoxyde d'azote
+
+// ---------- Chirurgies (24 déc. 2026) : cours UE 3.3, compléments carnet et bible signalés dans la source ----------
+
+== pneumoperitoine | Pneumopéritoine
+@ Cours Chirurgie cœlioscopique, p. 20 à 25, 31 et 36 (UE 3.3)
+> CO2 insufflé dans le ventre pour créer l'espace de travail : la pression monte dans l'abdomen, puis dans le thorax.
+## Débit cardiaque selon la pression
+- 10 mmHg : −10 %
+- 15 mmHg : −15 %
+- 20 mmHg : −25 %
+- 25 mmHg : −40 %
+## Ce qui change
+- Retour veineux ↓, résistances vasculaires ↑ : la PA peut monter alors que le débit baisse
+- Compliance ↓ et pressions des voies aériennes ↑ (environ 30 %)
+- Rein et intestin moins perfusés ; pression intracrânienne ↑
+- Proclive : aggrave ; Trendelenburg : atténue
+## Repères
+- 10 à 12 mmHg en travail, 15 mmHg au plus
+- Mal toléré : baisser la pression, sinon exsuffler et discuter la conversion
+
+== co2-mal-place | CO2 insufflé au mauvais endroit
+@ Cours Chirurgie cœlioscopique, p. 24, 40 et 48 (UE 3.3)
+> L'EtCO2 monte sans se stabiliser malgré une ventilation adaptée : vérifier où va le gaz.
+## Où il peut aller
+- Sous la peau : crépitation, parfois jusqu'au cou et au visage
+- Sous le péritoine : l'espace de travail se réduit à l'écran
+- Dans le côlon : le ventre ne se gonfle pas comme prévu
+## Conduite
+- Prévenir le chirurgien, arrêter l'insufflation, replacer le trocart
+- Augmenter la ventilation minute, suivre l'EtCO2 et la tolérance
+- Le CO2 sous la peau disparaît seul en quelques heures
+- Voix, cou ou respiration modifiés : prudence avant d'extuber
+
+== ariscat | Score ARISCAT
+@ Cours Chirurgie digestive, p. 25 (UE 3.3)
+> Estime le risque de complication respiratoire après l'opération.
+## Patient
+- 51 à 80 ans : 3 ; plus de 80 ans : 16
+- SpO2 de 91 à 95 % : 8 ; 90 % ou moins : 24
+- Infection respiratoire de moins d'un mois : 17
+- Hémoglobine de 10 g/dL ou moins : 11
+## Opération
+- Incision abdominale haute : 15 ; thoracique : 24
+- Durée de 2 à 3 h : 16 ; plus de 3 h : 23
+- Urgence : 8
+## Résultat
+- Moins de 26 : risque faible (1,6 %)
+- 26 à 44 : intermédiaire (13 %)
+- 45 ou plus : élevé (42 %)
+
+== ileus | Iléus postopératoire
+@ Cours Chirurgie digestive, p. 31, 48 et 132 (UE 3.3)
+> L'intestin s'arrête pendant un temps après la chirurgie : réflexe et inflammation.
+## Durée habituelle
+- Grêle : 6 à 12 h
+- Estomac : 24 h
+- Côlon et rectum : 3 à 5 jours
+## Ce qui l'aggrave
+- Morphiniques
+- Surcharge en perfusions
+## Ce qui aide
+- Cœlioscopie ; péridurale si laparotomie
+- Pas de sonde gastrique systématique, boissons dès J0
+- Gomme à mâcher, marche précoce
+- La lidocaïne IV n'a pas d'effet sur l'iléus
+
+== peritonite | Péritonite : choc septique et source
+@ Cours Chirurgie digestive, p. 115 à 119 (UE 3.3)
+> Trois réflexes dès l'arrivée : remplissage, {{noradrenaline|noradrénaline}}, antibiotiques. Puis contrôler la source au plus vite.
+## Avant l'induction
+- Hémocultures, puis antibiotiques en moins d'une heure si choc
+- Cristalloïdes balancés : environ 30 mL/kg, puis selon la réponse
+- {{noradrenaline|Noradrénaline}} en premier, PAM ≥ 65 mmHg
+- Aspiration gastrique
+## Induction
+- [[isr|Séquence rapide]], hypnotique titré, {{noradrenaline|noradrénaline}} déjà en route
+- Un sujet jeune compense : une PA normale ne rassure pas
+## Pendant l'opération
+- Lavage au sérum physiologique réchauffé
+- Lactates, diurèse, pression artérielle invasive
+- Réanimation prévue ensuite
+
+== vup | Ventilation unipulmonaire
+@ Cours Chirurgie œsophagienne, p. 32 à 34, et Chirurgie digestive, p. 111 (UE 3.3)
+> Un poumon est exclu pour libérer le champ opératoire ; l'autre assure seul la ventilation.
+## Matériel
+- Sonde à double lumière, ou bloqueur bronchique dans une sonde classique
+- Position contrôlée au fibroscope
+## Réglages
+- Volume courant : 4 à 5 mL/kg de poids idéal
+- PEP : 5 cmH2O
+- FiO2 la plus basse qui garde une SpO2 > 92 %
+- Hypercapnie modérée acceptée
+## Si la SpO2 baisse
+- Vérifier la sonde
+- Recruter le poumon ventilé si SpO2 < 90 %
+- CPAP sur le poumon exclu
+- Sinon, prévenir et reprendre la ventilation des deux poumons
+
+== garrot | Garrot pneumatique
+@ Cours Chirurgie orthopédique, p. 60 à 71 (UE 3.3) ; complément : carnet magique, p. 94
+> Champ sans sang, au prix d'une compression et d'une ischémie qui se comptent en minutes.
+## Avant de gonfler
+- Antibiotique 10 à 15 min avant
+- Peau protégée, aucun pli, brassard à la bonne taille
+- Prudence : artérite, pontage, thrombose veineuse, drépanocytose, fistule de dialyse, neuropathie
+## Pression
+- Bras : PA systolique + 100 mmHg
+- Jambe : PA systolique + 150 mmHg
+- 350 mmHg au plus
+## Durée
+- 60 min visées, 2 h au plus ; heure notée
+- Au-delà de 3 h : muscle détruit ; de 5 h : nerf
+## Au gonflage
+- 400 à 500 mL de sang reviennent vers le cœur
+- Après 30 à 60 min : douleur, PA et fréquence ↑
+## Au lâcher
+- PA ↓, EtCO2 ↑, potassium et acidité ↑, température ↓
+- Emboles possibles ; pouls du membre à vérifier
+
+== scellement | Syndrome de scellement osseux
+@ Cours Chirurgie orthopédique, p. 76 à 89 (UE 3.3)
+> Sous la pression, moelle, graisse, air et ciment passent dans les veines : cœur droit débordé en quelques instants.
+## Quand
+- Ciment, insertion de la tige, réduction de l'articulation, lâcher du garrot
+- Tout de suite, ou jusqu'à 15 min après
+## Signes
+- Sous anesthésie générale : EtCO2 qui chute d'un coup
+- Sous rachianesthésie : agitation, malaise, essoufflement
+- SpO2 ↓, PA ↓, arrêt cardiaque
+## Gravité
+- Grade 1 : SpO2 < 94 % ou PA systolique −20 %
+- Grade 2 : SpO2 < 88 %, PA systolique −40 % ou perte de conscience
+- Grade 3 : collapsus, réanimation cardiopulmonaire
+## Avant le ciment
+- FiO2 ↑, pas de protoxyde d'azote, normovolémie, vasopresseur prêt
+- Le chirurgien prévient, lave et aspire le fût
+## Pendant l'accident
+- FiO2 100 %, vasopresseur, remplissage prudent (cœur droit déjà dilaté)
+- Échographie cardiaque ; soins intensifs 24 h
+## Plus de risque si
+- Tige longue, reprise, prothèse de genou à charnière, vertébroplastie
+- Sujet âgé, ostéoporose, métastase, HTAP
+
+== epargne-sanguine | Épargne sanguine
+@ Cours Chirurgie orthopédique, p. 55 et 56, et Processus d'anesthésie, p. 36 (UE 3.3 et 3.1)
+> Réduire la transfusion : arriver avec assez d'hémoglobine, perdre moins, transfuser au bon moment.
+## Avant
+- Hémoglobine visée : plus de 13 g/dL
+- Fer IV, EPO
+## Au bloc
+- {{acide-tranexamique|Acide tranexamique}}, par voie IV ou locale
+- Température et pression artérielle normales
+- Récupération du sang (Cell Saver®, redon récupérateur)
+- PA basse volontaire : seulement si le terrain le permet (coronarien : danger)
+## Après
+- Seuils de transfusion respectés, hémoglobine contrôlée
+
+== turp | TURP syndrome
+@ Cours Chirurgie urologique, p. 50 à 57 (UE 3.3)
+> Le liquide d'irrigation passe dans le sang : trop de volume, sodium dilué, et toxicité du glycocolle.
+## Quand y penser
+- Résection de prostate ou de vessie, chirurgie percutanée du rein
+- Surtout avec le glycocolle (monopolaire) ; rare avec le sérum physiologique, où reste la surcharge
+- Signes possibles dès 1 L absorbé, presque constants à 3 L
+## Premiers signes
+- Bâillements, agitation, nausées, vision trouble
+- Puis HTA, bradycardie, cyanose
+- Grave : convulsions, coma, choc
+## Conduite
+- Arrêter la résection
+- Oxygène, soutien de la circulation, réchauffement
+- Natrémie en urgence ; sévère sous 120 mmol/L
+- Signes graves : NaCl 3 %, 150 mL en 20 min, à répéter selon la natrémie
+- Au plus +10 mmol/L en 24 h
+- OAP : {{furosemide|furosémide}}
+## Prévenir : les « 3 × 60 »
+- Adénome de moins de 60 g
+- Résection de moins de 60 min
+- Poche à moins de 60 cm au-dessus de la prostate
+- Entrées et sorties comparées : alerte à 1 L d'écart
+
+== aldrete | Score d'Aldrete modifié
+@ Cours Chirurgie ambulatoire, p. 69 et 70 (UE 3.3)
+> Dit si le patient peut quitter la SSPI. Ne dit pas s'il peut rentrer chez lui.
+## Cinq critères, de 0 à 2
+- Mouvements : quatre membres, deux, aucun
+- Respiration : ample avec toux, limitée, apnée
+- PA par rapport à la référence : ± 20 %, 20 à 49 %, 50 % ou plus
+- Conscience : éveillé, réveillable à l'appel, ne répond pas
+- SpO2 : bonne à l'air, bonne avec oxygène, basse malgré l'oxygène
+## Seuil
+- 9 sur 10 ou plus
+
+== padss | PADSS (score de Chung)
+@ Cours Chirurgie ambulatoire, p. 71 à 75 (UE 3.3)
+> Dit si le patient peut rentrer chez lui le jour même.
+## Cinq critères, de 0 à 2
+- PA et fréquence : ± 20 %, 20 à 40 %, plus de 40 %
+- Marche : stable, avec aide, impossible
+- Nausées et vomissements : minimes, contrôlés, non contrôlés
+- Douleur : minime, contrôlable, non contrôlée
+- Saignement : minime, modéré, important
+## Seuil
+- 9 sur 10 ou plus, avec l'accord d'un médecin
+## Le score ne suffit pas
+- Somnolence, désaturation, saignement actif : pas de sortie
+- La miction n'est pas dans le score : à vérifier selon l'acte
+- Enfant : version Ped-PADSS
+
+== sedation | Niveaux de sédation
+@ Cours Hors bloc opératoire, p. 17, 26 et 27 (UE 3.3)
+> On passe d'un niveau à l'autre sans prévenir : la même dose peut endormir un patient et pas le suivant.
+## Quatre niveaux
+- Anxiolyse : répond normalement
+- Sédation modérée : répond à la voix ou au toucher, respire seul
+- Sédation profonde : répond à la douleur ; ventilation parfois insuffisante
+- Anesthésie générale : ne répond plus ; ventilation souvent à assister
+## Surveiller
+- Réponse à la voix, EtCO2, SpO2, PA, fréquence cardiaque
+## Avoir sous la main
+- Voie veineuse qui marche, oxygène, matériel d'intubation
+- Antidotes
+
+== thrombectomie | Thrombectomie : objectifs
+@ Cours Hors bloc opératoire, p. 36 à 44 (UE 3.3)
+> Rouvrir l'artère au plus vite sans laisser chuter la perfusion du cerveau.
+## Intuber plutôt si
+- Vigilance altérée, vomissements, agitation
+- Détresse respiratoire
+- AVC sévère (NIHSS ≥ 15), circulation postérieure, geste délicat
+## Pendant
+- Pas d'hypotension à l'induction : vasopresseur prêt
+- SpO2 ≥ 95 %
+- EtCO2 de 35 à 40 mmHg ; sous sédation, EtCO2 en continu
+- Glycémie : ni haute ni basse
+## Après
+- PA systolique de 130 à 160 mmHg si l'artère est rouverte, 130 à 180 sinon
+- Réveil rapide pour examiner ; toux et déglutition vérifiées
+- Ne pas répondre aux ordres peut venir d'une aphasie

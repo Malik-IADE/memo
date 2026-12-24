@@ -1,0 +1,90 @@
+// Source : cours « Chirurgie cœlioscopique » (UE 3.3), PDF avec notes (« p. » = page du PDF).
+// Autres cours : Chirurgie urologique, partie robot (« Uro p. »), Chirurgie digestive (« Dig p. »), UE 3.3. Compléments : carnet magique p. 62-63 ([carnet]), bible p. 20-25 (2e partie, [bible]).
+// Écartés car contraires au cours : EtCO2 qui monte dans le pneumothorax, hydroxyzine en prémédication (carnet, bible).
+// Non repris : indications, histoire, comparaisons d'études avec la laparotomie, embolie gazeuse en détail (fenêtre).
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire.
+# Fiche – Chirurgie cœlioscopique et robot
+
+## Respiratoire
+// p. 25, 28, 48
+- Diaphragme repoussé par le gaz : compliance ↓, pressions ↑ :: En volume, suivre les pressions ; en pression, suivre le volume délivré
+// p. 24, 48
+- EtCO2 qui monte puis se stabilise en 20 min : CO2 absorbé, c'est attendu :: Augmenter la ventilation minute selon l'EtCO2, sans forcer les pressions
+// p. 24, 40, 48
+- EtCO2 qui monte sans plateau : [[co2-mal-place|CO2 au mauvais endroit]] :: Palper (crépitation), prévenir, faire arrêter puis replacer l'insufflation
+// p. 29, 38
+- La carène remonte : [[intubation-selective|intubation sélective]] :: Ausculter après l'insufflation et la bascule ; retirer un peu la sonde
+// p. 39
+- Pneumothorax : pressions ↑, SpO2 ↓, un côté silencieux :: Faire exsuffler, discuter la conversion, drainer si besoin ; ne pas forcer
+// p. 29
+- Atélectasies des bases :: PEP pendant l'opération, recrutement après l'exsufflation
+
+## Digestif
+// p. 28, 30, 44
+- Régurgitation : ventre sous pression, tête en bas :: Sonde d'intubation à ballonnet ; vider l'estomac gonflé au masque
+
+## Cardiovasculaire
+// p. 20, 31
+- [[pneumoperitoine|Pneumopéritoine]] : le débit cardiaque baisse avec la pression :: 10 à 12 mmHg une fois les trocarts posés, 15 mmHg au plus
+// p. 22, 36
+- PA qui monte à l'insufflation, débit en baisse malgré tout :: Approfondir l'hypnose et l'analgésie avant de traiter la PA
+// p. 36
+- Chute de PA à l'insufflation, surtout si hypovolémie :: Lire la pression du ventre, la baisser ; revoir position, volémie, vasopresseur
+// p. 37
+- Péritoine étiré : bradycardie, parfois arrêt :: Faire arrêter le geste, atropine ; endormir assez avant d'insuffler
+// p. 41, 42
+- [[embolie-gazeuse|Embolie de CO2]], surtout au premier trocart :: EtCO2 qui chute : arrêt, exsufflation, FiO2 100 %
+// p. 47
+- Cœur ou poumons fragiles : variations brutales :: Pression artérielle invasive, conversion facile, SSPI prolongée
+
+## Thromboembolique
+// p. 43
+- Sang qui stagne dans les jambes, plus encore en proclive :: Bas ou compression pneumatique selon l'opération et le terrain
+
+## Neurologique
+// p. 8, 23
+- Pression dans le crâne ↑ :: Contre-indiqué si hypertension intracrânienne ; dérivation : valve vérifiée avant
+
+## Rénal et urinaire
+// p. 23 ; Dig p. 53
+- Rein comprimé et moins perfusé : peu d'urines :: Pression du ventre basse, volémie normale ; ne pas remplir sur ce seul signe
+
+## Hématologique
+// p. 31, 45
+- Premier trocart parfois à l'aveugle : plaie d'un gros vaisseau :: Voie de bon calibre, de quoi transfuser et ouvrir vite
+// p. 14, 34
+- Saignement veineux caché, révélé des heures après :: Pansements propres ne rassurent pas : PA, fréquence, douleur, hémoglobine
+
+## Thermique
+// p. 30 ; [carnet] p. 63
+- Refroidissement dès l'induction, même pour un geste court :: Couverture chauffante dès l'accueil, sonde de température
+
+## Pharmacologie
+// p. 28 ; Uro p. 95
+- Curarisation insuffisante : mauvaise exposition, mouvement :: Bloc mesuré pendant le geste ([[tof|PTC]]), TOF ≥ 0,9 avant d'extuber
+
+## Peau et squelette
+// p. 30, 44
+- Nerf fibulaire (jambières), [[plexus-brachial|plexus brachial]] (bras en croix) :: Appuis revus après la bascule ; pas de traction sur les bras
+
+## Installation
+// p. 30, 32 ; Uro p. 95, 96
+- Robot : patient inaccessible une fois les bras fixés :: Avant : 2 voies avec prolongateurs, appuis et [[yeux|yeux]] vérifiés
+// p. 5 ; Uro p. 90, 95
+- Instruments du robot fixes : un mouvement déchire :: Curarisation profonde jusqu'au retrait ; ne plus toucher à la table
+// p. 32, 45
+- Hémorragie sous robot : ouverture retardée :: Désarrimage d'urgence connu de toute l'équipe, répété en simulation
+// Uro p. 94, 96
+- Tête en bas longtemps : visage, langue et larynx gonflés :: Extubation prudente, réintubation plus difficile prévue
+
+## Postopératoire
+// p. 13, 33
+- Douleur de l'épaule droite : CO2 resté sous le diaphragme :: Exsufflation complète avant la remise à plat ; orifices infiltrés
+// p. 13, 33, 34
+- Douleur des deux épaules ou du ventre, malgré la {{morphine|morphine}} :: Penser hémopéritoine ou perforation : alerter, échographie
+// p. 33
+- Nausées et vomissements fréquents (70 %) :: {{dexamethasone|Dexaméthasone}} en prévention, {{ondansetron|ondansétron}} en traitement
+// p. 34
+- Hypercapnie qui dure après un gaz mal placé :: SSPI prolongée ; réveil et ventilation surveillés
+
+@ Cours Chirurgie cœlioscopique, urologique et digestive (UE 3.3) ; complément : carnet magique

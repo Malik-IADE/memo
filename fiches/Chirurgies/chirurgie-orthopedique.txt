@@ -1,0 +1,103 @@
+// Source : cours « Chirurgie orthopédique » (UE 3.3), PDF avec notes (« p. » = page du PDF).
+// Compléments : carnet magique p. 78, 94 et 95 ([carnet]), bible p. 5-13 (2e partie, [bible]).
+// Écartés car contraires au cours : durée de garrot de 90 min (bras) et 150 min (jambe) (carnet) : 60 min visées, 2 h au plus ; muscle atteint dès 40 min (bible) ;
+// antibiotique 30 min avant l'incision (bible) : dans l'heure.
+// Non repris : anatomie, classifications des fractures, parcours RAAC, rachianesthésie continue. Positions : fiches à part.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire.
+# Fiche – Chirurgie orthopédique
+
+## Respiratoire
+// p. 4 à 6
+- Fémur fracturé ou alésé : embolie de graisse et de moelle :: SpO2, EtCO2 et PA suivies à l'alésage et à l'enclouage
+// p. 13, 14
+- Polyarthrite, spondylarthrite : cou raide, [[id|intubation difficile]] :: Fibroscope ; mouvements du cou testés avec le patient éveillé
+
+## Digestif
+// p. 141
+- Traumatisme récent : [[estomac-plein|estomac plein]] :: [[isr|Séquence rapide]] si anesthésie générale, ou anesthésie locorégionale
+
+## Cardiovasculaire
+// p. 76, 77, 88
+- [[scellement|Ciment et tige]] : emboles, cœur droit débordé :: Avant : FiO2 ↑, pas de {{protoxyde-d-azote|N2O}}, normovolémie, vasopresseur prêt
+// p. 86, 87
+- EtCO2 qui chute, ou malaise sous rachianesthésie, à l'impaction :: FiO2 100 %, vasopresseur, remplissage prudent ; tout le monde prévenu
+// p. 65
+- PA et fréquence qui montent après 30 à 60 min de [[garrot|garrot]] :: Douleur du garrot : revoir durée et pression avec le chirurgien
+// p. 68 ; [carnet] p. 94
+- Garrot lâché : PA ↓, EtCO2 ↑, potassium ↑ :: Lâcher annoncé et progressif ; ventiler plus, vasopresseur prêt
+// p. 36, 124
+- Épaule en position assise : cerveau mal perfusé :: [[pa-cerveau|PA au niveau du cerveau]], brassard au bras, BIS
+// p. 176, 180
+- Rachianesthésie du sujet âgé : hypotension :: Dose réduite ou titrée ; traiter sans attendre toute baisse de PA
+
+## Thromboembolique
+// p. 24, 66, 68
+- Garrot de plus de 60 min, jambe immobile : thrombose :: Membre vidé de son sang avant de gonfler ; durée courte, lever précoce
+
+## Neurologique
+// p. 25, 168, 169, 179
+- Hanche du sujet âgé : confusion (30 %) :: Pas d'anticholinergique ni d'hydroxyzine, BIS ; lunettes et appareils rendus
+// p. 142
+- Humérus : nerf radial parfois déjà lésé par la fracture :: Examen noté avant l'anesthésie et avant le bloc
+
+## Hématologique
+// p. 2, 56, 120, 135
+- Os et rachis : saignement difficile à arrêter :: [[epargne-sanguine|Épargne sanguine]], {{acide-tranexamique|acide tranexamique}}, hémoglobine répétée
+// p. 103
+- Genou opéré sous garrot : saigne surtout après le lâcher :: Redon et hémoglobine suivis en SSPI
+
+## Thermique
+// p. 52, 168, 180
+- Table orthopédique, sujet âgé : vite froid, difficile à réchauffer :: Réchauffer dès l'accueil, température centrale suivie
+
+## Infectieux
+// p. 26, 60
+- Infection de prothèse : grave et longue :: Antibiotique dans l'heure avant l'incision, 10 à 15 min avant le garrot
+// p. 26, 120
+- Reprise de prothèse infectée : prélèvements faussés :: Attendre l'accord du chirurgien pour injecter l'antibiotique
+
+## Pharmacologie
+// p. 74
+- Ciment à la gentamicine : allergie :: Composition vérifiée avant l'ouverture
+// p. 135
+- Dure-mère ouverte (rachis) : anesthésique local dangereux :: Pas d'anesthésique local dans le cathéter de la plaie
+
+## Peau et squelette
+// p. 60, 63 à 66
+- Nerfs, muscles et peau écrasés sous le garrot :: Peau protégée sans pli, 60 min visées, 2 h au plus, heure notée
+// p. 147
+- Fracture de jambe : [[syndrome-loges|syndrome des loges]] masqué par un bloc dense :: Bloc discuté avec le chirurgien ; douleur qui augmente = alerte
+
+## Installation
+// p. 40, 135
+- Rachis à plat ventre : ventre comprimé, saignement ↑ :: Abdomen libre, yeux et sonde vérifiés avant les champs
+// p. 124, 127
+- Épaule : la traction déplace la tête et le corps :: Axe du cou, yeux et sonde revus pendant l'opération
+// p. 52
+- Traction : nerf pudendal écrasé par le contre-appui :: Appui large et rembourré, organes génitaux dégagés
+
+## Postopératoire
+// p. 65, 71
+- Membre mal irrigué après le garrot :: Pouls, couleur, chaleur, mobilité ; pansement pas trop serré
+// p. 25
+- Infarctus presque muet, favorisé par l'anémie :: Surveillance rapprochée, hémoglobine contrôlée
+// p. 24, 95, 103, 168
+- Douleur qui empêche de se lever :: Bloc ou infiltration, avec des antalgiques associés
+
+## Selon l'intervention
+// p. 168, 179, 180
+- Fracture de hanche : patient fragile, opéré vite :: Bloc fémoral, PAM à 70 % au moins de l'habituelle, température
+// p. 80, 95, 159
+- Prothèse de hanche cimentée, surtout après fracture :: Temps du ciment annoncé par le chirurgien, vasopresseur prêt
+// p. 80, 88, 107
+- Genou à charnière, tiges longues : scellement plus fréquent :: Cathéter artériel discuté, mêmes précautions que la hanche
+// p. 120
+- Reprise de prothèse : longue, très hémorragique :: Voies de gros calibre, sang prévu, récupération du sang discutée
+// p. 135
+- Rachis : long, hémorragique, accès limité :: Tout vérifier avant le retournement ; analgésie préparée
+// p. 127
+- Épaule : zone opérée au-dessus du cœur :: Penser à l'[[embolie-gazeuse|embolie gazeuse]] si l'EtCO2 chute
+// p. 80, 194
+- Vertébroplastie : ciment sous pression :: Mêmes signes et même conduite que pour une prothèse cimentée
+
+@ Cours Chirurgie orthopédique (UE 3.3) ; complément : carnet magique

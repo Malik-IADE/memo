@@ -1,0 +1,84 @@
+// Source : cours « Chirurgie ambulatoire » (UE 3.3), PDF avec notes (« p. » = page du PDF).
+// Autre cours : Chirurgie digestive (« Dig p. »), UE 3.3. Complément : bible p. 95 (2e partie, [bible]).
+// Écartés car contraires au cours : ASA 3 et habitation à plus d'une heure de l'établissement en contre-indication (bible).
+// Non repris : réglementation, organisation de l'unité, chiffres nationaux, appels de la veille et du lendemain.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire.
+# Fiche – Chirurgie ambulatoire
+
+## Respiratoire
+// p. 38, 57
+- [[saos|Apnées du sommeil]], obésité : respiration qui s'arrête après :: Épargne morphinique, appareil du patient apporté, SSPI prolongée
+// p. 50, 51 ; Dig p. 50
+- Sédation profonde ou curare résiduel :: Agents courts, [[tof|TOF]] ≥ 0,9 ; surveillance de la ventilation
+// p. 38, 62
+- Enfant enrhumé et fébrile :: Prévenir l'anesthésiste avant l'entrée en salle : report probable
+
+## Digestif
+// p. 36, 49
+- Jeûne non respecté ou trop long :: Heure du dernier repas redemandée ; liquides clairs jusqu'à 2 h ([[jeune|jeûne]])
+
+## Cardiovasculaire
+// p. 45, 71
+- Premier lever : malaise, chute :: Assis d'abord, boisson et collation, PA contrôlée, pas seul
+
+## Neurologique
+// p. 49, 51, 57
+- Somnolence, confusion du sujet âgé : sortie compromise :: {{propofol|Propofol}}, {{remifentanil|rémifentanil}} ou {{sevoflurane|sévoflurane}} ; pas de {{benzodiazepines|benzodiazépines}}
+// p. 65
+- Enfant agité au réveil : hypoxie, douleur ou saignement d'abord :: Chercher la cause avant de calmer ; agitation d'émergence en dernier
+
+## Rénal et urinaire
+// p. 43, 50, 71
+- Rétention d'urine : rachianesthésie, prostate, chirurgie anale :: Éviter la rachianesthésie si terrain ; échographie de vessie avant la sortie
+
+## Hématologique
+// p. 34, 43, 84
+- Saignement révélé après la sortie :: Pansement revu juste avant le départ ; signes d'alerte expliqués et écrits
+
+## Métabolique
+// p. 28, 57
+- Diabétique à jeun : hypoglycémie :: Opéré en premier, glycémie contrôlée
+
+## Thermique
+// p. 43, 56
+- Froid et frissons, même pour un geste court :: Réchauffer dès l'accueil et jusqu'en SSPI
+
+## Pharmacologie
+// p. 52, 56
+- Fin du bloc : douleur brutale à la maison :: Antalgique pris avant la levée du bloc, même sans douleur
+// p. 16, 50, 56
+- Bloc moteur : jambe qui lâche, bras blessé sans le sentir :: Bloc surtout sensitif, cannes ou écharpe, membre protégé
+// p. 51
+- [[toxicite-al|Anesthésiques locaux]] cumulés (bloc et infiltration) :: Dose totale calculée avec le chirurgien
+// p. 45
+- Douleur du thorax après un bloc : pneumothorax :: Pas de sortie ; examen, imagerie
+
+## Postopératoire
+// p. 69, 70
+- Quitter la SSPI trop tôt :: [[aldrete|Score d'Aldrete]] à 9 ou plus
+// p. 71, 73, 75
+- Rentrer chez soi trop tôt :: [[padss|PADSS]] à 9 ou plus et accord médical ; un doute l'emporte sur le score
+// p. 52
+- Pas de douleur couché, forte dès le lever :: Évaluer debout et à la marche ; antalgiques par la bouche commencés avant
+// p. 53, 55
+- Nausées et vomissements : sortie impossible :: [[apfel|Apfel]] dès le départ, 2 antiémétiques, peu de morphiniques
+// p. 35, 58
+- Personne pour raccompagner :: Vérifié avant l'induction ; un taxi ne remplace pas un accompagnant
+// p. 58
+- Douleur, vomissements, saignement ou somnolence qui durent :: Garder pour la nuit : la sécurité a fonctionné
+
+## Selon l'intervention
+// p. 34, 84
+- Thyroïde : hématome du cou, étouffement rapide :: Patient choisi, opéré tôt ; surveillé 2 h en SSPI, puis 4 h dans l'unité
+// p. 66, 79
+- Amygdales : l'enfant avale son sang :: Déglutitions répétées, pâleur, tachycardie : alerter ; pas de sortie
+// p. 43, 55, 71
+- Hernie : vomissements, rétention d'urine :: Paroi infiltrée, {{ketoprofene|AINS}} si possible, miction vérifiée
+// p. 26
+- Cholécystectomie : récupération plus longue :: Programmée tôt, marge gardée avant la fermeture
+// p. 16, 56
+- Genou sous bloc : ne tient pas debout :: Bloc qui épargne la force ; cannes essayées avant la sortie
+// p. 26, 35
+- Cataracte sous collyre : patient autonome :: Pas de sédation si possible ; seul au retour seulement si l'autre œil voit
+
+@ Cours Chirurgie ambulatoire et digestive (UE 3.3)

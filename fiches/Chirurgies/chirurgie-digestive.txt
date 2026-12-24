@@ -1,0 +1,107 @@
+// Source : cours « Chirurgie digestive » (UE 3.3), PDF avec notes (« p. » = page du PDF).
+// Compléments : carnet magique p. 61 ([carnet]), bible p. 14-19 (2e partie, [bible]).
+// Écartés car contraires au cours : lidocaïne IV contre l'iléus, apports de 4 à 6 mL/kg/h et compensation du jeûne (bible, carnet ; cours : 1 à 4 mL/kg/h) ;
+// pas d'antibioprophylaxie pour toute cholécystectomie (bible ; cours : seulement cœlioscopie sans facteur de risque).
+// Non repris : anatomie, techniques de résection, préhabilitation et RAAC en service, doses d'antibiotiques. Cœlioscopie et œsophage : fiches à part.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire.
+# Fiche – Chirurgie digestive
+
+## Respiratoire
+// p. 13, 20, 21, 26
+- Diaphragme freiné par l'incision et la douleur : hypoxémie, encombrement :: Analgésie efficace pour tousser et respirer ; lever précoce
+// p. 12, 16, 25
+- Incision haute (estomac, foie, pancréas) : volumes jusqu'à −60 % :: Risque estimé par le [[ariscat|score ARISCAT]] ; surveillance prolongée
+// p. 26
+- Atélectasies pendant l'opération :: 6 à 8 mL/kg de poids idéal, PEP d'au moins 5 cmH2O, recrutement
+// p. 24
+- Écarteurs, Trendelenburg : diaphragme gêné, pressions ↑ :: Prévenir le chirurgien ; revoir écarteurs, pente et réglages
+
+## Digestif
+// p. 90, 118, 119
+- Occlusion, péritonite : [[estomac-plein|estomac plein]] :: Aspiration gastrique avant l'induction, puis [[isr|séquence rapide]]
+// p. 31
+- [[ileus|Iléus]] prolongé par les morphiniques et la surcharge :: Épargne morphinique, perfusions limitées, pas de sonde gastrique d'office
+// p. 53, 56, 93, 110
+- Sutures digestives mal perfusées ou œdématiées : fuite, fistule :: PAM ≥ 65 mmHg, ni surcharge ni restriction
+
+## Cardiovasculaire
+// p. 8, 28, 57
+- Traction du péritoine ou des mésos, dilatation de l'anus : réflexe vagal :: Faire arrêter le geste, approfondir l'anesthésie, atropine si besoin
+// p. 27
+- Foie basculé, écarteurs, billot : retour veineux ↓, PA qui chute :: Regarder le champ, faire relâcher avant de remplir
+// p. 56, 57
+- Hypotension : cause à trouver avant de remplir :: BIS, fréquence, [[precharge-dependance|épreuve de remplissage]], puis {{noradrenaline|noradrénaline}}
+// p. 53, 54
+- Trop de perfusion (œdème) ou pas assez (rein) :: Cristalloïdes balancés, 1 à 4 mL/kg/h ; compenser les pertes réelles
+// p. 43
+- Péridurale thoracique : vasodilatation, pire si l'opération saigne :: Pertes suivies de près, vasopresseur prêt
+// p. 29
+- Phéochromocytome, tumeur carcinoïde : PA très instable :: Préparation spécifique décidée avant l'entrée en salle
+
+## Thromboembolique
+// p. 36, 37
+- Cancer du ventre ou du bassin : thrombose :: Compression pneumatique au bloc, puis {{hbpm|HBPM}} (4 semaines)
+
+## Rénal et urinaire
+// p. 30, 53
+- Rein sensible à l'hypotension, à l'hypovolémie et aux {{ketoprofene|AINS}} :: PAM ≥ 65 mmHg ; une diurèse basse seule ne veut pas dire hypovolémie
+
+## Hématologique
+// p. 81, 96, 100, 102
+- Rectum, estomac, pancréas, rate : gestes qui saignent :: 2 voies de bon calibre, groupage, hémoglobine, accélérateur-réchauffeur
+// p. 101
+- Grosse rate : plaquettes retenues, thrombopénie :: Plaquettes récentes connues avant l'incision
+
+## Thermique
+// p. 38, 73
+- Ventre ouvert, lavages, peu de peau à réchauffer :: Réchauffer patient, perfusions et liquide de lavage ; T° ≥ 36 °C
+// p. 39
+- Patient froid en fin d'opération :: Garder endormi et réchauffer ; extuber à partir de 36 °C
+// p. 22
+- Frissons au réveil : besoin en oxygène ↑, danger chez le coronarien :: Réchauffement actif continué en SSPI, SpO2 suivie
+
+## Infectieux
+// p. 34, 35
+- Tube digestif ouvert : infection de la plaie :: Antibiotique dans l'heure avant l'incision, réinjecté si l'opération dure
+// p. 115 à 117
+- [[peritonite|Péritonite]] : choc septique :: Antibiotiques en moins d'1 h, {{noradrenaline|noradrénaline}}, source contrôlée au plus vite
+// p. 118
+- Péritonite du sujet jeune : PA normale, effondrée à l'induction :: Hypnotique titré, {{noradrenaline|noradrénaline}} branchée avant
+
+## Pharmacologie
+// p. 40, 49 à 51
+- Paroi qui pousse, hoquet : exposition difficile :: Réinjecter d'après le [[tof|TOF]], pas à l'aveugle
+// p. 22, 50, 51
+- [[curarisation-residuelle|Curare]] ou morphinique résiduel : hypoxie au réveil :: TOF ≥ 0,9 au pouce avant d'extuber ; {{sugammadex|sugammadex}} ou {{neostigmine|néostigmine}}
+
+## Installation
+// p. 74, 83, 85
+- Côlon : Trendelenburg et roulis, bras inaccessibles :: Attaches, appuis et 2 voies vérifiés avant les champs
+// p. 27
+- Jambes redescendues trop vite : collapsus :: Une jambe, contrôle de la PA, puis l'autre
+
+## Postopératoire
+// p. 47, 48
+- Laparotomie : douleur forte, respiration bloquée :: Péridurale thoracique ; sinon blocs de paroi ou cathéter dans la plaie
+// p. 32, 33
+- Nausées et vomissements très fréquents :: Prévention pour tous, à plusieurs médicaments ([[apfel|Apfel]])
+// p. 120
+- Péritonite grave opérée :: Transfert en réanimation, traitements et surveillance continués
+
+## Selon l'intervention
+// p. 59, 60, 62
+- Hernie : courte, saigne peu :: Antibiotique seulement si plaque ; paroi infiltrée ou bloc
+// p. 65, 66
+- Cholécystectomie : artère cystique blessée :: Conversion possible à tout moment ; exsufflation complète
+// p. 79, 81
+- Côlon gauche (2 à 3 h), avec rectum (4 à 6 h) : plus long, saigne plus :: 2 voies, réchauffement, transfusion anticipée
+// p. 92, 96
+- Gastrectomie : estomac très vascularisé, plusieurs sutures :: Cathéter artériel, débit suivi ; analgésie prévue en cas de conversion
+// p. 100
+- Pancréas : long, hémorragique, douloureux, fistules :: Voies de gros calibre, péridurale, surveillance rapprochée
+// p. 101 à 103
+- Rate rompue : urgence hémorragique ; ensuite, risque d'infection grave :: Clampage rapide ; vaccins 2 semaines avant, ou après si urgence
+// p. 89, 90
+- Grêle : souvent une occlusion, étendue inconnue au départ :: Eau et ions corrigés, estomac vidé, opération longue prévue
+
+@ Cours Chirurgie digestive (UE 3.3)
