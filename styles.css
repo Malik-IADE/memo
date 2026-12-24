@@ -703,6 +703,9 @@ button.folder-row { width: 100%; border: 0; background: none; font: inherit; col
 /* Page derrière une fenêtre ouverte : immobile */
 html.sans-defilement, html.sans-defilement body { overflow: hidden; }
 dialog { overscroll-behavior: contain; }
+/* Dessin de la position, en haut de la fiche (toucher : agrandir) */
+.fiche-img { display: block; width: min(100%, 460px); margin: 0 auto; padding: 0; border: 0; border-radius: var(--radius); overflow: hidden; background: #fcfaf5; box-shadow: var(--shadow); cursor: zoom-in; }
+.fiche-img img { display: block; width: 100%; height: auto; }
 .fiche-legende { display: flex; gap: 16px; margin: 2px 4px -6px; font-size: .8rem; font-weight: 600; color: var(--muted); }
 .fiche-legende span { display: inline-flex; align-items: center; gap: 6px; }
 .fl-risque::before { content: "–"; color: var(--fiche-risque); font-weight: 800; }

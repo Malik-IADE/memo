@@ -117,12 +117,15 @@ function medicaments(f) {
 /* ---------- Lecture des fichiers ---------- */
 
 function parseFiche(text) {
-  const f = { title: '', sections: [], source: '' };
+  const f = { title: '', sections: [], source: '', img: null };
   let sec = null;
   for (const raw of text.split(/\r?\n/)) {
     const l = raw.trim();
     if (!l || l.startsWith('//')) continue;
-    if (l.startsWith('## ')) f.sections.push(sec = { name: l.slice(3).trim(), items: [] });
+    // « [img:paquets/…/x.webp] description » : dessin en haut de la fiche (chemins du site seulement)
+    const im = l.match(/^\[img:(paquets\/[\w./-]+)\]\s*(.*)$/);
+    if (im) f.img = { src: im[1], alt: im[2] };
+    else if (l.startsWith('## ')) f.sections.push(sec = { name: l.slice(3).trim(), items: [] });
     else if (l.startsWith('# ')) f.title = l.slice(2).replace(/^Fiche\s*[–-]\s*/, '').trim();
     else if (l.startsWith('@ ')) f.source = l.slice(2).trim();
     else if (l.startsWith('- ') && sec) {
@@ -332,6 +335,8 @@ async function renderFiche(dir, slug, mol) {
 
   $app.innerHTML = `${topbarFolder(back, f.title || meta.title, c.label)}
     <main class="page fiche">
+      ${f.img ? `<button type="button" class="fiche-img" data-action="zoom" data-src="${esc(f.img.src)}" aria-label="Agrandir le dessin">
+        <img src="${esc(f.img.src)}" alt="${esc(f.img.alt)}" width="1200" height="744"></button>` : ''}
       <div class="fiche-legende" aria-hidden="true"><span class="fl-risque">Risque</span><span class="fl-cat">Conduite à tenir</span></div>
       ${f.sections.map((s) => `
         <section class="fiche-sec">
@@ -588,6 +593,8 @@ export function precharger() {
       textes.set(f.path, (f.cat === PHARMA ? parsePharma : parseFiche)(await fetchText(f.path)));
     })]);
     if (!glossaire) throw new Error('glossaire');
+    // Dessins des positions : demandés sans attendre, pour que le service worker les garde (hors ligne au bloc)
+    for (const f of ecrites()) { const src = textes.get(f.path)?.img?.src; if (src) fetch(src).catch(() => {}); }
     citePar = new Map();
     const ordre = ecrites().sort((a, b) => (a.cat === PHARMA) - (b.cat === PHARMA) || a.title.localeCompare(b.title, 'fr'));
     for (const cle of Object.keys(glo)) {
