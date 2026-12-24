@@ -1,0 +1,219 @@
+// Source : cours « Patient hypertendu » (UE 3.3), PDF avec notes (« p. » = page du PDF ; tableau p. 83 en image, relu à l'œil).
+// Autres cours : Physiologie rénale (« Rénale p. ») et Système nerveux central (« SNC p. »), UE 2.2 ; Chirurgie urologique
+// (« Uro p. »), UE 3.3.
+// Compléments : bible de l'IADE (2e partie, p. 53 imprimée), carnet magique (p. 74, 87, 138, 140), RCP de la base publique des
+// médicaments ([rcp] : Furosémide Renaudin 20 mg/2 mL, Burinex 2 mg/4 mL, Esidrex 25 mg, Aldactone 25 mg, Mannitol 20 % Aguettant,
+// Diamox 500 mg injectable). Le cours prime en cas de désaccord.
+// Écartés : furosémide, demi-vie de 6 h par voie orale (carnet ; RCP : environ 1 h par voie IV) ; mannitol 0,25-1 mL/kg (bible :
+// unité douteuse, volume trop petit face aux 250 mOsm du cours).
+// La page « Diurétiques » de la famille Antihypertenseurs reste le résumé de la classe pour l'HTA.
+// Non repris : éplérénone, amiloride, pédiatrie, traitement de l'hypercalcémie.
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Diurétiques
+
+## Avant le bloc : arrêter ou poursuivre ?
+// p. 69, 70, 71, 83
+- Prescrit pour une HTA :: Pas de prise le matin (hypovolémie ajoutée à celle du jeûne)
+// p. 83, 85
+- Insuffisance cardiaque ou rénale :: Avis médical : peut être poursuivi
+// p. 83
+- Pris le matin par erreur :: On opère ; volémie et kaliémie à contrôler
+
+## Prévoir la kaliémie
+// p. 69, 70 ; Rénale p. 141
+- De l'anse et thiazidiques :: Kaliémie basse
+// p. 71
+- Antialdostérone (spironolactone) :: Kaliémie haute
+// p. 69 à 71
+: Dans les deux sens, le danger au bloc est le même : les troubles du rythme. Vérifier le potassium avant l'induction.
+
+## Choisir selon le but
+// [rcp] ; Uro p. 56
+- OAP, surcharge volémique :: {{furosemide|Furosémide}} IV
+// SNC p. 113
+- Engagement cérébral :: {{mannitol|Mannitol}} 20 % ou {{serum-sale-hypertonique|sérum salé hypertonique}}
+// [rcp] ; [carnet] p. 87
+- Pression de l'œil élevée :: {{acetazolamide|Acétazolamide}}, mannitol
+// Rénale p. 132
+- Hyperkaliémie :: Furosémide pour éliminer le potassium, après le {{calcium|calcium}} qui protège le cœur
+
+### Furosémide | Lasilix®
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 69, 83
+- Pour une HTA :: Pas de prise le matin
+// p. 83, 85
+- Pour une insuffisance cardiaque ou rénale :: Avis médical : peut être poursuivi
++ Mécanisme d'action
+// p. 68
+- Diurétique de l'anse : bloque la réabsorption du sel dans l'anse de Henlé ; l'eau suit
+// p. 68
+- Fait aussi perdre du calcium dans les urines
++ Indications
+// [rcp]
+- OAP, urgence hypertensive avec atteinte d'un organe, rétention d'eau et de sel
+// Rénale p. 132
+- Hyperkaliémie : aide à éliminer le potassium
+// Uro p. 56
+- TURP syndrome avec surcharge ou OAP
++ Contre-indications et précautions
+// [rcp]
+- Hypovolémie ou déshydratation, hypokaliémie ou hyponatrémie sévère
+// [rcp]
+- Obstacle sur les voies urinaires, encéphalopathie hépatique
+// [rcp]
+- Avec un aminoside ou la vancomycine : toxicité pour l'oreille ; lithium déconseillé
++ Posologies (adulte)
+// [rcp]
+- IV lente :: 2 à 3 ampoules de 20 mg par jour ; à renouveler dans l'OAP si l'effet est insuffisant
+// [rcp]
+- Vitesse :: 4 à 6 min en IV directe ; 4 mg/min en perfusion
+// [rcp]
+- Présentation :: ampoule de 20 mg/2 mL
+// [rcp]
+- Bumétanide (Burinex®), même classe :: 2 mg IV dans l'OAP, à renouveler si besoin toutes les 20 min
++ Délai et durée d'action
+// [rcp]
+- IV :: effet dès les 5 premières minutes ; demi-vie d'environ 1 h
+// [carnet] p. 140
+- Voie orale :: délai de 1 h
++ Effets indésirables
+// p. 69
+- Hypovolémie, hypotension à l'induction
+// p. 69 ; Rénale p. 141
+- Hypokaliémie, troubles du rythme
+// [rcp]
+- Surdité, acouphènes, surtout si l'injection est trop rapide
+
+### Hydrochlorothiazide | Esidrex®
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 70, 83
+- Pour une HTA :: Pas de prise le matin
+// p. 118
+- Association :: souvent dans le même comprimé qu'un {{ara2|ARA2}} (Co-Aprovel®) : lire l'ordonnance
++ Mécanisme d'action
+// p. 68
+- Thiazidique : bloque la réabsorption du sel dans le tube contourné distal
+// p. 68
+- Garde le calcium, à l'inverse du furosémide
++ Indications
+// p. 68 ; [rcp]
+- HTA, souvent en association ; œdèmes d'origine cardiaque, rénale ou hépatique
++ Contre-indications et précautions
+// [rcp]
+- Clairance de moins de 30 mL/min, anurie
+// [rcp]
+- Digitaliques : l'hypokaliémie augmente leur toxicité
++ Posologies (adulte)
+// [rcp]
+- Voie orale :: 12,5 ou 25 mg/j dans l'HTA
+// p. 70
+- Voie IV :: Non
++ Délai et durée d'action
+// [rcp]
+- Délai :: 1 à 2 h ; maximum entre 4 et 6 h
+// [rcp]
+- Durée :: 10 à 12 h
++ Effets indésirables
+// p. 70
+- Hypovolémie ; hypokaliémie, troubles du rythme
+// [rcp]
+- Hyponatrémie, hypomagnésémie, acide urique ↑ ; plus rarement hyperglycémie
+
+### Spironolactone | Aldactone®
++ Avant le bloc : arrêter ou poursuivre ?
+// p. 71, 83
+- Pour une HTA :: Pas de prise le matin
+// p. 71, 83, 85
+- Insuffisance cardiaque :: Avis médical ; contrôler la kaliémie
++ Mécanisme d'action
+// p. 68
+- Bloque l'aldostérone ([[sraa|système rénine-angiotensine]]) : le rein perd du sel et garde le potassium
++ Indications
+// p. 71 ; [rcp]
+- Insuffisance cardiaque sévère, ascite du cirrhotique, HTA
++ Contre-indications et précautions
+// [rcp]
+- Hyperkaliémie, insuffisance rénale sévère, maladie d'Addison
+// [rcp]
+- Avec un {{iec|IEC}} ou un {{ara2|ARA2}} : l'hyperkaliémie peut devenir grave
++ Posologies (adulte)
+// [rcp]
+- Voie orale :: 25 mg/j dans l'insuffisance cardiaque, jusqu'à 50 mg/j
+// p. 71
+- Voie IV :: Non ; une autre molécule de la classe existe en IV
++ Délai et durée d'action
+// [rcp]
+- Élimination :: lente, étalée sur plusieurs jours
++ Effets indésirables
+// p. 71
+- Hyperkaliémie, troubles du rythme ; hypovolémie
+// [rcp]
+- Seins douloureux ou augmentés de volume chez l'homme
+
+### Mannitol | Mannitol 20 %
++ Mécanisme d'action
+// Rénale p. 26
+- Augmente l'osmolarité du plasma : l'eau sort des cellules, le cerveau diminue de volume
+// [bible] 2e partie p. 53
+- Sang moins visqueux : le débit sanguin cérébral augmente
+// [rcp]
+- Filtré par le rein sans être réabsorbé : il entraîne l'eau dans les urines
++ Indications
+// SNC p. 113
+- Engagement cérébral chez le traumatisé crânien
+// [carnet] p. 74
+- Hypertension intracrânienne au bloc, si les autres moyens ne suffisent pas
+// [rcp] ; [carnet] p. 87
+- Hypertension de l'œil
++ Contre-indications et précautions
+// [rcp]
+- Plasma déjà hyperosmolaire, déshydratation ; insuffisance cardiaque : en général non
+// [rcp]
+- Cristaux dans la poche : la réchauffer, et ne perfuser qu'une solution limpide
+// [rcp]
+- Voie veineuse sûre : l'extravasation abîme les tissus
++ Posologies (adulte)
+// SNC p. 113
+- Perfusion IV :: 250 mOsm en 15 à 20 min
+// [rcp]
+- Surveillance :: diurèse, volémie, osmolarité, fonction rénale
++ Délai et durée d'action
+// Rénale p. 26, 61
+- Délai :: rapide : l'eau se déplace en quelques minutes
++ Effets indésirables
+// Rénale p. 49, 50 ; [bible] 2e partie p. 53
+- Polyurie osmotique : hypovolémie, hyponatrémie, hypokaliémie
+// [rcp]
+- Hypotension ou hypertension, insuffisance rénale aiguë
+
+### Acétazolamide | Diamox®
++ Mécanisme d'action
+// [rcp]
+- Inhibe l'anhydrase carbonique : le rein élimine des bicarbonates, avec de l'eau
+// [rcp]
+- Fait vite baisser la pression de l'œil quand elle est élevée
++ Indications
+// [rcp] ; [carnet] p. 87
+- Hypertension de l'œil
+// [rcp]
+- Certaines alcaloses métaboliques de l'insuffisant respiratoire chronique ventilé
++ Contre-indications et précautions
+// [rcp]
+- Allergie aux sulfamides ; antécédent de colique néphrétique
+// [rcp]
+- Insuffisance hépatique, rénale ou surrénale sévère ; premier trimestre de grossesse
++ Posologies (adulte)
+// [rcp]
+- IV lente :: 1 à 2 g/j
+// [rcp]
+- Présentation :: flacon de 500 mg
++ Délai et durée d'action
+// [rcp]
+- Demi-vie :: 5 h ; éliminé en 24 h par le rein, sans être transformé
++ Effets indésirables
+// [rcp]
+- Acidose métabolique, hypokaliémie, hyponatrémie
+// [rcp]
+- Céphalées ; calculs rénaux ; coma hépatique chez le cirrhotique
+
+@ Cours Patient hypertendu et Chirurgie urologique (UE 3.3), Physiologie rénale et Système nerveux central (UE 2.2) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

@@ -1,0 +1,178 @@
+// Source : cours « Hypnotiques, benzodiazépines et neuroleptiques » (UE 2.4), PDF avec notes (« p. » = page du PDF).
+// Autres cours : SSPI (« SSPI p. », UE 3.1) ; Chirurgie digestive (« Digestive p. »), cœlioscopique (« Cœlio p. »), ambulatoire
+// (« Ambulatoire p. »), Patient psychiatrique (« Psy p. ») et à estomac plein (« Estomac p. »), tous UE 3.3.
+// Compléments : RCP de la base publique des médicaments ([rcp] : Dropéridol Aguettant 1,25 mg/mL, Ondansétron 2 mg/mL,
+// Métoclopramide Renaudin 10 mg/2 mL). Le cours prime en cas de désaccord.
+// Risque de NVPO selon Apfel : chiffres du cours SSPI (10, 21, 39, 61, 79 %) ; le cours Ambulatoire les arrondit (10 à 80 %).
+// Non repris : chimiothérapie, pédiatrie, aprépitant et amisulpride (seulement cités par le cours). Dexaméthasone : déjà écrite
+// (famille Antalgiques non morphiniques).
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Antiémétiques
+
+## Prévenir plutôt que rattraper
+// SSPI p. 56, 57 ; Digestive p. 33
+: Le nombre d'antiémétiques se décide avant l'induction, d'après le [[apfel|score d'Apfel]] : 1 ou 2 facteurs, deux antiémétiques ; 3 ou 4 facteurs, trois à quatre.
+// Ambulatoire p. 55
+: Associer des classes différentes : elles bloquent des voies différentes du vomissement.
+// Digestive p. 33 ; Ambulatoire p. 55
+: Réduire aussi le risque de base : {{propofol|propofol}} en [[aivoc|AIVOC]], épargne morphinique, pas de {{protoxyde-d-azote|protoxyde d'azote}}, hydratation.
+
+## Choisir le moment
+// Digestive p. 33
+- À l'induction :: {{dexamethasone|Dexaméthasone}} 4 à 8 mg
+// p. 104 ; [rcp]
+- En fin d'intervention :: {{droperidol|Dropéridol}}, 30 min avant la fin
+// Cœlio p. 33
+- En SSPI, si les nausées sont là :: {{ondansetron|Ondansétron}}
+
+## Choisir selon le terrain
+// p. 105 ; Psy p. 30
+- Parkinson, démence à corps de Lewy :: Ni dropéridol ni métoclopramide ; préférer l'ondansétron
+// p. 106 ; [rcp]
+- QT long, hypokaliémie, hypomagnésémie :: Pas de dropéridol ; ondansétron déconseillé si QT long congénital
+// Psy p. 14
+- Sous antipsychotique :: Dropéridol et métoclopramide s'y ajoutent : QT, syndrome malin
+// Psy p. 16, 40
+- Sous antidépresseur (ISRS, IRSNa) :: Ondansétron : risque de syndrome sérotoninergique
+// Digestive p. 33
+- Diabétique :: {{dexamethasone|Dexaméthasone}} 4 mg plutôt que 8 mg
+// Psy p. 42
+- Sujet dément constipé :: Éviter l'ondansétron
+
+### Dropéridol | Droleptan®
++ Mécanisme d'action
+// p. 102, 108
+- Neuroleptique (butyrophénone) : bloque les récepteurs D2 de la dopamine
+// [rcp]
+- Agit sur la zone du cerveau qui déclenche le vomissement (area postrema)
++ Indications
+// p. 104 ; SSPI p. 56
+- Prévention des NVPO, à petite dose
+// [rcp]
+- Traitement des NVPO ; nausées dues à la {{morphine|morphine}} en PCA
++ Contre-indications et précautions
+// p. 106, 108
+- QT long, congénital ou acquis ; hypokaliémie ou hypomagnésémie non corrigée
+// p. 105 ; Psy p. 30
+- Maladie de Parkinson, démence à corps de Lewy
+// [rcp]
+- Bradycardie (moins de 55/min), phéochromocytome, coma, dépression sévère
+// p. 106
+- Éviter avec un autre médicament qui allonge le QT ; ECG récent si facteur de risque
+// [rcp]
+- QT trop long : plus de 450 ms chez la femme, plus de 440 ms chez l'homme
++ Posologies (adulte)
+// p. 104
+- IV :: 0,625 à 1,25 mg en fin d'intervention
+// [rcp]
+- Plus de 65 ans, insuffisant rénal ou hépatique :: 0,625 mg
+// [rcp]
+- Réinjection :: possible toutes les 6 h
+// [rcp]
+- Dans la PCA :: 15 à 50 µg par mg de {{morphine|morphine}}, 5 mg/j au plus
+// [rcp]
+- Présentation :: ampoule de 1,25 mg/1 mL
++ Délai et durée d'action
+// [rcp]
+- Délai :: 2 à 3 min
+// [rcp]
+- Durée :: sédation de 2 à 4 h ; vigilance parfois diminuée pendant 12 h
++ Effets indésirables
+// p. 106
+- QT allongé, torsades de pointes, bradycardie
+// p. 105
+- Mouvements anormaux dès les premières doses (torticolis, yeux révulsés, mâchoire bloquée) : tropatépine
+// [rcp]
+- Somnolence, hypotension, anxiété ou agitation
+// p. 108 ; Psy p. 18
+- [[syndrome-malin|Syndrome malin]] : rigidité, hyperthermie ; arrêt immédiat
+
+### Ondansétron | Zophren®
++ Mécanisme d'action
+// [rcp]
+- Bloque les récepteurs 5-HT3 de la sérotonine, qui participent au réflexe de vomissement
+// p. 105
+- N'agit pas sur la dopamine : utilisable chez le parkinsonien
++ Indications
+// SSPI p. 56 ; Digestive p. 33
+- Prévention des NVPO, associé à une autre classe
+// Cœlio p. 33 ; [rcp]
+- Traitement des NVPO installés
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité à un sétron ; association à l'apomorphine
+// [rcp]
+- QT long congénital : déconseillé ; corriger d'abord hypokaliémie et hypomagnésémie
+// Psy p. 16, 40
+- Avec un ISRS, un IRSNa ou le {{tramadol|tramadol}} : syndrome sérotoninergique
+// [rcp]
+- Peut diminuer l'effet antalgique du {{tramadol|tramadol}}
+// [rcp]
+- Insuffisance hépatique modérée ou sévère : élimination ralentie
++ Posologies (adulte)
+// [rcp]
+- IV lente :: 4 mg, en 30 secondes au moins
+// [rcp]
+- Dose unique maximale :: 16 mg (le QT s'allonge avec la dose)
+// [rcp]
+- Présentation :: ampoules de 4 mg/2 mL ou 8 mg/4 mL
++ Délai et durée d'action
+// [rcp]
+- Pic après injection IV :: environ 15 min
+// [rcp]
+- Demi-vie d'élimination :: environ 3 h
++ Effets indésirables
+// [rcp]
+- Céphalées (très fréquentes), bouffées de chaleur
+// [rcp] ; Psy p. 42
+- Constipation ; iléus rare, surtout après chirurgie digestive
+// [rcp]
+- QT allongé, torsades de pointes (rares), bradycardie
+// [rcp]
+- Injection trop rapide : vertiges, vision trouble passagère
+
+### Métoclopramide | Primpéran®
++ Mécanisme d'action
+// p. 102 ; [rcp]
+- Neuroleptique de la famille des benzamides : bloque les récepteurs de la dopamine
+// Estomac p. 48
+- Prokinétique : accélère la vidange de l'estomac
++ Indications
+// p. 104
+- NVPO : efficacité modeste, il passe peu dans le cerveau
+// Estomac p. 48
+- [[estomac-plein|Estomac plein]] : cité parmi les moyens d'accélérer la vidange gastrique
++ Contre-indications et précautions
+// [rcp]
+- Occlusion, perforation ou hémorragie digestive (il stimule le tube digestif)
+// p. 105 ; [rcp]
+- Maladie de Parkinson, traitement par lévodopa
+// [rcp]
+- Épilepsie, phéochromocytome, antécédent de dyskinésie tardive
+// Psy p. 14
+- S'ajoute à un antipsychotique, comme le {{droperidol|dropéridol}}
++ Posologies (adulte)
+// [rcp]
+- IV lente :: 10 mg, en 3 min au moins
+// [rcp]
+- Réinjection :: après 6 h au moins ; 30 mg/j ou 0,5 mg/kg/j au plus
+// [rcp]
+- Clairance de 15 à 60 mL/min, ou insuffisance hépatique sévère :: dose diminuée de 50 %
+// [rcp]
+- Clairance de 15 mL/min ou moins :: dose diminuée de 75 %
+// [rcp]
+- Présentation :: ampoule de 10 mg/2 mL
++ Délai et durée d'action
+// [rcp]
+- Demi-vie d'élimination :: 5 à 6 h, allongée par l'insuffisance rénale ou hépatique
++ Effets indésirables
+// [rcp]
+- Somnolence (très fréquente)
+// p. 105 ; [rcp]
+- Mouvements anormaux, surtout chez l'adulte jeune, même après une seule dose
+// [rcp]
+- Injection IV : bradycardie sévère, collapsus, QT allongé
+// [rcp]
+- Syndrome malin, syndrome sérotoninergique avec un ISRS
+
+@ Cours Hypnotiques, benzodiazépines et neuroleptiques (UE 2.4), SSPI (UE 3.1), Chirurgie digestive, cœlioscopique et ambulatoire, Patient psychiatrique et à estomac plein (UE 3.3) ; compléments : RCP (base publique des médicaments)

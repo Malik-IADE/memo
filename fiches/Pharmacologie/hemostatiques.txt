@@ -1,0 +1,215 @@
+// Source : pas de cours dédié. Cours Processus d'anesthésie (« Processus p. », UE 3.1) ; États de choc (« Chocs p. »), Orthopédie
+// (« Ortho p. »), Patient insuffisant hépatique (« Hépatique p. ») et transplanté (« Transplanté p. »), UE 3.3 ; Physiologie
+// rénale (« Rénale p. ») et cardiaque (« Cardiaque p. »), UE 2.2 ; Hémovigilance (« Hémovigilance p. »), UE 4.4.
+// Compléments : bible de l'IADE (p. 88 imprimée ; 2e partie p. 7 et 101), carnet magique (p. 68), RCP de la base publique des
+// médicaments ([rcp] : Acide tranexamique Aguettant, Clottafact 1,5 g, Fibryga 1 g, Minirin 4 µg/mL, Gluconate de calcium Proamp 10 %,
+// Chlorure de calcium Renaudin 10 %). Le cours prime en cas de désaccord.
+// Desmopressine : absente des cours, écrite d'après le RCP seul.
+// Écartés car contraires au cours : acide tranexamique dans l'hémorragie digestive (RCP ; cours Processus p. 37 : pas de bénéfice) ;
+// gluconate de calcium limité à 50 mg/min (RCP, hypocalcémie) dans l'hyperkaliémie menaçante (cours : IV directe lente).
+// Facteur VII activé : pas de page (seulement cité par le carnet). Protamine, vitamine K, PPSB et idarucizumab : déjà écrits
+// (famille Anticoagulants et antiagrégants).
+// Format : « ## repère de la famille », « ### Médicament | spécialité », « + rubrique », « - ligne » ou « - voie :: dose ».
+# Fiche – Hémostatiques
+
+## D'abord les conditions du caillot
+// Processus p. 38 ; Chocs p. 27
+: Aucun de ces médicaments ne remplace le contrôle de la source : compression, chirurgie ou embolisation.
+// Chocs p. 27
+: Hypothermie, acidose et trouble de la coagulation s'aggravent l'un l'autre : réchauffer le patient et les produits perfusés.
+
+## Objectifs pendant une hémorragie grave
+// [bible] p. 88 ; [carnet] p. 68
+- Fibrinogène :: plus de 1 g/L
+// [bible] p. 88
+- Calcium ionisé :: plus de 0,9 mmol/L
+// [bible] p. 88
+- Plaquettes :: plus de 50 000/mm3 ; 100 000/mm3 si lésion intracrânienne
+// Hémovigilance p. 35
+- Transfusion massive :: un à deux CGR pour un plasma ; plaquettes dès la deuxième commande
+
+## Choisir selon la cause
+// Processus p. 38 ; Chocs p. 27
+- Le caillot se dissout trop vite :: {{acide-tranexamique|Acide tranexamique}}
+// Chocs p. 27 ; [rcp]
+- Fibrinogène bas et saignement actif :: {{fibrinogene|Fibrinogène}}
+// Chocs p. 27
+- Transfusion massive :: {{calcium|Calcium}}
+// [rcp]
+- Plaquettes peu efficaces (antiagrégant, insuffisance rénale) :: {{desmopressine|Desmopressine}}
+// [rcp]
+- Patient sous anticoagulant :: {{protamine|Protamine}}, {{vitamine-k|vitamine K}}, {{ppsb|PPSB}} ou {{idarucizumab|idarucizumab}}
+// [carnet] p. 68
+- Hémorragie du post-partum qui résiste à tout :: facteur VII activé (NovoSeven®), sur décision médicale
+
+### Acide tranexamique | Exacyl®
++ Mécanisme d'action
+// Processus p. 38
+- Antifibrinolytique : empêche le plasminogène de s'activer ; le caillot formé se dissout moins vite
+// Processus p. 38
+- Il stabilise le caillot, il n'en fabrique pas
++ Indications
+// Ortho p. 95, 103, 120, 135
+- Chirurgie qui saigne : prothèse de hanche ou de genou, reprise de prothèse, rachis
+// Chocs p. 27 ; Hémovigilance p. 35
+- Choc hémorragique, transfusion massive
+// Processus p. 37 ; [carnet] p. 68
+- Hémorragie du post-partum
+// Hépatique p. 109 ; Transplanté p. 52
+- Pas de prévention systématique chez le cirrhotique, ni en résection hépatique
++ Contre-indications et précautions
+// [rcp]
+- Thrombose artérielle ou veineuse aiguë ; antécédent de convulsions
+// [rcp] ; [bible] 2e partie p. 7
+- Insuffisance rénale grave ; CIVD
+// Processus p. 39
+- Insuffisance rénale moins sévère : dose réduite, il s'accumule
+// [rcp]
+- Injection intrathécale ou péridurale : mortelle. Étiqueter la seringue
++ Posologies (adulte)
+// [rcp]
+- IV lente :: 1 g à la vitesse de 1 mL/min ; à renouveler toutes les 6 à 8 h
+// [bible] p. 88
+- Choc hémorragique :: 1 g en 15 min, toutes les 8 h
+// [carnet] p. 68
+- Hémorragie du post-partum :: 1 g en 10 min, puis 1 g/h pendant 3 h au plus
+// Ortho p. 56, 58
+- Voie locale :: possible en prothèse de hanche
+// Processus p. 39
+- Présentation :: ampoule de 0,5 g/5 mL
++ Délai et durée d'action
+// Processus p. 39
+- Demi-vie d'élimination :: 3 h, par le rein à 90 %
++ Effets indésirables
+// Processus p. 39
+- Convulsions à forte dose ou en cas d'accumulation
+// [rcp]
+- Injection trop rapide : malaise, hypotension
+// [rcp]
+- Thrombose ; nausées, diarrhée ; troubles de la vision des couleurs
+// Processus p. 39
+- Allergie : très rare
+
+### Fibrinogène | Clottafact®, Fibryga®
++ Mécanisme d'action
+// [rcp]
+- Facteur I : la thrombine le transforme en fibrine, la trame du caillot
+// [rcp]
+- Il lui faut du calcium et du facteur XIII pour former un réseau solide
++ Indications
+// Chocs p. 27 ; [rcp]
+- Hémorragie grave avec fibrinogène bas : bloc, obstétrique, traumatologie
+// Hépatique p. 100
+- Cirrhotique, geste à haut risque de saignement : plus de 1 g/L
+// [rcp]
+- Déficit de naissance en fibrinogène
++ Contre-indications et précautions
+// [rcp]
+- Hypersensibilité
+// Transplanté p. 59
+- Greffé du foie : pas de fibrinogène tant qu'il ne saigne pas (thrombose du greffon)
+// [rcp]
+- Coronarien, CIVD, maladie du foie : peser le risque de thrombose
+// [rcp]
+- Médicament dérivé du sang : noter le numéro de lot
++ Posologies (adulte)
+// [rcp]
+- IV :: 1 à 2 g d'abord, puis selon le dosage
+// [rcp]
+- Hémorragie très sévère :: 4 à 8 g peuvent être nécessaires
+// [rcp]
+- Vitesse dans l'hémorragie grave :: 20 mL/min au plus (Clottafact®), 10 mL/min (Fibryga®)
+// [rcp]
+- Présentation :: poudre à reconstituer, flacon de 1,5 g (Clottafact®)
++ Délai et durée d'action
+// [rcp]
+- Délai :: disponible dès l'injection, une fois le flacon reconstitué
+// [rcp]
+- Demi-vie :: 3 à 4 jours
++ Effets indésirables
+// [rcp]
+- Thrombose, surtout à forte dose ou à doses répétées
+// [rcp]
+- Allergie, fièvre
+
+### Desmopressine | Minirin®
++ Mécanisme d'action
+// [rcp]
+- Dérivée de l'hormone antidiurétique, avec peu d'effet sur les vaisseaux
+// [rcp]
+- À dose plus forte, augmente le facteur VIII et le facteur Willebrand dans le sang
++ Indications
+// [rcp]
+- Hémophilie A modérée, maladie de Willebrand (hors formes sévères et type IIB)
+// [rcp]
+- Saignement lié à un antiagrégant ou à l'insuffisance rénale chronique
+// [rcp]
+- Diabète insipide d'origine centrale
++ Contre-indications et précautions
+// [rcp]
+- Insuffisance cardiaque, angor instable, hyponatrémie, Willebrand de type IIB
+// [rcp]
+- Limiter les apports d'eau et surveiller la natrémie
+// [rcp]
+- Sans effet si le saignement vient d'un manque de plaquettes
++ Posologies (adulte)
+// [rcp]
+- Saignement :: 0,3 µg/kg, dilué dans 50 à 100 mL de sérum physiologique, en 15 à 30 min
+// [rcp]
+- Sujet âgé ou cardiovasculaire :: 0,2 µg/kg
+// [rcp]
+- Diabète insipide :: 1 à 4 µg/j
+// [rcp]
+- Présentation :: 4 µg/mL
++ Délai et durée d'action
+// [rcp]
+- Effet sur le saignement :: suit le facteur VIII, dont la demi-vie est de 8 à 12 h
+// [rcp]
+- Doses répétées :: l'effet diminue
++ Effets indésirables
+// [rcp]
+- Hyponatrémie, rétention d'eau
+// [rcp]
+- Bouffées de chaleur, tachycardie, hypotension, céphalées
+// [rcp]
+- Rarement : thrombose, infarctus
+
+### Calcium | Gluconate de calcium 10 %, chlorure de calcium 10 %
++ Mécanisme d'action
+// [rcp]
+- Indispensable à la coagulation : sans lui, la fibrine ne forme pas un réseau solide
+// Rénale p. 132
+- Hyperkaliémie : protège le cœur, mais n'élimine pas le potassium
++ Indications
+// Chocs p. 27 ; [rcp]
+- Hémorragie avec transfusion massive, qui fait baisser le calcium
+// Rénale p. 132 ; Cardiaque p. 48
+- Hyperkaliémie avec signes à l'ECG : premier geste
+// [rcp]
+- Hypocalcémie aiguë avec signes cliniques
++ Contre-indications et précautions
+// [rcp]
+- Digitaliques : contre-indiqué, sauf urgence vitale sous ECG
+// [rcp]
+- Hypercalcémie ; jamais en IM ni en sous-cutané
+// [rcp]
+- Ne pas mélanger aux bicarbonates ni à la ceftriaxone (précipité)
++ Posologies (adulte)
+// Rénale p. 132
+- Hyperkaliémie menaçante :: 2 ampoules de gluconate en IV directe lente
+// [rcp]
+- Hypocalcémie, gluconate 10 % :: 10 mL en IV lente, à répéter selon le dosage
+// [rcp]
+- Chlorure de calcium 10 % :: 10 mL en 10 min, sur une grosse veine
+// [rcp]
+- Surveillance :: patient couché, sous ECG
++ Délai et durée d'action
+// Cardiaque p. 48
+- Hyperkaliémie :: les QRS s'affinent rapidement
++ Effets indésirables
+// [rcp]
+- Injection trop rapide : bradycardie, vasodilatation, troubles du rythme
+// [rcp]
+- Extravasation : nécrose des tissus
+
+@ Cours Processus d'anesthésie (UE 3.1), États de choc, Orthopédie, Patient insuffisant hépatique et transplanté (UE 3.3), Physiologie rénale et cardiaque (UE 2.2), Hémovigilance (UE 4.4) ; compléments : bible de l'IADE, carnet magique, RCP (base publique des médicaments)

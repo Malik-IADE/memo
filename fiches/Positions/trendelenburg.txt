@@ -1,0 +1,56 @@
+// Source : cours « Positions chirurgicales » (UE 3.1), PDF avec notes (« p. » = page du PDF).
+// Autres cours : Chirurgie urologique (« Uro p. »), digestive (« Digestive p. ») et cœlioscopique (« Cœlio p. »), UE 3.3. Compléments : bible p. 165 imprimée.
+// Écartés ou nuancés : épaulières : citées en prévention (Cœlio p. 30), mais le cours Positions préfère le matelas antiglisse. Angle : 30° au plus (Positions p. 37), 20° au robot (Uro p. 96).
+// Non repris : chirurgie robotique en détail, complications du pneumopéritoine.
+// Format : « ## Fonction », puis « - risque :: conduite à tenir » ; [[clé|texte]] ouvre une fenêtre du glossaire. Pas de bandeau en haut.
+# Fiche – Trendelenburg (tête plus basse que les pieds)
+
+## Respiratoire
+// p. 38 ; Cœlio p. 38
+- La carène remonte : [[intubation-selective|intubation sélective]], sans que le repère à la bouche bouge :: Ausculter les deux côtés après la bascule, puis après l'insufflation
+// p. 38 ; Digestive p. 83
+- Diaphragme repoussé : volume courant et compliance ↓, pressions ↑ :: Adapter la ventilation ; demander moins d'inclinaison ou d'insufflation
+// p. 38 ; Digestive p. 24
+- Atélectasies, désaturation :: SpO2, EtCO2 et pressions suivies ; recrutement si l'hémodynamique le permet
+// Uro p. 65, 94, 96
+- Bascule longue : visage, langue et larynx gonflés :: Extubation prudente, patient réveillé ; réintubation difficile à prévoir
+
+## Digestif
+// [bible] p. 14 ; Cœlio p. 30
+- Régurgitation, estomac rempli par la ventilation au masque :: Intubation, ballonnet vérifié ; vider l'estomac par la sonde
+
+## Cardiovasculaire
+// p. 34, 36
+- Inclinaison modérée (< 15°) : retour veineux et PA un peu ↑ :: Effet non garanti : ne pas compter dessus pour traiter une hypovolémie
+// p. 36
+- Inclinaison forte (> 20°) : thorax comprimé, débit cardiaque et PA ↓ :: Remettre moins de pente ; ne pas accentuer la bascule
+// p. 36
+- PVC élevée trompeuse :: Elle reflète la pression dans le thorax, pas un bon remplissage
+// Digestive p. 27
+- Insuffisant cardiaque : surcharge par afflux de sang :: Bascule lente, le moins de pente possible
+// p. 35
+- Coronarien :: Surveiller le segment ST
+
+## Neurologique
+// p. 35
+- Pression intracrânienne ↑ (retour veineux du cerveau gêné) :: Le moins de pente et de temps possible ; tête dans l'axe
+// p. 35 ; Uro p. 94
+- Pression dans l'œil ↑ : cécité possible ; glaucome = contre-indication :: Chercher un glaucome avant ; [[yeux|protéger les yeux]]
+// p. 39
+- [[plexus-brachial|Plexus brachial]] : bras trop ouvert, épaulières trop près du cou :: Bras le long du corps ; antiglisse plutôt qu'épaulières
+
+## Installation
+// p. 37, 39 ; Uro p. 96
+- Glissement vers la tête, chute :: Matelas antiglisse sans drap dessous, attaches vérifiées avant la bascule
+// p. 37 ; Uro p. 96
+- Effets qui augmentent avec l'angle et la durée :: 30° au plus (20° au robot), moins de 1 h 30 si possible
+// Uro p. 95, 96
+- Bras et appuis cachés par les champs :: 2 voies veineuses avec prolongateurs ; tout vérifier avant de couvrir
+
+## Postopératoire
+// p. 37
+- Remise à plat brutale :: L'annoncer, revenir par étapes, contrôler PA et sonde
+// Cœlio p. 33
+- Gaz resté dans l'abdomen : douleur au réveil :: Vider le pneumopéritoine avant la remise à plat
+
+@ Cours Positions chirurgicales (UE 3.1), Chirurgie urologique, digestive et cœlioscopique (UE 3.3) ; complément : bible de l'IADE

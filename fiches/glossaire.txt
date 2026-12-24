@@ -656,7 +656,7 @@
 @ Cours Patient psychiatrique, dément ou infirme moteur cérébral (UE 3.3), p. 12, 14, 16, 17, 40 ; bible de l'IADE p. 277
 > En règle générale, poursuivis, prise possible à H−2 avec de l'eau : l'arrêt expose à la rechute ou au sevrage.
 ## Poursuivis
-- ISRS, IRSNa : saignement ↑ (avec {{ketoprofene|AINS}}, anticoagulants) ; syndrome sérotoninergique ({{tramadol|tramadol}}, ondansétron)
+- ISRS, IRSNa : saignement ↑ (avec {{ketoprofene|AINS}}, anticoagulants) ; syndrome sérotoninergique ({{tramadol|tramadol}}, {{ondansetron|ondansétron}})
 - Tricycliques : QT long, arythmies ; pas d'{{ephedrine|éphédrine}}
 - Antipsychotiques : QT long, hypotension, hypothermie
 - {{benzodiazepines|Benzodiazépines}} : arrêt brutal → convulsions ; CAM ↑ au long cours
@@ -674,8 +674,8 @@
 - ISRS, IMAO + {{tramadol|tramadol}} ; clonus, hyperréflexie, diarrhée, sueurs, tachycardie
 - Arrêt + cyproheptadine
 ## Syndrome malin des neuroleptiques (1 à 14 jours)
-- Antipsychotique, majoré par dropéridol ou métoclopramide ; rigidité « en tuyau de plomb »
-- Arrêt + dantrolène ou bromocriptine ; antiémétique : ondansétron 4 mg
+- Antipsychotique, majoré par {{droperidol|dropéridol}} ou {{metoclopramide|métoclopramide}} ; rigidité « en tuyau de plomb »
+- Arrêt + dantrolène ou bromocriptine ; antiémétique : {{ondansetron|ondansétron}} 4 mg
 ## Hyperthermie maligne (peropératoire)
 - {{halogenes|Halogénés}}, {{succinylcholine|succinylcholine}} ; spasme des masséters, hypercapnie
 - Arrêt + dantrolène : voir [[hyperthermie-maligne|hyperthermie maligne]]
@@ -916,7 +916,7 @@
 ## Où agissent les médicaments
 - {{iec|IEC}} : bloquent l'enzyme de conversion
 - {{ara2|ARA2}} : bloquent le récepteur de l'angiotensine II
-- Spironolactone : bloque l'aldostérone
+- {{spironolactone|Spironolactone}} : bloque l'aldostérone
 ## Au bloc
 - L'anesthésie éteint le sympathique : si ce système est bloqué aussi, la PA peut s'effondrer
 
@@ -1057,3 +1057,115 @@
 - Pas d'{{avk|AVK}} tant que les plaquettes sont basses
 ## Au bloc
 - Le demander avant toute injection : un antécédent contre-indique l'{{heparine|héparine}} comme les {{hbpm|HBPM}}
+
+// ---------- Positions chirurgicales (24 déc.) ----------
+
+== mobilisation | Changer de position : contrôles
+@ Cours Positions chirurgicales (UE 3.1), p. 18 et 19 ; carnet magique p. 114 et 115
+> Un seul responsable, à la tête : il tient la sonde et donne l'ordre quand tout le monde est prêt.
+## Avant
+- PA et SpO2 stables, anesthésie assez profonde
+- Équipe en nombre suffisant, appuis et billots en salle
+- Sonde et voies bien fixées, tuyaux et câbles assez longs
+## Pendant
+- Tête, tronc et bassin tournent ensemble
+- SpO2 et pouls gardés ; chacun suit une ligne
+## Après
+- Ventilation reprise, capnographie, auscultation des deux côtés
+- PA, voies veineuses, monitorage
+- Yeux, oreilles, appuis, bras, abdomen libre : avant les champs
+- Heure et position notées ; tout recontrôler si la table bouge
+
+== plexus-brachial | Plexus brachial et nerfs du bras
+@ Cours Positions chirurgicales (UE 3.1), p. 17, 24, 39, 42 et 81 ; Chirurgie urologique (UE 3.3), p. 27
+> Endormi, le patient ne sent pas l'étirement : la lésion se découvre au réveil.
+## Ce qui abîme
+- Plexus : bras ouvert à plus de 90°, épaule tirée en arrière, tête tournée du côté opposé
+- Plexus : épaulières trop près du cou, billot dans l'aisselle
+- Nerf ulnaire : coude appuyé, paume vers le bas
+- Nerf radial : bras contre le bord de la table ; nerf médian : poignet qui pend
+## Prévenir
+- Abduction < 90°, paume vers le haut, coude et poignet soutenus
+- Tête droite, attaches non serrées
+## Au réveil
+- Fourmillements, douleur ou faiblesse d'un bras : prévenir le médecin, tracer
+
+== yeux | Protéger les yeux
+@ Cours Positions chirurgicales (UE 3.1), p. 12, 35, 48 et 80 ; Chirurgie urologique (UE 3.3), p. 94 ; carnet magique p. 114 et 115
+> Deux dangers : la cornée qui sèche, et le globe comprimé (cécité).
+- Dès l'endormissement : gel ou pommade, paupières fermées
+- Rien n'appuie sur le globe : ni compresse, ni masque, ni tuyau
+- Ventral : coussin évidé, appui sur le front et les pommettes
+- Latéral : œil du dessous libre
+- Trendelenburg : pression dans l'œil ↑, contre-indiqué si glaucome
+- Revérifier après chaque changement de position
+
+== intubation-selective | Intubation sélective
+@ Cours Positions chirurgicales (UE 3.1), p. 38 ; Chirurgie cœlioscopique (UE 3.3), p. 38
+> Un seul poumon est ventilé, souvent le droit, alors que la sonde n'a pas bougé à la bouche.
+## Quand y penser
+- Après une mise en Trendelenburg, une insufflation, un retournement
+## Signes
+- Murmure vésiculaire ↓ à gauche
+- Pressions d'insufflation ↑
+- SpO2 ↓ (pas toujours)
+## Conduite
+- FiO2 ↑, retirer un peu la sonde, ausculter de nouveau
+
+== embolie-gazeuse | Embolie gazeuse
+@ Cours Positions chirurgicales (UE 3.1), p. 65 ; Système nerveux central (UE 2.2), p. 116 ; Chirurgie cœlioscopique (UE 3.3), p. 42 ; Anesthésiques inhalés (UE 2.4), p. 71 à 73 ; bible de l'IADE (2e partie) p. 23 et 24
+> De l'air, ou le CO2 d'une cœlioscopie, entre dans une veine et bloque la circulation du poumon.
+## Situations
+- Zone opérée au-dessus du cœur : assis, demi-assis, proclive ; pire si hypovolémie
+- Insufflation de CO2
+## Signes
+- Chute brutale de l'EtCO2, SpO2 ↓
+- Hypotension, troubles du rythme, collapsus
+## Conduite
+- Prévenir le chirurgien : arrêt du geste et de l'insufflation
+- Appeler à l'aide, FiO2 100 %, arrêter le {{protoxyde-d-azote|protoxyde d'azote}}
+- Trendelenburg et décubitus latéral gauche : l'air reste dans le cœur droit
+- Aspirer par le cathéter central s'il y en a un ; massage cardiaque si arrêt
+
+== pa-cerveau | PA au niveau du cerveau
+@ Cours Système nerveux central (UE 2.2), p. 116 ; Chirurgie orthopédique (UE 3.3), p. 36
+> Tête au-dessus du brassard : la PA du cerveau est plus basse que celle affichée.
+- 1 cm de hauteur ≈ 0,77 mmHg
+- Exemple : PAM 80 au bras, tête 25 cm plus haut → environ 61 mmHg au cerveau
+## Mesurer
+- Brassard au bras, jamais à la jambe
+- Capteur artériel : zéro au tragus (niveau de l'oreille)
+## Objectif
+- PA du cerveau proche de la PA habituelle, surtout chez l'hypertendu
+- Pas d'hypotension volontaire en position assise
+
+== syndrome-loges | Syndrome des loges
+@ Cours Chirurgie urologique (UE 3.3), p. 23 ; Positions chirurgicales (UE 3.1), p. 59
+> Le muscle gonfle dans une enveloppe rigide : la pression monte, il n'est plus perfusé.
+## Favorisé par
+- Position gynécologique de plus de 2 h
+- Hypotension, hypovolémie, artérite
+- Appui étroit sur le mollet, genou trop fléchi
+## Prévenir
+- Jambières larges et rembourrées, PA maintenue, pouls vérifiés
+- Durée la plus courte possible dans cette position
+## Au réveil
+- Douleur du mollet, déficit sensitif ou moteur du pied : prévenir aussitôt
+- Risque de rhabdomyolyse
+
+== apfel | Score d'Apfel
+@ Cours SSPI, p. 56 et 57 (UE 3.1) ; Chirurgie digestive, p. 33, et ambulatoire, p. 53 (UE 3.3)
+> Estime le risque de nausées et vomissements postopératoires (NVPO) après une anesthésie générale : 1 point par facteur.
+## Quatre facteurs
+- Femme
+- Non-fumeur
+- Antécédent de NVPO ou mal des transports
+- Morphiniques après l'opération
+## Risque de NVPO
+- 0 facteur : 10 % ; 1 facteur : 21 %
+- 2 facteurs : 39 % ; 3 facteurs : 61 %
+- 4 facteurs : 79 %
+## Prévention
+- 1 ou 2 facteurs : deux antiémétiques de classes différentes
+- 3 ou 4 facteurs : trois à quatre antiémétiques
+- Dans tous les cas : épargne morphinique, pas de protoxyde d'azote
