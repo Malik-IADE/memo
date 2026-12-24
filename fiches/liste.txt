@@ -8,6 +8,13 @@
 == Terrains | Risques terrains
 == Positions | Risques positions chirurgicales
 == Chirurgies | Risques liés aux chirurgies
+Chirurgies/chirurgie-ambulatoire.txt | Chirurgie ambulatoire
+Chirurgies/chirurgie-digestive.txt | Chirurgie digestive
+Chirurgies/chirurgie-oesophagienne.txt | Chirurgie œsophagienne
+Chirurgies/chirurgie-orthopedique.txt | Chirurgie orthopédique
+Chirurgies/chirurgie-urologique.txt | Chirurgie urologique
+Chirurgies/coelioscopie.txt | Chirurgie cœlioscopique et robot
+Chirurgies/hors-bloc.txt | Anesthésie hors bloc opératoire
 == Pharmacologie | Pharmacologie
 Terrains/etats-de-choc.txt | États de choc
 Terrains/estomac-plein.txt | Patient à estomac plein
