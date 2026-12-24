@@ -22,18 +22,26 @@ Terrains/sujet-age.txt | Patient âgé
 Terrains/patient-psychiatrique.txt | Patient psychiatrique, dément ou infirme moteur cérébral
 Terrains/patient-transplante.txt | Patient transplanté
 Terrains/sujet-denutri.txt | Patient dénutri
+Positions/decubitus-dorsal.txt | Décubitus dorsal
+Positions/position-rose.txt | Position de Rose
+Positions/proclive.txt | Proclive
+Positions/trendelenburg.txt | Trendelenburg (déclive)
+Positions/decubitus-lateral.txt | Décubitus latéral et lombotomie
+Positions/decubitus-ventral.txt | Décubitus ventral
+Positions/genu-pectorale.txt | Position génu-pectorale
+Positions/gynecologique.txt | Position gynécologique (lithotomie)
+Positions/assise.txt | Position assise ou demi-assise
+Positions/table-orthopedique.txt | Table orthopédique
 Pharmacologie/benzodiazepines.txt | Benzodiazépines | Midazolam, Diazépam, Flumazénil
 Pharmacologie/curares.txt | Curares et antagonistes | Succinylcholine, Rocuronium, Atracurium, Cisatracurium, Mivacurium, Sugammadex, Néostigmine
 Pharmacologie/hypnotiques-iv.txt | Hypnotiques intraveineux | Propofol, Étomidate, Kétamine, Thiopental
 Pharmacologie/morphiniques.txt | Morphiniques et antagonistes | Morphine, Sufentanil, Rémifentanil, Alfentanil, Fentanyl, Naloxone, Nalbuphine
-Pharmacologie/anesthesiques-locaux.txt | Anesthésiques locaux | bientôt
 Pharmacologie/antalgiques.txt | Antalgiques non morphiniques | Paracétamol, Kétoprofène, Néfopam, Tramadol, Lidocaïne IV, MEOPA, Dexaméthasone
-Pharmacologie/antibioprophylaxie.txt | Antibioprophylaxie | bientôt
 Pharmacologie/anticoagulants.txt | Anticoagulants et antiagrégants | Héparine, HBPM, Fondaparinux, AVK, Rivaroxaban, Apixaban, Dabigatran, Aspirine, Clopidogrel, Prasugrel, Ticagrélor, Protamine, Vitamine K, PPSB, Idarucizumab
-Pharmacologie/antiemetiques.txt | Antiémétiques | bientôt
+Pharmacologie/antiemetiques.txt | Antiémétiques | Dropéridol, Ondansétron, Métoclopramide
 Pharmacologie/antihypertenseurs.txt | Antihypertenseurs | Nicardipine, Urapidil, Esmolol, Labétalol, Clonidine, Dérivés nitrés, IEC, ARA2, Bêtabloquants, Inhibiteurs calciques, Diurétiques, Alphabloquants
 Pharmacologie/catecholamines.txt | Catécholamines et vasopresseurs | Éphédrine, Phényléphrine, Noradrénaline, Adrénaline, Dobutamine, Isoprénaline
-Pharmacologie/diuretiques.txt | Diurétiques | bientôt
+Pharmacologie/diuretiques.txt | Diurétiques | Furosémide, Hydrochlorothiazide, Spironolactone, Mannitol, Acétazolamide
 Pharmacologie/halogenes.txt | Halogénés et protoxyde d'azote | Sévoflurane, Desflurane, Isoflurane, Protoxyde d'azote
-Pharmacologie/hemostatiques.txt | Hémostatiques | bientôt
+Pharmacologie/hemostatiques.txt | Hémostatiques | Acide tranexamique, Fibrinogène, Desmopressine, Calcium
 Pharmacologie/solutes.txt | Solutés de remplissage | Sérum physiologique, Ringer lactate, Plasmalyte, Isofundine, Sérum salé hypertonique, Albumine, Gélatines, Hydroxyéthylamidons
