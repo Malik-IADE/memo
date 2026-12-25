@@ -387,7 +387,7 @@
   };
   const nf = new Intl.NumberFormat('fr-FR');
   const nf1 = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 1 });
-  const plural = (n, w) => `${nf.format(n)} ${w}${n > 1 ? 's' : ''}`;
+  const plural = (n, w) => `${nf.format(n)} ${n > 1 ? w.replace(/(?= |$)/g, 's') : w}`; // « navigateur unique » → « navigateurs uniques »
   let uid = 0;
   const icon = (d) => { const el = s('svg', { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }); d.forEach((p) => el.append(s('path', { d: p }))); return el; };
 
@@ -439,12 +439,13 @@
     }
     // GoatCounter limite le débit (quelques demandes par seconde) et répond alors sans
     // en-tête CORS, ce que le navigateur signale comme une erreur réseau : on espace
-    // les demandes et on réessaie un peu plus tard.
+    // les demandes et on réessaie un peu plus tard. La vérification CORS du navigateur compte aussi comme
+    // une demande : 2 appels par seconde au plus (4 demandes).
     let res;
     for (let attempt = 0; ; attempt++) {
-      const wait = lastCall + 450 - Date.now();
+      const wait = lastCall + 550 - Date.now();
+      lastCall = Math.max(Date.now(), lastCall + 550); // place réservée avant d'attendre : deux lectures en même temps restent espacées
       if (wait > 0) await sleep(wait);
-      lastCall = Date.now();
       try {
         res = await fetch(url, { headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' } });
         if (res.status === 429 && attempt < tries) { await sleep(1500 * (attempt + 1)); continue; }
@@ -473,7 +474,8 @@
   };
   // « Écrans vus » : pages vues GoatCounter (un écran ouvert dans l'app) ; « visite » est réservé au relevé du Worker
   // (ouverture de Mémo ou retour après 30 min), pour ne plus mettre deux sens du même mot sur une ligne (10 déc.).
-  const METRICS = { visits: { label: 'Écrans vus', unit: 'écran' }, revisions: { label: 'Révisions', unit: 'révision' } };
+  const METRICS = { visits: { label: 'Écrans vus', unit: 'écran' }, revisions: { label: 'Révisions', unit: 'révision' },
+    browsers: { label: 'Navigateurs uniques', short: 'Navigateurs', unit: 'navigateur unique' } }; // relevé du Worker
   const iso = (d) => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
   const dayKey = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   function range(days) {
@@ -486,11 +488,11 @@
 
   const prefs = (() => { try { return JSON.parse(store.get(PREF)) || {}; } catch { return {}; } })();
   let period = PERIODS[prefs.period] ? prefs.period : 'week';
-  let metric = METRICS[prefs.metric] ? prefs.metric : 'visits';
+  let mesure = METRICS[prefs.metric] ? prefs.metric : 'visits';
   // Rubriques de la page : une seule affichée à la fois (moins de graphiques à dessiner).
   const TABS = { apercu: 'Aperçu', activite: 'Activité', contenus: 'Contenus', resultats: 'Résultats', questions: 'Questions' };
   let tab = TABS[prefs.tab] ? prefs.tab : 'apercu';
-  const savePrefs = () => store.set(PREF, JSON.stringify({ period, metric, tab }));
+  const savePrefs = () => store.set(PREF, JSON.stringify({ period, metric: mesure, tab }));
 
   /* ---------- Lecture des chemins envoyés par l'app ---------- */
   // Écrans de l'app : /accueil, /flashcards, /S1, /S1/3.3, /annales, /annales/S1,
@@ -611,7 +613,7 @@
     return { ...hit, stats, count: sumArr(stats.map((s) => s.daily)) };
   }).filter((hit) => hit.count > 0);
 
-  async function load() {
+  async function load(force) {
     const P = PERIODS[period], r = range(P.days);
     const q = (a, b) => ({ start: iso(a), end: iso(b) });
     let raw;
@@ -623,63 +625,119 @@
     }
     else {
       const visitorsP = loadVisitors(r); // Worker, en parallèle de GoatCounter
-      // Appels un par un : GoatCounter limite le nombre de demandes par seconde.
-      const total = await api('/api/v0/stats/total', q(r.prevStart, r.end));
-      const hits = await loadHits(q(r.prevStart, r.end));
+      await completer(r.prevStart, force ? Date.now() : Date.now() - FRAIS);
+      const hits = lireHits(r.prevStart, r.end);
       raw = {
         total: splitTotal(total, r.start, r.end), prevTotal: splitTotal(total, r.prevStart, r.prevEnd),
         hits: splitHits(hits, r.start, r.end), prevHits: splitHits(hits, r.prevStart, r.prevEnd),
-        visitors: await visitorsP,
+        visitors: await visitorsP, at: new Date(totalAt),
       };
     }
     // Pas encore de résumé ici : il attend les titres des fiches (lus en parallèle), voir refresh().
-    return { ...raw, r, days: P.days, at: new Date() };
+    return { at: new Date(), ...raw, r, days: P.days };
   }
 
-  // GoatCounter plafonne /stats/hits à 100 chemins par appel : si « more » est vrai (périodes
-  // longues avec tous les cours, quiz et annales), on récupère les pages suivantes via exclude_paths.
-  // Les chemins arrivent du plus vu au moins vu : avant le 11 déc., 4 pages (400 chemins) au plus, et sur 30 ou
-  // 90 jours (période + précédente) les contenus peu vus, comme les fiches, disparaissaient. Jusqu'à 20 pages.
-  async function loadHits(rangeParams) {
-    const all = [], seen = [];
-    let tronque = true;
-    for (let page = 0; page < 20; page++) {
-      const params = { ...rangeParams, limit: 100 };
-      if (seen.length) params.exclude_paths = seen;
-      let res;
-      try { res = await api('/api/v0/stats/hits', params); }
-      catch (e) { if (page === 0) throw e; break; }
-      const batch = res.hits || [];
-      if (!batch.length) { tronque = false; break; }
-      all.push(...batch);
-      const ids = batch.map((h) => h.path_id).filter((id) => id != null);
-      if (!res.more || !ids.length) { tronque = false; break; }
-      seen.push(...ids);
-    }
-    // Liste encore tronquée : les fiches et les médicaments (peu vus) sont redemandés par leur chemin.
-    if (tronque) {
-      try {
-        const voulus = (await fichePaths()).filter((x) => !all.some((h) => h.path === x));
-        for (let i = 0; i < voulus.length; i += 40) {
-          const res = await api('/api/v0/stats/hits', { ...rangeParams, limit: 100, path_by_name: true, include_paths: voulus.slice(i, i + 40) });
-          all.push(...(res.hits || []).filter((h) => !all.some((x) => x.path === h.path)));
-        }
-      } catch { /* sans effet : on garde ce qui a été lu */ }
-    }
-    return all;
-  }
-  // Chemins des fiches de risques et des pages de médicaments, d'après fiches/liste.txt.
-  async function fichePaths() {
+  /* Relevé GoatCounter gardé jour par jour dans ce navigateur (25 déc.). Avant, chaque changement de période relisait
+     tout. De plus « exclude_paths » doit être UNE liste séparée par des virgules : répété, GoatCounter n'en gardait qu'un,
+     renvoyait la même page à chaque appel (contenus comptés jusqu'à 4 fois), puis refusait l'adresse trop longue
+     (plus de 8 000 caractères environ) après 15 s de nouveaux essais.
+     Un jour terminé ne change plus : il n'est lu qu'une fois ; seul le jour en cours est relu. */
+  const HIST = 'memo-stats-historique-v1';
+  const FRAIS = 5 * 60e3; // le jour en cours n'est pas relu avant 5 min, sauf « Actualiser »
+  const JOURS_MAX = 180;  // 90 jours et les 90 précédents
+  // { chemins: [[chemin, événement 0/1]…], jours: { « 2026-12-25 »: { at, l: [[n° du chemin, heure, vues, heure, vues…]…] } } }
+  let hist = (() => { try { const x = JSON.parse(store.get(HIST)); if (Array.isArray(x.chemins) && x.jours && typeof x.jours === 'object') return x; } catch {} return { chemins: [], jours: {} }; })();
+  let total = null, totalAt = 0, verrou = Promise.resolve();
+  const plusJours = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+  const minuit = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+
+  // Jours à lire depuis « from », du plus récent au plus ancien : jamais lus, ou lus avant d'être terminés et trop anciens.
+  function manquants(from, seuil) {
+    const premier = (total?.stats || []).find((st) => (st.hourly || []).some(Boolean) || st.daily)?.day; // avant l'ouverture de Mémo : rien
     const out = [];
-    const slug = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-    for (const l of await listLines('fiches/liste.txt')) {
-      const [file, , meds = ''] = l.split('|').map((x) => x.trim());
-      const f = file.match(/^([^/]+)\/([^/]+)\.txt$/);
-      if (!f) continue;
-      if (f[1] !== 'Pharmacologie') out.push(`/fiches/${f[1]}/${f[2]}`);
-      else if (!/^bient[oô]t$/i.test(meds)) for (const m of meds.split(',')) if (slug(m)) out.push(`/fiches/Pharmacologie/${f[2]}/${slug(m)}`);
+    for (let d = minuit(); d >= from; d = plusJours(d, -1)) {
+      const k = dayKey(d), j = hist.jours[k];
+      if (premier && k < premier) break;
+      if (!j || (j.at < +plusJours(d, 1) + 36e5 && j.at < seuil)) out.push(d);
     }
     return out;
+  }
+  async function completer(from, seuil) {
+    if (!total || totalAt < seuil) {
+      const at = Date.now(), fin = new Date(); fin.setMinutes(0, 0, 0); fin.setHours(fin.getHours() + 1);
+      total = await api('/api/v0/stats/total', { start: iso(plusJours(minuit(), 1 - JOURS_MAX)), end: iso(fin) });
+      totalAt = at;
+    }
+    // Par tranches de 45 jours au plus. Le verrou évite de lire deux fois la même tranche quand la lecture en
+    // arrière-plan et un changement de période se croisent.
+    for (let reste = true; reste;) {
+      const tour = verrou.then(async () => {
+        const m = manquants(from, seuil);
+        if (!m.length) return false;
+        let n = 1;
+        while (n < 45 && n < m.length && dayKey(m[n]) === dayKey(plusJours(m[n - 1], -1))) n++;
+        await tranche(m[n - 1], n);
+        return true;
+      });
+      verrou = tour.catch(() => {});
+      reste = await tour;
+    }
+  }
+  // Lit « n » jours à partir de « a ». 100 contenus par demande, les suivants en excluant ceux déjà lus : 600 exclus au
+  // plus, pour garder une adresse assez courte ; s'il en reste, la tranche est coupée en deux.
+  async function tranche(a, n) {
+    const at = Date.now(), fin = new Date(+plusJours(a, n) + 2 * 36e5), all = [], seen = [];
+    let reste = false;
+    for (let page = 0; page < 7; page++) {
+      const res = await api('/api/v0/stats/hits', { start: iso(a), end: iso(fin), limit: 100, ...(seen.length ? { exclude_paths: seen.join(',') } : {}) });
+      all.push(...(res.hits || []));
+      const ids = (res.hits || []).map((x) => x.path_id).filter((id) => id != null);
+      reste = !!res.more && ids.length > 0;
+      if (!reste) break;
+      seen.push(...ids);
+    }
+    if (reste && n > 1) {
+      const k = n >> 1;
+      await tranche(plusJours(a, k), n - k);
+      return tranche(a, k);
+    }
+    const jours = {};
+    for (const d of daysOf(a, n)) jours[dayKey(d)] = { at, l: [] };
+    const index = new Map(hist.chemins.map(([p, e], i) => [e + p, i]));
+    for (const x of all) {
+      const e = x.event ? 1 : 0;
+      for (const st of x.stats || []) {
+        const j = Object.hasOwn(jours, st.day) ? jours[st.day] : null;
+        const vues = j ? (st.hourly || []).flatMap((v, h) => (v ? [h, v] : [])) : [];
+        if (!vues.length) continue;
+        if (!index.has(e + x.path)) { index.set(e + x.path, hist.chemins.length); hist.chemins.push([x.path, e]); }
+        j.l.push([index.get(e + x.path), ...vues]);
+      }
+    }
+    Object.assign(hist.jours, jours);
+    const min = dayKey(plusJours(minuit(), 1 - JOURS_MAX));
+    for (const k of Object.keys(hist.jours)) if (k < min) delete hist.jours[k];
+    store.set(HIST, JSON.stringify(hist));
+  }
+  // Relevé gardé, remis dans la forme de /stats/hits.
+  function lireHits(from, to) {
+    const map = new Map(), a = dayKey(from), b = dayKey(to);
+    for (const day of Object.keys(hist.jours).filter((k) => k >= a && k <= b).sort()) {
+      for (const [i, ...vues] of hist.jours[day].l) {
+        const hourly = Array(24).fill(0);
+        for (let k = 0; k < vues.length; k += 2) hourly[vues[k]] = vues[k + 1];
+        if (!map.has(i)) map.set(i, { path: hist.chemins[i][0], event: !!hist.chemins[i][1], stats: [] });
+        map.get(i).stats.push({ day, hourly });
+      }
+    }
+    return [...map.values()];
+  }
+  // Une fois la page affichée, les jours plus anciens sont lus en arrière-plan : 30 et 90 jours s'ouvrent ensuite aussitôt.
+  let fond = false;
+  async function lireEnFond() {
+    if (DEMO || fond) return; fond = true;
+    try { await completer(plusJours(minuit(), 1 - JOURS_MAX), Date.now() - 36e5); } catch { /* repris à la prochaine ouverture */ }
+    fond = false;
   }
 
   // Lignes utiles d'un fichier « liste.txt » (sans les commentaires).
@@ -731,7 +789,7 @@
     document.querySelector('.refresh')?.classList.add('spin');
     try {
       // Tout part en même temps ; la page ne s'affiche qu'une fois, quand tout est prêt.
-      const [result, courses, annales, quizzes, noms] = await Promise.all([load(),
+      const [result, courses, annales, quizzes, noms] = await Promise.all([load(force),
         // Relus aussi par « Actualiser » : une page laissée ouverte gardait l'ancien nombre d'annales, de cours ou de quiz.
         // Lecture ratée : l'ancienne valeur reste.
         courseCount == null || force ? countCourses() : courseCount,
@@ -743,6 +801,7 @@
       // Résumé une fois les titres des fiches connus (avant, le premier affichage montrait « Fiche · sujet age »).
       last = { ...result, sum: summarize(result.hits), prevSum: summarize(result.prevHits) };
       renderDash();
+      lireEnFond();
     } catch (e) {
       if (e.auth) { store.del(KEY); renderSetup(e.message); return; }
       if (last) renderDash(e.message); else put(header(), h('div', { class: 'err' }, e.message), h('div', {}, h('button', { class: 'btn primary', onclick: refresh }, 'Réessayer')));
@@ -762,8 +821,8 @@
   }
   function kpi({ label, value, d, sub, title, key, spark }) {
     const tag = key ? 'button' : 'div';
-    return h(tag, { class: 'card kpi' + (key && key === metric ? ' on' : ''), title, 'aria-pressed': key ? String(key === metric) : null,
-      onclick: key ? () => { if (metric === key) return; metric = key; savePrefs(); renderDash(); } : null },
+    return h(tag, { class: 'card kpi' + (key && key === mesure ? ' on' : ''), title, 'aria-pressed': key ? String(key === mesure) : null,
+      onclick: key ? () => { if (mesure === key) return; mesure = key; savePrefs(); renderDash(); } : null },
       h('div', { class: 'kpi-top' }, h('span', { class: 'kpi-l' }, label), d ? h('span', { class: 'delta ' + (d.cls || '') }, d.text) : null),
       h('div', { class: 'kpi-v' }, value),
       h('div', { class: 'kpi-s' }, sub || ''),
@@ -790,24 +849,33 @@
   // Navigateurs uniques (Worker) : navigateurs qui ont ouvert Mémo sur la période, plus ceux déjà
   // connus par leurs flashcards ou leurs annales (seule source avant le relevé des visites).
   const visitorsEndpoint = collectiveEndpoint.replace(/\/stats$/, '/visiteurs');
-  async function loadVisitors(r) {
+  async function lireVisiteurs(a, b, pa, pb) {
     try {
-      const p = new URLSearchParams({ start: +r.start, end: +r.end, prevStart: +r.prevStart, prevEnd: +r.prevEnd, tz: new Date().getTimezoneOffset() });
+      const p = new URLSearchParams({ start: +a, end: +b, prevStart: +pa, prevEnd: +pb, tz: new Date().getTimezoneOffset() });
       const response = await fetch(`${visitorsEndpoint}?${p}`, { cache: 'no-store' });
       if (!response.ok) throw new Error('Visiteurs indisponibles');
       return await response.json();
     } catch { return null; }
   }
+  // Deuxième lecture : détail de la période précédente, pour le pointillé de la courbe « Navigateurs uniques ».
+  async function loadVisitors(r) {
+    const avant = (d) => new Date(+d - (r.start - r.prevStart));
+    const [v, p] = await Promise.all([lireVisiteurs(r.start, r.end, r.prevStart, r.prevEnd),
+      lireVisiteurs(r.prevStart, r.prevEnd, avant(r.prevStart), avant(r.prevEnd))]);
+    return v && { ...v, prevDaily: p?.daily || [], prevHourly: p?.hourly || [] };
+  }
   function demoVisitors(days, r) {
     const daily = daysOf(r.start, days).map((d, i) => ({ day: dayKey(d), browsers: 6 + ((i * 5) % 7) }));
     const b = Math.round(9 + days * 1.6);
     const hourly = days === 1 ? Array.from({ length: new Date().getHours() + 1 }, (_, i) => ({ hour: `${dayKey(r.start)} ${String(i).padStart(2, '0')}`, browsers: i < 7 ? 0 : 1 + (i % 4) })) : [];
+    const prevDaily = daysOf(r.prevStart, days).map((d, i) => ({ day: dayKey(d), browsers: 4 + ((i * 3) % 6) }));
+    const prevHourly = hourly.map((x, i) => ({ hour: x.hour.replace(dayKey(r.start), dayKey(r.prevStart)), browsers: i < 7 ? 0 : 1 + (i % 3) }));
     const devices = [['iphone', Math.round(b * .45)], ['mac', Math.round(b * .2)], ['android', Math.round(b * .15)], ['windows', Math.round(b * .1)]].map(([device, browsers]) => ({ device, browsers }));
     const hours = Array.from({ length: 24 }, (_, h) => ({ h, browsers: h < 7 ? 0 : Math.round(b * (0.2 + ((h * 7) % 10) / 25)) }));
     const weekdays = Array.from({ length: 7 }, (_, wd) => ({ wd, browsers: Math.round(b * (0.3 + ((wd * 3) % 7) / 12)) }));
     const cells = weekdays.flatMap(({ wd }) => hours.filter((x) => x.browsers).map(({ h }) => ({ wd, h, browsers: 1 + ((wd + h) % 4) })));
     const fc = [.12, .21, .41, .26].map((f) => Math.round(f * 60 * days));
-    return { browsers: b, visits: Math.round(b * 3.4), visitBrowsers: b - 2, hourly, devices, hours, weekdays, cells, flashcards: { counts: fc, depuis: null },
+    return { browsers: b, visits: Math.round(b * 3.4), visitBrowsers: b - 2, hourly, prevDaily, prevHourly, devices, hours, weekdays, cells, flashcards: { counts: fc, depuis: null },
       prev: { browsers: Math.round(b * .85), visits: Math.round(b * 2.9), visitBrowsers: Math.round(b * .8) }, daily, since: +r.prevStart };
   }
 
@@ -1113,8 +1181,8 @@
   // Mesure des graphiques d'activité : visites ou révisions.
   function metricControl() {
     return h('div', { class: 'seg mini', role: 'tablist', 'aria-label': 'Mesure' },
-      Object.entries(METRICS).map(([k, m]) => h('button', { class: k === metric ? 'on' : '', role: 'tab', 'aria-selected': String(k === metric),
-        onclick: () => { if (k === metric) return; metric = k; savePrefs(); renderDash(); } }, m.label)));
+      Object.entries(METRICS).map(([k, m]) => h('button', { class: k === mesure ? 'on' : '', role: 'tab', 'aria-selected': String(k === mesure),
+        onclick: () => { if (k === mesure) return; mesure = k; savePrefs(); renderDash(); } }, m.short || m.label)));
   }
 
   function periodControl() {
@@ -1163,9 +1231,9 @@
     if (!v) return kpi({ label: 'Navigateurs uniques', value: '—', sub: 'Indisponible' });
     const byDay = new Map((v.daily || []).map((x) => [x.day, x.browsers || 0]));
     const spark = P.days === 1 ? null : daysOf(data.r.start, P.days).map((d) => byDay.get(dayKey(d)) || 0);
-    return kpi({ label: 'Navigateurs uniques', value: nf.format(v.browsers), d: delta(v.browsers, v.prev.browsers),
+    return kpi({ key: 'browsers', label: 'Navigateurs uniques', value: nf.format(v.browsers), d: delta(v.browsers, v.prev.browsers),
       sub: `${nf.format(v.prev.browsers)} ${P.days === 1 ? 'hier' : 'avant'}`,
-      title: `Navigateurs différents qui ont ouvert Mémo, comparé ${prevLabel}. Avant le relevé des visites, seuls les navigateurs qui ont enregistré des flashcards ou corrigé une annale sont connus.`,
+      title: `Navigateurs différents qui ont ouvert Mémo, comparé ${prevLabel}. Toucher pour l'afficher dans la courbe. Avant le relevé des visites, seuls les navigateurs qui ont enregistré des flashcards ou corrigé une annale sont connus.`,
       spark });
   }
   // « Visites par navigateur » : visites relevées par le Worker / navigateurs qui les ont faites.
@@ -1184,7 +1252,9 @@
   }
 
   function renderDash(error) {
-    const data = last, P = PERIODS[period], M = METRICS[metric];
+    const choix = mesure, data = last, P = PERIODS[period];
+    // Relevé du Worker indisponible : la courbe revient aux écrans vus, sans changer le choix gardé.
+    const metric = choix === 'browsers' && !data.visitors ? 'visits' : choix, M = METRICS[metric], nav = metric === 'browsers';
     const visits = data.total.total || 0, prevVisits = data.prevTotal.total || 0;
     const cur = data.sum, prev = data.prevSum;
     // Annales terminées : relevé du Worker (une note envoyée à chaque correction, depuis le début).
@@ -1209,6 +1279,8 @@
       ...(data.visitors.annales || []).map((x) => [`annale:${x.exam}`, x.browsers])]) : null;
     const avecUniq = (kind, rows) => (uniq ? rows.map(([name, n]) => [name, n, uniq.get(cur.chemins.get(`${kind}|${name}`)) || 0]) : rows);
 
+    // Navigateurs uniques : la courbe est remplacée plus bas par le relevé du Worker (un navigateur venu à deux heures
+    // différentes compte une fois dans la journée : les heures ne s'additionnent pas).
     const cells = grid(data, metric), prevCells = grid(data, metric, true);
     const curGrid = cells.map((c) => c.hours), prevGrid = prevCells.map((c) => c.hours);
     const vGrid = grid(data, 'visits'), rGrid = grid(data, 'revisions');
@@ -1228,6 +1300,15 @@
           // Courbe des visites : navigateurs uniques du jour (Worker), affichés dans l'infobulle.
           extra: metric === 'visits' && data.visitors ? uniques(vDaily.get(dayKey(c.d)) || 0) : null,
         }));
+    if (nav) {
+      const pDaily = new Map((data.visitors.prevDaily || []).map((x) => [x.day, x.browsers || 0]));
+      const pHourly = new Map((data.visitors.prevHourly || []).map((x) => [x.hour, x.browsers || 0]));
+      main1.forEach((pt, i) => {
+        const h2 = String(i).padStart(2, '0');
+        if (P.days > 1) { pt.v = vDaily.get(dayKey(cells[i].d)) || 0; pt.p = pDaily.get(dayKey(prevCells[i].d)) || 0; }
+        else if (i <= nowH) { pt.v = vHourly.get(`${dayKey(cells[0].d)} ${h2}`) || 0; pt.p = pHourly.get(`${dayKey(prevCells[0].d)} ${h2}`) || 0; }
+      });
+    }
     const byHour = Array.from({ length: 24 }, (_, i) => ({ label: `${i} h`, full: `Entre ${i} h et ${i + 1} h`, v: sumArr(curGrid.map((d) => d[i])) }));
     const WD = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
     const byWd = WD.map((w) => ({ label: w.slice(0, 3) + '.', full: w, v: 0 }));
@@ -1236,11 +1317,11 @@
     // Navigateurs uniques (Worker) sur la période, affichés dans les infobulles des trois graphes.
     // Le Worker numérote les jours de 0 (dimanche) à 6 ; ici, lundi = 0.
     let heatUniques = null;
-    if (data.visitors && metric === 'visits') { // en mode Révisions, « 0 révision · 4 navigateurs » prêtait à confusion
+    if (data.visitors && metric !== 'revisions') { // en mode Révisions, « 0 révision · 4 navigateurs » prêtait à confusion
       const vh = new Map((data.visitors.hours || []).map((x) => [x.h, x.browsers || 0]));
       const vw = new Map((data.visitors.weekdays || []).map((x) => [(x.wd + 6) % 7, x.browsers || 0]));
-      byHour.forEach((p, i) => { p.tip = [uniques(vh.get(i) || 0)]; });
-      byWd.forEach((p, i) => { p.tip = [uniques(vw.get(i) || 0)]; });
+      byHour.forEach((p, i) => { if (nav) p.v = vh.get(i) || 0; else p.tip = [uniques(vh.get(i) || 0)]; });
+      byWd.forEach((p, i) => { if (nav) p.v = vw.get(i) || 0; else p.tip = [uniques(vw.get(i) || 0)]; });
       heatUniques = WD.map(() => Array(24).fill(0));
       for (const x of data.visitors.cells || []) heatUniques[(x.wd + 6) % 7][x.h] = x.browsers || 0;
     }
@@ -1251,7 +1332,7 @@
     const sparkOf = (g) => (P.days === 1 ? g[0].hours.slice(0, nowH + 1) : g.map((c) => sumArr(c.hours)));
 
     const refreshBtn = h('button', { class: 'icon-btn refresh', title: 'Actualiser', 'aria-label': 'Actualiser', onclick: refresh }, icon(['M21 12a9 9 0 1 1-2.64-6.36', 'M21 3v6h-6']));
-    const total1 = sumArr(main1.map((p) => p.v || 0));
+    const total1 = nav ? data.visitors.browsers || 0 : sumArr(main1.map((p) => p.v || 0));
 
     const since = P.days === 1 ? 'hier' : 'avant';
     const kpisVisites = [
@@ -1304,7 +1385,7 @@
           h('section', { class: 'card' },
             h('div', { class: 'card-head' }, h('h2', {}, 'Jours de la semaine'), pw ? h('span', { class: 'pill' }, `Pic le ${pw.full}`) : null),
             barChart(byWd, { height: 170, unit: M.unit }))),
-        heatmap(heat, M.unit, heatUniques)],
+        nav ? heatmap(heatUniques, M.unit) : heatmap(heat, M.unit, heatUniques)],
       rank('Appareils uniques', deviceRows(data), 'Pas encore de données.'),
     ];
     else if (tab === 'questions') body = [questionsTab()];
@@ -1340,7 +1421,7 @@
           const ask = () => box.replaceChildren(h('a', { class: 'link', href: '#', onclick: (e) => { e.preventDefault(); confirmBox(); } }, 'Oublier la clé'));
           const confirmBox = () => box.replaceChildren(
             'Retirer la clé ? ',
-            h('a', { class: 'link', href: '#', style: 'color:var(--down)', onclick: (e) => { e.preventDefault(); store.del(KEY); renderSetup(); } }, 'Oui, retirer'),
+            h('a', { class: 'link', href: '#', style: 'color:var(--down)', onclick: (e) => { e.preventDefault(); store.del(KEY); store.del(HIST); hist = { chemins: [], jours: {} }; total = null; last = null; renderSetup(); } }, 'Oui, retirer'),
             ' · ',
             h('a', { class: 'link', href: '#', onclick: (e) => { e.preventDefault(); ask(); } }, 'Annuler'),
           );
