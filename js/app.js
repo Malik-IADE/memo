@@ -1,6 +1,5 @@
 import * as store from './store.js';
 import { schedule, previewIntervals, endOfToday } from './srs.js';
-import { parseText } from './format.js';
 import { syncLibrary } from './library.js';
 import * as quiz from './quiz.js';
 import * as duel from './duel.js';
@@ -58,12 +57,10 @@ const richAnswer = (s) => {
 };
 // « cours » est déjà au pluriel : pas de « s » en plus.
 const plural = (n, word) => `${n} ${word}${n > 1 && !word.endsWith('s') ? 's' : ''}`;
-const baseName = (f) => f.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ').trim();
 
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ico = {
   plus: svg('<path d="M12 5v14M5 12h14"/>'),
-  upload: svg('<path d="M12 15V3M7 8l5-5 5 5M5 21h14"/>'),
   gear: svg('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>'),
   back: svg('<path d="M15 18l-6-6 6-6"/>'),
   close: svg('<path d="M18 6 6 18M6 6l12 12"/>'),
@@ -111,7 +108,7 @@ function pickFile(accept, onText) {
   fileInput.value = '';
   fileInput.onchange = async () => {
     const f = fileInput.files[0];
-    if (f) onText(await f.text(), f.name);
+    if (f) onText(await f.text());
   };
   fileInput.click();
 }
@@ -246,7 +243,7 @@ window.addEventListener('hashchange', (e) => {
 
 // Emplacement d'un paquet d'après son fichier dans la Bibliothèque :
 // « S1/3.3/cours.txt » → semestre « S1 », UE « 3.3 ». « Scores/scores.txt » → catégorie « Scores ».
-// Paquets perso → dossier « perso ».
+// Paquets créés avant le retrait de cette fonction (26 déc.) → dossier « perso » (« Mes paquets ») : gardés et révisables.
 function locate(d) {
   const parts = (d.source || '').split('#')[0].split('/');
   if (parts.length >= 3) return { sem: parts[0], ue: parts[1], group: parts.length >= 4 ? parts[2] : null };
@@ -888,6 +885,9 @@ function bySemester(rows) {
 const semRank = (k) => (/^S\d+$/i.test(k) ? 0 : k === 'perso' ? 3 : k === 'partages' ? 2 : 1);
 const sortSems = (keys) => [...keys].sort((a, b) => semRank(a) - semRank(b) || byKey(a, b));
 
+// Cours demandés au serveur (reçus ou non) : sans aucun cours, l'accueil passe de « Chargement » à « Réessayer ».
+let coursDemandes = false;
+
 /** Accueil : Flashcards, Quizz, Annales, puis les catégories (ex. « Scores »). */
 function renderHome() {
   session = null;
@@ -898,13 +898,9 @@ function renderHome() {
         <section class="empty">
           <div class="empty-art">🗂️</div>
           <h2>Bienvenue dans Mémo</h2>
-          <p>Créez un paquet de cartes, ou importez un simple fichier texte :</p>
-          <pre class="sample"># Capitales\nFrance :: Paris\nJapon :: Tokyo</pre>
-          <div class="stack">
-            <button class="btn primary wide" data-action="new-deck">${ico.plus} Créer un paquet</button>
-            <button class="btn soft wide" data-action="import">${ico.upload} Importer un fichier</button>
-            <button class="btn ghost wide" data-action="load-example">Essayer avec un exemple</button>
-          </div>
+          ${coursDemandes ? `<p>Les cours n'ont pas pu être chargés. Vérifiez votre connexion, puis réessayez.</p>
+          <div class="stack"><button class="btn primary wide" data-action="recharger">Réessayer</button></div>`
+    : '<p>Chargement des cours…</p>'}
         </section>
       </main>`;
     return;
@@ -973,7 +969,6 @@ function renderFlashcards() {
           return folderRow(`#/f/${enc(k)}`, semLabel(k), meta, sumTodo(rs), k === 'perso' ? ico.cards : ico.folder);
         }).join('')}
       </ul>
-      <button class="btn soft wide" data-action="new-deck">${ico.plus} Nouveau paquet</button>
     </main>`;
 }
 
@@ -1098,7 +1093,6 @@ function renderFolder(sem) {
           }).join('')}
         </ul>` : ''}
       ${loose.length ? deckRows(loose) : ''}
-      ${sem === 'perso' ? `<button class="btn soft wide" data-action="new-deck">${ico.plus} Nouveau paquet</button>` : ''}
     </main>`;
 }
 
@@ -1214,7 +1208,7 @@ function renderReview(id) {
         <div class="empty-art">${nothing ? '☕️' : '🎉'}</div>
         <h2>${nothing ? 'Rien à réviser pour le moment' : 'Session terminée !'}</h2>
         <p class="muted">${nothing
-          ? 'Revenez demain pour la prochaine session, ou ajoutez de nouvelles cartes.'
+          ? 'Revenez demain pour la prochaine session.'
           : `${plural(session.reviewed, 'carte')} révisée${session.reviewed > 1 ? 's' : ''}${session.again
             ? ` · ${session.again} à revoir, réparties sur les 3 prochains jours` : ''}`}</p>
         ${nothing ? '' : '<p class="muted">Prochaine session : demain.</p>'}
@@ -1749,85 +1743,6 @@ modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); 
 
 const cancelBtn = `<button class="btn ghost" value="cancel" formnovalidate>Annuler</button>`;
 
-function newDeckModal() {
-  openModal(`
-    <h2>Nouveau paquet</h2>
-    <label>Nom<input name="name" required autofocus placeholder="Ex. Anglais – vocabulaire" autocomplete="off"></label>
-    <div class="modal-actions">${cancelBtn}<button class="btn primary" value="ok">Créer</button></div>`,
-  (f) => {
-    const name = f.get('name').trim();
-    if (!name) return false;
-    const d = store.deckByName(name) || store.createDeck(name);
-    location.hash = folderHref(d);
-  });
-}
-
-function runImport(text, defaultName, prune = false) {
-  const { decks, errors } = parseText(text, defaultName || 'Nouveau paquet');
-  if (!decks.length) {
-    toast('Aucune carte trouvée. Format attendu : question :: réponse');
-    return false;
-  }
-  const r = store.importDecks(decks, { prune });
-  if (r.changed) invalidateSearch();
-  const s = r.added > 1 ? 's' : '';
-  const parts = [`${r.added} nouvelle${s} carte${s}`];
-  if (r.updated) parts.push(`${r.updated} mise(s) à jour`);
-  if (r.removed) parts.push(`${r.removed} supprimée(s)`);
-  if (errors.length) parts.push(`${errors.length} ligne(s) ignorée(s)`);
-  toast(`${r.names.join(', ')} : ${parts.join(' · ')}`);
-  if (r.names.length === 1) {
-    const d = store.deckByName(r.names[0]);
-    if (location.hash === folderHref(d)) render(); else location.hash = folderHref(d);
-  } else render();
-  return true;
-}
-
-function importModal() {
-  openModal(`
-    <h2>Importer des cartes</h2>
-    <p class="muted">Collez une liste ou choisissez un fichier <code>.txt</code>.</p>
-    <label>Paquet (si le texte ne commence pas par « # Nom »)
-      <input name="deck" placeholder="Nom du paquet" autocomplete="off">
-    </label>
-    <label>Cartes
-      <textarea name="text" rows="8" class="mono" placeholder="# Capitales&#10;France :: Paris&#10;Japon :: Tokyo"></textarea>
-    </label>
-    <details class="help">
-      <summary>Format du fichier</summary>
-      <ul>
-        <li><code># Nom</code> : commence un paquet (plusieurs paquets possibles)</li>
-        <li><code>question :: réponse</code> : une carte par ligne</li>
-        <li><code>\\n</code> : retour à la ligne dans une carte</li>
-        <li><code>// texte</code> : commentaire ignoré</li>
-        <li>Une tabulation fonctionne aussi (copier-coller depuis Excel/Numbers)</li>
-        <li>Réimporter un fichier met à jour les cartes existantes sans perdre la progression</li>
-      </ul>
-    </details>
-    <label class="check">
-      <input type="checkbox" name="prune">
-      <span>Supprimer du paquet les cartes qui ne sont plus dans le texte</span>
-    </label>
-    <div class="modal-actions">
-      <button class="btn soft" type="button" data-pick>${ico.upload} Choisir un fichier…</button>
-      <span class="spacer"></span>
-      ${cancelBtn}<button class="btn primary" value="ok">Importer</button>
-    </div>`,
-  (f) => {
-    const text = f.get('text');
-    if (!text.trim()) { toast('Collez du texte ou choisissez un fichier'); return false; }
-    return runImport(text, f.get('deck').trim(), f.get('prune') === 'on');
-  });
-
-  modal.querySelector('[data-pick]').addEventListener('click', () => {
-    pickFile('.txt,.md,.csv,.tsv,text/plain', (text, name) => {
-      modal.querySelector('[name=text]').value = text;
-      const deckField = modal.querySelector('[name=deck]');
-      if (!deckField.value.trim()) deckField.value = baseName(name);
-    });
-  });
-}
-
 function settingsModal() {
   const s = store.settings();
   openModal(`
@@ -1844,11 +1759,6 @@ function settingsModal() {
       <div class="menu">${store.hiddenDecks().map((d) => `
         <button class="menu-item" type="button" data-unhide="${esc(d.id)}">Réafficher « ${esc(d.name)} »</button>`).join('')}
       </div>` : ''}
-    <h3>Cartes</h3>
-    <p class="muted">Ajoutez vos propres cartes depuis un fichier texte ou un copier-coller.</p>
-    <div class="row">
-      <button class="btn soft" type="button" data-import>${ico.upload} Importer des cartes</button>
-    </div>
     <h3>Sauvegarde</h3>
     <p class="muted">Vos données sont enregistrées sur cet appareil. Exportez une sauvegarde pour les transférer ou les mettre à l'abri.</p>
     <div class="row">
@@ -1869,10 +1779,6 @@ function settingsModal() {
     render();
     toast('Cours réaffiché');
   }));
-  modal.querySelector('[data-import]').addEventListener('click', () => {
-    modal.close();
-    importModal();
-  });
   modal.querySelector('[data-export]').addEventListener('click', () => {
     download(`memo-sauvegarde-${new Date().toLocaleDateString('sv')}.json`, exportComplet(), 'application/json');
   });
@@ -1940,15 +1846,6 @@ function importExtras(text) {
   quiz.relireMemoire();
 }
 
-async function loadExample() {
-  try {
-    const res = await fetch('exemples/capitales.txt');
-    runImport(await res.text(), 'Capitales');
-  } catch {
-    toast("Impossible de charger l'exemple");
-  }
-}
-
 /* ---------- Événements ---------- */
 
 $app.addEventListener('click', (e) => {
@@ -1956,10 +1853,8 @@ $app.addEventListener('click', (e) => {
   if (!el) return;
   const { action, id } = el.dataset;
   switch (action) {
-    case 'new-deck': return newDeckModal();
-    case 'import': return importModal();
+    case 'recharger': { coursDemandes = false; render(); return updateLibrary(true); }
     case 'settings': return settingsModal();
-    case 'load-example': return loadExample();
     case 'reveal-one': {
       carteVue.revealed = true;
       return render();
@@ -2081,7 +1976,8 @@ document.addEventListener('keydown', (e) => {
 async function updateLibrary(force = false) {
   const r = await syncLibrary({ force });
   window.memoCollectives?.shareFlashcards();
-  if (!r) return;
+  coursDemandes = true;
+  if (!r) { if (!store.decks().length && route().view === 'home' && !modal.open) render(); return; }
   if (r.added || r.updated || r.removed || r.changed) invalidateSearch();
   // Une fiche ouverte ne dépend pas des cours : pas reconstruite (sa position de lecture serait perdue).
   if ((r.changed || r.added || r.updated || r.removed) && !['review', 'fiches'].includes(route().view) && !modal.open) render();

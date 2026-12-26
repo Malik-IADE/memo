@@ -52,7 +52,7 @@ export function syncLibrary({ force = false } = {}) {
           decks.forEach((d) => d.cards.forEach((c) => { c.front = fix(c.front); c.back = fix(c.back); if (c.was) c.was = c.was.map(fix); }));
           // Enregistrement unique après la boucle : réécrire les données (plusieurs centaines de Ko)
           // pour chacun des cours bloquait l'app à chaque ouverture, même sans aucun changement.
-          const r = store.importDecks(decks, { prune: true, source: file, autosave: false });
+          const r = store.importDecks(decks, file);
           changed ||= r.changed;
           total.added += r.added;
           total.updated += r.updated;

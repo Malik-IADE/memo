@@ -89,12 +89,11 @@ export function setHidden(id, hidden) {
   save();
 }
 export const deck = (id) => (alive(db.decks[id]) ? db.decks[id] : null);
-export const deckByName = (name) => decks().find((d) => norm(d.name) === norm(name)) || null;
+const deckByName = (name) => decks().find((d) => norm(d.name) === norm(name)) || null;
 
-export function createDeck(name, { autosave = true } = {}) {
+function createDeck(name) {
   const d = { id: uid(), name: name.trim(), created: now(), updated: now(), deleted: false };
   db.decks[d.id] = d;
-  if (autosave) save();
   return d;
 }
 
@@ -155,39 +154,30 @@ export function pruneLibraryDecks(files) {
 }
 
 /**
- * Importe des paquets issus de parseText(). Une carte dont la question existe
- * déjà dans le paquet est mise à jour (sa progression est conservée).
- *
- * - prune  : supprime les cartes du paquet absentes du texte.
- * - source : nom du fichier de la Bibliothèque (cours partagé). Le paquet est alors
- *            reconnu par sa source, et seules les cartes venant du cours (lib) sont
- *            supprimées : les cartes perso ajoutées à la main sont conservées.
- * - autosave : false → l'appelant enregistre lui-même (la Bibliothèque enregistre une seule
- *              fois après tous les cours). Dans tous les cas, rien n'est écrit si rien n'a changé.
+ * Met à jour les paquets d'un cours partagé, lus par parseText() ; source : son fichier dans la Bibliothèque, qui
+ * identifie le paquet. Une carte dont la question existe déjà garde sa progression ; celles qui ne sont plus dans le
+ * cours sont supprimées, sauf les cartes ajoutées à la main (sans marque « lib »).
+ * Sans enregistrer : la Bibliothèque le fait une seule fois après tous les cours, si quelque chose a changé.
  */
-export function importDecks(parsed, { prune = false, source = null, autosave = true } = {}) {
+export function importDecks(parsed, source) {
   let added = 0, updated = 0, removed = 0;
   let changed = false; // modification sans effet sur les compteurs (source, nom, marque « lib »)
-  const names = [];
   parsed.forEach((p, i) => {
-    const src = source ? `${source}#${i}` : null;
-    let d = (src && Object.values(db.decks).find((x) => alive(x) && x.source === src))
+    const src = `${source}#${i}`;
+    const d = Object.values(db.decks).find((x) => alive(x) && x.source === src)
       || deckByName(p.name)
-      || createDeck(p.name, { autosave }); // premier lancement : un seul enregistrement pour les 58 paquets
-    if (src && (d.source !== src || d.name !== p.name)) {
+      || createDeck(p.name);
+    if (d.source !== src || d.name !== p.name) {
       Object.assign(d, { source: src, name: p.name, updated: now() });
       changed = true;
     }
-    names.push(d.name);
     const existing = new Map(cards(d.id).map((c) => [norm(c.front), c]));
-    if (prune) {
-      const keep = new Set(p.cards.flatMap((c) => [c.front, ...(c.was || [])].map(norm)));
-      for (const [key, c] of existing) {
-        if (!keep.has(key) && (!src || c.lib)) {
-          Object.assign(c, { deleted: true, updated: now() });
-          existing.delete(key);
-          removed++;
-        }
+    const keep = new Set(p.cards.flatMap((c) => [c.front, ...(c.was || [])].map(norm)));
+    for (const [key, c] of existing) {
+      if (!keep.has(key) && c.lib) {
+        Object.assign(c, { deleted: true, updated: now() });
+        existing.delete(key);
+        removed++;
       }
     }
     for (const { front, back, was = [] } of p.cards) {
@@ -203,10 +193,10 @@ export function importDecks(parsed, { prune = false, source = null, autosave = t
       }
       if (ex) {
         if (ex.back !== back) { Object.assign(ex, { back, updated: now() }); updated++; }
-        if (src && !ex.lib) { Object.assign(ex, { lib: true, updated: now() }); changed = true; }
+        if (!ex.lib) { Object.assign(ex, { lib: true, updated: now() }); changed = true; }
       } else {
         const c = newCard(d.id, front, back);
-        c.lib = !!src;
+        c.lib = true;
         db.cards[c.id] = c;
         existing.set(norm(front), c);
         added++;
@@ -215,8 +205,7 @@ export function importDecks(parsed, { prune = false, source = null, autosave = t
   });
   changed ||= added + updated + removed > 0;
   if (added || removed) invalidateCards();
-  if (changed && autosave) save();
-  return { added, updated, removed, names, changed };
+  return { added, updated, removed, changed };
 }
 
 /* ---------- Compteurs du jour (limites de nouvelles cartes / révisions) ---------- */

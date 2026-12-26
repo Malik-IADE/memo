@@ -1,4 +1,4 @@
-// Format de fichier texte simple pour ajouter des cartes.
+// Format des fichiers de cartes (dossier « paquets/ »).
 //
 //   # Nom du paquet
 //   Question :: Réponse
@@ -6,7 +6,7 @@
 //   // un commentaire
 //
 // - Une ligne « # ... » commence un paquet (plusieurs paquets possibles par fichier).
-// - Le séparateur est « :: » (ou une tabulation, pour coller depuis un tableur).
+// - Le séparateur est « :: ».
 // - « \n » dans le texte crée un retour à la ligne.
 
 const SEP = '::';
@@ -31,11 +31,9 @@ export function parseText(text, fallbackName = 'Nouveau paquet') {
       return;
     }
 
-    let idx = line.indexOf(SEP);
-    let len = SEP.length;
-    if (idx < 0) { idx = line.indexOf('\t'); len = 1; }
+    const idx = line.indexOf(SEP);
     const front = idx < 0 ? '' : clean(line.slice(0, idx));
-    const back = idx < 0 ? '' : clean(line.slice(idx + len));
+    const back = idx < 0 ? '' : clean(line.slice(idx + SEP.length));
     if (!front || !back) { errors.push(i + 1); return; }
 
     if (!current) { current = { name: fallbackName, cards: [] }; decks.push(current); }
