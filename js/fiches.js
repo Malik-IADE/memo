@@ -23,7 +23,6 @@ const slugify = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowe
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 let ctx = null;          // outils de l'app (échappement, barre du haut, lignes de menu…)
-let list = readList();
 const textes = new Map(); // chemin → fiche analysée (gardée pendant la session)
 let glossaire = null;     // clé → { titre, source, blocs } (objet sans prototype : « constructor » n'est pas une clé)
 
@@ -41,6 +40,7 @@ function readList() {
     return ok ? l : EMPTY;
   } catch { return EMPTY; }
 }
+let list = readList(); // après CHEMIN et texte, dont elle se sert
 
 export function init(tools) {
   ctx = tools;

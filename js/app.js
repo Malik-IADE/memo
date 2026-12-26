@@ -175,6 +175,9 @@ function render() {
   const r = route();
   if (r.view === 'duel') return duel.render(r.id);
   duel.detacher(); // quitter l'écran d'une partie ferme sa connexion (la partie reste gardée)
+  // Lien direct vers des flashcards alors que les cours arrivent encore : l'écran attend au lieu de renvoyer à l'accueil.
+  coursAttendus = ['fc', 'f', 'review', 'carte'].includes(r.view) && !store.coursLus() && !coursDemandes;
+  if (coursAttendus) { $app.innerHTML = `${topbarFolder('#/', 'Flashcards')}<main class="page"><p class="hint center pad">Chargement…</p></main>`; return; }
   if (r.view === 'review' && ((isMix(r.id) && mixDecks(r.id).length) || store.deck(r.id))) return renderReview(r.id);
   if (r.view === 'f' && r.id) return r.sub ? renderUE(r.id, r.sub, rubrique(r.item)) : renderFolder(r.id);
   if (r.view === 'fc') return renderFlashcards();
@@ -887,6 +890,7 @@ const sortSems = (keys) => [...keys].sort((a, b) => semRank(a) - semRank(b) || b
 
 // Cours demandés au serveur (reçus ou non) : sans aucun cours, l'accueil passe de « Chargement » à « Réessayer ».
 let coursDemandes = false;
+let coursAttendus = false; // l'écran ouvert attend les cours (voir render)
 
 /** Accueil : Flashcards, Quizz, Annales, puis les catégories (ex. « Scores »). */
 function renderHome() {
@@ -1325,7 +1329,7 @@ function grade(g) {
   if (isMix(session.deckId)) store.bumpToday(session.deckId, wasNew ? 'new' : 'rev');
   store.save();
   window.memoCollectives?.noteFlashcard(g); // auto-évaluations du jour, pour les stats par période
-  window.memoCollectives?.shareFlashcards();
+  window.memoCollectives?.shareFlashcards(bilanEvaluations);
   session.queue.shift();
   session.reviewed++;
   if (g === 0) session.again++; // ne revient pas dans cette session : 1 à 3 jours plus tard
@@ -1784,7 +1788,7 @@ function settingsModal() {
   });
   modal.querySelector('[data-restore]').addEventListener('click', () => {
     pickFile('.json,application/json', (text) => {
-      try { store.importBackup(text); importExtras(text); invalidateSearch(); modal.close(); render(); toast('Sauvegarde restaurée'); }
+      try { store.importBackup(text); importExtras(text); invalidateSearch(); modal.close(); render(); updateLibrary(true); toast('Sauvegarde restaurée'); }
       catch (err) { toast(err.message); }
     });
   });
@@ -1974,14 +1978,17 @@ document.addEventListener('keydown', (e) => {
 
 /** Met à jour les cours partagés, puis rafraîchit l'écran si quelque chose a changé. */
 async function updateLibrary(force = false) {
+  const premiers = !store.coursLus();
   const r = await syncLibrary({ force });
-  window.memoCollectives?.shareFlashcards();
+  // Un cours manquant fausserait le décompte envoyé : il attend la prochaine lecture complète.
+  if (store.coursLus() && !r?.echecs) window.memoCollectives?.shareFlashcards(bilanEvaluations);
   coursDemandes = true;
+  if (coursAttendus) { invalidateSearch(); render(); return; }
   if (!r) { if (!store.decks().length && route().view === 'home' && !modal.open) render(); return; }
   if (r.added || r.updated || r.removed || r.changed) invalidateSearch();
   // Une fiche ouverte ne dépend pas des cours : pas reconstruite (sa position de lecture serait perdue).
   if ((r.changed || r.added || r.updated || r.removed) && !['review', 'fiches'].includes(route().view) && !modal.open) render();
-  if (r.added) toast(`Cours mis à jour : ${r.added} nouvelle${r.added > 1 ? 's' : ''} question${r.added > 1 ? 's' : ''}`);
+  if (r.added && !premiers) toast(`Cours mis à jour : ${r.added} nouvelle${r.added > 1 ? 's' : ''} question${r.added > 1 ? 's' : ''}`);
 }
 
 // Au retour au premier plan : compteurs du jour à jour + vérification des cours partagés.
@@ -1997,10 +2004,14 @@ if ('serviceWorker' in navigator) {
 
 duel.init({ $app, esc, nb, rich, ico, toast, plural, topbarFolder, statEvents });
 fiches.init({ $app, esc, nb, ico, toast, plural, topbarFolder, folderRow, fold });
-render();
-trackView();
-flushStats();
-updateLibrary(true);
+// Cours gardés hors ligne d'abord : l'accueil s'affiche complet, puis se met à jour avec le serveur.
+// Pas de copie (première visite), ou lecture trop lente : l'écran s'affiche sans attendre.
+Promise.race([syncLibrary({ copie: true }), new Promise((ok) => { setTimeout(ok, 1500); })]).then(() => {
+  render();
+  trackView();
+  flushStats();
+  updateLibrary(true);
+});
 loadAnnales();
 const prevQuizList = JSON.stringify(quiz.knownList());
 fiches.loadList().then((changed) => {

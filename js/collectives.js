@@ -42,18 +42,14 @@
   // Au plus un envoi par minute (le décompte remplace le précédent : rien n'est perdu) : une salle
   // de cours partage souvent la même adresse IP, et le Worker limite les envois par adresse.
   let timer, lastSent = 0;
-  function shareFlashcards() {
+  // lireNotes : nombre de cartes par dernière note (0 à 3), compté par l'app au moment de l'envoi.
+  function shareFlashcards(lireNotes) {
+    if (!lireNotes) return;
     clearTimeout(timer);
     timer = setTimeout(async () => {
       lastSent = Date.now();
       try {
-        const data = JSON.parse(localStorage.getItem('memo-data-v1'));
-        const grades = [0, 0, 0, 0];
-        for (const card of Object.values(data?.cards || {})) {
-          const deck = data.decks?.[card.deckId];
-          if (!card.deleted && deck && !deck.deleted && !deck.hidden &&
-              Number.isInteger(card.lastGrade) && card.lastGrade >= 0 && card.lastGrade <= 3) grades[card.lastGrade]++;
-        }
+        const grades = lireNotes();
         const snapshot = JSON.stringify(grades);
         const previous = localStorage.getItem('memo-stats-last-grades');
         const jours = readJours(), joursTxt = JSON.stringify(jours);
