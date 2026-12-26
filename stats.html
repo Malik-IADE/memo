@@ -553,6 +553,8 @@
       else if (path === '/flashcards') add(screens, 'Flashcards', n);
       else if (path === '/annales-menu') add(screens, 'Annales', n);
       else if (path === '/fiches') { add(screens, 'Fiches', n); ficheMenus += n; }
+      else if (path === '/videos') add(screens, 'Vidéos', n);
+      else if ((m = path.match(/^\/videos\/(.+)$/))) add(screens, `Vidéo · ${m[1]}`, n);
       else if (path === '/resultats') add(screens, 'Mes notes', n);
       else if (path === '/resultats/reponses') add(screens, 'Mes notes · réponses d\'un quiz', n);
       else if (path === '/recherche') add(screens, 'Recherche', n);

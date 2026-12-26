@@ -4,6 +4,7 @@ import { syncLibrary } from './library.js';
 import * as quiz from './quiz.js';
 import * as duel from './duel.js';
 import * as fiches from './fiches.js';
+import * as videos from './videos.js';
 
 const $app = document.getElementById('app');
 const modal = document.getElementById('modal');
@@ -76,6 +77,8 @@ const ico = {
   home: svg('<path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/>'),
   quiz: svg('<rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7 9 1.5 1.5L11 8M7 15.5l1.5 1.5 2.5-2.5M14 9h3M14 15.5h3"/>'),
   fiche: svg('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>'),
+  play: svg('<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>'),
+  sortie: svg('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
 };
 
 function toast(msg, duree = 2800) {
@@ -187,6 +190,8 @@ function render() {
   if (r.view === 'carte' && r.id) return renderCard(r.id);
   if (r.view === 'resultats') return r.id === 'quiz' && r.sub ? renderRevueQuiz(r.sub) : renderResults();
   if (r.view === 'fiches') return fiches.render(r.id, r.sub, r.item);
+  // Retour : l'UE d'où l'on vient, sinon la liste des vidéos.
+  if (r.view === 'videos') return videos.render(r.id, r.sub, r.item, { retour: /^#\/f\//.test(hashPrecedent) ? hashPrecedent : '#/videos', cours: coursDeVideo });
   if (r.view === 'annales-menu') return renderAnnalesMenu();
   if (COLLECTIONS[r.view]) {
     if (r.id && r.sub) return renderAnnalesUE(r.id, r.sub, r.view);
@@ -212,6 +217,7 @@ function trackView() {
     : r.view === 'duel' ? `/duel${r.id ? `/${r.id}` : ''}`
     // Page d'un médicament (« /fiches/Pharmacologie/<famille>/<médicament> ») ; « ~clé » (fenêtre ouverte) n'en est pas une.
     : r.view === 'fiches' ? `/fiches${[r.id, r.sub, r.id === 'Pharmacologie' && !r.item?.startsWith('~') && r.item].filter(Boolean).map((x) => `/${x}`).join('')}`
+    : r.view === 'videos' ? `/videos${r.item ? `/${videos.titre(r.id, r.sub, r.item)}` : ''}`
     : r.view === 'annales-menu' ? '/annales-menu'
     : COLLECTIONS[r.view] ? `/${r.view}${[r.id, r.sub].filter(Boolean).map((s) => `/${s}`).join('')}`
     : r.view === 'review' ? `/revision/${name(r.id)}`
@@ -934,6 +940,7 @@ function renderHome() {
         ${cats.map((k) => catRow(k, sems.get(k))).join('')}
       </ul>
       ${fichesCta()}
+      ${videosCta()}
       <a class="duel-cta" href="#/duel">
         <span class="duel-cta-vs" aria-hidden="true">1v1</span>
         <span class="folder-text"><span class="folder-name">DUEL 1 contre 1</span><span class="folder-meta">Affronte quelqu’un en direct sur un quiz</span></span>
@@ -986,6 +993,28 @@ function fichesCta() {
         <span class="folder-text"><span class="folder-name">Fiches</span><span class="folder-meta">${[plural(cats.length, 'catégorie'), plural(fs.length, 'fiche')].join(' · ')}</span></span>
         <span class="duel-big-chev">${ico.chevron}</span>
       </a>`;
+}
+
+/** Bouton « Vidéos » de l'accueil, dans le même style, d'après la liste gardée en mémoire. */
+function videosCta() {
+  const vs = videos.knownList();
+  if (!vs.length) return '';
+  return `<a class="duel-cta" href="#/videos">
+        <span class="duel-cta-vs" aria-hidden="true">${ico.play}</span>
+        <span class="folder-text"><span class="folder-name">Vidéos</span><span class="folder-meta">${new Set(vs.map((v) => `${v.sem}/${v.ue}`)).size} UE · ${plural(vs.length, 'vidéo')}</span></span>
+        <span class="duel-big-chev">${ico.chevron}</span>
+      </a>`;
+}
+
+/** Sous une vidéo : les flashcards et le quiz de son cours (« S1/2.2/curares.txt »). Pas encore de quiz pour ce cours :
+ *  le quiz voisin indiqué dans la liste, sous son propre nom. */
+function coursDeVideo(fichier, voisin = '') {
+  const paquet = (f) => store.decks().find((x) => (x.source || '').split('#')[0] === f);
+  const d = paquet(fichier);
+  const q = [fichier, voisin].find((f) => quiz.knownList().some((z) => z.file === f));
+  const dq = q && paquet(q); // le paquet du même cours porte le même nom que le quiz
+  return (d ? folderRow(`#/review/${d.id}`, shortName(d.name), 'Flashcards', stats(d.id).todo, ico.cards) : '')
+    + (dq ? folderRow(`#/quiz/${q.replace(/\.txt$/, '').split('/').map(enc).join('/')}`, shortName(dq.name), 'Quiz', 0, ico.quiz) : '');
 }
 
 /** Annales : le choix entre les sujets officiels et non officiels. */
@@ -1134,6 +1163,7 @@ function renderUE(sem, ue, group = null) {
             plural(annalesOf(sem, ue, k).length, 'annale'), 0, ico.exam));
         return rows.length ? `<p class="section-label">Annales</p><ul class="folder-list">${rows.join('')}</ul>` : '';
       })()}
+      ${videos.videosOf(sem, ue).length ? `<p class="section-label">Vidéos</p>${videos.rows(videos.videosOf(sem, ue))}` : ''}
     </main>`;
 }
 
@@ -1483,7 +1513,7 @@ function buildQuizSession(id, fresh = false) {
 function renderQuizSession(id) {
   const all = quiz.loadedQuizzes();
   const random = isRandom(id);
-  const back = menuPrecedent && menuPrecedent.startsWith('#/quiz') ? menuPrecedent
+  const back = menuPrecedent && /^#\/(quiz|videos\/)/.test(menuPrecedent) ? menuPrecedent
     : random ? `#/quiz/${id.split('/').slice(1).map(enc).join('/')}` : `#/quiz/${id.split('/').slice(0, 2).map(enc).join('/')}${quizBySlug(id)?.group ? `/~${enc(quizBySlug(id).group)}` : ''}`;
   if (!all) return quizLoading(back, 'Quizz');
   if (random ? !randomPool(id, all).length : !quizBySlug(id)) { location.hash = '#/quiz'; return; }
@@ -1882,6 +1912,7 @@ $app.addEventListener('click', (e) => {
       return render();
     }
     case 'grade': return grade(Number(el.dataset.grade));
+    case 'video-lire': return videos.lire(el);
     case 'zoom': return safeSrc(el.dataset.src) && openViewer(el.dataset.src);
     case 'clear-results': { confirmClearResults = true; return render(); }
     case 'clear-results-no': { confirmClearResults = false; return render(); }
@@ -1987,14 +2018,14 @@ async function updateLibrary(force = false) {
   if (!r) { if (!store.decks().length && route().view === 'home' && !modal.open) render(); return; }
   if (r.added || r.updated || r.removed || r.changed) invalidateSearch();
   // Une fiche ouverte ne dépend pas des cours : pas reconstruite (sa position de lecture serait perdue).
-  if ((r.changed || r.added || r.updated || r.removed) && !['review', 'fiches'].includes(route().view) && !modal.open) render();
+  if ((r.changed || r.added || r.updated || r.removed) && !['review', 'fiches'].includes(route().view) && !modal.open && !videos.enLecture()) render();
   if (r.added && !premiers) toast(`Cours mis à jour : ${r.added} nouvelle${r.added > 1 ? 's' : ''} question${r.added > 1 ? 's' : ''}`);
 }
 
 // Au retour au premier plan : compteurs du jour à jour + vérification des cours partagés.
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState !== 'visible') return;
-  if (!['review', 'duel', 'fiches'].includes(route().view) && !modal.open) render(); // fiche : position de lecture gardée
+  if (!['review', 'duel', 'fiches'].includes(route().view) && !modal.open && !videos.enLecture()) render(); // fiche : position de lecture gardée
   updateLibrary();
 });
 
@@ -2004,6 +2035,7 @@ if ('serviceWorker' in navigator) {
 
 duel.init({ $app, esc, nb, rich, ico, toast, plural, topbarFolder, statEvents });
 fiches.init({ $app, esc, nb, ico, toast, plural, topbarFolder, folderRow, fold });
+videos.init({ $app, esc, ico, toast, topbarFolder });
 // Cours gardés hors ligne d'abord : l'accueil s'affiche complet, puis se met à jour avec le serveur.
 // Pas de copie (première visite), ou lecture trop lente : l'écran s'affiche sans attendre.
 Promise.race([syncLibrary({ copie: true }), new Promise((ok) => { setTimeout(ok, 1500); })]).then(() => {
@@ -2017,6 +2049,9 @@ const prevQuizList = JSON.stringify(quiz.knownList());
 fiches.loadList().then((changed) => {
   if (changed && ['home', 'fiches'].includes(route().view) && !modal.open) render();
 });
+videos.loadList().then((changed) => {
+  if (changed && ['home', 'f', 'videos'].includes(route().view) && !modal.open && !videos.enLecture()) render();
+});
 quiz.loadList().then((list) => {
-  if (JSON.stringify(list) !== prevQuizList && route().view === 'home' && !modal.open) render();
+  if (JSON.stringify(list) !== prevQuizList && ['home', 'videos'].includes(route().view) && !modal.open && !videos.enLecture()) render();
 });

@@ -534,6 +534,29 @@ a.search-box:active { transform: scale(.995); }
 .quiz-confirm-actions .btn { flex: 1 1 140px; }
 .quiz-confirm .btn.danger { background: #dc2626; color: #fff; } /* rouge franc, lisible aussi en thème sombre */
 
+/* ---------- Vidéos ---------- */
+.video-row { display: flex; align-items: center; gap: 14px; padding: 12px 16px 12px 12px; transition: background-color .15s; }
+.video-row:hover { background: var(--surface-2); }
+.video-row:active { background: var(--accent-soft); }
+/* Haut de l'écran-titre seulement (le dessin) : le titre, illisible à cette taille, est écrit à côté. */
+.video-vig { position: relative; flex: none; width: 116px; height: 52px; border-radius: 10px; overflow: hidden; background: #faf8f1; }
+.video-vig img { position: absolute; top: 0; left: -25%; width: 150%; max-width: none; }
+.video-duree { position: absolute; right: 4px; bottom: 4px; padding: 1px 5px; border-radius: 5px; background: rgba(0, 0, 0, .75); color: #fff; font-size: .72rem; line-height: 1.4; font-weight: 600; }
+.video-lecteur { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #faf8f1; box-shadow: var(--shadow); }
+.video-lecteur img, .video-lecteur iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video-lire { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.video-lire span { position: absolute; right: 12px; bottom: 12px; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, #3b82f6, #8b5cf6, #ec4899); box-shadow: 0 4px 14px rgba(139, 92, 246, .35); }
+.video-yt { align-self: center; gap: 8px; }
+/* Titre d'une vidéo : en entier, sur trois lignes au plus */
+.topbar:has(~ .video) .title-sm { white-space: normal; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; line-height: 1.2; text-align: center; }
+/* Petit téléphone : la place vide qui équilibre les deux boutons du haut revient au titre. */
+@media (max-width: 360px) { .topbar:has(~ .video) > .topbar-nav[aria-hidden] { display: none; } }
+@media (max-width: 340px) {
+  .video-row { gap: 10px; padding-right: 12px; }
+  .video-vig { width: 92px; height: 41px; }
+  .video-row .folder-chev { display: none; }
+}
+
 /* ---------- Duel 1 contre 1 ---------- */
 /* Boutons du duel (accueil et menu) : fond neutre, seul le logo porte le dégradé. */
 .duel-cta, .duel-big { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
