@@ -2,9 +2,8 @@
 // Une catégorie par ligne « == dossier | libellé » (dans l'ordre d'affichage),
 // puis une fiche par ligne « dossier/fichier.txt | titre » (rangées par ordre alphabétique dans l'app).
 // Les fenêtres des termes en bleu sont écrites dans « glossaire.txt ».
-// Catégorie suivie de « | bientôt » : affichée « Bientôt », fermée dans les menus et la recherche, mais ses fiches restent ouvertes par les liens.
 // Pharmacologie : un fichier par famille ; 3e champ = médicaments, tels qu'affichés (« Midazolam, Diazépam »),
-// cibles des liens {{médicament}} ; « bientôt » à la place : famille annoncée, pas encore écrite (pas de fichier).
+// cibles des liens {{médicament}}.
 == Terrains | Risques terrains
 == Positions | Risques positions chirurgicales
 == Chirurgies | Risques liés aux chirurgies
