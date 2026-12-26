@@ -180,7 +180,9 @@ function compute(q,answers) {
 }
 
 /* ---------- Affichage des questions ---------- */
-const figure=(src,alt)=>`<img loading="lazy" src="${/^\/9j\//.test(src)?'data:image/jpeg;base64,'+src:src}" class="question-figure" alt="${escape(alt)}">`;
+// Chemin depuis la racine du site (« annales/images/… ») ; en base64 dans les pages gardées hors ligne avant la v145.
+// Pas de « loading=lazy » : toutes les images arrivent avec la page, donc restent disponibles hors ligne.
+const figure=(src,alt)=>`<img src="${/^\/9j\//.test(src)?'data:image/jpeg;base64,'+src:'../../'+escape(src)}" class="question-figure" alt="${escape(alt)}">`;
 function prompt(q) {
   const figures=NF?(q.figures||[]).map((id,i)=>figure(DATA.figures[id],M.figure(i+1))):q.figure_img?[figure(q.figure_img,q.figure_alt||'Figure de la question')]:[];
   return `<h2 class="question-stem">${escape(q.title)}</h2>${q.text?`<p class="context-text">${escape(q.text)}</p>`:''}${figures.length?`<div class="q-figure">${figures.join('')}</div>`:''}${q.instruction?`<p class="small">${escape(q.instruction)}</p>`:''}${q.table?`<div class="prompt-table">${q.table.map(cell=>`<span>${escape(cell)}</span>`).join('')}</div>`:''}`;
