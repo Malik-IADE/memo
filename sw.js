@@ -2,13 +2,13 @@
 // Stratégie « réseau d'abord » : la dernière version est utilisée quand il y a
 // du réseau, la copie en cache sinon. Changez CACHE à chaque mise en ligne.
 // Deux caches : CACHE pour l'app (ASSETS, fichiers du site), remplacé à chaque version ; CONTENU pour
-// les cours, quiz, fiches, annales et images, gardé d'une version à l'autre. Changer CONTENU seulement pour tout jeter (format des fichiers changé).
-const CACHE = 'memo-v147';
+// les cours, quiz, fiches, annales, listes de vidéos et images, gardé d'une version à l'autre. Changer CONTENU seulement pour tout jeter (format des fichiers changé).
+const CACHE = 'memo-v149';
 const CONTENU = 'memo-contenu-v1';
-const estContenu = (url) => /\/(paquets|quiz|fiches|annales|annales-nf)\//.test(new URL(url).pathname);
+const estContenu = (url) => /\/(paquets|quiz|fiches|videos|annales|annales-nf)\//.test(new URL(url).pathname);
 const ASSETS = [
   './', 'index.html', 'styles.css', 'annale.css', 'manifest.webmanifest',
-  'js/app.js', 'js/store.js', 'js/srs.js', 'js/format.js', 'js/library.js', 'js/collectives.js', 'js/quiz.js', 'js/duel.js', 'js/fiches.js', 'js/annale.js', 'js/reprise-annale.js', 'js/count.js',
+  'js/app.js', 'js/store.js', 'js/srs.js', 'js/format.js', 'js/library.js', 'js/collectives.js', 'js/quiz.js', 'js/duel.js', 'js/fiches.js', 'js/videos.js', 'js/annale.js', 'js/reprise-annale.js', 'js/count.js',
   'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-512.png',
   'fonts/ibm-plex-sans-latin.woff2', 'fonts/ibm-plex-sans-italic-latin.woff2',
 ];
