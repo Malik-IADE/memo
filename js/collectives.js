@@ -175,7 +175,7 @@
   window.addEventListener('pagehide', () => { try { localStorage.setItem(lastSeenKey, String(Date.now())); } catch {} });
 
   // Notes des séries de quiz terminées (sur 20 × 100), rangées par UE (« S1/3.3 ») ou « mix »
-  // (quizz aléatoire toutes les UE). Hors ligne, elles attendent dans une file (50 au plus).
+  // (quizz aléatoire d'un semestre). Hors ligne, elles attendent dans une file (50 au plus).
   const quizKey = 'memo-quiz-notes-attente';
   const readQuiz = () => { try { return JSON.parse(localStorage.getItem(quizKey)) || []; } catch { return []; } };
   let quizFlushing = false;
@@ -205,11 +205,10 @@
   flushQuiz();
   window.addEventListener('online', flushQuiz);
 
-  // Contenus consultés (cours, révision, UE, fiche, médicament, quiz terminé) : chaque contenu au plus une fois
+  // Contenus consultés (révision, UE, fiche, médicament, quiz terminé) : chaque contenu au plus une fois
   // par jour et par navigateur, envoyés par paquets (30 au plus) pour compter les navigateurs uniques de chaque
   // contenu. Hors ligne, ils attendent (100 au plus) ; seul le chemin déjà envoyé à GoatCounter part.
   const consultKey = 'memo-consultations-v1';
-  const jour = (t) => new Date(t).toLocaleDateString('sv-SE', {timeZone: 'Europe/Paris'});
   const readConsult = () => {
     try { const c = JSON.parse(localStorage.getItem(consultKey)); if (c && Array.isArray(c.vus) && Array.isArray(c.attente)) return c; } catch {}
     return {jour: '', vus: [], attente: []};
@@ -235,7 +234,7 @@
   function consulter(path) {
     if (typeof path !== 'string' || !path) return;
     try {
-      const now = Date.now(), c = readConsult(), j = jour(now);
+      const now = Date.now(), c = readConsult(), j = jourParis(now);
       if (c.jour !== j) { c.jour = j; c.vus = []; }
       if (c.vus.includes(path)) return;
       c.vus.push(path);
@@ -249,5 +248,5 @@
   window.addEventListener('online', flushConsult);
   flushConsult();
 
-  window.memoCollectives = {shareFlashcards, noteFlashcard, shareQuiz, consulter, endpoint};
+  window.memoCollectives = {shareFlashcards, noteFlashcard, shareQuiz, consulter};
 })();

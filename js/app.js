@@ -1,6 +1,6 @@
 import * as store from './store.js';
-import { schedule, previewIntervals, endOfToday, dueLabel } from './srs.js';
-import { parseText, deckToText } from './format.js';
+import { schedule, previewIntervals, endOfToday } from './srs.js';
+import { parseText } from './format.js';
 import { syncLibrary } from './library.js';
 import * as quiz from './quiz.js';
 import * as duel from './duel.js';
@@ -67,7 +67,6 @@ const ico = {
   gear: svg('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>'),
   back: svg('<path d="M15 18l-6-6 6-6"/>'),
   close: svg('<path d="M18 6 6 18M6 6l12 12"/>'),
-  more: svg('<circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/>'),
   chevron: svg('<path d="M9 18l6-6-6-6"/>'),
   chevDown: svg('<path d="M6 9l6 6 6-6"/>'),
   folder: svg('<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'),
@@ -132,39 +131,33 @@ function stats(deckId) {
   const revLeft = Math.max(0, st.reviewsPerDay - store.countToday(deckId, 'rev'));
   const newAvail = Math.min(fresh, newLeft);
   const dueAvail = Math.min(due, revLeft); // au-delà de la limite : reporté aux prochaines sessions
-  return { total: cs.length, due, dueAvail, backlog: due - dueAvail, fresh, newAvail, todo: dueAvail + newAvail };
+  return { total: cs.length, dueAvail, fresh, newAvail, todo: dueAvail + newAvail };
 }
 
 /* « Flashcards aléatoires » : les cartes des cours partagés, tirées au hasard (sans Scores ni Schémas).
    « mix~S1 » tire dans les cours d'un semestre (ligne en haut du semestre, #/review/mix~S1) ;
-   « mix~S1~3.3 » dans ceux d'une UE (en haut de l'UE). « mix » (toutes les UE) ne sert plus qu'aux anciens liens. */
-const MIX = 'mix';
-const MIX_NAME = 'Flashcards aléatoires';
-const isMix = (id) => id === MIX || String(id).startsWith(`${MIX}~`);
-const mixId = (sem, ue) => (ue ? `${MIX}~${sem}~${ue}` : `${MIX}~${sem}`);
-const mixUe = (id) => (id === MIX ? null : id.split('~').slice(1)); // [sem, ue ou rien]
+   « mix~S1~3.3 » dans ceux d'une UE (en haut de l'UE). */
+const MIX = 'mix~';
+const isMix = (id) => String(id).startsWith(MIX);
+const mixId = (sem, ue) => MIX + (ue ? `${sem}~${ue}` : sem);
+const mixUe = (id) => id.split('~').slice(1); // [sem, ue ou rien]
 const mixName = (id) => {
-  if (id === MIX) return MIX_NAME;
   const [sem, ue] = mixUe(id);
-  return `${MIX_NAME} ${ue ? ueLabel(ue) : sem}`;
+  return `Flashcards aléatoires ${ue ? ueLabel(ue) : sem}`;
 };
-const inMix = (id, loc, src) => {
-  if (!src || isFcCat(loc.sem)) return false;
-  if (id === MIX) return true;
+const inMix = (id, loc) => {
   const [sem, ue] = mixUe(id);
   return loc.sem === sem && (!ue || loc.ue === ue);
 };
-const mixDecks = (id = MIX) => store.decks().filter((d) => inMix(id, locate(d), d.source));
-function mixStats(precomputed = null, id = MIX) {
-  const ds = precomputed
-    ? precomputed.filter((r) => inMix(id, r.loc, r.d.source)).map((r) => r.s)
-    : mixDecks(id).map((d) => stats(d.id));
+const mixDecks = (id) => store.decks().filter((d) => inMix(id, locate(d)));
+function mixStats(id, rows = null) {
+  const ds = rows ? rows.filter((r) => inMix(id, r.loc)).map((r) => r.s) : mixDecks(id).map((d) => stats(d.id));
   const st = store.settings();
   const dueAvail = ds.reduce((n, s) => n + s.dueAvail, 0);
   const fresh = ds.reduce((n, s) => n + s.fresh, 0);
   const newLeft = Math.max(0, st.newPerDay - store.countToday(id, 'new'));
   const newAvail = Math.min(fresh, newLeft);
-  return { dueAvail, newAvail, todo: dueAvail + newAvail, decks: ds.length };
+  return { newAvail, todo: dueAvail + newAvail, decks: ds.length };
 }
 
 /* ---------- Routage ---------- */
@@ -185,10 +178,7 @@ function render() {
   const r = route();
   if (r.view === 'duel') return duel.render(r.id);
   duel.detacher(); // quitter l'écran d'une partie ferme sa connexion (la partie reste gardée)
-  // L'écran d'un cours n'existe plus : ouvrir un cours lance directement sa révision.
-  if (r.view === 'deck' && store.deck(r.id)) { location.replace(`#/review/${enc(r.id)}`); return; }
   if (r.view === 'review' && ((isMix(r.id) && mixDecks(r.id).length) || store.deck(r.id))) return renderReview(r.id);
-  if (r.view === 'fc-aleatoire') { location.replace('#/fc'); return; } // ancien menu : tirages dans les semestres et les UE
   if (r.view === 'f' && r.id) return r.sub ? renderUE(r.id, r.sub, rubrique(r.item)) : renderFolder(r.id);
   if (r.view === 'fc') return renderFlashcards();
   if (r.view === 'quiz') return r.item && !rubrique(r.item) ? renderQuizSession(`${r.id}/${r.sub}/${r.item}`) : renderQuizMenu(r.id, r.sub, rubrique(r.item));
@@ -208,7 +198,7 @@ function render() {
 
 /**
  * Statistiques anonymes (GoatCounter) : une « page vue » par écran.
- * Chemins lisibles : /accueil, /S1, /S1/3.3, /cours/<nom>, /revision/<nom>. Jamais de donnée personnelle.
+ * Chemins lisibles : /accueil, /S1, /S1/3.3, /revision/<nom>. Jamais de donnée personnelle.
  */
 function trackView() {
   const r = route();
@@ -216,7 +206,6 @@ function trackView() {
   // Rubrique d'une UE (« ~Terrains ») : comptée comme écran, pas comme cours (regex de stats.html).
   const path = r.view === 'f' ? `/${[r.id, r.sub, rubrique(r.item) && r.item].filter(Boolean).join('/')}`
     : r.view === 'fc' ? '/flashcards'
-    : r.view === 'fc-aleatoire' ? '/flashcards-aleatoires'
     : r.view === 'quiz' ? (r.item && !rubrique(r.item) ? `/quiz-cours/${quizTitle(`${r.id}/${r.sub}/${r.item}`)}`
       : `/quiz${[r.id, r.sub, r.item].filter(Boolean).map((x) => `/${x}`).join('')}`)
     : r.view === 'quiz-aleatoire' ? `/quiz-aleatoire${[r.id, r.sub].filter(Boolean).map((x) => `/${x}`).join('')}`
@@ -225,15 +214,13 @@ function trackView() {
     : r.view === 'fiches' ? `/fiches${[r.id, r.sub, r.id === 'Pharmacologie' && !r.item?.startsWith('~') && r.item].filter(Boolean).map((x) => `/${x}`).join('')}`
     : r.view === 'annales-menu' ? '/annales-menu'
     : COLLECTIONS[r.view] ? `/${r.view}${[r.id, r.sub].filter(Boolean).map((s) => `/${s}`).join('')}`
-    : r.view === 'deck' ? `/cours/${name(r.id)}`
     : r.view === 'review' ? `/revision/${name(r.id)}`
-    // Avant le 10 déc., ces trois écrans tombaient dans « /accueil » et gonflaient l'accueil.
     : r.view === 'resultats' ? (r.id === 'quiz' ? '/resultats/reponses' : '/resultats')
     : r.view === 'recherche' ? '/recherche'
     : r.view === 'carte' ? '/carte'
     : '/accueil';
-  // Contenu (cours, révision, UE, fiche, médicament) : aussi relevé par le Worker, pour ses navigateurs uniques.
-  if (/^\/(cours|revision)\/|^\/S\d+\/\d+\.\d+$|^\/fiches\/(?!Pharmacologie\/[^/]+$)[^/]+\/[^/]+/.test(path)) window.memoCollectives?.consulter(path);
+  // Contenu (révision, UE, fiche, médicament) : aussi relevé par le Worker, pour ses navigateurs uniques.
+  if (/^\/revision\/|^\/S\d+\/\d+\.\d+$|^\/fiches\/(?!Pharmacologie\/[^/]+$)[^/]+\/[^/]+/.test(path)) window.memoCollectives?.consulter(path);
   const send = () => window.goatcounter?.count?.({ path, title: path });
   if (window.goatcounter?.count) send();
   else setTimeout(send, 1500); // le script se charge en différé
@@ -247,7 +234,7 @@ window.addEventListener('hashchange', (e) => {
   let avant = '#/';
   try { avant = new URL(e.oldURL).hash || '#/'; } catch {}
   if (!avant.startsWith('#/carte/')) hashPrecedent = avant;
-  if (!/^#\/(review|carte|deck)\//.test(avant) && !/^#\/quiz(-aleatoire\/|\/[^/]+\/[^/]+\/[^~/])/.test(avant)) menuPrecedent = avant;
+  if (!/^#\/(review|carte)\//.test(avant) && !/^#\/quiz(-aleatoire\/|\/[^/]+\/[^/]+\/[^~/])/.test(avant)) menuPrecedent = avant;
   // Bouton Précédent avec une fenêtre ouverte (terme des fiches, réglages) : elle se ferme avec la page,
   // sinon elle restait par-dessus le nouvel écran, page bloquée derrière.
   if (modal.open) modal.close();
@@ -288,11 +275,11 @@ const byKey = (a, b) => a.localeCompare(b, 'fr', { numeric: true });
 
 // Dans un dossier d'UE, le préfixe « IADE – » est superflu.
 const shortName = (name) => name.replace(/^IADE\s*[–-]\s*/, '');
-/** Ordre alphabétique français des cours (accents et majuscules ignorés, nombres dans l'ordre). */
 // Rubriques d'une UE (sous-dossiers, ex. « Terrains », « Chirurgie ») : un dossier cliquable par rubrique,
 // adresse « …/<UE>/~<rubrique> » (le « ~ » distingue une rubrique d'un quiz).
 const rubrique = (seg) => (seg && seg.startsWith('~') ? seg.slice(1) : null);
 const rubriquesOf = (items, groupOf) => [...new Set(items.map(groupOf).filter(Boolean))].sort((a, b) => byName(a, b));
+/** Ordre alphabétique français des cours (accents et majuscules ignorés, nombres dans l'ordre). */
 const byName = new Intl.Collator('fr', { sensitivity: 'base', numeric: true }).compare;
 
 /* ---------- Annales : des quiz HTML rangés par semestre puis par UE ---------- */
@@ -657,7 +644,6 @@ function garderNoteQuiz(s, note) {
 /** UE et semestre d'un quiz pour la ligne de « Mes notes » (« UE 2.2 · S1 », « S1 »). */
 const lieuQuiz = (id) => {
   const p = isRandom(id) ? id.split('/').slice(1) : id.split('/').slice(0, 2);
-  if (!p.length) return 'Toutes les UE';
   return p[1] ? `${ueLabel(p[1])} · ${p[0]}` : p[0];
 };
 const refaireHref = (id) => (isRandom(id) ? randomHref(id) : `#/quiz/${id.split('/').map(enc).join('/')}`);
@@ -1096,7 +1082,7 @@ function renderFolder(sem) {
   const loose = rows.filter((r) => !r.loc.ue);
   const back = isSingleCategory(sem) && !isFcCat(sem) ? '#/' : '#/fc';
   // Semestre : tirage au hasard dans toutes ses UE, en tête (comme « Quizz aléatoire S1 » dans les quiz).
-  const ms = /^S\d+$/i.test(sem) ? mixStats(rows, mixId(sem)) : null;
+  const ms = /^S\d+$/i.test(sem) ? mixStats(mixId(sem), rows) : null;
 
   $app.innerHTML = `${topbarFolder(back, semLabel(sem), isSingleCategory(sem) ? '' : 'Flashcards')}
     <main class="page">
@@ -1131,7 +1117,7 @@ function renderUE(sem, ue, group = null) {
   }
   const groups = rubriquesOf(rows, (r) => r.loc.group);
   const loose = rows.filter((r) => !r.loc.group);
-  const ms = mixStats(rows, mixId(sem, ue));
+  const ms = mixStats(mixId(sem, ue), rows);
   $app.innerHTML = `${topbarFolder(`#/f/${enc(sem)}`, ueLabel(ue), semLabel(sem))}
     <main class="page">
       ${hero(sumTodo(rows))}
@@ -1177,7 +1163,7 @@ function buildSession(deckId) {
         .slice(0, s.dueAvail).map((c) => c.id));
       pool.push(...cs.filter((c) => !c.seen).map((c) => c.id));
     }
-    fresh = shuffle(pool).slice(0, mixStats(null, deckId).newAvail);
+    fresh = shuffle(pool).slice(0, mixStats(deckId).newAvail);
   } else {
     const cs = store.cards(deckId);
     const s = stats(deckId);
@@ -1214,7 +1200,7 @@ function renderReview(id) {
   // En fermant, on revient au menu d'où part la révision (UE, accueil, recherche…).
   // À défaut (lien direct, rechargement) : le semestre ou l'UE du tirage pour les flashcards aléatoires,
   // « Flashcards » pour Scores et Schémas, le dossier de l'UE pour un cours.
-  const backHref = menuPrecedent || (mix ? (id === MIX ? '#/fc' : `#/f/${mixUe(id).map(enc).join('/')}`) : folderHref(d));
+  const backHref = menuPrecedent || (mix ? `#/f/${mixUe(id).map(enc).join('/')}` : folderHref(d));
   const c = session.queue.length ? store.card(session.queue[0]) : null;
 
   if (!c) {
@@ -1340,9 +1326,9 @@ function grade(g) {
   const c = store.card(session.queue[0]);
   if (!c) return;
   const wasNew = !c.seen;
-  store.updateCard(c.id, schedule(c, g), { autosave: false });
-  store.bumpToday(c.deckId, wasNew ? 'new' : 'rev', { autosave: false });
-  if (isMix(session.deckId)) store.bumpToday(session.deckId, wasNew ? 'new' : 'rev', { autosave: false });
+  store.updateCard(c.id, schedule(c, g));
+  store.bumpToday(c.deckId, wasNew ? 'new' : 'rev');
+  if (isMix(session.deckId)) store.bumpToday(session.deckId, wasNew ? 'new' : 'rev');
   store.save();
   window.memoCollectives?.noteFlashcard(g); // auto-évaluations du jour, pour les stats par période
   window.memoCollectives?.shareFlashcards();
@@ -1357,28 +1343,23 @@ function grade(g) {
 
 // Quiz aléatoire : « aleatoire/S1 » tire dans les quiz d'un semestre (en tête du semestre, #/quiz-aleatoire/S1),
 // « aleatoire/S1/3.3 » dans ceux d'une UE (en tête de l'UE, #/quiz-aleatoire/S1/3.3).
-// « aleatoire » (toutes les UE, #/quiz-aleatoire/tout) ne sert plus qu'aux anciens liens et aux séries en cours.
-const QUIZ_RANDOM = 'aleatoire';
+const QUIZ_RANDOM = 'aleatoire/';
 const QUIZ_SIZE = 20; // questions par série, quiz de cours ou aléatoire
-const isRandom = (id) => id === QUIZ_RANDOM || id.startsWith(`${QUIZ_RANDOM}/`);
-const randomId = (sem, ue) => (sem === 'tout' ? QUIZ_RANDOM : ue ? `${QUIZ_RANDOM}/${sem}/${ue}` : `${QUIZ_RANDOM}/${sem}`);
-const randomHref = (id) => (id === QUIZ_RANDOM ? '#/quiz-aleatoire/tout' : `#/quiz-aleatoire/${id.split('/').slice(1).map(enc).join('/')}`);
-/** Questions où tirer : toutes, celles d'un semestre ou celles d'une UE. */
+const isRandom = (id) => id.startsWith(QUIZ_RANDOM);
+const randomId = (sem, ue) => QUIZ_RANDOM + (ue ? `${sem}/${ue}` : sem);
+const randomHref = (id) => `#/quiz-${id.split('/').map(enc).join('/')}`;
+/** Questions où tirer : celles d'un semestre ou d'une UE. */
 const randomPool = (id, all) => {
-  if (id === QUIZ_RANDOM) return all.flatMap((z) => z.questions);
   const [, sem, ue] = id.split('/');
   return all.filter((z) => z.sem === sem && (!ue || z.ue === ue)).flatMap((z) => z.questions);
 };
 const randomTitle = (id) => {
-  if (id === QUIZ_RANDOM) return 'Quiz aléatoire';
   const [, sem, ue] = id.split('/');
   return `Quizz aléatoire ${ue ? ueLabel(ue) : sem}`;
 };
 const randomMeta = (id, zs) => {
   const run = quiz.runInfo(id);
-  if (run) return `En cours : question ${run.i + 1}/${run.n}`;
-  const n = Math.min(QUIZ_SIZE, qCount(zs));
-  return id === QUIZ_RANDOM ? `${n} questions tirées dans tous les cours` : `${n} questions tirées dans ${zs.length} quiz`;
+  return run ? `En cours : question ${run.i + 1}/${run.n}` : `${Math.min(QUIZ_SIZE, qCount(zs))} questions tirées dans ${zs.length} quiz`;
 };
 const GRADE_NAMES = ['À revoir', 'Difficile', 'Bien', 'Facile'];
 const LETTERS = 'ABCDEFGH';
@@ -1418,7 +1399,7 @@ const quizMeta = (zs) => {
   return `${doneCount(zs)}/${qCount(zs)} questions${run && run.i < QUIZ_SIZE ? ' · série en cours' : ''}`;
 };
 
-/** Quizz → semestres → UE → quiz d'un cours. « Quiz aléatoire » en tête. */
+/** Quizz → semestres → UE → quiz d'un cours. « Quizz aléatoire » en tête d'un semestre et d'une UE. */
 function renderQuizMenu(sem, ue, group = null) {
   qsession = null;
   const all = quiz.loadedQuizzes();
@@ -1483,7 +1464,7 @@ function renderQuizMenu(sem, ue, group = null) {
     </main>`;
 }
 
-/** Une série de 20 questions au plus : celles d'un cours pas encore faites, ou un tirage dans tous les cours ou dans une UE. */
+/** Une série de 20 questions au plus : celles d'un cours pas encore faites, ou un tirage dans un semestre ou une UE. */
 function buildQuizSession(id, fresh = false) {
   const all = quiz.loadedQuizzes();
   if (!fresh) {
@@ -1497,7 +1478,7 @@ function buildQuizSession(id, fresh = false) {
   return {
     id, items: qs.map((q) => ({ q, order: quiz.optionOrder(q) })), i: 0,
     chosen: new Set(), validated: false,
-    results: { juste: 0, incomplet: 0, faux: 0 }, grades: [0, 0, 0, 0],
+    grades: [0, 0, 0, 0],
   };
 }
 
@@ -1505,7 +1486,7 @@ function renderQuizSession(id) {
   const all = quiz.loadedQuizzes();
   const random = isRandom(id);
   const back = menuPrecedent && menuPrecedent.startsWith('#/quiz') ? menuPrecedent
-    : random ? (id === QUIZ_RANDOM ? '#/quiz' : `#/quiz/${id.split('/').slice(1).map(enc).join('/')}`) : `#/quiz/${id.split('/').slice(0, 2).map(enc).join('/')}${quizBySlug(id)?.group ? `/~${enc(quizBySlug(id).group)}` : ''}`;
+    : random ? `#/quiz/${id.split('/').slice(1).map(enc).join('/')}` : `#/quiz/${id.split('/').slice(0, 2).map(enc).join('/')}${quizBySlug(id)?.group ? `/~${enc(quizBySlug(id).group)}` : ''}`;
   if (!all) return quizLoading(back, 'Quizz');
   if (random ? !randomPool(id, all).length : !quizBySlug(id)) { location.hash = '#/quiz'; return; }
   if (!qsession || qsession.id !== id) qsession = buildQuizSession(id);
@@ -1604,7 +1585,7 @@ function seriesNote(s) {
   return pts.length ? Math.round((pts.reduce((a, b) => a + b, 0) / pts.length) * 40) / 2 : null;
 }
 /** UE d'une série pour les statistiques : « S1/3.3 » (quiz de cours ou aléatoire de l'UE), « mix » pour un tirage
- *  sur un semestre (ou toutes les UE, anciennes séries). */
+ *  sur un semestre. */
 const seriesUe = (id) => (!isRandom(id) ? id.split('/').slice(0, 2).join('/') : id.split('/').length === 3 ? id.split('/').slice(1).join('/') : 'mix');
 /** Avancement affiché en fin de série d'un cours. */
 function avance(s) {
@@ -1691,7 +1672,6 @@ function quizValidate() {
   if (!s || s.validated || !s.chosen.size) return;
   s.validated = true;
   s.items[s.i].answer = [...s.chosen]; // pour le détail de la note en fin de série
-  s.results[quiz.verdict(s.items[s.i].q, s.chosen)]++;
   quiz.saveRun(s);
   render();
   document.querySelector('.quiz-verdict')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -1769,13 +1749,6 @@ modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); 
 
 const cancelBtn = `<button class="btn ghost" value="cancel" formnovalidate>Annuler</button>`;
 
-function confirmModal(title, text, okLabel, onOk) {
-  openModal(`
-    <h2>${title}</h2><p class="muted">${text}</p>
-    <div class="modal-actions">${cancelBtn}<button class="btn danger" value="ok">${okLabel}</button></div>`,
-  () => onOk());
-}
-
 function newDeckModal() {
   openModal(`
     <h2>Nouveau paquet</h2>
@@ -1787,40 +1760,6 @@ function newDeckModal() {
     const d = store.deckByName(name) || store.createDeck(name);
     location.hash = folderHref(d);
   });
-}
-
-function deckMenu(id) {
-  const d = store.deck(id);
-  openModal(`
-    <h2>${esc(d.name)}</h2>
-    <div class="menu">
-      ${d.source ? '' : '<button class="menu-item" value="rename">Renommer</button>'}
-      <button class="menu-item" value="export">Exporter en fichier texte (.txt)</button>
-      ${d.source
-        ? '<button class="menu-item danger-text" value="hide">Masquer ce cours</button>'
-        : '<button class="menu-item danger-text" value="delete">Supprimer le paquet</button>'}
-    </div>
-    <div class="modal-actions">${cancelBtn}</div>`,
-  (_, v) => {
-    if (v === 'export') download(`${d.name}.txt`, deckToText(d, store.cards(id)));
-    if (v === 'hide') {
-      store.setHidden(id, true);
-      location.hash = '#/';
-      toast('Cours masqué (réaffichable dans les Réglages)');
-    }
-    if (v === 'rename') setTimeout(() => renameModal(id));
-    if (v === 'delete') setTimeout(() => confirmModal('Supprimer ce paquet ?',
-      `« ${esc(d.name)} » et ses ${plural(store.cards(id).length, 'carte')} seront supprimés.`,
-      'Supprimer', () => { store.deleteDeck(id); location.hash = '#/'; toast('Paquet supprimé'); }));
-  });
-}
-
-function renameModal(id) {
-  openModal(`
-    <h2>Renommer le paquet</h2>
-    <label>Nom<input name="name" required autofocus value="${esc(store.deck(id).name)}" autocomplete="off"></label>
-    <div class="modal-actions">${cancelBtn}<button class="btn primary" value="ok">Enregistrer</button></div>`,
-  (f) => { store.renameDeck(id, f.get('name')); render(); });
 }
 
 function runImport(text, defaultName, prune = false) {
@@ -1844,13 +1783,12 @@ function runImport(text, defaultName, prune = false) {
   return true;
 }
 
-function importModal(deckId) {
-  const current = deckId ? store.deck(deckId).name : '';
+function importModal() {
   openModal(`
     <h2>Importer des cartes</h2>
     <p class="muted">Collez une liste ou choisissez un fichier <code>.txt</code>.</p>
     <label>Paquet (si le texte ne commence pas par « # Nom »)
-      <input name="deck" value="${esc(current)}" placeholder="Nom du paquet" autocomplete="off">
+      <input name="deck" placeholder="Nom du paquet" autocomplete="off">
     </label>
     <label>Cartes
       <textarea name="text" rows="8" class="mono" placeholder="# Capitales&#10;France :: Paris&#10;Japon :: Tokyo"></textarea>
@@ -2019,10 +1957,9 @@ $app.addEventListener('click', (e) => {
   const { action, id } = el.dataset;
   switch (action) {
     case 'new-deck': return newDeckModal();
-    case 'import': return importModal(id);
+    case 'import': return importModal();
     case 'settings': return settingsModal();
     case 'load-example': return loadExample();
-    case 'deck-menu': return deckMenu(id);
     case 'reveal-one': {
       carteVue.revealed = true;
       return render();

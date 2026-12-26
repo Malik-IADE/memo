@@ -5,8 +5,7 @@
  * - une fiche : « # titre », « ## fonction », « - risque :: conduite à tenir », « @ source » ;
  * - glossaire.txt : les fenêtres des termes en bleu, appelées dans le texte par [[clé]] ou [[clé|texte affiché]].
  * Fiches de pharmacologie (dossier « Pharmacologie ») : un fichier par famille ; dans liste.txt, un 3e champ donne
- * les médicaments (« Pharmacologie/benzodiazepines.txt | Benzodiazépines | Midazolam, Diazépam »), ou « bientôt »
- * pour une famille annoncée mais pas encore écrite (affichée « Bientôt », sans fichier).
+ * les médicaments (« Pharmacologie/benzodiazepines.txt | Benzodiazépines | Midazolam, Diazépam »).
  * Format : « ## section » (repères de la famille) ou « ### Médicament | spécialité », puis « : paragraphe »,
  * « * effet ; effet », « + rubrique », « - ligne » ou « - voie :: dose ». Écrans : la famille (recherche, médicaments
  * par ordre alphabétique, puis ses repères), puis une page par médicament. Dans n'importe quelle fiche,
@@ -54,8 +53,8 @@ export function init(tools) {
     if (e.key === ' ' && e.target.matches?.('[data-gl]')) { e.preventDefault(); e.target.click(); }
   });
 }
-/** Ce qui se montre dans les menus et l'accueil : sans les catégories ni les familles « Bientôt ». */
-export const knownList = () => ({ cats: list.cats, fiches: list.fiches.filter((f) => !f.bientot && !catOf(f.cat)?.bientot) });
+/** Dernière liste connue, pour le bouton de l'accueil. */
+export const knownList = () => list;
 
 /** Lit « fiches/liste.txt » ; renvoie vrai si la liste a changé. Hors ligne : la dernière liste connue reste. */
 let chargement = null; // lecture de liste.txt en cours ou faite pendant cette session
@@ -74,19 +73,12 @@ async function lireListe() {
       const l = raw.trim();
       if (!l || l.startsWith('//')) continue;
       const cat = l.match(/^==\s*([^|]+?)\s*\|\s*(.+)$/);
-      if (cat) {
-        // « == dossier | libellé | bientôt » : catégorie fermée (« Bientôt »), ses fiches restent ouvertes par les liens
-        const [label, etat = ''] = cat[2].split('|').map((s) => s.trim());
-        cats.push({ dir: cat[1], label, bientot: /^bient[oô]t$/i.test(etat) });
-        continue;
-      }
+      if (cat) { cats.push({ dir: cat[1], label: cat[2].trim() }); continue; }
       const [file, titre = '', mols = ''] = l.split('|').map((s) => s.trim());
       const m = file.match(CHEMIN);
       if (!m) continue;
-      // « bientôt » : famille annoncée, sans fichier ; sinon les médicaments (nom affiché et identifiant).
-      const bientot = /^bient[oô]t$/i.test(mols);
-      const noms = bientot ? [] : mols.split(',').map((s) => s.trim()).filter((s) => slugify(s));
-      fiches.push({ cat: m[1], slug: m[2], path: file, title: titre || m[2], mols: noms.map(slugify), noms, ...(bientot && { bientot }) });
+      const noms = mols.split(',').map((s) => s.trim()).filter((s) => slugify(s)); // médicaments d'une famille
+      fiches.push({ cat: m[1], slug: m[2], path: file, title: titre || m[2], mols: noms.map(slugify), noms });
     }
     medIndex = null;
     const next = { cats, fiches };
@@ -98,11 +90,8 @@ async function lireListe() {
 }
 
 const parTitre = (a, b) => a.title.localeCompare(b.title, 'fr', { sensitivity: 'base', numeric: true });
-/** Fiches écrites d'une catégorie ouverte (les familles « Bientôt » n'ont pas de fichier). */
-const fichesOf = (dir) => list.fiches.filter((f) => f.cat === dir && !f.bientot && !catOf(dir)?.bientot).sort(parTitre);
+const fichesOf = (dir) => list.fiches.filter((f) => f.cat === dir).sort(parTitre);
 const catOf = (dir) => list.cats.find((c) => c.dir === dir);
-/** Fiches qui ont un fichier à lire (préchargement, liens). */
-const ecrites = () => list.fiches.filter((f) => !f.bientot);
 const parNom = (a, b) => a.nom.localeCompare(b.nom, 'fr', { sensitivity: 'base', numeric: true });
 const molHref = (fam, mol) => `#/fiches/${PHARMA}/${encodeURIComponent(fam)}/${encodeURIComponent(mol)}`;
 /** Médicaments d'une famille (ou de toutes) : nom affiché, identifiant, spécialité une fois le fichier lu. */
@@ -200,12 +189,12 @@ function loadGlossaire() {
 // Texte d'une ligne : échappé, typographie française, et [[clé|texte]] → terme en bleu qui ouvre sa fenêtre.
 const TERME = /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]|\{\{([^}|]+)(?:\|([^}]+))?\}\}/g;
 
-/** {{clé}} d'un médicament → adresse de sa page, ou null si sa famille n'est pas encore écrite. */
+/** {{clé}} d'un médicament → adresse de sa page, ou null s'il n'a pas de page. */
 let medIndex = null; // clé → adresse, refait quand liste.txt change
 function medHref(cle) {
   if (!medIndex) {
     medIndex = new Map();
-    const fs = ecrites().filter((x) => x.cat === PHARMA);
+    const fs = fichesOf(PHARMA);
     for (const f of fs) for (const m of f.mols || []) if (!medIndex.has(m)) medIndex.set(m, molHref(f.slug, m));
     for (const f of fs) medIndex.set(f.slug, `#/fiches/${PHARMA}/${encodeURIComponent(f.slug)}`); // nom de la famille : sa page
   }
@@ -225,7 +214,7 @@ function inline(s) {
     // « < 4 [[mets|MET]] » : le nombre reste collé au terme en bleu qui le suit.
     out += nb(esc(s.slice(i, m.index))).replace(/(\d) $/, '$1 ');
     i = m.index + m[0].length;
-    if (m[3]) { // médicament : lien vers la fiche de sa famille (texte simple tant qu'elle n'est pas écrite)
+    if (m[3]) { // médicament : lien vers sa page (texte simple s'il n'en a pas)
       const texte = (m[4] || m[3]).trim(), href = medHref(m[3].trim());
       out += href ? `<a href="${esc(href)}" class="gl-terme" data-med>${nb(esc(texte))}</a>` : nb(esc(texte));
       continue;
@@ -283,13 +272,13 @@ function renderCat(dir) {
   const { $app, topbarFolder, folderRow, ico } = ctx;
   const c = catOf(dir);
   if (!c) { location.hash = '#/fiches'; return; }
-  if (dir === PHARMA && !c.bientot) return renderPharmaMenu(c);
+  if (dir === PHARMA) return renderPharmaMenu(c);
   const fs = fichesOf(dir);
   $app.innerHTML = `${topbarFolder('#/fiches', c.label, 'Fiches')}
     <main class="page">
       ${fs.length
         ? `<ul class="folder-list">${fs.map((f) => folderRow(`#/fiches/${encodeURIComponent(dir)}/${encodeURIComponent(f.slug)}`,
-            f.title, dir === PHARMA ? 'Mécanisme, posologies, effets indésirables' : 'Risques et conduite à tenir', 0, ico.fiche)).join('')}</ul>`
+            f.title, 'Risques et conduite à tenir', 0, ico.fiche)).join('')}</ul>`
         : '<p class="hint center pad">Fiches en préparation.</p>'}
     </main>`;
 }
@@ -301,7 +290,7 @@ async function renderFiche(dir, slug, mol) {
   if (terme) mol = null;
   const c = catOf(dir);
   const meta = list.fiches.find((f) => f.cat === dir && f.slug === slug);
-  if (!c || !meta || meta.bientot) { location.hash = c ? `#/fiches/${encodeURIComponent(dir)}` : '#/fiches'; return; }
+  if (!c || !meta) { location.hash = c ? `#/fiches/${encodeURIComponent(dir)}` : '#/fiches'; return; }
   const pharma = dir === PHARMA;
   const famille = `#/fiches/${encodeURIComponent(dir)}/${encodeURIComponent(slug)}`;
   // Retour sur la page de départ d'un lien : on retrouve l'endroit où l'on lisait, et le retour précédent.
@@ -309,9 +298,9 @@ async function renderFiche(dir, slug, mol) {
   if (origines.length && derniere().from === location.hash) y = origines.pop().y;
   const o = derniere();
   // Page ouverte par un lien bleu : la flèche ramène à la page de départ. Sinon : la famille (page d'un
-  // médicament), la catégorie, ou les Fiches si elle est fermée (« Bientôt »).
+  // médicament) ou la catégorie.
   const back = o && o.to === location.hash ? o.from
-    : pharma && mol ? famille : c.bientot ? '#/fiches' : `#/fiches/${encodeURIComponent(dir)}`;
+    : pharma && mol ? famille : `#/fiches/${encodeURIComponent(dir)}`;
   const hash = location.hash;
   loadGlossaire(); // en même temps que la fiche : prête pour le premier toucher sur un terme en bleu
   let f = textes.get(meta.path);
@@ -413,7 +402,7 @@ function trouverMeds(fams, q) {
   const mots = fold(q).split(' ').filter(Boolean);
   const ok = (s) => { const t = fold(s); return mots.every((m) => t.includes(m)); };
   return {
-    meds: fams.filter((f) => !f.bientot).flatMap(medicaments).filter((m) => ok(`${m.nom} ${m.spe}`)).sort(parNom),
+    meds: fams.flatMap(medicaments).filter((m) => ok(`${m.nom} ${m.spe}`)).sort(parNom),
     fams: fams.filter((f) => ok(f.title)).sort(parTitre),
   };
 }
@@ -423,23 +412,14 @@ const ligneMed = (m, avecFamille) => {
     [m.spe, avecFamille && m.fam.title].filter(Boolean).join(' · ') || 'Fiche du médicament', 0, ctx.ico.fiche);
   return avecFamille ? html.replace('<a class="folder-row"', '<a class="folder-row" data-med') : html;
 };
-function ligneFamille(f) {
-  const { folderRow, plural, ico, esc } = ctx;
-  if (!f.bientot) return folderRow(`#/fiches/${PHARMA}/${encodeURIComponent(f.slug)}`, f.title, plural(f.mols.length, 'médicament'), 0, ico.folder);
-  return `
-    <li>
-      <span class="folder-row is-off" aria-disabled="true">
-        <span class="folder-icon">${ico.folder}</span>
-        <span class="folder-text"><span class="folder-name">${esc(f.title)}</span><span class="folder-meta">Bientôt</span></span>
-      </span>
-    </li>`;
-}
+const ligneFamille = (f) => ctx.folderRow(`#/fiches/${PHARMA}/${encodeURIComponent(f.slug)}`, f.title,
+  ctx.plural(f.mols.length, 'médicament'), 0, ctx.ico.folder);
 const aucun = (q) => `<p class="hint center pad">Aucun médicament ne correspond à « ${ctx.esc(q.trim())} ».</p>`;
 
-/** Fichiers des familles écrites, lus une fois : noms des spécialités pour la recherche. */
+/** Fichiers des familles, lus une fois : noms des spécialités pour la recherche. */
 let pharmaLue = null;
 function chargerPharma() {
-  pharmaLue ||= Promise.all(ecrites().filter((f) => f.cat === PHARMA && !textes.has(f.path)).map((f) =>
+  pharmaLue ||= Promise.all(fichesOf(PHARMA).filter((f) => !textes.has(f.path)).map((f) =>
     fetchText(f.path).then((t) => textes.set(f.path, parsePharma(t)), () => {})))
     .finally(() => { pharmaLue = null; });
   return pharmaLue;
@@ -448,17 +428,14 @@ function chargerPharma() {
 /** Pharmacologie : une barre de recherche (médicaments de toutes les familles), puis les familles. */
 function renderPharmaMenu(c) {
   const { $app, topbarFolder } = ctx;
-  const toutes = list.fiches.filter((f) => f.cat === PHARMA).sort(parTitre);
+  const toutes = fichesOf(PHARMA);
   $app.innerHTML = `${topbarFolder('#/fiches', c.label, 'Fiches')}
     <main class="page">
       ${champRecherche('Chercher un médicament…')}
       <div id="ph-zone" aria-live="polite"></div>
     </main>`;
-  // Familles écrites d'abord, puis celles à venir, chacune par ordre alphabétique.
-  const pretes = toutes.filter((f) => !f.bientot), aVenir = toutes.filter((f) => f.bientot);
   const refaire = brancherRecherche(
-    () => `<ul class="folder-list">${pretes.map(ligneFamille).join('')}</ul>
-      ${aVenir.length ? `<p class="results-count ph-avenir">Bientôt</p><ul class="folder-list">${aVenir.map(ligneFamille).join('')}</ul>` : ''}`,
+    () => `<ul class="folder-list">${toutes.map(ligneFamille).join('')}</ul>`,
     (q) => {
       const r = trouverMeds(toutes, q);
       return r.meds.length || r.fams.length
@@ -588,15 +565,15 @@ export function precharger() {
   prechargement ||= (async () => {
     await (chargement || loadList());
     if (!list.fiches.length) throw new Error('liste');
-    const [glo] = await Promise.all([loadGlossaire(), ...ecrites().map(async (f) => {
+    const [glo] = await Promise.all([loadGlossaire(), ...list.fiches.map(async (f) => {
       if (textes.has(f.path)) return;
       textes.set(f.path, (f.cat === PHARMA ? parsePharma : parseFiche)(await fetchText(f.path)));
     })]);
     if (!glossaire) throw new Error('glossaire');
     // Dessins des positions : demandés sans attendre, pour que le service worker les garde (hors ligne au bloc)
-    for (const f of ecrites()) { const src = textes.get(f.path)?.img?.src; if (src) fetch(src).catch(() => {}); }
+    for (const f of list.fiches) { const src = textes.get(f.path)?.img?.src; if (src) fetch(src).catch(() => {}); }
     citePar = new Map();
-    const ordre = ecrites().sort((a, b) => (a.cat === PHARMA) - (b.cat === PHARMA) || a.title.localeCompare(b.title, 'fr'));
+    const ordre = [...list.fiches].sort((a, b) => (a.cat === PHARMA) - (b.cat === PHARMA) || a.title.localeCompare(b.title, 'fr'));
     for (const cle of Object.keys(glo)) {
       const cite = ordre.filter((f) => { const t = JSON.stringify(textes.get(f.path)); return t.includes(`[[${cle}|`) || t.includes(`[[${cle}]]`); });
       const duCours = ordre.find((f) => plie(glo[cle].source).includes(plie(f.title)));

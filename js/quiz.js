@@ -27,7 +27,7 @@ function hash(s) {
 // (les quiz rangés en rubriques le 27 nov. gardent ainsi leurs auto-évaluations).
 const keyFile = (file) => file.replace(/^([^/]+\/[^/]+\/)[^/]+\/(?=[^/]+$)/, '$1');
 
-export function parseQuiz(text, file) {
+function parseQuiz(text, file) {
   const quiz = { file, title: '', questions: [] };
   let q = null;
   const flush = () => {
@@ -140,7 +140,7 @@ export const aRelire = () => !!cache && !!perime();
 
 /* ---------- Mémoire locale : dernière auto-évaluation de chaque question ---------- */
 // Lue une seule fois puis gardée en mémoire : les menus interrogent chaque question
-// (près de 1 000), et relire tout l'historique à chaque fois ralentissait l'affichage.
+// (plus de 1 300), et relire tout l'historique à chaque fois ralentissait l'affichage.
 // Relue si un autre onglet de Mémo la modifie.
 let memCache = null;
 const readMem = () => {
@@ -154,7 +154,6 @@ export function remember(key, grade) {
   mem[key] = { g: grade, n: prev.n + 1, t: Date.now() };
   try { localStorage.setItem(MEM_KEY, JSON.stringify(mem)); } catch {}
 }
-export const memoryOf = (key) => readMem()[key];
 
 /* ---------- Avancement dans un quiz : 22/54, puis retour à 0/54 quand tout est fait ---------- */
 // Un « tour » commence à une date : une question est faite si elle a été notée depuis (dans le quiz
@@ -209,7 +208,7 @@ export function saveRun(s) {
     keys: s.items.map((it) => it.q.key), orders: s.items.map((it) => it.order),
     i: s.i, chosen: [...s.chosen], validated: s.validated,
     answers: s.items.slice(0, s.i + 1).map((it) => it.answer || null), // cases cochées des questions déjà validées
-    results: s.results, grades: s.grades, t: Date.now(),
+    grades: s.grades, t: Date.now(),
   };
   writeRuns(runs);
 }
@@ -244,7 +243,7 @@ export function restoreRun(id, questions, max = Infinity) {
     id, items, i,
     chosen: new Set(same ? (r.chosen || []).filter((k) => k < items[i].q.opts.length) : []),
     validated: same && !!r.validated && (r.chosen || []).length > 0,
-    results: { juste: 0, incomplet: 0, faux: 0, ...r.results }, grades: r.grades || [0, 0, 0, 0],
+    grades: r.grades || [0, 0, 0, 0],
   };
 }
 
@@ -268,7 +267,7 @@ export function optionOrder(q) {
 }
 
 /**
- * Quiz aléatoire : un tirage pondéré dans toutes les questions.
+ * Quizz aléatoire : un tirage pondéré dans les questions d'un semestre ou d'une UE.
  * Jamais vues et « À revoir » d'abord, « Facile » rarement.
  */
 const WEIGHT = { none: 3, 0: 4, 1: 3, 2: 1, 3: 0.4 };
@@ -282,7 +281,6 @@ export function randomPick(questions, n = 20) {
   return pool.sort((a, b) => b.k - a.k).slice(0, n).map((x) => x.q);
 }
 
-/** Résultat d'une réponse : exacte, incomplète (rien de faux mais un oubli) ou fausse. */
 /** Erreurs d'une réponse : propositions cochées à tort + bonnes réponses oubliées. */
 export function errors(q, chosen) {
   const c = new Set(chosen);
@@ -294,6 +292,7 @@ export function points(q, chosen) {
   return e === 0 ? 1 : e === 1 ? 0.5 : 0;
 }
 
+/** Résultat d'une réponse : exacte, incomplète (rien de faux mais un oubli) ou fausse. */
 export function verdict(q, chosen) {
   const wrong = [...chosen].some((i) => !q.opts[i].ok);
   const missed = q.opts.some((o, i) => o.ok && !chosen.has(i));

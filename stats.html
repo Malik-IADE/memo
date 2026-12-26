@@ -141,7 +141,6 @@
   .notes-col:hover .notes-bar, .notes-col:focus .notes-bar { filter: brightness(1.12); }
   .notes-l { font-size: .8rem; font-weight: 600; color: var(--muted); text-align: center;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
-  .notes-pct { font-size: .74rem; color: var(--faint); font-variant-numeric: tabular-nums; }
   /* Indicateurs par groupes de quatre : une ligne, deux colonnes sur téléphone. */
   .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
   .kpi { text-align: left; display: flex; flex-direction: column; gap: 2px; padding: 16px 18px 12px; overflow: hidden; }
@@ -434,8 +433,7 @@
   async function api(path, params = {}, key = store.get(KEY), tries = 4) {
     const url = new URL(SITE + path);
     for (const [k, v] of Object.entries(params)) {
-      if (Array.isArray(v)) v.forEach((x) => url.searchParams.append(k, x));
-      else url.searchParams.set(k, v);
+      url.searchParams.set(k, v);
     }
     // GoatCounter limite le débit (quelques demandes par seconde) et répond alors sans
     // en-tête CORS, ce que le navigateur signale comme une erreur réseau : on espace
@@ -496,7 +494,7 @@
 
   /* ---------- Lecture des chemins envoyés par l'app ---------- */
   // Écrans de l'app : /accueil, /flashcards, /S1, /S1/3.3, /annales, /annales/S1,
-  // /annales/S1/3.3 (la liste des annales d'une UE), /cours/<nom>, /revision/<nom>,
+  // /annales/S1/3.3 (la liste des annales d'une UE), /revision/<nom>,
   // rubriques d'une UE : /S1/3.3/~Terrains, /quiz/S1/3.3/~Chirurgie,
   // /duel, /duel/creer, /duel/rejoindre, /duel/partie (duel 1 contre 1).
   // Quiz d'annale ouvert : /annales/S1/3.3-2013-2015 (la période fait partie du chemin).
@@ -506,12 +504,12 @@
   const ficheNom = (dir, f) => ficheNoms?.fiches.get(`${dir}/${f}`) || f.replace(/-/g, ' ');
   const FICHES_CATS = { Terrains: 'Risques terrains', Positions: 'Risques positions chirurgicales', Chirurgies: 'Risques liés aux chirurgies', Pharmacologie: 'Pharmacologie' };
   function summarize(hits) {
-    const revisions = new Map(), courses = new Map(), ues = new Map(), revDays = new Map(),
-      exams = new Map(), screens = new Map(), quizzes = new Map(), fiches = new Map(), meds = new Map();
+    const revisions = new Map(), ues = new Map(), revDays = new Map(),
+      screens = new Map(), quizzes = new Map(), fiches = new Map(), meds = new Map();
     const quizGrades = [0, 0, 0, 0];
-    let revTotal = 0, examTotal = 0, quizTotal = 0, duelDebut = 0, duelFini = 0, ficheMenus = 0;
+    let revTotal = 0, quizTotal = 0, duelDebut = 0, duelFini = 0, ficheMenus = 0;
     const duelJoueurs = new Set();
-    // Chemin de chaque ligne de classement (« courses|Patient obèse » → « /cours/Patient obèse ») : sert à retrouver
+    // Chemin de chaque ligne de classement (« revisions|Patient obèse » → « /revision/Patient obèse ») : sert à retrouver
     // ses navigateurs uniques dans le relevé du Worker.
     const chemins = new Map();
     const src = (kind, label, path) => chemins.set(`${kind}|${label}`, path);
@@ -520,7 +518,6 @@
       let m;
       // Événements, envoyés seulement quand un quiz est terminé :
       // « quiz-fini/<titre> », « quiz-fini-note-0 » à « -3 » (auto-évaluations du quiz terminé).
-      // Les anciens « quiz-note-* » (chaque question, quiz fini ou non) sont ignorés.
       // Les annales terminées viennent du Worker (voir render).
       if (hit.event) {
         if ((m = path.match(/^\/?quiz-fini-note-([0-3])$/))) quizGrades[Number(m[1])] += n;
@@ -548,8 +545,7 @@
         }
       } else if ((m = path.match(/annales(-nf)?\/(S\d+)\/(\d+\.\d+)(?:-(\d{4}-\d{4}))?(?:\.html?)?$/i))) {
         // Annale ouverte (chemin avec période) : non comptée. Sans période : la liste des annales de l'UE.
-        const nf = !!m[1], ue = `UE ${m[3]} · S${m[2].slice(1)}`, kind = nf ? 'Non officielles' : 'Officielles';
-        if (!(m[4] || /\.html?$/i.test(path))) add(screens, `Annales ${kind.toLowerCase()} · ${ue}`, n);
+        if (!(m[4] || /\.html?$/i.test(path))) add(screens, `Annales ${m[1] ? 'non officielles' : 'officielles'} · UE ${m[3]} · S${m[2].slice(1)}`, n);
       } else if ((m = path.match(/^\/annales(-nf)?\/(S\d+)$/i))) {
         add(screens, `Annales ${m[1] ? 'non officielles' : 'officielles'} · ${m[2]}`, n);
       } else if (path === '/annales') add(screens, 'Annales officielles', n);
@@ -563,7 +559,7 @@
       else if (path === '/carte') add(screens, 'Carte seule (depuis la recherche)', n);
       else if ((m = path.match(/^\/(S\d+)$/i))) add(screens, `Flashcards · Semestre ${m[1].slice(1)}`, n);
       // Fiches : les menus (catégories, familles de pharmacologie) sont des écrans ; une fiche de risques ou la page
-      // d'un médicament est une fiche consultée (classement à part, comme les cours ouverts).
+      // d'un médicament est une fiche consultée (classement à part).
       else if ((m = path.match(/^\/fiches\/([^/]+)$/))) { add(screens, `Fiches · ${ficheNoms?.cats.get(m[1]) || (Object.hasOwn(FICHES_CATS, m[1]) ? FICHES_CATS[m[1]] : m[1])}`, n); ficheMenus += n; }
       else if ((m = path.match(/^\/fiches\/Pharmacologie\/([^/]+)$/))) { add(screens, `Pharmacologie · ${ficheNom('Pharmacologie', m[1])}`, n); ficheMenus += n; }
       else if ((m = path.match(/^\/fiches\/([^/]+)\/([^/]+)$/))) { add(fiches, ficheNom(m[1], m[2]), n); src('fiches', ficheNom(m[1], m[2]), path); }
@@ -574,12 +570,11 @@
       else if (path === '/flashcards-aleatoires') add(screens, 'Flashcards aléatoires', n);
       else if (path === '/accueil') add(screens, 'Accueil', n);
       else if ((m = path.match(/^\/duel(?:\/(creer|rejoindre|partie))?$/))) add(screens, { creer: 'Duel · créer', rejoindre: 'Duel · rejoindre', partie: 'Duel · partie' }[m[1]] || 'Duel 1 contre 1', n);
-      else if ((m = path.match(/^\/cours\/(.+)$/))) { add(courses, m[1], n); src('courses', m[1], path); }
       else if ((m = path.match(/^\/(S\d+)\/([^/]+)$/i))) { add(ues, `UE ${m[2]} · S${m[1].slice(1)}`, n); src('ues', `UE ${m[2]} · S${m[1].slice(1)}`, path); }
       else if ((m = path.match(/^\/(perso|partages|Scores|Schemas)$/i))) add(screens, SCREEN_LABELS[m[1].toLowerCase()], n);
     }
-    return { revTotal, revDays, revisions: sorted(revisions), courses: sorted(courses), ues: sorted(ues),
-      exams: sorted(exams), examTotal, screens: sorted(screens), quizzes: sorted(quizzes), quizTotal, quizGrades, duelDebut, duelFini, duelJoueurs: duelJoueurs.size,
+    return { revTotal, revDays, revisions: sorted(revisions), ues: sorted(ues),
+      screens: sorted(screens), quizzes: sorted(quizzes), quizTotal, quizGrades, duelDebut, duelFini, duelJoueurs: duelJoueurs.size,
       fiches: sorted(fiches), meds: sorted(meds), ficheMenus, chemins,
       ficheTotal: sumArr([...fiches.values()]), medTotal: sumArr([...meds.values()]) };
   }
@@ -596,7 +591,7 @@
   const SCREEN_LABELS = { perso: 'Mes paquets', partages: 'Cours partagés', scores: 'Scores', schemas: 'Schémas' };
 
   /* ---------- Chargement ---------- */
-  let courseCount = null, examCount = null, quizCount = null, ficheNoms = null, last = null, busy = false;
+  let examCount = null, quizCount = null, ficheNoms = null, last = null, busy = false;
 
   // Une seule demande couvre la période affichée et la précédente ; on la découpe ici,
   // heure par heure, ce qui divise par deux le nombre d'appels à GoatCounter.
@@ -637,10 +632,8 @@
     return { at: new Date(), ...raw, r, days: P.days };
   }
 
-  /* Relevé GoatCounter gardé jour par jour dans ce navigateur (25 déc.). Avant, chaque changement de période relisait
-     tout. De plus « exclude_paths » doit être UNE liste séparée par des virgules : répété, GoatCounter n'en gardait qu'un,
-     renvoyait la même page à chaque appel (contenus comptés jusqu'à 4 fois), puis refusait l'adresse trop longue
-     (plus de 8 000 caractères environ) après 15 s de nouveaux essais.
+  /* Relevé GoatCounter gardé jour par jour dans ce navigateur. « exclude_paths » doit être UNE liste séparée par des
+     virgules : répété, GoatCounter n'en garde qu'un et renvoie la même page ; adresse de 8 000 caractères au plus.
      Un jour terminé ne change plus : il n'est lu qu'une fois ; seul le jour en cours est relu. */
   const HIST = 'memo-stats-historique-v1';
   const FRAIS = 5 * 60e3; // le jour en cours n'est pas relu avant 5 min, sauf « Actualiser »
@@ -747,11 +740,6 @@
     const txt = await res.text();
     return txt.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('//') && !l.startsWith('#'));
   }
-  // Cours de la bibliothèque, hors catégories à part (« Scores/scores.txt »).
-  async function countCourses() {
-    try { return (await listLines('paquets/liste.txt')).filter((l) => /^S\d+\//i.test(l)).length; }
-    catch { return null; }
-  }
   // Les quizz (QCM et QCU), un fichier par cours.
   async function countQuizzes() {
     try { return (await listLines('quiz/liste.txt')).length; } catch { return null; }
@@ -762,14 +750,14 @@
       const noms = { cats: new Map(), fiches: new Map(), meds: new Map(), risques: 0 };
       const slug = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       for (const l of await listLines('fiches/liste.txt')) {
-        const c = l.match(/^==\s*([^|]+?)\s*\|\s*([^|]+?)\s*(?:\||$)/);
+        const c = l.match(/^==\s*([^|]+?)\s*\|\s*(.+)$/);
         if (c) { noms.cats.set(c[1], c[2]); continue; }
         const [file, titre, meds = ''] = l.split('|').map((x) => x.trim());
         const f = file.match(/^([^/]+)\/([^/]+)\.txt$/);
         if (f && titre) noms.fiches.set(`${f[1]}/${f[2]}`, titre);
         if (f && f[1] !== 'Pharmacologie') noms.risques += 1; // fiches de risques écrites (terrains, positions…)
         // Pharmacologie : 3e champ = médicaments (« Propofol, Étomidate »), pour les écrans « Médicament · … ».
-        if (f && f[1] === 'Pharmacologie' && !/^bient[oô]t$/i.test(meds)) for (const x of meds.split(',')) if (slug(x)) noms.meds.set(slug(x), x.trim());
+        if (f && f[1] === 'Pharmacologie') for (const x of meds.split(',')) if (slug(x)) noms.meds.set(slug(x), x.trim());
       }
       return noms;
     } catch { return null; }
@@ -789,16 +777,14 @@
     document.querySelector('.refresh')?.classList.add('spin');
     try {
       // Tout part en même temps ; la page ne s'affiche qu'une fois, quand tout est prêt.
-      const [result, courses, annales, quizzes, noms] = await Promise.all([load(force),
-        // Relus aussi par « Actualiser » : une page laissée ouverte gardait l'ancien nombre d'annales, de cours ou de quiz.
-        // Lecture ratée : l'ancienne valeur reste.
-        courseCount == null || force ? countCourses() : courseCount,
+      const [result, annales, quizzes, noms] = await Promise.all([load(force),
+        // Relus aussi par « Actualiser ». Lecture ratée : l'ancienne valeur reste.
         examCount == null || force ? countAnnales() : examCount,
         quizCount == null || force ? countQuizzes() : quizCount,
         ficheNoms == null || force ? loadFicheNoms() : ficheNoms,
         DEMO || (collectiveData && !force) ? null : loadCollectiveStats()]);
-      courseCount = courses ?? courseCount; examCount = annales ?? examCount; quizCount = quizzes ?? quizCount; ficheNoms = noms ?? ficheNoms;
-      // Résumé une fois les titres des fiches connus (avant, le premier affichage montrait « Fiche · sujet age »).
+      examCount = annales ?? examCount; quizCount = quizzes ?? quizCount; ficheNoms = noms ?? ficheNoms;
+      // Résumé une fois les titres des fiches connus.
       last = { ...result, sum: summarize(result.hits), prevSum: summarize(result.prevHits) };
       renderDash();
       lireEnFond();
@@ -904,7 +890,6 @@
     if (!m) return {ue: path, period: '', nf: false};
     return {ue: `UE ${m[3]}`, sem: m[2].toUpperCase(), period: m[4] || '2022-2024', nf: !!m[1]};
   }
-  // Couleur d'une note sur 20, reprise des boutons de notation.
   const shortDay = (d) => d.slice(5).split('-').reverse().join('/');
 
   function examDetail(row, hist, unit = 'tentative') {
@@ -914,7 +899,7 @@
     // 30 au plus). Les jours sans tentative restent vides, pour voir l'activité dans le temps.
     const byDay = new Map(hist.map((r) => [r.day, r]));
     const first = new Date(hist[0].day + 'T12:00');
-    const start = new Date(Math.max(first.getTime() - 0, Date.now() - 29 * 864e5));
+    const start = new Date(Math.max(first.getTime(), Date.now() - 29 * 864e5));
     const span = Math.max(14, Math.round((Date.now() - start.getTime()) / 864e5) + 1);
     const days = Array.from({length: Math.min(30, span)}, (_, k) => new Date(Date.now() - (Math.min(30, span) - 1 - k) * 864e5).toLocaleDateString('sv-SE'));
     const pts = days.map((d) => {
@@ -1392,7 +1377,6 @@
     else if (tab === 'contenus') body = [
       h('div', { class: 'grid2' },
         rank('Cours les plus révisés', avecUniq('revisions', cur.revisions), 'Aucune révision sur cette période.'),
-        rank('Cours les plus ouverts', avecUniq('courses', cur.courses), 'Aucun cours ouvert sur cette période.', courseCount ? `${cur.courses.length} sur ${courseCount} cours` : null),
         rank('Quiz les plus terminés', avecUniq('quizzes', cur.quizzes), 'Aucun quiz terminé sur cette période.'),
         rank('Annales les plus terminées', avecUniq('exams', cur.exams), 'Aucune annale terminée sur cette période.'),
         rank('Fiches de risques les plus consultées', avecUniq('fiches', cur.fiches), 'Aucune fiche consultée sur cette période.', ficheNoms?.risques ? `${cur.fiches.length} sur ${ficheNoms.risques} fiches` : null),
@@ -1498,10 +1482,10 @@
   function placeTip(tip, x, y) { tip.hidden = false; tip.style.left = `clamp(84px, ${x}px, calc(100% - 84px))`; tip.style.top = `${y}px`; }
 
   /* ---------- Courbe principale (aire en dégradé + période précédente) ---------- */
-  function areaChart(pts, { height = 240, unit, ticks = 6, scoreScale = false }) {
+  function areaChart(pts, { height = 240, unit, ticks = 6 }) {
     return responsive((wrap, W) => {
       const L = 34, R = 10, T = 14, B = 26, H = height, iw = W - L - R, ih = H - T - B, n = pts.length;
-      const nice = scoreScale ? {max:20, steps:4} : niceMax(Math.max(1, ...pts.map((p) => Math.max(p.v || 0, p.p || 0))));
+      const nice = niceMax(Math.max(1, ...pts.map((p) => Math.max(p.v || 0, p.p || 0))));
       const x = (i) => L + (n === 1 ? iw / 2 : (i / (n - 1)) * iw);
       const y = (v) => T + ih - (v / nice.max) * ih;
       const id = 'c' + (++uid);
@@ -1514,7 +1498,7 @@
 
       const curPts = pts.map((p, i) => [x(i), y(p.v || 0), p.v]).filter((q) => q[2] != null);
       const prevPts = pts.map((p, i) => [x(i), y(p.p || 0)]);
-      if (!scoreScale) svg.append(s('path', { d: smooth(prevPts), fill: 'none', stroke: 'var(--faint)', 'stroke-width': 1.75, 'stroke-dasharray': '4 5', 'stroke-linecap': 'round' }));
+      svg.append(s('path', { d: smooth(prevPts), fill: 'none', stroke: 'var(--faint)', 'stroke-width': 1.75, 'stroke-dasharray': '4 5', 'stroke-linecap': 'round' }));
       if (curPts.length) {
         const line = smooth(curPts);
         const lastX = curPts[curPts.length - 1][0];
@@ -1543,8 +1527,8 @@
         if (p.v != null) { dot.setAttribute('cx', X); dot.setAttribute('cy', y(p.v)); dot.setAttribute('visibility', 'visible'); } else dot.setAttribute('visibility', 'hidden');
         tip.replaceChildren(
           h('div', { class: 'dim' }, p.full),
-          h('div', {}, h('span', { class: 'k', style: 'border-color:var(--a2)' }), h('b', {}, p.v == null ? '—' : scoreScale ? nf1.format(p.v) + ' / 20' : plural(p.v, unit))),
-          ...(p.tip ? p.tip.map((x) => h('div', { class: 'dim' }, x)) : [scoreScale ? null : h('div', { class: 'dim' }, h('span', { class: 'k', style: 'border-top-style:dashed' }), `${nf.format(p.p || 0)} avant`)].filter(Boolean)),
+          h('div', {}, h('span', { class: 'k', style: 'border-color:var(--a2)' }), h('b', {}, p.v == null ? '—' : plural(p.v, unit))),
+          h('div', { class: 'dim' }, h('span', { class: 'k', style: 'border-top-style:dashed' }), `${nf.format(p.p || 0)} avant`),
           ...(p.extra ? [h('div', { class: 'dim' }, p.extra)] : []));
         placeTip(tip, X, Math.min(y(p.v || 0), y(p.p || 0)));
       };
@@ -1664,11 +1648,10 @@
     });
     const stats = mk(r.start, 1.3), prevStats = mk(r.prevStart, 1);
     const tot = (st) => sumArr(st.map((x) => x.daily));
-    const names = ['Estomac plein', 'Ventilation mécanique', 'États de choc', 'Curares', 'SSPI', 'Chirurgie orthopédique', 'Positions chirurgicales', 'Patient obèse', 'ECG', 'Flashcards aléatoires', 'Morphiniques', 'AES et précautions'];
+    const names = ['Estomac plein', 'Ventilation mécanique', 'États de choc', 'Curares', 'SSPI', 'Chirurgie orthopédique', 'Positions chirurgicales', 'Patient obèse', 'ECG', 'Flashcards aléatoires S1', 'Morphiniques', 'AES et précautions'];
     const share = (st, f) => st.map((x) => { const hourly = x.hourly.map((v) => Math.round(v * f)); return { day: x.day, hourly, daily: sumArr(hourly) }; });
     const mkHits = (st) => [
       ...names.map((n, i) => { const s2 = share(st, .3 / (1 + i * .35)); return { path: '/revision/' + n, count: tot(s2), stats: s2 }; }),
-      ...names.map((n, i) => ({ path: '/cours/' + n, count: Math.round(tot(st) * .09 / (1 + i * .3)) })),
       ...[['3.1', .32], ['3.3', .22], ['2.2', .17], ['2.4', .09], ['2.3', .05], ['4.4', .04]].map(([u, f]) => ({ path: '/S1/' + u, count: Math.round(tot(st) * f) })),
       ...[['S1/3.3-2022-2024', .08], ['S1/3.3-2023-2025', .06], ['S1/3.1-2013-2015', .06], ['S1/3.1-2022-2024', .05],
         ['S1/2.2-2013-2015', .04], ['S2/3.3-2022-2024', .02]].map(([u, f]) => ({ path: '/annales/' + u, count: Math.round(tot(st) * f) })),
@@ -1676,20 +1659,16 @@
       ...[['/accueil', .9], ['/flashcards', .4], ['/annales', .3], ['/annales/S1', .22],
         ['/annales/S1/3.3', .1], ['/annales-nf', .25], ['/annales-nf/S1', .18]].map(([p, f]) => ({ path: p, count: Math.round(tot(st) * f) })),
       ...[['Estomac plein', .07], ['Curares', .05], ['ECG', .04], ['Ventilation mécanique', .03], ['États de choc', .02]].map(([n, f]) => ({ path: 'quiz-fini/' + n, event: true, count: Math.round(tot(st) * f) })),
-      { path: 'quiz-fini/Quiz aléatoire', event: true, count: Math.round(tot(st) * .06) },
+      { path: 'quiz-fini/Quizz aléatoire S1', event: true, count: Math.round(tot(st) * .06) },
       { path: 'duel-debut', event: true, count: Math.round(tot(st) * .05) }, { path: 'duel-fini', event: true, count: Math.round(tot(st) * .04) },
       ...Array.from({ length: Math.max(2, Math.round(tot(st) * .03)) }, (_, i) => ({ path: 'duel-joueur/' + (0x1000000 + i * 7919).toString(16).padStart(8, '0'), event: true, count: 1 })), { path: '/quiz', count: Math.round(tot(st) * .2) }, { path: '/quiz/S1/3.3', count: Math.round(tot(st) * .08) },
       ...[.6, 1.1, 1.9, 1].map((f, g) => ({ path: 'quiz-fini-note-' + g, event: true, count: Math.round(tot(st) * f * .4) })),
       ...[['/fiches', .042], ['/fiches/Terrains', .028], ['/fiches/Pharmacologie', .025], ['/fiches/Pharmacologie/curares', .01], ['/fiches/Pharmacologie/hypnotiques-iv', .007]].map(([p, f]) => ({ path: p, count: Math.round(tot(st) * f) })),
       ...[['estomac-plein', .021], ['sujet-age', .014], ['patient-obese', .01], ['patient-cardiaque', .007], ['etats-de-choc', .005]].map(([f, x]) => ({ path: '/fiches/Terrains/' + f, count: Math.round(tot(st) * x) })),
       ...[['curares/rocuronium', .014], ['hypnotiques-iv/propofol', .012], ['morphiniques/remifentanil', .009], ['curares/sugammadex', .007], ['hypnotiques-iv/ketamine', .005], ['morphiniques/naloxone', .003]].map(([f, x]) => ({ path: '/fiches/Pharmacologie/' + f, count: Math.round(tot(st) * x) })),
-      { path: '/cours/Scores', count: Math.round(tot(st) * .12) },
       { path: '/Schemas', count: Math.round(tot(st) * .1) },
-      { path: '/cours/Schémas', count: Math.round(tot(st) * .08) },
     ];
-    const total = tot(stats);
-    return { total: { total, stats }, prevTotal: { total: tot(prevStats), stats: prevStats }, hits: mkHits(stats), prevHits: mkHits(prevStats),
-      systems: [{ name: 'iOS', count: Math.round(total * .71) }, { name: 'macOS', count: Math.round(total * .24) }, { name: 'Windows', count: Math.round(total * .05) }], sizes: [] };
+    return { total: { total: tot(stats), stats }, prevTotal: { total: tot(prevStats), stats: prevStats }, hits: mkHits(stats), prevHits: mkHits(prevStats) };
   }
 
   function start() { if (DEMO || store.get(KEY)) refresh(); else renderSetup(); }

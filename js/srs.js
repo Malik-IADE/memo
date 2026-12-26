@@ -1,10 +1,7 @@
 // Algorithme de répétition espacée : SM-2 simplifié (celui d'Anki à l'origine).
 // Notes : 0 = À revoir, 1 = Difficile, 2 = Bien, 3 = Facile.
 
-export const MIN = 60_000;
-export const DAY = 86_400_000;
-
-export function startOfDay(now = Date.now()) {
+function startOfDay(now = Date.now()) {
   const d = new Date(now);
   d.setHours(0, 0, 0, 0);
   return d.getTime();
@@ -17,7 +14,7 @@ export function endOfToday(now = Date.now()) {
 }
 
 /** Date d'échéance : début du jour situé `days` jours plus tard. */
-export function dueInDays(days, now = Date.now()) {
+function dueInDays(days, now = Date.now()) {
   const d = new Date(startOfDay(now));
   d.setDate(d.getDate() + days);
   return d.getTime();
@@ -25,8 +22,8 @@ export function dueInDays(days, now = Date.now()) {
 
 // Les cartes « À revoir » reviennent entre 1 et 3 jours plus tard, au hasard :
 // si on en rate beaucoup le même jour, elles se répartissent sur plusieurs sessions.
-export const AGAIN_MIN = 1;
-export const AGAIN_MAX = 3;
+const AGAIN_MIN = 1;
+const AGAIN_MAX = 3;
 
 /** Petite variation aléatoire (± 10 %) pour éviter que des cartes reviennent toutes le même jour. */
 function fuzz(days, rand) {
@@ -76,7 +73,7 @@ function nextInterval(reps, prev, ease, grade) {
   return Math.max(prev + 1, Math.round(prev * factor));
 }
 
-export function formatDays(days) {
+function formatDays(days) {
   if (days < 30) return `${days} j`;
   if (days < 365) return `${Math.round(days / 30)} mois`;
   const y = Math.round((days / 365) * 10) / 10;
@@ -87,12 +84,4 @@ export function formatDays(days) {
 export function previewIntervals(card) {
   return [0, 1, 2, 3].map((g) =>
     g === 0 ? `${AGAIN_MIN}–${AGAIN_MAX} j` : formatDays(schedule(card, g, Date.now(), () => 0.5).interval));
-}
-
-/** Texte court « prochaine révision » pour la liste des cartes. */
-export function dueLabel(card, now = Date.now()) {
-  if (!card.seen) return 'Nouvelle';
-  if (card.due <= endOfToday(now)) return "Aujourd'hui";
-  const days = Math.ceil((card.due - endOfToday(now)) / DAY);
-  return days === 1 ? 'Demain' : `Dans ${formatDays(days)}`;
 }

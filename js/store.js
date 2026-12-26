@@ -1,8 +1,6 @@
 // Stockage local (localStorage). Chaque objet a un id unique, un champ
-// `updated` et une suppression « douce » (`deleted`) : c'est ce qui
-// permettra de brancher la synchronisation Firebase plus tard.
-
-import { dueInDays } from './srs.js';
+// `updated` et une suppression « douce » (`deleted`) : la restauration
+// d'une sauvegarde garde ainsi la version la plus récente de chacun.
 
 const KEY = 'memo-data-v1';
 const now = () => Date.now();
@@ -10,7 +8,7 @@ const alive = (o) => o && !o.deleted;
 const norm = (s) => s.trim().replace(/\s+/g, ' ').toLowerCase();
 const today = () => new Date().toLocaleDateString('sv'); // AAAA-MM-JJ
 
-export const uid = () =>
+const uid = () =>
   globalThis.crypto?.randomUUID?.() ?? Date.now().toString(36) + Math.random().toString(36).slice(2);
 
 const VERSION = 2;
@@ -35,7 +33,6 @@ function load() {
         cards: d.cards || {},
         meta: { ...e.meta, ...d.meta, settings: { ...e.meta.settings, ...d.meta?.settings } },
       };
-      if (migrate(data, d.meta?.version || 1)) dirty = true;
       if (purge(data)) dirty = true;
       return data;
     }
@@ -60,23 +57,6 @@ function purge(data) {
     if (d?.deleted && (d.updated || 0) < old && !used.has(id)) { delete data.decks[id]; removed = true; }
   }
   return removed;
-}
-
-function migrate(data, from) {
-  if (from >= VERSION) return false;
-  if (from < 2) {
-    // v1 : les cartes ratées revenaient dans la minute. On les répartit sur 1 à 3 jours.
-    const tomorrow = dueInDays(1);
-    for (const c of Object.values(data.cards)) {
-      if (c.seen && !c.interval && !c.deleted && c.due < tomorrow) {
-        c.due = dueInDays(1 + Math.floor(Math.random() * 3));
-      }
-    }
-    data.meta.daily = {};
-    delete data.meta.introduced;
-  }
-  data.meta.version = VERSION;
-  return true;
 }
 
 let db = load();
@@ -118,12 +98,7 @@ export function createDeck(name, { autosave = true } = {}) {
   return d;
 }
 
-export function renameDeck(id, name) {
-  Object.assign(db.decks[id], { name: name.trim(), updated: now() });
-  save();
-}
-
-export function deleteDeck(id) {
+function deleteDeck(id) {
   const t = now();
   Object.assign(db.decks[id], { deleted: true, updated: t });
   for (const c of Object.values(db.cards)) {
@@ -135,7 +110,7 @@ export function deleteDeck(id) {
 
 /* ---------- Cartes ---------- */
 
-// Index en mémoire par paquet : évite de parcourir les ~1 150 cartes à chaque appel.
+// Index en mémoire par paquet : évite de parcourir toutes les cartes à chaque appel.
 let cardsIndex = null;
 const invalidateCards = () => { cardsIndex = null; };
 function getCardsIndex() {
@@ -163,36 +138,11 @@ function newCard(deckId, front, back) {
 export const cards = (deckId) => getCardsIndex().get(deckId) || [];
 export const card = (id) => (alive(db.cards[id]) ? db.cards[id] : null);
 
-export function addCard(deckId, front, back) {
-  const c = newCard(deckId, front, back);
-  db.cards[c.id] = c;
-  invalidateCards();
-  save();
-  return c;
+/** Sans enregistrer : l'appelant le fait une fois (une note change la carte et le compteur du jour). */
+export function updateCard(id, patch) {
+  Object.assign(db.cards[id], patch, { updated: now() });
 }
 
-export function updateCard(id, patch, { autosave = true } = {}) {
-  const prev = db.cards[id];
-  Object.assign(prev, patch, { updated: now() });
-  if ('deleted' in patch || 'deckId' in patch) invalidateCards();
-  if (autosave) save();
-}
-
-export const deleteCard = (id) => updateCard(id, { deleted: true });
-
-export function resetCard(id) {
-  updateCard(id, { seen: false, reps: 0, interval: 0, ease: 2.5, lapses: 0, due: 0 });
-}
-
-/**
- * Importe des paquets issus de parseText(). Une carte dont la question existe
- * déjà dans le paquet est mise à jour (sa progression est conservée).
- *
- * - prune  : supprime les cartes du paquet absentes du texte.
- * - source : nom du fichier de la Bibliothèque (cours partagé). Le paquet est alors
- *            reconnu par sa source, et seules les cartes venant du cours (lib) sont
- *            supprimées : les cartes perso ajoutées à la main sont conservées.
- */
 /** Supprime les paquets de la bibliothèque dont le fichier n'est plus dans la liste partagée. */
 export function pruneLibraryDecks(files) {
   const keep = new Set(files);
@@ -204,8 +154,17 @@ export function pruneLibraryDecks(files) {
   return n;
 }
 
-// - autosave : false → l'appelant enregistre lui-même (la Bibliothèque enregistre une seule
-//              fois après tous les cours). Dans tous les cas, rien n'est écrit si rien n'a changé.
+/**
+ * Importe des paquets issus de parseText(). Une carte dont la question existe
+ * déjà dans le paquet est mise à jour (sa progression est conservée).
+ *
+ * - prune  : supprime les cartes du paquet absentes du texte.
+ * - source : nom du fichier de la Bibliothèque (cours partagé). Le paquet est alors
+ *            reconnu par sa source, et seules les cartes venant du cours (lib) sont
+ *            supprimées : les cartes perso ajoutées à la main sont conservées.
+ * - autosave : false → l'appelant enregistre lui-même (la Bibliothèque enregistre une seule
+ *              fois après tous les cours). Dans tous les cas, rien n'est écrit si rien n'a changé.
+ */
 export function importDecks(parsed, { prune = false, source = null, autosave = true } = {}) {
   let added = 0, updated = 0, removed = 0;
   let changed = false; // modification sans effet sur les compteurs (source, nom, marque « lib »)
@@ -265,12 +224,12 @@ export function importDecks(parsed, { prune = false, source = null, autosave = t
 /** kind = 'new' (nouvelles cartes vues) ou 'rev' (révisions faites) aujourd'hui. */
 export const countToday = (deckId, kind) => db.meta.daily[today()]?.[deckId]?.[kind] || 0;
 
-export function bumpToday(deckId, kind, { autosave = true } = {}) {
+/** Sans enregistrer, comme updateCard(). */
+export function bumpToday(deckId, kind) {
   const k = today();
   db.meta.daily = { [k]: db.meta.daily[k] || {} }; // on ne garde que le jour en cours
   const d = (db.meta.daily[k][deckId] ??= { new: 0, rev: 0 });
   d[kind]++;
-  if (autosave) save();
 }
 
 /* ---------- Réglages & sauvegarde ---------- */

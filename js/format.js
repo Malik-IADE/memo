@@ -9,7 +9,7 @@
 // - Le séparateur est « :: » (ou une tabulation, pour coller depuis un tableur).
 // - « \n » dans le texte crée un retour à la ligne.
 
-export const SEP = '::';
+const SEP = '::';
 
 export function parseText(text, fallbackName = 'Nouveau paquet') {
   const decks = [];
@@ -44,9 +44,4 @@ export function parseText(text, fallbackName = 'Nouveau paquet') {
   });
 
   return { decks: decks.filter((d) => d.cards.length), errors };
-}
-
-export function deckToText(deck, cards) {
-  const esc = (s) => s.replace(/\r?\n/g, '\\n');
-  return `# ${deck.name}\n` + cards.map((c) => `${esc(c.front)} ${SEP} ${esc(c.back)}`).join('\n') + '\n';
 }
