@@ -505,9 +505,9 @@
   const FICHES_CATS = { Terrains: 'Risques terrains', Positions: 'Risques positions chirurgicales', Chirurgies: 'Risques liés aux chirurgies', Pharmacologie: 'Pharmacologie' };
   function summarize(hits) {
     const revisions = new Map(), ues = new Map(), revDays = new Map(),
-      screens = new Map(), quizzes = new Map(), fiches = new Map(), meds = new Map();
+      screens = new Map(), quizzes = new Map(), fiches = new Map(), meds = new Map(), videos = new Map();
     const quizGrades = [0, 0, 0, 0];
-    let revTotal = 0, quizTotal = 0, duelDebut = 0, duelFini = 0, ficheMenus = 0;
+    let revTotal = 0, quizTotal = 0, duelDebut = 0, duelFini = 0, ficheMenus = 0, videoMenu = 0;
     const duelJoueurs = new Set();
     // Chemin de chaque ligne de classement (« revisions|Patient obèse » → « /revision/Patient obèse ») : sert à retrouver
     // ses navigateurs uniques dans le relevé du Worker.
@@ -553,8 +553,10 @@
       else if (path === '/flashcards') add(screens, 'Flashcards', n);
       else if (path === '/annales-menu') add(screens, 'Annales', n);
       else if (path === '/fiches') { add(screens, 'Fiches', n); ficheMenus += n; }
-      else if (path === '/videos') add(screens, 'Vidéos', n);
-      else if ((m = path.match(/^\/videos\/(.+)$/))) add(screens, `Vidéo · ${m[1]}`, n);
+      // Vidéos : la liste est un écran ; la page d'une vidéo a son classement. Ouverte par un lien direct dès la
+      // première visite, elle arrive sous son nom de fichier (« cycle-cardiaque ») : retraduit en titre.
+      else if (path === '/videos') { add(screens, 'Vidéos', n); videoMenu += n; }
+      else if ((m = path.match(/^\/videos\/(.+)$/))) add(videos, videoNoms?.get(m[1]) || m[1], n);
       else if (path === '/resultats') add(screens, 'Mes notes', n);
       else if (path === '/resultats/reponses') add(screens, 'Mes notes · réponses d\'un quiz', n);
       else if (path === '/recherche') add(screens, 'Recherche', n);
@@ -578,7 +580,8 @@
     return { revTotal, revDays, revisions: sorted(revisions), ues: sorted(ues),
       screens: sorted(screens), quizzes: sorted(quizzes), quizTotal, quizGrades, duelDebut, duelFini, duelJoueurs: duelJoueurs.size,
       fiches: sorted(fiches), meds: sorted(meds), ficheMenus, chemins,
-      ficheTotal: sumArr([...fiches.values()]), medTotal: sumArr([...meds.values()]) };
+      ficheTotal: sumArr([...fiches.values()]), medTotal: sumArr([...meds.values()]),
+      videos: sorted(videos), videoTotal: sumArr([...videos.values()]), videoMenu };
   }
   // Grille jour → 24 heures pour la mesure choisie.
   function grid(data, which, prev) {
@@ -593,7 +596,7 @@
   const SCREEN_LABELS = { perso: 'Mes paquets', partages: 'Cours partagés', scores: 'Scores', schemas: 'Schémas' };
 
   /* ---------- Chargement ---------- */
-  let examCount = null, quizCount = null, ficheNoms = null, last = null, busy = false;
+  let examCount = null, quizCount = null, ficheNoms = null, videoNoms = null, last = null, busy = false;
 
   // Une seule demande couvre la période affichée et la précédente ; on la découpe ici,
   // heure par heure, ce qui divise par deux le nombre d'appels à GoatCounter.
@@ -764,6 +767,13 @@
       return noms;
     } catch { return null; }
   }
+  // Titres des vidéos (videos/liste.txt) : nom de fichier → titre.
+  async function loadVideoNoms() {
+    try {
+      return new Map((await listLines('videos/liste.txt')).map((l) => l.split('|').map((x) => x.trim()))
+        .filter(([f, titre]) => titre && /^S\d+\/\d+\.\d+\/[^/]+$/.test(f)).map(([f, titre]) => [f.split('/').pop(), titre]));
+    } catch { return null; }
+  }
   // Les deux collections d'annales : officielles et non officielles.
   async function countAnnales() {
     const counts = await Promise.all(['annales/liste.txt', 'annales-nf/liste.txt']
@@ -779,14 +789,15 @@
     document.querySelector('.refresh')?.classList.add('spin');
     try {
       // Tout part en même temps ; la page ne s'affiche qu'une fois, quand tout est prêt.
-      const [result, annales, quizzes, noms] = await Promise.all([load(force),
+      const [result, annales, quizzes, noms, nomsVideos] = await Promise.all([load(force),
         // Relus aussi par « Actualiser ». Lecture ratée : l'ancienne valeur reste.
         examCount == null || force ? countAnnales() : examCount,
         quizCount == null || force ? countQuizzes() : quizCount,
         ficheNoms == null || force ? loadFicheNoms() : ficheNoms,
+        videoNoms == null || force ? loadVideoNoms() : videoNoms,
         DEMO || (collectiveData && !force) ? null : loadCollectiveStats()]);
-      examCount = annales ?? examCount; quizCount = quizzes ?? quizCount; ficheNoms = noms ?? ficheNoms;
-      // Résumé une fois les titres des fiches connus.
+      examCount = annales ?? examCount; quizCount = quizzes ?? quizCount; ficheNoms = noms ?? ficheNoms; videoNoms = nomsVideos ?? videoNoms;
+      // Résumé une fois les titres des fiches et des vidéos connus.
       last = { ...result, sum: summarize(result.hits), prevSum: summarize(result.prevHits) };
       renderDash();
       lireEnFond();
@@ -1344,6 +1355,10 @@
       kpi({ label: 'Médicaments', value: nf.format(cur.medTotal), d: delta(cur.medTotal, prev.medTotal), sub: ficheNoms?.meds.size ? `${cur.meds.length} sur ${ficheNoms.meds.size} médicaments` : '' }),
       kpi({ label: 'Part des écrans vus', value: parts(cur.ficheTotal + cur.medTotal + cur.ficheMenus, visits), sub: 'dans les Fiches (menus compris)', title: 'Écrans des Fiches (menus, fiches, médicaments) sur l\'ensemble des écrans vus' }),
     ];
+    const kpisVideos = [
+      kpi({ label: 'Vidéos ouvertes', value: nf.format(cur.videoTotal), d: delta(cur.videoTotal, prev.videoTotal), sub: videoNoms?.size ? `${cur.videos.length} sur ${videoNoms.size} vidéos` : '', title: `Pages de vidéos ouvertes, comparé ${prevLabel}` }),
+      kpi({ label: 'Part des écrans vus', value: parts(cur.videoTotal + cur.videoMenu, visits), sub: 'dans les Vidéos (liste comprise)', title: 'Écrans des Vidéos (liste et pages des vidéos) sur l\'ensemble des écrans vus' }),
+    ];
     const courbe = h('section', { class: 'card' },
       h('div', { class: 'card-head' },
         h('div', {}, h('h2', {}, `${M.label} ${P.days === 1 ? 'par heure' : 'par jour'}`), h('div', { class: 'sub' }, `${plural(total1, M.unit)} sur la période`)),
@@ -1360,6 +1375,8 @@
       h('section', { class: 'kpis' }, kpisTravail),
       h('h2', { class: 'group-title' }, 'Fiches'),
       h('section', { class: 'kpis' }, kpisFiches),
+      h('h2', { class: 'group-title' }, 'Vidéos'),
+      h('section', { class: 'kpis' }, kpisVideos),
       courbe,
     ];
     else if (tab === 'activite') body = [
@@ -1383,6 +1400,7 @@
         rank('Annales les plus terminées', avecUniq('exams', cur.exams), 'Aucune annale terminée sur cette période.'),
         rank('Fiches de risques les plus consultées', avecUniq('fiches', cur.fiches), 'Aucune fiche consultée sur cette période.', ficheNoms?.risques ? `${cur.fiches.length} sur ${ficheNoms.risques} fiches` : null),
         rank('Médicaments les plus consultés', avecUniq('meds', cur.meds), 'Aucun médicament consulté sur cette période.', ficheNoms?.meds.size ? `${cur.meds.length} sur ${ficheNoms.meds.size} médicaments` : null),
+        rank('Vidéos les plus ouvertes', cur.videos, 'Aucune vidéo ouverte sur cette période.', videoNoms?.size ? `${cur.videos.length} sur ${videoNoms.size} vidéos` : null),
         rank('UE les plus consultées', avecUniq('ues', cur.ues), 'Aucune UE consultée sur cette période.'),
         rank('Écrans les plus vus', cur.screens, 'Aucun écran de navigation vu sur cette période.')),
     ];
@@ -1426,6 +1444,7 @@
             h('li', {}, 'Annale terminée : une annale corrigée par un navigateur dans la journée, d\'après le relevé des notes (depuis le début ; les notes de 0 ne sont pas envoyées).'),
             h('li', {}, 'Duel : chaque partie ou revanche comptée une seule fois, au départ puis à la fin (relevé depuis le 28 novembre 2026).'),
             h('li', {}, 'Fiche consultée : une fiche de risques (terrains…) ou la page d\'un médicament ouverte, d\'après GoatCounter (pages des médicaments depuis le 11 décembre 2026). Les menus des Fiches et des familles de pharmacologie comptent parmi les écrans ; les fenêtres des termes en bleu ne sont pas relevées.'),
+            h('li', {}, 'Vidéo ouverte : la page d\'une vidéo ouverte dans Mémo, d\'après GoatCounter (depuis le 26 décembre 2026), qu\'elle soit ensuite lue ou non. Les vues comptées par YouTube sont à part, dans YouTube Studio.'),
             h('li', {}, 'Quiz, annales et duels abandonnés en cours de route ne comptent pas comme terminés.'))),
       ),
     );
@@ -1668,6 +1687,7 @@
       ...[['/fiches', .042], ['/fiches/Terrains', .028], ['/fiches/Pharmacologie', .025], ['/fiches/Pharmacologie/curares', .01], ['/fiches/Pharmacologie/hypnotiques-iv', .007]].map(([p, f]) => ({ path: p, count: Math.round(tot(st) * f) })),
       ...[['estomac-plein', .021], ['sujet-age', .014], ['patient-obese', .01], ['patient-cardiaque', .007], ['etats-de-choc', .005]].map(([f, x]) => ({ path: '/fiches/Terrains/' + f, count: Math.round(tot(st) * x) })),
       ...[['curares/rocuronium', .014], ['hypnotiques-iv/propofol', .012], ['morphiniques/remifentanil', .009], ['curares/sugammadex', .007], ['hypnotiques-iv/ketamine', .005], ['morphiniques/naloxone', .003]].map(([f, x]) => ({ path: '/fiches/Pharmacologie/' + f, count: Math.round(tot(st) * x) })),
+      ...[['', .03], ['/Le cycle cardiaque', .018], ['/Décurarisation', .013], ['/Les mutations', .009], ['/Monitorage de la curarisation', .006], ['/cycle-cardiaque', .004]].map(([v, f]) => ({ path: '/videos' + v, count: Math.round(tot(st) * f) })),
       { path: '/Schemas', count: Math.round(tot(st) * .1) },
     ];
     return { total: { total: tot(stats), stats }, prevTotal: { total: tot(prevStats), stats: prevStats }, hits: mkHits(stats), prevHits: mkHits(prevStats) };
