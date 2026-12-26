@@ -2,9 +2,8 @@
 // Stratégie « réseau d'abord » : la dernière version est utilisée quand il y a
 // du réseau, la copie en cache sinon. Changez CACHE à chaque mise en ligne.
 // Deux caches : CACHE pour l'app (ASSETS, fichiers du site), remplacé à chaque version ; CONTENU pour
-// les cours, quiz, fiches, annales et images, gardé d'une version à l'autre (avant, une mise à jour
-// effaçait tout le hors-ligne). Changer CONTENU seulement pour tout jeter (format des fichiers changé).
-const CACHE = 'memo-v141';
+// les cours, quiz, fiches, annales et images, gardé d'une version à l'autre. Changer CONTENU seulement pour tout jeter (format des fichiers changé).
+const CACHE = 'memo-v142';
 const CONTENU = 'memo-contenu-v1';
 const estContenu = (url) => /\/(paquets|quiz|fiches|annales|annales-nf)\//.test(new URL(url).pathname);
 const ASSETS = [
@@ -21,25 +20,11 @@ self.addEventListener('install', (e) => {
     .then(() => self.skipWaiting()));
 });
 
-// Anciennes versions : leurs contenus passent dans CONTENU (une seule fois, à la première version à deux
-// caches ; ensuite il n'y a plus rien à reprendre), puis elles sont effacées.
-async function reprendre(ancien) {
-  const [vieux, neuf] = await Promise.all([caches.open(ancien), caches.open(CONTENU)]);
-  for (const req of await vieux.keys()) {
-    if (!estContenu(req.url) || await neuf.match(req)) continue;
-    const res = await vieux.match(req);
-    if (res) await neuf.put(req, res);
-  }
-}
+// Caches des versions précédentes effacés ; CONTENU reste.
 self.addEventListener('activate', (e) => {
-  e.waitUntil((async () => {
-    for (const k of await caches.keys()) {
-      if (k === CACHE || k === CONTENU) continue;
-      if (k.startsWith('memo-v')) { try { await reprendre(k); } catch {} }
-      await caches.delete(k);
-    }
-    await self.clients.claim();
-  })());
+  e.waitUntil(caches.keys()
+    .then((cles) => Promise.all(cles.filter((k) => k !== CACHE && k !== CONTENU).map((k) => caches.delete(k))))
+    .then(() => self.clients.claim()));
 });
 
 // Images (schémas, ECG, scans) et polices : elles changent rarement → cache d'abord, affichage immédiat.
