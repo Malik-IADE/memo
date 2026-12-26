@@ -1,7 +1,7 @@
 // Vidéos (bouton « Vidéos »), rangées par semestre puis par UE. L'ordre de la liste est celui de l'écran.
 // Une ligne = semestre/UE/nom | titre | durée | identifiant YouTube (la fin du lien youtu.be/…) | cours à réviser (fichier de « paquets/ ») | quiz voisin (facultatif)
 // Le quiz proposé est celui du cours (même chemin dans « quiz/ ») ; le quiz voisin ne sert que tant que ce cours n'a pas le sien.
-// Image : « videos/<semestre>/<UE>/<nom>.jpg » (960 × 540), l'écran-titre de la vidéo.
+// Image : « videos/<semestre>/<UE>/<nom>.webp » (960 × 540), l'écran-titre de la vidéo.
 
 S1/2.1/mutations | Les mutations | 3:34 | 1R7i2w89T_4 | S1/2.1/biologie-cellulaire.txt
 S1/2.1/adn-proteine | De l'ADN à la protéine | 4:49 | ycjC17iXgQ0 | S1/2.1/biologie-cellulaire.txt
