@@ -3,7 +3,7 @@
 // du réseau, la copie en cache sinon. Changez CACHE à chaque mise en ligne.
 // Deux caches : CACHE pour l'app (ASSETS, fichiers du site), remplacé à chaque version ; CONTENU pour
 // les cours, quiz, fiches, annales, listes de vidéos et images, gardé d'une version à l'autre. Changer CONTENU seulement pour tout jeter (format des fichiers changé).
-const CACHE = 'memo-v150';
+const CACHE = 'memo-v151';
 const CONTENU = 'memo-contenu-v1';
 const estContenu = (url) => /\/(paquets|quiz|fiches|videos|annales|annales-nf)\//.test(new URL(url).pathname);
 const ASSETS = [
