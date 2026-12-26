@@ -16,6 +16,16 @@
   <link rel="apple-touch-icon" href="icons/icon-180.png">
   <link rel="preload" href="fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <!-- Modules demandés tous ensemble : sinon le navigateur ne les découvre qu'en lisant app.js, puis store.js. -->
+  <link rel="modulepreload" href="js/app.js">
+  <link rel="modulepreload" href="js/store.js">
+  <link rel="modulepreload" href="js/srs.js">
+  <link rel="modulepreload" href="js/format.js">
+  <link rel="modulepreload" href="js/library.js">
+  <link rel="modulepreload" href="js/quiz.js">
+  <link rel="modulepreload" href="js/duel.js">
+  <link rel="modulepreload" href="js/fiches.js">
+  <link rel="modulepreload" href="js/videos.js">
   <title>Mémo</title>
 </head>
 <body>

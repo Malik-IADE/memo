@@ -1,5 +1,5 @@
 /* Mémo : style commun des annales (pages construites par js/annale.js). */
-:root { --ink:#24302f;--muted:#677472;--green:#195b4a;--paper:#f7f6f1;--line:#dce3dd;--good:#1d7252;--warn:#925b17;--bad:#a43848; }
+:root { --ink:#24302f;--muted:#677472;--green:#195b4a;--paper:#f7f6f1;--line:#dce3dd;--good:#1d7252;--warn:#925b17; }
 * { box-sizing:border-box; }
 body { margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif; }
 main { max-width:960px;margin:auto;padding:44px 22px 60px; }

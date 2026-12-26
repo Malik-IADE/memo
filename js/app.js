@@ -941,11 +941,7 @@ function renderHome() {
       </ul>
       ${fichesCta()}
       ${videosCta()}
-      <a class="duel-cta" href="#/duel">
-        <span class="duel-cta-vs" aria-hidden="true">1v1</span>
-        <span class="folder-text"><span class="folder-name">DUEL 1 contre 1</span><span class="folder-meta">Affronte quelqu’un en direct sur un quiz</span></span>
-        <span class="duel-big-chev">${ico.chevron}</span>
-      </a>
+      ${carteAPart('#/duel', '1v1', 'DUEL 1 contre 1', 'Affronte quelqu’un en direct sur un quiz')}
     </main>`;
 }
 
@@ -983,27 +979,25 @@ function renderFlashcards() {
     </main>`;
 }
 
-/** Bouton « Fiches » de l'accueil, entre la liste et le duel, dans le même style que lui (carte à part, logo en
- *  dégradé), d'après la liste gardée en mémoire. */
-function fichesCta() {
-  const { cats, fiches: fs } = fiches.knownList();
-  if (!cats.length) return '';
-  return `<a class="duel-cta" href="#/fiches">
-        <span class="duel-cta-vs" aria-hidden="true">${ico.fiche}</span>
-        <span class="folder-text"><span class="folder-name">Fiches</span><span class="folder-meta">${[plural(cats.length, 'catégorie'), plural(fs.length, 'fiche')].join(' · ')}</span></span>
+/** Grande carte de l'accueil (Fiches, Vidéos, Duel), sous la liste : logo en dégradé, nom, détail. */
+function carteAPart(href, logo, nom, detail) {
+  return `<a class="duel-cta" href="${href}">
+        <span class="duel-cta-vs" aria-hidden="true">${logo}</span>
+        <span class="folder-text"><span class="folder-name">${nom}</span><span class="folder-meta">${detail}</span></span>
         <span class="duel-big-chev">${ico.chevron}</span>
       </a>`;
 }
 
-/** Bouton « Vidéos » de l'accueil, dans le même style, d'après la liste gardée en mémoire. */
+// Fiches et Vidéos : d'après la liste gardée en mémoire ; rien tant qu'elle est vide.
+function fichesCta() {
+  const { cats, fiches: fs } = fiches.knownList();
+  if (!cats.length) return '';
+  return carteAPart('#/fiches', ico.fiche, 'Fiches', `${plural(cats.length, 'catégorie')} · ${plural(fs.length, 'fiche')}`);
+}
 function videosCta() {
   const vs = videos.knownList();
   if (!vs.length) return '';
-  return `<a class="duel-cta" href="#/videos">
-        <span class="duel-cta-vs" aria-hidden="true">${ico.play}</span>
-        <span class="folder-text"><span class="folder-name">Vidéos</span><span class="folder-meta">${new Set(vs.map((v) => `${v.sem}/${v.ue}`)).size} UE · ${plural(vs.length, 'vidéo')}</span></span>
-        <span class="duel-big-chev">${ico.chevron}</span>
-      </a>`;
+  return carteAPart('#/videos', ico.play, 'Vidéos', `${new Set(vs.map((v) => `${v.sem}/${v.ue}`)).size} UE · ${plural(vs.length, 'vidéo')}`);
 }
 
 /** Sous une vidéo : les flashcards et le quiz de son cours (« S1/2.2/curares.txt »). Pas encore de quiz pour ce cours :

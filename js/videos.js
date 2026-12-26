@@ -32,7 +32,7 @@ export const enLecture = () => !!document.querySelector('.video-lecteur iframe')
 
 const trouver = (sem, ue, slug) => list.find((v) => v.path === `${sem}/${ue}/${slug}`);
 const href = (v) => `#/videos/${v.path}`;
-const image = (v) => `videos/${v.path}.jpg`;
+const image = (v) => `videos/${v.path}.webp`;
 
 /** Lit « videos/liste.txt » ; renvoie vrai si l'écran est à redessiner. Hors ligne : la dernière liste connue reste. */
 export async function loadList() {
