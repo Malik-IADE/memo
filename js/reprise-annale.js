@@ -2,7 +2,7 @@
    Les réponses cochées ou écrites sont gardées au fil de l'eau, par annale,
    et remises en place à la réouverture. Elles sont effacées dès la correction,
    ou avec « Repartir de zéro » / « Tout recommencer ».
-   Script commun aux pages d'annales : il ne touche qu'au formulaire #quiz.
+   Chargé après js/annale.js, qui construit la page ; il ne touche qu'au formulaire #quiz (style : annale.css).
    Le second bloc, en fin de fichier, replie la barre de navigation sur mobile. */
 (function () {
   var CLE = 'memo-annales-encours-v1';
@@ -127,17 +127,6 @@
     }
   });
   etatNormal();
-  var style = document.createElement('style');
-  style.textContent = '.memo-reprise{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;' +
-    'margin:0 0 16px;padding:12px 16px;border-radius:14px;border:1px solid rgba(139,92,246,.45);' +
-    'background:linear-gradient(90deg,rgba(59,130,246,.14),rgba(139,92,246,.14),rgba(236,72,153,.12));font-weight:600;line-height:1.4}' +
-    '.memo-reprise span{min-width:0;overflow-wrap:anywhere}' +
-    '.memo-reprise-actions{display:flex;flex-wrap:wrap;gap:8px}' +
-    '.memo-reprise button{flex:none;font:inherit;font-size:.9em;padding:7px 14px;border-radius:999px;cursor:pointer;' +
-    'border:1px solid currentColor;background:transparent;color:inherit}' +
-    '.memo-reprise.confirmer{border-color:rgba(220,38,38,.55);background:rgba(220,38,38,.08)}' +
-    '.memo-reprise button.oui{background:#dc2626;border-color:#dc2626;color:#fff}';
-  document.head.appendChild(style);
   form.parentNode.insertBefore(bandeau, form);
   function retirerBandeau() { if (bandeau && bandeau.parentNode) bandeau.parentNode.removeChild(bandeau); }
 })();
@@ -151,13 +140,6 @@
   var mobile = matchMedia('(max-width: 760px)');
   var SEUIL = 24;          // pixels de défilement dans le même sens avant de changer d'état
   var dernier = scrollY, cumul = 0, bloqueJusqua = 0;
-
-  var style = document.createElement('style');
-  style.textContent = 'nav.nav{transition:transform .25s ease,opacity .2s ease,visibility 0s}' +
-    'nav.nav.memo-nav-cachee{transform:translateY(-100%);opacity:0;visibility:hidden;pointer-events:none;' +
-    'transition:transform .25s ease,opacity .2s ease,visibility 0s linear .25s}' +
-    '@media (prefers-reduced-motion:reduce){nav.nav,nav.nav.memo-nav-cachee{transition:none}}';
-  document.head.appendChild(style);
 
   function montrer() { nav.classList.remove('memo-nav-cachee'); }
   function cacher() { if (!nav.contains(document.activeElement)) nav.classList.add('memo-nav-cachee'); }
