@@ -15,7 +15,7 @@ const HORS_BAREME='Les questions signalées « hors barème » sont consultables
 const LIBRES='Les questions ouvertes sont corrigées automatiquement lorsque des critères ont pu être établis. Les autres peuvent être évaluées manuellement après lecture de la correction.';
 const RECONSTITUE='<span class="tag-src deduit">Reconstitué</span>', COMPLEMENT='<span class="tag-added">Complément</span>';
 const RECTIFIEE={corrige:'Réponse rectifiée'};
-const COPIE={deduit:'Reconstitué',complete:'Copie complétée',copie:'Copie notée au maximum'};
+const COPIE={...RECTIFIEE,deduit:'Reconstitué',complete:'Copie complétée',copie:'Copie notée au maximum'};
 const MODELES={
   'nf-S1':{
     regles:`${HORS_BAREME} Leurs données, leur figure ou leur corrigé sont insuffisants pour attribuer une note. ${LIBRES}`,
@@ -242,7 +242,7 @@ function feedbackChoix(q,grade) {
   const points=q.ungraded?'Hors barème':`${format(grade.autoScore)} / 1 point`;
   const pluriel=lettres.length>1?'s':'';
   // Non officielles : le texte des bonnes réponses ; officielles : leurs lettres.
-  const cle=NF?`<h3>${q.ungraded?'Éléments pour vérifier':'Correction'}</h3>${lettres.length?`<ul class="correct-options">${lettres.map(l=>`<li>${escape(q.options[LETTRES.indexOf(l)])}</li>`).join('')}</ul>`:''}`
+  const cle=NF?`<h3>${[q.ungraded?'Éléments pour vérifier':'Correction',srcTag(q)].filter(Boolean).join(' ')}</h3>${lettres.length?`<ul class="correct-options">${lettres.map(l=>`<li>${escape(q.options[LETTRES.indexOf(l)])}</li>`).join('')}</ul>`:''}`
     :`<h3>Correction ${srcTag(q)}</h3><div class="key-letters">Bonne${pluriel} réponse${pluriel} · ${lettres.join(', ')}</div>`;
   const precisions=q.optionNotes?.length?`<div class="answer-key"><h3>Précisions du corrigé</h3><ul>${q.optionNotes.map(([option,note])=>`<li><strong>${escape(option)}</strong><br>${escape(note)}</li>`).join('')}</ul></div>`:'';
   return `<strong>${points}</strong><div class="answer-key">${cle}${noteDe(q)}</div>${precisions}${sources(q)}${copie(q)}${origine(q)}`;
