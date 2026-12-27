@@ -191,8 +191,7 @@
   .rank .fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 10px; background: linear-gradient(90deg, color-mix(in srgb, var(--a1) 22%, transparent), color-mix(in srgb, var(--a2) 34%, transparent)); transition: width .6s cubic-bezier(.3,.7,.3,1); }
   .rank li > span:not(.fill) { position: relative; }
   .rank .i { width: 18px; color: var(--faint); font-size: .78rem; font-variant-numeric: tabular-nums; }
-  .rank .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .rank .name.long { white-space: normal; } /* titre entier et détail dessous (vidéos) */
+  .rank .name { flex: 1; min-width: 0; overflow-wrap: anywhere; } /* nom entier : coupé, deux annales d'une même UE se confondaient */
   .rank .det { display: block; font-size: .78rem; color: var(--muted); }
   .rank .num { font-weight: 650; font-variant-numeric: tabular-nums; }
   .rank .uniq { width: 52px; text-align: right; color: var(--muted); font-size: .78rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -1088,7 +1087,7 @@
   // Classement : 5 lignes, puis « Voir les N » pour tout déplier (choix gardé jusqu'au rechargement).
   const openRanks = new Set();
   const RANK_LIMIT = 5;
-  let videosOuvertes = false; // Aperçu : classement des vidéos déplié
+  const deplie = {}; // Aperçu : classement ouvert sous chaque groupe de cases (un seul à la fois par groupe)
   // Ligne : [nom, vues, navigateurs uniques (facultatif), détail sous le nom (facultatif)] ; « tout » : sans limite.
   function rank(title, rows, emptyText, sub, tout) {
     rows = rows.filter((x) => x[1] > 0);
@@ -1101,7 +1100,7 @@
         ? h('ul', { class: `rank${rows.some((x) => x[2] !== undefined) ? ' avec-uniq' : ''}` }, shown.map(([name, n, b, det], i) => h('li', {},
             h('span', { class: 'fill', style: `width:${(n / top) * 100}%` }),
             h('span', { class: 'i' }, i + 1),
-            h('span', { class: det ? 'name long' : 'name', title: name }, name, det ? h('span', { class: 'det' }, det) : null),
+            h('span', { class: 'name' }, name, det ? h('span', { class: 'det' }, det) : null),
             h('span', { class: 'num', title: 'Vues (GoatCounter)' }, nf.format(n)),
             b === undefined ? null : h('span', { class: 'uniq', title: 'Navigateurs uniques sur la période' }, b ? `${nf.format(b)} nav.` : '–'),
             h('span', { class: 'pct' }, total ? `${Math.round((n / total) * 100)} %` : ''))))
@@ -1355,10 +1354,17 @@
         : kpi({ label: 'Écrans vus par jour', value: nf1.format(visits / P.days), d: delta(visits / P.days, prevVisits / P.days), sub: 'en moyenne' }),
     ];
     const s2 = (n, w) => `${nf.format(n)} ${w}${n > 1 ? 's' : ''}`;
+    // Case qui ouvre son classement juste dessous : à ajouter aux réglages de la case.
+    const ouvre = (groupe, quoi, sub) => ({ ouvert: deplie[groupe] === quoi, sub: `${sub ? `${sub}\n` : ''}${deplie[groupe] === quoi ? 'Masquer' : 'Voir'} le classement`,
+      ouvrir: () => { deplie[groupe] = deplie[groupe] === quoi ? null : quoi; renderDash(); } });
+    const classementQuiz = () => rank('Quiz les plus terminés', avecUniq('quizzes', cur.quizzes), 'Aucun quiz terminé sur cette période.');
+    const classementAnnales = () => rank('Annales les plus terminées', avecUniq('exams', cur.exams), 'Aucune annale terminée sur cette période.');
     const kpisTravail = [
       kpi({ key: 'revisions', label: 'Révisions', value: nf.format(cur.revTotal), d: delta(cur.revTotal, prev.revTotal), sub: `${nf.format(prev.revTotal)} ${since}`, title: `Séries de flashcards lancées, comparé ${prevLabel}. Toucher pour l'afficher dans la courbe.`, spark: sparkOf(rGrid) }),
-      kpi({ label: 'Quiz terminés', value: nf.format(cur.quizTotal), sub: quizCount ? `${cur.quizzes.filter(([n]) => !/^Quizz? aléatoire/.test(n)).length} sur ${quizCount} quiz` : '', d: delta(cur.quizTotal, prev.quizTotal) }),
-      kpi({ label: 'Annales terminées', value: nf.format(cur.examTotal), sub: examCount ? `${cur.exams.length} sur ${examCount} annales` : '', d: P.days === 1 ? null : delta(cur.examTotal, prev.examTotal) }), // relevé par jour entier : pas de comparaison « à la même heure »
+      kpi({ label: 'Quiz terminés', value: nf.format(cur.quizTotal), d: delta(cur.quizTotal, prev.quizTotal), title: 'Toucher pour le classement.',
+        ...ouvre('travail', 'quiz', quizCount ? `${cur.quizzes.filter(([n]) => !/^Quizz? aléatoire/.test(n)).length} sur ${quizCount} quiz` : '') }),
+      kpi({ label: 'Annales terminées', value: nf.format(cur.examTotal), title: 'Toucher pour le classement.', ...ouvre('travail', 'annales', examCount ? `${cur.exams.length} sur ${examCount} annales` : ''),
+        d: P.days === 1 ? null : delta(cur.examTotal, prev.examTotal) }), // relevé par jour entier : pas de comparaison « à la même heure »
       kpi({ label: 'Duels 1v1', value: `${nf.format(cur.duelFini)} / ${nf.format(cur.duelDebut)}`, sub: `terminés / débutés\n${s2(cur.duelJoueurs, 'navigateur')} unique${cur.duelJoueurs > 1 ? 's' : ''}`, title: 'Chaque partie (ou revanche) comptée une seule fois ; navigateurs ayant joué au moins un duel sur la période', d: delta(cur.duelFini, prev.duelFini) }),
     ];
     const parts = (a, b) => (b ? `${nf.format(Math.round((a / b) * 100))} %` : '—');
@@ -1377,8 +1383,8 @@
     const surVideos = nbVideos ? `${cur.videos.length} sur ${nbVideos} vidéos` : '';
     const classementVideos = (tout) => rank('Vidéos les plus ouvertes', lignesVideos, 'Aucune vidéo ouverte sur cette période.', [surVideos, uniq ? 'vues et navigateurs uniques' : 'vues'].filter(Boolean).join(' · '), tout);
     const kpisVideos = [
-      kpi({ label: 'Vidéos ouvertes', value: nf.format(cur.videoTotal), d: delta(cur.videoTotal, prev.videoTotal), sub: `${surVideos}\n${videosOuvertes ? 'Masquer' : 'Voir'} le classement`, title: `Pages de vidéos ouvertes, comparé ${prevLabel}. Toucher pour le classement.`,
-        ouvert: videosOuvertes, ouvrir: () => { videosOuvertes = !videosOuvertes; renderDash(); } }),
+      kpi({ label: 'Vidéos ouvertes', value: nf.format(cur.videoTotal), d: delta(cur.videoTotal, prev.videoTotal), title: `Pages de vidéos ouvertes, comparé ${prevLabel}. Toucher pour le classement.`,
+        ...ouvre('videos', 'videos', surVideos) }),
       kpi({ label: 'Vidéos lancées', value: nf.format(cur.videoLues), d: delta(cur.videoLues, prev.videoLues), sub: 'dans le lecteur de Mémo', title: `Lectures commencées, comparé ${prevLabel}` }),
       kpi({ label: 'Regardées en entier', value: nf.format(cur.videoEntieres), d: delta(cur.videoEntieres, prev.videoEntieres), sub: cur.videoLues ? `${parts(cur.videoEntieres, cur.videoLues)} des vidéos lancées` : '', title: 'Au moins 90 % de la vidéo réellement lue' }),
       kpi({ label: 'Part des écrans vus', value: parts(cur.videoTotal + cur.videoMenu, visits), sub: 'dans les Vidéos (liste comprise)', title: 'Écrans des Vidéos (liste et pages des vidéos) sur l\'ensemble des écrans vus' }),
@@ -1397,11 +1403,12 @@
       h('section', { class: 'kpis' }, kpisVisites),
       h('h2', { class: 'group-title' }, 'Révisions et entraînement'),
       h('section', { class: 'kpis' }, kpisTravail),
+      deplie.travail === 'quiz' ? classementQuiz() : deplie.travail === 'annales' ? classementAnnales() : null,
       h('h2', { class: 'group-title' }, 'Fiches'),
       h('section', { class: 'kpis' }, kpisFiches),
       h('h2', { class: 'group-title' }, 'Vidéos'),
       h('section', { class: 'kpis' }, kpisVideos),
-      videosOuvertes ? classementVideos(true) : null,
+      deplie.videos ? classementVideos(true) : null,
       courbe,
     ];
     else if (tab === 'activite') body = [
@@ -1421,11 +1428,11 @@
     else if (tab === 'contenus') body = [
       h('div', { class: 'grid2' },
         rank('Cours les plus révisés', avecUniq('revisions', cur.revisions), 'Aucune révision sur cette période.'),
-        rank('Quiz les plus terminés', avecUniq('quizzes', cur.quizzes), 'Aucun quiz terminé sur cette période.'),
-        rank('Annales les plus terminées', avecUniq('exams', cur.exams), 'Aucune annale terminée sur cette période.'),
+        classementQuiz(),
+        classementAnnales(),
+        classementVideos(),
         rank('Fiches de risques les plus consultées', avecUniq('fiches', cur.fiches), 'Aucune fiche consultée sur cette période.', ficheNoms?.risques ? `${cur.fiches.length} sur ${ficheNoms.risques} fiches` : null),
         rank('Médicaments les plus consultés', avecUniq('meds', cur.meds), 'Aucun médicament consulté sur cette période.', ficheNoms?.meds.size ? `${cur.meds.length} sur ${ficheNoms.meds.size} médicaments` : null),
-        classementVideos(),
         rank('UE les plus consultées', avecUniq('ues', cur.ues), 'Aucune UE consultée sur cette période.'),
         rank('Écrans les plus vus', cur.screens, 'Aucun écran de navigation vu sur cette période.')),
     ];
