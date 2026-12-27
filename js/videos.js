@@ -26,11 +26,12 @@ let list = readList();
 export function init(tools) { ctx = tools; }
 export const knownList = () => list;
 export const videosOf = (sem, ue) => list.filter((v) => v.sem === sem && v.ue === ue);
-export const titre = (sem, ue, slug) => trouver(sem, ue, slug)?.titre || slug;
 /** Une vidéo est ouverte dans le lecteur : redessiner l'écran l'arrêterait. */
 export const enLecture = () => !!document.querySelector('.video-lecteur iframe');
 
-const trouver = (sem, ue, slug) => list.find((v) => v.path === `${sem}/${ue}/${slug}`);
+const trouver = (path) => list.find((v) => v.path === path);
+/** Le semestre n'est écrit que s'il y en a plusieurs. */
+const plusieurs = () => new Set(list.map((v) => v.sem)).size > 1;
 const href = (v) => `#/videos/${v.path}`;
 const image = (v) => `videos/${v.path}.webp`;
 
@@ -77,7 +78,7 @@ export function render(sem, ue, slug, { retour, cours }) {
     return;
   }
   if (!sem) return renderListe();
-  const v = trouver(sem, ue, slug);
+  const v = trouver(`${sem}/${ue}/${slug}`);
   if (v) return renderVideo(v, retour, cours(v.cours, v.voisin));
   if (lue) { location.replace('#/videos'); return; }
   $app.innerHTML = `${topbarFolder('#/videos', 'Vidéos')}<main class="page"><p class="hint center pad">Chargement…</p></main>`;
@@ -85,61 +86,82 @@ export function render(sem, ue, slug, { retour, cours }) {
 
 function renderListe() {
   const { $app, esc, topbarFolder } = ctx;
-  const plusieurs = new Set(list.map((v) => v.sem)).size > 1; // semestre écrit seulement s'il y en a deux
   const ues = [...new Set(list.map((v) => `${v.sem}/${v.ue}`))];
   $app.innerHTML = `${topbarFolder('#/', 'Vidéos')}
     <main class="page">
       ${ues.map((k) => {
         const [s, u] = k.split('/');
-        return `<p class="section-label">${plusieurs ? `Semestre ${esc(s.slice(1))} · ` : ''}UE ${esc(u)}</p>${rows(videosOf(s, u))}`;
+        return `<p class="section-label">${plusieurs() ? `Semestre ${esc(s.slice(1))} · ` : ''}UE ${esc(u)}</p>${rows(videosOf(s, u))}`;
       }).join('')}
     </main>`;
 }
 
 function renderVideo(v, retour, lignes) {
   const { $app, esc, ico, topbarFolder } = ctx;
-  $app.innerHTML = `${topbarFolder(retour, v.titre, `UE ${v.ue}`)}
+  $app.innerHTML = `${topbarFolder(retour, v.titre, `${plusieurs() ? `Semestre ${v.sem.slice(1)} · ` : ''}UE ${v.ue}`)}
     <main class="page video">
       <div class="video-lecteur">
         <img src="${esc(image(v))}" alt="">
-        <button type="button" class="video-lire" data-action="video-lire" data-yt="${esc(v.yt)}" data-titre="${esc(v.titre)}" aria-label="Lire la vidéo"><span>${ico.play}</span></button>
+        <button type="button" class="video-lire" data-action="video-lire" data-video="${esc(v.path)}" aria-label="Lire la vidéo"><span>${ico.play}</span></button>
       </div>
       <a class="btn ghost video-yt" href="https://youtu.be/${esc(v.yt)}" target="_blank" rel="noopener">${ico.sortie}Ouvrir dans YouTube</a>
       ${lignes ? `<p class="section-label">Réviser ce cours</p><ul class="folder-list">${lignes}</ul>` : ''}
     </main>`;
 }
 
-// Les vidéos ont déjà leur texte à l'image : les sous-titres automatiques de YouTube s'écrivaient par-dessus.
-// Aucun réglage d'adresse ne les coupe : la piste est retirée par message dès que le lecteur l'annonce, une seule
-// fois (le bouton « Sous-titres » du lecteur permet de les remettre).
-let coupeur = null;
-function sansSousTitres(f) {
-  if (coupeur) removeEventListener('message', coupeur);
+/**
+ * Messages du lecteur YouTube, seule façon de lui parler sans charger son script (interdit par la CSP) :
+ * - sous-titres automatiques coupés dès qu'ils sont annoncés, une seule fois (son bouton « Sous-titres » les remet) :
+ *   les vidéos ont déjà leur texte à l'image, et aucun réglage d'adresse ne les coupe ;
+ * - lecture relevée pour les statistiques anonymes : lancée, à moitié vue, vue en entier (90 %, sans attendre la fin
+ *   du générique). Seules les secondes vraiment lues comptent : sauter à la fin ne compte pas.
+ */
+let oreille = null;
+function ecouter(f, path) {
+  if (oreille) removeEventListener('message', oreille);
   const dire = (m) => f.contentWindow?.postMessage(JSON.stringify({ id: 1, channel: 'widget', ...m }), YT);
-  coupeur = (e) => {
+  const etapes = [['video-lue', 0], ['video-moitie', 0.5], ['video-entiere', 0.9]];
+  const vues = new Set(); // secondes lues
+  let coupes = false, etat = null, avant = null, duree = 0;
+  oreille = (e) => {
     if (e.origin !== YT || e.source !== f.contentWindow) return;
     let d;
     try { d = JSON.parse(e.data); } catch { return; }
-    if (d.event !== 'apiInfoDelivery' || !d.info?.captions?.track?.languageCode) return;
-    dire({ event: 'command', func: 'setOption', args: ['captions', 'track', {}] });
-    removeEventListener('message', coupeur);
-    coupeur = null;
+    const i = d?.info;
+    if (!i || typeof i !== 'object') return;
+    if (!coupes && d.event === 'apiInfoDelivery' && i.captions?.track?.languageCode) {
+      coupes = true;
+      dire({ event: 'command', func: 'setOption', args: ['captions', 'track', {}] });
+    }
+    if (i.duration > 0) duree = i.duration;
+    if (typeof i.playerState === 'number') etat = i.playerState;
+    if (typeof i.currentTime === 'number') {
+      // Deux positions proches pendant la lecture : ce qui les sépare a été lu (jusqu'à 2 fois la vitesse normale).
+      if (etat === 1 && avant !== null && i.currentTime > avant && i.currentTime - avant < 4) {
+        for (let s = Math.floor(avant); s < i.currentTime; s++) vues.add(s);
+      }
+      avant = i.currentTime;
+    }
+    while (etapes.length && duree && vues.size && vues.size >= etapes[0][1] * duree) {
+      const nom = `${etapes.shift()[0]}/${path}`;
+      ctx.statEvents([{ path: nom, title: nom }]);
+    }
   };
-  addEventListener('message', coupeur);
+  addEventListener('message', oreille);
   f.addEventListener('load', () => dire({ event: 'listening' }));
 }
 
 /** Bouton « Lire » : l'image laisse la place au lecteur YouTube (domaine sans cookie de suivi, autorisé dans la CSP d'index.html). */
 export function lire(bouton) {
   if (!navigator.onLine) { ctx.toast('Vidéo indisponible hors ligne'); return; }
-  const { yt, titre: nom } = bouton.dataset;
-  if (!ID.test(yt)) return;
+  const v = trouver(bouton.dataset.video);
+  if (!v) return;
   const f = document.createElement('iframe');
-  f.title = nom;
+  f.title = v.titre;
   f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
   f.referrerPolicy = 'strict-origin-when-cross-origin'; // sans l'adresse du site, YouTube refuse la lecture (erreur 153)
-  f.src = `${YT}/embed/${yt}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
-  sansSousTitres(f);
+  f.src = `${YT}/embed/${v.yt}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+  ecouter(f, v.path);
   bouton.closest('.video-lecteur').replaceChildren(f);
   f.focus();
 }

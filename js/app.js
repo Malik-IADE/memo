@@ -217,7 +217,7 @@ function trackView() {
     : r.view === 'duel' ? `/duel${r.id ? `/${r.id}` : ''}`
     // Page d'un médicament (« /fiches/Pharmacologie/<famille>/<médicament> ») ; « ~clé » (fenêtre ouverte) n'en est pas une.
     : r.view === 'fiches' ? `/fiches${[r.id, r.sub, r.id === 'Pharmacologie' && !r.item?.startsWith('~') && r.item].filter(Boolean).map((x) => `/${x}`).join('')}`
-    : r.view === 'videos' ? `/videos${r.item ? `/${videos.titre(r.id, r.sub, r.item)}` : ''}`
+    : r.view === 'videos' ? `/videos${r.item ? `/${r.id}/${r.sub}/${r.item}` : ''}`
     : r.view === 'annales-menu' ? '/annales-menu'
     : COLLECTIONS[r.view] ? `/${r.view}${[r.id, r.sub].filter(Boolean).map((s) => `/${s}`).join('')}`
     : r.view === 'review' ? `/revision/${name(r.id)}`
@@ -225,8 +225,8 @@ function trackView() {
     : r.view === 'recherche' ? '/recherche'
     : r.view === 'carte' ? '/carte'
     : '/accueil';
-  // Contenu (révision, UE, fiche, médicament) : aussi relevé par le Worker, pour ses navigateurs uniques.
-  if (/^\/revision\/|^\/S\d+\/\d+\.\d+$|^\/fiches\/(?!Pharmacologie\/[^/]+$)[^/]+\/[^/]+/.test(path)) window.memoCollectives?.consulter(path);
+  // Contenu (révision, UE, fiche, médicament, vidéo) : aussi relevé par le Worker, pour ses navigateurs uniques.
+  if (/^\/revision\/|^\/S\d+\/\d+\.\d+$|^\/fiches\/(?!Pharmacologie\/[^/]+$)[^/]+\/[^/]+|^\/videos\/./.test(path)) window.memoCollectives?.consulter(path);
   const send = () => window.goatcounter?.count?.({ path, title: path });
   if (window.goatcounter?.count) send();
   else setTimeout(send, 1500); // le script se charge en différé
@@ -1003,7 +1003,7 @@ function videosCta() {
 /** Sous une vidéo : les flashcards et le quiz de son cours (« S1/2.2/curares.txt »). Pas encore de quiz pour ce cours :
  *  le quiz voisin indiqué dans la liste, sous son propre nom. */
 function coursDeVideo(fichier, voisin = '') {
-  const paquet = (f) => store.decks().find((x) => (x.source || '').split('#')[0] === f);
+  const paquet = (f) => f && store.decks().find((x) => (x.source || '').split('#')[0] === f);
   const d = paquet(fichier);
   const q = [fichier, voisin].find((f) => quiz.knownList().some((z) => z.file === f));
   const dq = q && paquet(q); // le paquet du même cours porte le même nom que le quiz
@@ -2029,7 +2029,7 @@ if ('serviceWorker' in navigator) {
 
 duel.init({ $app, esc, nb, rich, ico, toast, plural, topbarFolder, statEvents });
 fiches.init({ $app, esc, nb, ico, toast, plural, topbarFolder, folderRow, fold });
-videos.init({ $app, esc, ico, toast, topbarFolder });
+videos.init({ $app, esc, ico, toast, topbarFolder, statEvents });
 // Cours gardés hors ligne d'abord : l'accueil s'affiche complet, puis se met à jour avec le serveur.
 // Pas de copie (première visite), ou lecture trop lente : l'écran s'affiche sans attendre.
 Promise.race([syncLibrary({ copie: true }), new Promise((ok) => { setTimeout(ok, 1500); })]).then(() => {
