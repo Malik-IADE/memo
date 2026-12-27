@@ -937,9 +937,9 @@ function renderHome() {
           sumTodo(fcRows) + sumTodo(FC_CATS.flatMap((k) => sems.get(k) || [])), ico.cards) : ''}
         ${quizHomeRow()}
         ${annalesRow}
+        ${fichesRow()}
         ${cats.map((k) => catRow(k, sems.get(k))).join('')}
       </ul>
-      ${fichesCta()}
       ${videosCta()}
       ${carteAPart('#/duel', '1v1', 'DUEL 1 contre 1', 'Affronte quelqu’un en direct sur un quiz')}
     </main>`;
@@ -979,7 +979,7 @@ function renderFlashcards() {
     </main>`;
 }
 
-/** Grande carte de l'accueil (Fiches, Vidéos, Duel), sous la liste : logo en dégradé, nom, détail. */
+/** Grande carte de l'accueil (Vidéos, Duel), sous la liste : logo en couleur, nom, détail. */
 function carteAPart(href, logo, nom, detail) {
   return `<a class="duel-cta" href="${href}">
         <span class="duel-cta-vs" aria-hidden="true">${logo}</span>
@@ -989,10 +989,10 @@ function carteAPart(href, logo, nom, detail) {
 }
 
 // Fiches et Vidéos : d'après la liste gardée en mémoire ; rien tant qu'elle est vide.
-function fichesCta() {
+function fichesRow() {
   const { cats, fiches: fs } = fiches.knownList();
   if (!cats.length) return '';
-  return carteAPart('#/fiches', ico.fiche, 'Fiches', `${plural(cats.length, 'catégorie')} · ${plural(fs.length, 'fiche')}`);
+  return folderRow('#/fiches', 'Fiches', `${plural(cats.length, 'catégorie')} · ${plural(fs.length, 'fiche')}`, 0, ico.fiche);
 }
 function videosCta() {
   const vs = videos.knownList();

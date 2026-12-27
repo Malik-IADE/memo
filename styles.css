@@ -568,6 +568,8 @@ a.search-box:active { transform: scale(.995); }
 .duel-cta:hover, .duel-big:hover { background: var(--surface-2); }
 .duel-cta:active, .duel-big:active { transform: scale(.98); }
 .duel-cta-vs { width: 44px; height: 44px; flex: none; border-radius: 14px; display: grid; place-items: center; background: linear-gradient(135deg, #3b82f6, #8b5cf6, #ec4899); color: #fff; font-weight: 900; letter-spacing: -.04em; box-shadow: 0 4px 14px rgba(139, 92, 246, .35); }
+/* Vidéos : le symbole de YouTube (rectangle rouge, triangle blanc) ; même largeur et même hauteur occupée que les autres logos. */
+.duel-cta[href="#/videos"] .duel-cta-vs { height: 31px; margin: 6.5px 0; border-radius: 9px; background: #f00; box-shadow: 0 4px 14px rgba(255, 0, 0, .3); }
 /* Texte du bouton : mêmes classes que les autres lignes de l'accueil (.folder-text, .folder-name, .folder-meta). */
 .duel-big-chev { display: inline-flex; color: var(--muted); flex: none; }
 /* Menu du duel */
