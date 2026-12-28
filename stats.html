@@ -560,9 +560,10 @@
       else if (path === '/flashcards') add(screens, 'Flashcards', n);
       else if (path === '/annales-menu') add(screens, 'Annales', n);
       else if (path === '/fiches') { add(screens, 'Fiches', n); ficheMenus += n; }
-      // Vidéos : la liste est un écran ; la page d'une vidéo a son classement. Son adresse (« S1/2.1/mutations ») est
+      // Vidéos : la liste et chaque UE sont des écrans ; la page d'une vidéo a son classement. Son adresse (« S1/2.1/mutations ») est
       // traduite en titre ; le 26 déc., c'était déjà le titre, ou le seul nom de fichier (« mutations »).
       else if (path === '/videos') { add(screens, 'Vidéos', n); videoMenu += n; }
+      else if ((m = path.match(/^\/videos\/(S\d+)\/(\d+\.\d+)$/))) { add(screens, `Vidéos · UE ${m[2]} · ${m[1]}`, n); videoMenu += n; }
       else if ((m = path.match(/^\/videos\/(.+)$/))) { add(videos, videoNom(m[1]), n); if (/^S\d/.test(m[1])) src('videos', videoNom(m[1]), path); }
       else if (path === '/resultats') add(screens, 'Mes notes', n);
       else if (path === '/resultats/reponses') add(screens, 'Mes notes · réponses d\'un quiz', n);
@@ -1387,7 +1388,7 @@
         ...ouvre('videos', 'videos', surVideos) }),
       kpi({ label: 'Vidéos lancées', value: nf.format(cur.videoLues), d: delta(cur.videoLues, prev.videoLues), sub: 'dans le lecteur de Mémo', title: `Lectures commencées, comparé ${prevLabel}` }),
       kpi({ label: 'Regardées en entier', value: nf.format(cur.videoEntieres), d: delta(cur.videoEntieres, prev.videoEntieres), sub: cur.videoLues ? `${parts(cur.videoEntieres, cur.videoLues)} des vidéos lancées` : '', title: 'Au moins 90 % de la vidéo réellement lue' }),
-      kpi({ label: 'Part des écrans vus', value: parts(cur.videoTotal + cur.videoMenu, visits), sub: 'dans les Vidéos (liste comprise)', title: 'Écrans des Vidéos (liste et pages des vidéos) sur l\'ensemble des écrans vus' }),
+      kpi({ label: 'Part des écrans vus', value: parts(cur.videoTotal + cur.videoMenu, visits), sub: 'dans les Vidéos (listes comprises)', title: 'Écrans des Vidéos (listes et pages des vidéos) sur l\'ensemble des écrans vus' }),
     ];
     const courbe = h('section', { class: 'card' },
       h('div', { class: 'card-head' },
