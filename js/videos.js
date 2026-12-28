@@ -1,11 +1,12 @@
 /**
  * Vidéos : les cours expliqués, hébergés sur YouTube et lus dans l'app.
- * « videos/liste.txt » : une ligne « semestre/UE/nom | titre | durée | identifiant YouTube | cours à réviser | quiz voisin ».
- * Adresses : #/videos (toutes, rangées par UE), #/videos/<semestre>/<UE>/<nom> (une vidéo).
+ * « videos/liste.txt » : une ligne « semestre/UE/nom | titre | durée | identifiant YouTube | cours à réviser | quiz voisin | date d'ajout ».
+ * Adresses : #/videos (une rangée par UE), #/videos/<semestre>/<UE> (une UE), …/<nom> (une vidéo).
  * Rien n'est demandé à YouTube avant d'avoir touché « Lire » : l'image affichée vient du site.
  */
 
 const LIST_KEY = 'memo-videos-list';
+export const VUES_KEY = 'memo-videos-vues-v1'; // { chemin: regardée le }
 const CHEMIN = /^(S\d+)\/(\d+\.\d+)\/([a-z0-9-]+)$/;
 const ID = /^[\w-]{11}$/;
 const YT = 'https://www.youtube-nocookie.com';
@@ -34,6 +35,26 @@ const trouver = (path) => list.find((v) => v.path === path);
 const plusieurs = () => new Set(list.map((v) => v.sem)).size > 1;
 const href = (v) => `#/videos/${v.path}`;
 const image = (v) => `videos/${v.path}.webp`;
+const ueDe = (v) => `${plusieurs() ? `Semestre ${v.sem.slice(1)} · ` : ''}UE ${v.ue}`;
+
+/* ---------- Déjà regardées (sur cet appareil) ---------- */
+
+function lireVues() {
+  try {
+    const m = JSON.parse(localStorage.getItem(VUES_KEY));
+    return m && typeof m === 'object' && !Array.isArray(m) ? m : {};
+  } catch { return {}; }
+}
+/** Ajoute des vidéos regardées ({ chemin: date }), celles d'une sauvegarde comprises ; la première date est gardée. */
+export function fusionnerVues(autres) {
+  if (!autres || typeof autres !== 'object' || Array.isArray(autres)) return;
+  const m = lireVues();
+  for (const [path, t] of Object.entries(autres)) if (CHEMIN.test(path) && Number.isFinite(t) && !m[path]) m[path] = t;
+  try { localStorage.setItem(VUES_KEY, JSON.stringify(m)); } catch {}
+}
+/** Les dernières ajoutées d'abord ; le même jour, la dernière de la liste ; sans date, à la fin. */
+const recentes = () => list.map((v, i) => [v, i])
+  .sort(([a, i], [b, j]) => (b.date || '').localeCompare(a.date || '') || (a.date ? j - i : i - j)).map(([v]) => v);
 
 /** Lit « videos/liste.txt » ; renvoie vrai si l'écran est à redessiner. Hors ligne : la dernière liste connue reste. */
 export async function loadList() {
@@ -45,9 +66,11 @@ export async function loadList() {
     const next = (await res.text()).split(/\r?\n/).map((l) => l.trim())
       .filter((l) => l && !l.startsWith('//'))
       .map((l) => {
-        const [path, nom = '', duree = '', yt = '', cours = '', voisin = ''] = l.split('|').map((s) => s.trim());
+        const champs = l.split('|').map((s) => s.trim());
+        const date = /^\d{4}-\d\d-\d\d$/.test(champs.at(-1)) ? champs.pop() : ''; // toujours en dernier, avec ou sans quiz voisin
+        const [path, nom = '', duree = '', yt = '', cours = '', voisin = ''] = champs;
         const m = path.match(CHEMIN);
-        return m && ID.test(yt) ? { path, sem: m[1], ue: m[2], slug: m[3], titre: nom || m[3], duree, yt, cours, voisin } : null;
+        return m && ID.test(yt) ? { path, sem: m[1], ue: m[2], slug: m[3], titre: nom || m[3], duree, yt, cours, voisin, date } : null;
       })
       .filter(Boolean);
     changed = JSON.stringify(next) !== JSON.stringify(list);
@@ -58,12 +81,34 @@ export async function loadList() {
   return changed || attendue;
 }
 
-/** Lignes d'une liste : image, durée, titre. */
+/** « ✓ Regardée », et l'UE là où les vidéos sont mélangées. */
+function etat(v, vues, avecUe) {
+  const e = [vues[v.path] ? '✓ Regardée' : '', avecUe ? ctx.esc(ueDe(v)) : ''].filter(Boolean);
+  return e.length ? `<span class="video-etat">${e.join(' · ')}</span>` : '';
+}
+const duree = (v) => (v.duree ? `<span class="video-duree">${ctx.esc(v.duree)}</span>` : '');
+
+/** Vidéo en image : rangée à faire glisser ou grille. */
+function carte(v, vues, avecUe = false) {
+  const { esc } = ctx;
+  return `<a class="video-carte" href="${esc(href(v))}">
+      <span class="video-img"><img src="${esc(image(v))}" alt="" loading="lazy">${duree(v)}</span>
+      <span class="video-nom">${esc(v.titre)}</span>${etat(v, vues, avecUe)}
+    </a>`;
+}
+
+/** Accueil : les six dernières ajoutées, à faire glisser. */
+export function bandeAccueil() {
+  const vues = lireVues();
+  return `<div class="video-bande">${recentes().slice(0, 6).map((v) => carte(v, vues, true)).join('')}</div>`;
+}
+
+/** Lignes d'une liste (sous les flashcards d'une UE) : image, durée, titre. */
 export function rows(vs) {
   const { esc, ico } = ctx;
   return `<ul class="folder-list">${vs.map((v) => `
     <li><a class="video-row" href="${esc(href(v))}">
-      <span class="video-vig"><img src="${esc(image(v))}" alt="" loading="lazy">${v.duree ? `<span class="video-duree">${esc(v.duree)}</span>` : ''}</span>
+      <span class="video-vig"><img src="${esc(image(v))}" alt="" loading="lazy">${duree(v)}</span>
       <span class="folder-text"><span class="folder-name">${esc(v.titre)}</span></span>
       <span class="folder-chev">${ico.chevron}</span>
     </a></li>`).join('')}</ul>`;
@@ -78,27 +123,41 @@ export function render(sem, ue, slug, { retour, cours }) {
     return;
   }
   if (!sem) return renderListe();
+  if (!slug && videosOf(sem, ue).length) return renderUE(sem, ue);
   const v = trouver(`${sem}/${ue}/${slug}`);
   if (v) return renderVideo(v, retour, cours(v.cours, v.voisin));
   if (lue) { location.replace('#/videos'); return; }
   $app.innerHTML = `${topbarFolder('#/videos', 'Vidéos')}<main class="page"><p class="hint center pad">Chargement…</p></main>`;
 }
 
+/** Une rangée par UE : la page ne s'allonge que d'une rangée par nouvelle UE. */
 function renderListe() {
-  const { $app, esc, topbarFolder } = ctx;
+  const { $app, esc, ico, plural, topbarFolder } = ctx;
+  const vues = lireVues();
   const ues = [...new Set(list.map((v) => `${v.sem}/${v.ue}`))];
   $app.innerHTML = `${topbarFolder('#/', 'Vidéos')}
     <main class="page">
       ${ues.map((k) => {
-        const [s, u] = k.split('/');
-        return `<p class="section-label">${plusieurs() ? `Semestre ${esc(s.slice(1))} · ` : ''}UE ${esc(u)}</p>${rows(videosOf(s, u))}`;
+        const vs = videosOf(...k.split('/'));
+        return `<section>
+          <a class="video-ue" href="#/videos/${esc(k)}"><h2>${esc(ueDe(vs[0]))}</h2><span class="folder-meta">${plural(vs.length, 'vidéo')}</span>${ico.chevron}</a>
+          <div class="video-bande">${vs.map((v) => carte(v, vues)).join('')}</div>
+        </section>`;
       }).join('')}
     </main>`;
 }
 
+/** Toutes les vidéos d'une UE, en grille. */
+function renderUE(sem, ue) {
+  const { $app, topbarFolder } = ctx;
+  const vues = lireVues();
+  $app.innerHTML = `${topbarFolder('#/videos', `UE ${ue}`, plusieurs() ? `Vidéos · Semestre ${sem.slice(1)}` : 'Vidéos')}
+    <main class="page"><div class="video-grille">${videosOf(sem, ue).map((v) => carte(v, vues)).join('')}</div></main>`;
+}
+
 function renderVideo(v, retour, lignes) {
   const { $app, esc, ico, topbarFolder } = ctx;
-  $app.innerHTML = `${topbarFolder(retour, v.titre, `${plusieurs() ? `Semestre ${v.sem.slice(1)} · ` : ''}UE ${v.ue}`)}
+  $app.innerHTML = `${topbarFolder(retour, v.titre, ueDe(v))}
     <main class="page video">
       <div class="video-lecteur">
         <img src="${esc(image(v))}" alt="">
@@ -143,7 +202,9 @@ function ecouter(f, path) {
       avant = i.currentTime;
     }
     while (etapes.length && duree && vues.size && vues.size >= etapes[0][1] * duree) {
-      const nom = `${etapes.shift()[0]}/${path}`;
+      const [etape] = etapes.shift();
+      if (etape === 'video-entiere') fusionnerVues({ [path]: Date.now() });
+      const nom = `${etape}/${path}`;
       ctx.statEvents([{ path: nom, title: nom }]);
     }
   };

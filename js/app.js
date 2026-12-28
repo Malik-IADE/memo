@@ -190,8 +190,8 @@ function render() {
   if (r.view === 'carte' && r.id) return renderCard(r.id);
   if (r.view === 'resultats') return r.id === 'quiz' && r.sub ? renderRevueQuiz(r.sub) : renderResults();
   if (r.view === 'fiches') return fiches.render(r.id, r.sub, r.item);
-  // Retour : l'UE d'où l'on vient, sinon la liste des vidéos.
-  if (r.view === 'videos') return videos.render(r.id, r.sub, r.item, { retour: /^#\/f\//.test(hashPrecedent) ? hashPrecedent : '#/videos', cours: coursDeVideo });
+  // Retour : l'écran d'où l'on vient (accueil, UE des flashcards ou des vidéos), sinon la liste des vidéos.
+  if (r.view === 'videos') return videos.render(r.id, r.sub, r.item, { retour: /^#\/($|f\/|videos\/[^/]+\/[^/]+$)/.test(hashPrecedent) ? hashPrecedent : '#/videos', cours: coursDeVideo });
   if (r.view === 'annales-menu') return renderAnnalesMenu();
   if (COLLECTIONS[r.view]) {
     if (r.id && r.sub) return renderAnnalesUE(r.id, r.sub, r.view);
@@ -217,7 +217,7 @@ function trackView() {
     : r.view === 'duel' ? `/duel${r.id ? `/${r.id}` : ''}`
     // Page d'un médicament (« /fiches/Pharmacologie/<famille>/<médicament> ») ; « ~clé » (fenêtre ouverte) n'en est pas une.
     : r.view === 'fiches' ? `/fiches${[r.id, r.sub, r.id === 'Pharmacologie' && !r.item?.startsWith('~') && r.item].filter(Boolean).map((x) => `/${x}`).join('')}`
-    : r.view === 'videos' ? `/videos${r.item ? `/${r.id}/${r.sub}/${r.item}` : ''}`
+    : r.view === 'videos' ? `/videos${r.sub ? [r.id, r.sub, r.item].filter(Boolean).map((x) => `/${x}`).join('') : ''}`
     : r.view === 'annales-menu' ? '/annales-menu'
     : COLLECTIONS[r.view] ? `/${r.view}${[r.id, r.sub].filter(Boolean).map((s) => `/${s}`).join('')}`
     : r.view === 'review' ? `/revision/${name(r.id)}`
@@ -226,7 +226,7 @@ function trackView() {
     : r.view === 'carte' ? '/carte'
     : '/accueil';
   // Contenu (révision, UE, fiche, médicament, vidéo) : aussi relevé par le Worker, pour ses navigateurs uniques.
-  if (/^\/revision\/|^\/S\d+\/\d+\.\d+$|^\/fiches\/(?!Pharmacologie\/[^/]+$)[^/]+\/[^/]+|^\/videos\/./.test(path)) window.memoCollectives?.consulter(path);
+  if (/^\/revision\/|^\/S\d+\/\d+\.\d+$|^\/fiches\/(?!Pharmacologie\/[^/]+$)[^/]+\/[^/]+|^\/videos\/[^/]+\/[^/]+\/./.test(path)) window.memoCollectives?.consulter(path);
   const send = () => window.goatcounter?.count?.({ path, title: path });
   if (window.goatcounter?.count) send();
   else setTimeout(send, 1500); // le script se charge en différé
@@ -997,7 +997,8 @@ function fichesRow() {
 function videosCta() {
   const vs = videos.knownList();
   if (!vs.length) return '';
-  return carteAPart('#/videos', ico.play, 'Vidéos', `${new Set(vs.map((v) => `${v.sem}/${v.ue}`)).size} UE · ${plural(vs.length, 'vidéo')}`);
+  const detail = `${new Set(vs.map((v) => `${v.sem}/${v.ue}`)).size} UE · ${plural(vs.length, 'vidéo')}`;
+  return `<section class="videos-accueil">${carteAPart('#/videos', ico.play, 'Vidéos', detail)}${videos.bandeAccueil()}</section>`;
 }
 
 /** Sous une vidéo : les flashcards et le quiz de son cours (« S1/2.2/curares.txt »). Pas encore de quiz pour ce cours :
@@ -1818,10 +1819,10 @@ function settingsModal() {
   });
 }
 
-/* ---------- Sauvegarde complète : flashcards (store.js), plus quiz et notes d'annales ---------- */
+/* ---------- Sauvegarde complète : flashcards (store.js), plus quiz, notes d'annales et vidéos regardées ---------- */
 // Avant, seules les flashcards partaient dans le fichier : la progression des quiz et les notes d'annales
 // étaient perdues en changeant d'appareil.
-const EXTRAS = { quiz: 'memo-quiz-v1', quizTours: 'memo-quiz-tour-v1', annales: RESULTATS_KEY, quizNotes: QUIZ_NOTES_KEY };
+const EXTRAS = { quiz: 'memo-quiz-v1', quizTours: 'memo-quiz-tour-v1', annales: RESULTATS_KEY, quizNotes: QUIZ_NOTES_KEY, videos: videos.VUES_KEY };
 const lireCle = (cle, vide) => { try { return JSON.parse(localStorage.getItem(cle)) || vide; } catch { return vide; } };
 const cleSure = (k) => typeof k === 'string' && k.length < 300 && !['__proto__', 'constructor', 'prototype'].includes(k);
 function exportComplet() {
@@ -1871,6 +1872,7 @@ function importExtras(text) {
     for (const x of toutes) if (derniere.get(x.id) !== x.cle) delete x.rep;
     ecrire(QUIZ_NOTES_KEY, toutes.slice(-300));
   }
+  videos.fusionnerVues(d.videos);
   quiz.relireMemoire();
 }
 
@@ -2029,7 +2031,7 @@ if ('serviceWorker' in navigator) {
 
 duel.init({ $app, esc, nb, rich, ico, toast, plural, topbarFolder, statEvents });
 fiches.init({ $app, esc, nb, ico, toast, plural, topbarFolder, folderRow, fold });
-videos.init({ $app, esc, ico, toast, topbarFolder, statEvents });
+videos.init({ $app, esc, ico, toast, plural, topbarFolder, statEvents });
 // Cours gardés hors ligne d'abord : l'accueil s'affiche complet, puis se met à jour avec le serveur.
 // Pas de copie (première visite), ou lecture trop lente : l'écran s'affiche sans attendre.
 Promise.race([syncLibrary({ copie: true }), new Promise((ok) => { setTimeout(ok, 1500); })]).then(() => {
