@@ -130,7 +130,7 @@ export function render(sem, ue, slug, { retour, cours }) {
   $app.innerHTML = `${topbarFolder('#/videos', 'Vidéos')}<main class="page"><p class="hint center pad">Chargement…</p></main>`;
 }
 
-/** Une rangée par UE : la page ne s'allonge que d'une rangée par nouvelle UE. */
+/** Une rangée par UE, deux lignes à partir de six vidéos (elles glissent ensemble, dans l'ordre de lecture). */
 function renderListe() {
   const { $app, esc, ico, plural, topbarFolder } = ctx;
   const vues = lireVues();
@@ -141,7 +141,7 @@ function renderListe() {
         const vs = videosOf(...k.split('/'));
         return `<section>
           <a class="video-ue" href="#/videos/${esc(k)}"><h2>${esc(ueDe(vs[0]))}</h2><span class="folder-meta">${plural(vs.length, 'vidéo')}</span>${ico.chevron}</a>
-          <div class="video-bande">${vs.map((v) => carte(v, vues)).join('')}</div>
+          <div class="video-bande${vs.length >= 6 ? ` deux-lignes" style="--colonnes:${Math.ceil(vs.length / 2)}` : ''}">${vs.map((v) => carte(v, vues)).join('')}</div>
         </section>`;
       }).join('')}
     </main>`;
