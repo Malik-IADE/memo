@@ -140,7 +140,7 @@ function renderListe() {
       ${ues.map((k) => {
         const vs = videosOf(...k.split('/'));
         return `<section>
-          <a class="video-ue" href="#/videos/${esc(k)}"><h2>${esc(ueDe(vs[0]))}</h2><span class="folder-meta">${plural(vs.length, 'vidéo')}</span>${ico.chevron}</a>
+          <a class="video-ue" href="#/videos/${esc(k)}"><h2>${esc(ueDe(vs[0]))}</h2><span class="video-ue-nb"><span class="folder-meta">${plural(vs.length, 'vidéo')}</span>${ico.chevron}</span></a>
           <div class="video-bande${vs.length >= 6 ? ` deux-lignes" style="--colonnes:${Math.ceil(vs.length / 2)}` : ''}">${vs.map((v) => carte(v, vues)).join('')}</div>
         </section>`;
       }).join('')}
