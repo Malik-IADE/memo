@@ -1007,9 +1007,21 @@ function coursDeVideo(fichier, voisin = '') {
   const paquet = (f) => f && store.decks().find((x) => (x.source || '').split('#')[0] === f);
   const d = paquet(fichier);
   const q = [fichier, voisin].find((f) => quiz.knownList().some((z) => z.file === f));
-  const dq = q && paquet(q); // le paquet du même cours porte le même nom que le quiz
+  const ligne = (nom) => folderRow(`#/quiz/${q.replace(/\.txt$/, '').split('/').map(enc).join('/')}`, shortName(nom), 'Quiz', 0, ico.quiz);
+  // Le nom est celui du paquet du même fichier ; un quiz sans paquet donne le sien, une fois les quiz lus.
+  const titre = () => paquet(q)?.name || quiz.loadedQuizzes()?.find((z) => z.file === q)?.title;
+  const nom = q && titre();
+  if (q && !nom) {
+    const ici = location.hash;
+    quiz.loadQuizzes().then(() => {
+      // Ligne ajoutée à la liste sans redessiner l'écran : une lecture peut être en cours.
+      const liste = location.hash === ici && $app.querySelector('.video .folder-list');
+      const t = titre();
+      if (liste && t && !liste.querySelector('a[href^="#/quiz/"]')) liste.insertAdjacentHTML('beforeend', ligne(t));
+    });
+  }
   return (d ? folderRow(`#/review/${d.id}`, shortName(d.name), 'Flashcards', stats(d.id).todo, ico.cards) : '')
-    + (dq ? folderRow(`#/quiz/${q.replace(/\.txt$/, '').split('/').map(enc).join('/')}`, shortName(dq.name), 'Quiz', 0, ico.quiz) : '');
+    + (nom ? ligne(nom) : '');
 }
 
 /** Annales : le choix entre les sujets officiels et non officiels. */
