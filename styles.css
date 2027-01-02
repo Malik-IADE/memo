@@ -550,6 +550,8 @@ a.search-box:active { transform: scale(.995); }
 .video-nom { font-size: .88rem; font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; }
 .video-carte:hover .video-nom { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .video-etat { margin-top: 2px; font-size: .78rem; color: var(--muted); }
+.video-nouvelle { color: #b04a46; white-space: nowrap; } /* rouge discret, sans gras */
+@media (prefers-color-scheme: dark) { .video-nouvelle { color: #cf7672; } }
 .video-bande { display: flex; gap: 12px; margin: 0 -16px; padding: 3px 16px 4px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding: 0 16px; scrollbar-width: none; }
 .video-bande .video-carte { flex: none; width: 150px; scroll-snap-align: start; }
 .video-bande.deux-lignes { display: grid; grid-template-columns: repeat(var(--colonnes), 150px); gap: 16px 12px; }

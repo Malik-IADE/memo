@@ -81,9 +81,29 @@ export async function loadList() {
   return changed || attendue;
 }
 
-/** « ✓ Regardée », et l'UE là où les vidéos sont mélangées. */
+/* ---------- « Nouvelle vidéo » : jusqu'à un jour après l'ouverture de l'onglet Vidéos (sur cet appareil) ---------- */
+
+const ANNONCEES_KEY = 'memo-videos-annoncees-v1'; // { chemin: affichée dans l'onglet Vidéos pour la première fois le }
+function lireAnnoncees() {
+  try {
+    const m = JSON.parse(localStorage.getItem(ANNONCEES_KEY));
+    return m && typeof m === 'object' && !Array.isArray(m) ? m : {};
+  } catch { return {}; }
+}
+/** Onglet Vidéos ouvert : le délai d'un jour part pour les vidéos qui n'y avaient pas encore été affichées. */
+function annoncer() {
+  const m = lireAnnoncees();
+  const nouvelles = list.filter((v) => v.date && !m[v.path]);
+  if (!nouvelles.length) return;
+  for (const v of nouvelles) m[v.path] = Date.now();
+  try { localStorage.setItem(ANNONCEES_KEY, JSON.stringify(m)); } catch {}
+}
+/** Sans date d'ajout : une des premières vidéos, jamais annoncée. */
+const estNouvelle = (v, annoncees) => !!v.date && (!annoncees[v.path] || Date.now() - annoncees[v.path] < 864e5);
+
+/** « ✓ Regardée », ou « Nouvelle vidéo » tant qu'elle est nouvelle, et l'UE là où les vidéos sont mélangées. */
 function etat(v, vues, avecUe) {
-  const e = [vues[v.path] ? '✓ Regardée' : '', avecUe ? ctx.esc(ueDe(v)) : ''].filter(Boolean);
+  const e = [vues[v.path] ? '✓ Regardée' : estNouvelle(v, lireAnnoncees()) ? '<span class="video-nouvelle">Nouvelle vidéo</span>' : '', avecUe ? ctx.esc(ueDe(v)) : ''].filter(Boolean);
   return e.length ? `<span class="video-etat">${e.join(' · ')}</span>` : '';
 }
 const duree = (v) => (v.duree ? `<span class="video-duree">${ctx.esc(v.duree)}</span>` : '');
@@ -133,6 +153,7 @@ export function render(sem, ue, slug, { retour, cours }) {
 /** Une rangée par UE, deux lignes à partir de six vidéos (elles glissent ensemble, dans l'ordre de lecture). */
 function renderListe() {
   const { $app, esc, ico, plural, topbarFolder } = ctx;
+  annoncer();
   const vues = lireVues();
   const ues = [...new Set(list.map((v) => `${v.sem}/${v.ue}`))];
   $app.innerHTML = `${topbarFolder('#/', 'Vidéos')}
